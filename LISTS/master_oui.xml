@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- OUI Master Database -->
-<!-- Generated: 2026-11-21T10:43:57.532Z -->
-<!-- Total Entries: 59424 -->
+<!-- Generated: 2026-12-01T20:34:37.367Z -->
+<!-- Total Entries: 59526 -->
 <oui_database>
   <entry>
     <oui>28:6F:B9</oui>
@@ -37333,7 +37333,8 @@
   </entry>
   <entry>
     <oui>A4:97:BB</oui>
-    <manufacturer>Hitachi Industrial Equipment Systems Co.,Ltd</manufacturer>
+    <manufacturer>Hitachi Industrial Equipment Systems Co.,Ltd.</manufacturer>
+    <registrant_raw>Hitachi Industrial Equipment Systems Co.,Ltd</registrant_raw>
     <registry>MA-L</registry>
     <status>current</status>
     <short_name>HitachiIndus</short_name>
@@ -78298,8 +78299,9 @@
     <registrant_raw>Mellanox Technologies, Inc.</registrant_raw>
     <registry>MA-L</registry>
     <status>current</status>
+    <short_name>MellanoxTech</short_name>
     <registered_date>2026-11-16</registered_date>
-    <sources>IEEE</sources>
+    <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
     <oui>4C:48:D4</oui>
@@ -78356,9 +78358,48 @@
     <registry>MA-L</registry>
     <status>current</status>
     <registrant_history>Packetfront | PacketFront Sweden AB | PacketFront International AB | PacketFront Network Products AB | Waystream AB</registrant_history>
-    <short_name>PacketFrontN</short_name>
+    <short_name>Waystream</short_name>
     <registered_date>2001-12-14</registered_date>
     <sources>IEEE,Wireshark,Nmap</sources>
+  </entry>
+  <entry>
+    <oui>48:35:B6</oui>
+    <manufacturer>Silicon Labs</manufacturer>
+    <registrant_raw>Silicon Laboratories</registrant_raw>
+    <registry>MA-L</registry>
+    <status>current</status>
+    <short_name>SiliconLabor</short_name>
+    <registered_date>2026-11-24</registered_date>
+    <sources>IEEE,Wireshark</sources>
+  </entry>
+  <entry>
+    <oui>58:A5:05</oui>
+    <manufacturer>MeLE Technologies(Shenzhen)Co.,Ltd.</manufacturer>
+    <registry>MA-L</registry>
+    <status>current</status>
+    <short_name>MeLETechnolo</short_name>
+    <registered_date>2026-11-24</registered_date>
+    <sources>IEEE,Wireshark</sources>
+  </entry>
+  <entry>
+    <oui>3C:EF:11</oui>
+    <manufacturer>Huawei</manufacturer>
+    <registrant_raw>HUAWEI TECHNOLOGIES CO.,LTD</registrant_raw>
+    <registry>MA-L</registry>
+    <status>current</status>
+    <short_name>HuaweiTechno</short_name>
+    <registered_date>2026-11-24</registered_date>
+    <sources>IEEE,Wireshark</sources>
+  </entry>
+  <entry>
+    <oui>10:AC:64</oui>
+    <manufacturer>Huawei</manufacturer>
+    <registrant_raw>HUAWEI TECHNOLOGIES CO.,LTD</registrant_raw>
+    <registry>MA-L</registry>
+    <status>current</status>
+    <short_name>HuaweiTechno</short_name>
+    <registered_date>2026-11-24</registered_date>
+    <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
     <oui>30:E8:B9</oui>
@@ -78366,8 +78407,9 @@
     <registrant_raw>Espressif Systems (Singapore) Pte. Ltd</registrant_raw>
     <registry>MA-L</registry>
     <status>current</status>
+    <short_name>EspressifPte</short_name>
     <registered_date>2026-11-20</registered_date>
-    <sources>IEEE</sources>
+    <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
     <oui>C4:9A:90</oui>
@@ -78375,7 +78417,133 @@
     <registrant_raw>Espressif Systems (Singapore) Pte. Ltd</registrant_raw>
     <registry>MA-L</registry>
     <status>current</status>
+    <short_name>EspressifPte</short_name>
     <registered_date>2026-11-20</registered_date>
+    <sources>IEEE,Wireshark</sources>
+  </entry>
+  <entry>
+    <oui>AC:8B:32</oui>
+    <manufacturer>Huawei</manufacturer>
+    <registrant_raw>HUAWEI TECHNOLOGIES CO.,LTD</registrant_raw>
+    <registry>MA-L</registry>
+    <status>current</status>
+    <short_name>HuaweiTechno</short_name>
+    <registered_date>2026-11-24</registered_date>
+    <sources>IEEE,Wireshark</sources>
+  </entry>
+  <entry>
+    <oui>1C:F3:A3</oui>
+    <manufacturer>TP-Link</manufacturer>
+    <registrant_raw>TP-Link Systems Inc.</registrant_raw>
+    <registry>MA-L</registry>
+    <status>current</status>
+    <registered_date>2026-12-01</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
+    <oui>54:EB:06</oui>
+    <manufacturer>TP-Link</manufacturer>
+    <registrant_raw>TP-Link Systems Inc.</registrant_raw>
+    <registry>MA-L</registry>
+    <status>current</status>
+    <registered_date>2026-12-01</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
+    <oui>E4:62:9B</oui>
+    <manufacturer>HUMAX</manufacturer>
+    <registrant_raw>HUMAX NETWORKS</registrant_raw>
+    <registry>MA-L</registry>
+    <status>current</status>
+    <registered_date>2026-12-01</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
+    <oui>F8:00:C6</oui>
+    <manufacturer>Midea</manufacturer>
+    <registrant_raw>GD Midea Air-Conditioning Equipment Co.,Ltd.</registrant_raw>
+    <registry>MA-L</registry>
+    <status>current</status>
+    <registered_date>2026-12-01</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
+    <oui>A8:86:46</oui>
+    <manufacturer>AltoBeam</manufacturer>
+    <registrant_raw>AltoBeam Inc.</registrant_raw>
+    <registry>MA-L</registry>
+    <status>current</status>
+    <registered_date>2026-12-01</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
+    <oui>54:1B:E6</oui>
+    <manufacturer>AltoBeam</manufacturer>
+    <registrant_raw>AltoBeam Inc.</registrant_raw>
+    <registry>MA-L</registry>
+    <status>current</status>
+    <registered_date>2026-12-01</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
+    <oui>B4:47:35</oui>
+    <manufacturer>Espressif</manufacturer>
+    <registrant_raw>Espressif Inc.</registrant_raw>
+    <registry>MA-L</registry>
+    <status>current</status>
+    <registered_date>2026-12-01</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
+    <oui>AC:0E:AB</oui>
+    <manufacturer>Espressif</manufacturer>
+    <registrant_raw>Espressif Inc.</registrant_raw>
+    <registry>MA-L</registry>
+    <status>current</status>
+    <registered_date>2026-12-01</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
+    <oui>68:77:46</oui>
+    <manufacturer>HANSHOW TECHNOLOGY CO.,LTD.</manufacturer>
+    <registry>MA-L</registry>
+    <status>current</status>
+    <registered_date>2026-12-01</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
+    <oui>E8:63:01</oui>
+    <manufacturer>SHEN ZHEN TENDA TECHNOLOGY CO.,LTD</manufacturer>
+    <registry>MA-L</registry>
+    <status>current</status>
+    <registered_date>2026-12-01</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
+    <oui>40:09:0C</oui>
+    <manufacturer>Huawei</manufacturer>
+    <registrant_raw>Huawei Device Co., Ltd.</registrant_raw>
+    <registry>MA-L</registry>
+    <status>current</status>
+    <registered_date>2026-12-01</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
+    <oui>D4:9B:0C</oui>
+    <manufacturer>Huawei</manufacturer>
+    <registrant_raw>Huawei Device Co., Ltd.</registrant_raw>
+    <registry>MA-L</registry>
+    <status>current</status>
+    <registered_date>2026-12-01</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
+    <oui>74:46:0D</oui>
+    <manufacturer>HPE Aruba Networking</manufacturer>
+    <registrant_raw>Hewlett Packard Enterprise</registrant_raw>
+    <registry>MA-L</registry>
+    <status>current</status>
+    <registered_date>2026-12-01</registered_date>
     <sources>IEEE</sources>
   </entry>
   <entry>
@@ -155230,8 +155398,9 @@
     <registrant_raw>zte corporation</registrant_raw>
     <registry>MA-L</registry>
     <status>current</status>
+    <short_name>zte</short_name>
     <registered_date>2026-11-16</registered_date>
-    <sources>IEEE</sources>
+    <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
     <oui>D8:60:E6</oui>
@@ -155239,16 +155408,18 @@
     <registrant_raw>zte corporation</registrant_raw>
     <registry>MA-L</registry>
     <status>current</status>
+    <short_name>zte</short_name>
     <registered_date>2026-11-16</registered_date>
-    <sources>IEEE</sources>
+    <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
     <oui>0C:9A:AC</oui>
     <manufacturer>Cisco Meraki</manufacturer>
     <registry>MA-L</registry>
     <status>current</status>
+    <short_name>CiscoMeraki</short_name>
     <registered_date>2026-11-20</registered_date>
-    <sources>IEEE</sources>
+    <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
     <oui>2C:E8:47</oui>
@@ -155256,8 +155427,9 @@
     <registrant_raw>eero inc.</registrant_raw>
     <registry>MA-L</registry>
     <status>current</status>
+    <short_name>eero</short_name>
     <registered_date>2026-11-20</registered_date>
-    <sources>IEEE</sources>
+    <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
     <oui>DC:EA:D8</oui>
@@ -155265,8 +155437,9 @@
     <registrant_raw>Cisco Systems, Inc</registrant_raw>
     <registry>MA-L</registry>
     <status>current</status>
+    <short_name>Cisco</short_name>
     <registered_date>2026-11-18</registered_date>
-    <sources>IEEE</sources>
+    <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
     <oui>DC:AB:39</oui>
@@ -155274,16 +155447,18 @@
     <registrant_raw>Cisco Systems, Inc</registrant_raw>
     <registry>MA-L</registry>
     <status>current</status>
+    <short_name>Cisco</short_name>
     <registered_date>2026-11-18</registered_date>
-    <sources>IEEE</sources>
+    <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
     <oui>48:60:CB</oui>
     <manufacturer>Nanjing RISC-V Institute Co., Ltd.</manufacturer>
     <registry>MA-L</registry>
     <status>current</status>
+    <short_name>NanjingRISCV</short_name>
     <registered_date>2026-11-19</registered_date>
-    <sources>IEEE</sources>
+    <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
     <oui>44:B2:08</oui>
@@ -155291,8 +155466,9 @@
     <registrant_raw>Mellanox Technologies, Inc.</registrant_raw>
     <registry>MA-L</registry>
     <status>current</status>
+    <short_name>MellanoxTech</short_name>
     <registered_date>2026-11-16</registered_date>
-    <sources>IEEE</sources>
+    <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
     <oui>64:2F:4F</oui>
@@ -155300,8 +155476,9 @@
     <registrant_raw>Microsoft Corporation</registrant_raw>
     <registry>MA-L</registry>
     <status>current</status>
+    <short_name>Microsoft</short_name>
     <registered_date>2026-11-16</registered_date>
-    <sources>IEEE</sources>
+    <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
     <oui>A4:E0:41</oui>
@@ -155309,8 +155486,47 @@
     <registrant_raw>Ruckus Wireless</registrant_raw>
     <registry>MA-L</registry>
     <status>current</status>
+    <short_name>RuckusWirele</short_name>
     <registered_date>2026-11-19</registered_date>
-    <sources>IEEE</sources>
+    <sources>IEEE,Wireshark</sources>
+  </entry>
+  <entry>
+    <oui>84:BE:80</oui>
+    <manufacturer>UNIONMAN TECHNOLOGY CO.,LTD</manufacturer>
+    <registry>MA-L</registry>
+    <status>current</status>
+    <short_name>UnionmanTech</short_name>
+    <registered_date>2026-11-24</registered_date>
+    <sources>IEEE,Wireshark</sources>
+  </entry>
+  <entry>
+    <oui>A0:7C:E4</oui>
+    <manufacturer>Huawei</manufacturer>
+    <registrant_raw>HUAWEI TECHNOLOGIES CO.,LTD</registrant_raw>
+    <registry>MA-L</registry>
+    <status>current</status>
+    <short_name>HuaweiTechno</short_name>
+    <registered_date>2026-11-24</registered_date>
+    <sources>IEEE,Wireshark</sources>
+  </entry>
+  <entry>
+    <oui>4C:AF:8E</oui>
+    <manufacturer>Huawei</manufacturer>
+    <registrant_raw>HUAWEI TECHNOLOGIES CO.,LTD</registrant_raw>
+    <registry>MA-L</registry>
+    <status>current</status>
+    <short_name>HuaweiTechno</short_name>
+    <registered_date>2026-11-24</registered_date>
+    <sources>IEEE,Wireshark</sources>
+  </entry>
+  <entry>
+    <oui>30:39:EB</oui>
+    <manufacturer>hanshow America Inc.</manufacturer>
+    <registry>MA-L</registry>
+    <status>current</status>
+    <short_name>hanshowAmeri</short_name>
+    <registered_date>2026-11-20</registered_date>
+    <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
     <oui>5C:DD:CB</oui>
@@ -155318,15 +155534,53 @@
     <registrant_raw>Silicon Laboratories</registrant_raw>
     <registry>MA-L</registry>
     <status>current</status>
+    <short_name>SiliconLabor</short_name>
     <registered_date>2026-11-20</registered_date>
+    <sources>IEEE,Wireshark</sources>
+  </entry>
+  <entry>
+    <oui>10:06:28</oui>
+    <manufacturer>SPECTRA LOGIC</manufacturer>
+    <registry>MA-L</registry>
+    <status>current</status>
+    <short_name>SpectraLogic</short_name>
+    <registered_date>2026-11-24</registered_date>
+    <sources>IEEE,Wireshark</sources>
+  </entry>
+  <entry>
+    <oui>A0:C6:8F</oui>
+    <manufacturer>Extreme Networks</manufacturer>
+    <registrant_raw>Extreme Networks, Inc.</registrant_raw>
+    <registry>MA-L</registry>
+    <status>current</status>
+    <short_name>ExtremeNetwo</short_name>
+    <registered_date>2026-11-25</registered_date>
+    <sources>IEEE,Wireshark</sources>
+  </entry>
+  <entry>
+    <oui>78:6C:77</oui>
+    <manufacturer>Arista Networks</manufacturer>
+    <registry>MA-L</registry>
+    <status>current</status>
+    <registered_date>2026-11-30</registered_date>
     <sources>IEEE</sources>
   </entry>
   <entry>
-    <oui>30:39:EB</oui>
-    <manufacturer>hanshow America Inc.</manufacturer>
+    <oui>B0:D4:E6</oui>
+    <manufacturer>TP-Link</manufacturer>
+    <registrant_raw>TP-Link Systems Inc.</registrant_raw>
     <registry>MA-L</registry>
     <status>current</status>
-    <registered_date>2026-11-20</registered_date>
+    <registered_date>2026-12-01</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
+    <oui>CC:DF:02</oui>
+    <manufacturer>Ruijie Networks</manufacturer>
+    <registrant_raw>Ruijie Networks Co.,LTD</registrant_raw>
+    <registry>MA-L</registry>
+    <status>current</status>
+    <registered_date>2026-12-01</registered_date>
     <sources>IEEE</sources>
   </entry>
   <entry>
@@ -232783,8 +233037,9 @@
     <registrant_raw>zte corporation</registrant_raw>
     <registry>MA-L</registry>
     <status>current</status>
+    <short_name>zte</short_name>
     <registered_date>2026-11-16</registered_date>
-    <sources>IEEE</sources>
+    <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
     <oui>78:E0:4D</oui>
@@ -232819,39 +233074,219 @@
     <registrant_raw>CLOUD NETWORK TECHNOLOGY SINGAPORE PTE. LTD.</registrant_raw>
     <registry>MA-L</registry>
     <status>current</status>
+    <short_name>CloudNetwork</short_name>
     <registered_date>2026-11-17</registered_date>
-    <sources>IEEE</sources>
+    <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
     <oui>F4:DE:4D</oui>
     <manufacturer>Nanjing Qinheng Microelectronics Co., Ltd.</manufacturer>
     <registry>MA-L</registry>
     <status>current</status>
+    <short_name>NanjingQinhe</short_name>
     <registered_date>2026-11-20</registered_date>
-    <sources>IEEE</sources>
+    <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
     <oui>A0:75:66</oui>
     <manufacturer>Cirrus Logic International Semiconductor Ltd</manufacturer>
     <registry>MA-L</registry>
     <status>current</status>
+    <short_name>CirrusLogicI</short_name>
     <registered_date>2026-11-20</registered_date>
-    <sources>IEEE</sources>
+    <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
     <oui>6C:D4:41</oui>
     <manufacturer>Tech4home, Lda</manufacturer>
     <registry>MA-L</registry>
     <status>current</status>
+    <short_name>Tech4homeLda</short_name>
     <registered_date>2026-11-20</registered_date>
-    <sources>IEEE</sources>
+    <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
     <oui>5C:57:9B</oui>
     <manufacturer>Cisco Meraki</manufacturer>
     <registry>MA-L</registry>
     <status>current</status>
+    <short_name>CiscoMeraki</short_name>
     <registered_date>2026-11-20</registered_date>
+    <sources>IEEE,Wireshark</sources>
+  </entry>
+  <entry>
+    <oui>E8:F0:43</oui>
+    <manufacturer>COOSEA GROUP (HK) COMPANY LIMITED</manufacturer>
+    <registry>MA-L</registry>
+    <status>current</status>
+    <short_name>CooseaGroup</short_name>
+    <registered_date>2026-11-25</registered_date>
+    <sources>IEEE,Wireshark</sources>
+  </entry>
+  <entry>
+    <oui>48:68:C6</oui>
+    <manufacturer>NXP Semiconductors</manufacturer>
+    <registrant_raw>NXP Semiconductors Germany GmbH</registrant_raw>
+    <registry>MA-L</registry>
+    <status>current</status>
+    <short_name>NXPSemicondu</short_name>
+    <registered_date>2026-11-25</registered_date>
+    <sources>IEEE,Wireshark</sources>
+  </entry>
+  <entry>
+    <oui>C8:04:0C</oui>
+    <manufacturer>Extreme Networks</manufacturer>
+    <registrant_raw>Extreme Networks, Inc.</registrant_raw>
+    <registry>MA-L</registry>
+    <status>current</status>
+    <short_name>ExtremeNetwo</short_name>
+    <registered_date>2026-11-25</registered_date>
+    <sources>IEEE,Wireshark</sources>
+  </entry>
+  <entry>
+    <oui>18:A6:A4</oui>
+    <manufacturer>Edifier International</manufacturer>
+    <registry>MA-L</registry>
+    <status>current</status>
+    <short_name>EdifierInter</short_name>
+    <registered_date>2026-11-24</registered_date>
+    <sources>IEEE,Wireshark</sources>
+  </entry>
+  <entry>
+    <oui>34:BC:C3</oui>
+    <manufacturer>TP-Link</manufacturer>
+    <registrant_raw>TP-Link Systems Inc.</registrant_raw>
+    <registry>MA-L</registry>
+    <status>current</status>
+    <registered_date>2026-12-01</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
+    <oui>54:C2:7D</oui>
+    <manufacturer>Shenzhen Skyworth Digital Technology CO., Ltd</manufacturer>
+    <registry>MA-L</registry>
+    <status>current</status>
+    <registered_date>2026-12-01</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
+    <oui>AC:9B:BC</oui>
+    <manufacturer>Dongguan Edifier Esports Technology Co.,Ltd.</manufacturer>
+    <registry>MA-L</registry>
+    <status>current</status>
+    <short_name>DongguanEdif</short_name>
+    <registered_date>2026-11-26</registered_date>
+    <sources>IEEE,Wireshark</sources>
+  </entry>
+  <entry>
+    <oui>D0:AB:DD</oui>
+    <manufacturer>ProMik GmbH</manufacturer>
+    <registry>MA-L</registry>
+    <status>current</status>
+    <short_name>ProMik</short_name>
+    <registered_date>2026-11-26</registered_date>
+    <sources>IEEE,Wireshark</sources>
+  </entry>
+  <entry>
+    <oui>D8:5C:FE</oui>
+    <manufacturer>HPE Aruba Networking</manufacturer>
+    <registrant_raw>Hewlett Packard Enterprise</registrant_raw>
+    <registry>MA-L</registry>
+    <status>current</status>
+    <short_name>HewlettPacka</short_name>
+    <registered_date>2026-11-26</registered_date>
+    <sources>IEEE,Wireshark</sources>
+  </entry>
+  <entry>
+    <oui>58:1F:8E</oui>
+    <manufacturer>Huawei</manufacturer>
+    <registrant_raw>HUAWEI TECHNOLOGIES CO.,LTD</registrant_raw>
+    <registry>MA-L</registry>
+    <status>current</status>
+    <short_name>HuaweiTechno</short_name>
+    <registered_date>2026-11-24</registered_date>
+    <sources>IEEE,Wireshark</sources>
+  </entry>
+  <entry>
+    <oui>D8:EB:A7</oui>
+    <manufacturer>Huawei</manufacturer>
+    <registrant_raw>HUAWEI TECHNOLOGIES CO.,LTD</registrant_raw>
+    <registry>MA-L</registry>
+    <status>current</status>
+    <short_name>HuaweiTechno</short_name>
+    <registered_date>2026-11-24</registered_date>
+    <sources>IEEE,Wireshark</sources>
+  </entry>
+  <entry>
+    <oui>A4:CB:F6</oui>
+    <manufacturer>Huawei</manufacturer>
+    <registrant_raw>HUAWEI TECHNOLOGIES CO.,LTD</registrant_raw>
+    <registry>MA-L</registry>
+    <status>current</status>
+    <short_name>HuaweiTechno</short_name>
+    <registered_date>2026-11-24</registered_date>
+    <sources>IEEE,Wireshark</sources>
+  </entry>
+  <entry>
+    <oui>D4:E0:71</oui>
+    <manufacturer>HPE Aruba Networking</manufacturer>
+    <registrant_raw>Hewlett Packard Enterprise</registrant_raw>
+    <registry>MA-L</registry>
+    <status>current</status>
+    <short_name>HewlettPacka</short_name>
+    <registered_date>2026-11-24</registered_date>
+    <sources>IEEE,Wireshark</sources>
+  </entry>
+  <entry>
+    <oui>B4:41:16</oui>
+    <manufacturer>Espressif</manufacturer>
+    <registrant_raw>Espressif Inc.</registrant_raw>
+    <registry>MA-L</registry>
+    <status>current</status>
+    <registered_date>2026-12-01</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
+    <oui>84:F0:3B</oui>
+    <manufacturer>Espressif</manufacturer>
+    <registrant_raw>Espressif Systems (Singapore) Pte. Ltd</registrant_raw>
+    <registry>MA-L</registry>
+    <status>current</status>
+    <registered_date>2026-12-01</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
+    <oui>D0:E7:75</oui>
+    <manufacturer>Huawei</manufacturer>
+    <registrant_raw>Huawei Device Co., Ltd.</registrant_raw>
+    <registry>MA-L</registry>
+    <status>current</status>
+    <registered_date>2026-12-01</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
+    <oui>A4:FC:E7</oui>
+    <manufacturer>Huawei</manufacturer>
+    <registrant_raw>Huawei Device Co., Ltd.</registrant_raw>
+    <registry>MA-L</registry>
+    <status>current</status>
+    <registered_date>2026-12-01</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
+    <oui>58:53:27</oui>
+    <manufacturer>Edgecore Networks</manufacturer>
+    <registrant_raw>Edgecore Americas Networking Corporation</registrant_raw>
+    <registry>MA-L</registry>
+    <status>current</status>
+    <registered_date>2026-12-01</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
+    <oui>04:C2:20</oui>
+    <manufacturer>Chengdu Ashining Technology Co.,Ltd.</manufacturer>
+    <registry>MA-L</registry>
+    <status>current</status>
     <sources>IEEE</sources>
   </entry>
   <entry>
@@ -311128,6 +311563,24 @@
     <sources>IEEE</sources>
   </entry>
   <entry>
+    <oui>E4:DC:16</oui>
+    <manufacturer>EM Microelectronic</manufacturer>
+    <registry>MA-L</registry>
+    <status>current</status>
+    <short_name>EMMicroelect</short_name>
+    <registered_date>2026-11-16</registered_date>
+    <sources>IEEE,Wireshark</sources>
+  </entry>
+  <entry>
+    <oui>C4:55:10</oui>
+    <manufacturer>FRITZ! Technology GmbH</manufacturer>
+    <registry>MA-L</registry>
+    <status>current</status>
+    <short_name>FRITZ!Techno</short_name>
+    <registered_date>2026-11-19</registered_date>
+    <sources>IEEE,Wireshark</sources>
+  </entry>
+  <entry>
     <oui>8C:05:4D</oui>
     <manufacturer>Huawei</manufacturer>
     <registrant_raw>HUAWEI TECHNOLOGIES CO.,LTD</registrant_raw>
@@ -311148,6 +311601,26 @@
     <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
+    <oui>74:DF:B9</oui>
+    <manufacturer>Cisco</manufacturer>
+    <registrant_raw>Cisco Systems, Inc</registrant_raw>
+    <registry>MA-L</registry>
+    <status>current</status>
+    <short_name>Cisco</short_name>
+    <registered_date>2026-11-18</registered_date>
+    <sources>IEEE,Wireshark</sources>
+  </entry>
+  <entry>
+    <oui>F0:B8:F7</oui>
+    <manufacturer>Cisco</manufacturer>
+    <registrant_raw>Cisco Systems, Inc</registrant_raw>
+    <registry>MA-L</registry>
+    <status>current</status>
+    <short_name>Cisco</short_name>
+    <registered_date>2026-11-18</registered_date>
+    <sources>IEEE,Wireshark</sources>
+  </entry>
+  <entry>
     <oui>04:6E:E5</oui>
     <manufacturer>HI-POWER Solution CO.,LTD.</manufacturer>
     <registry>MA-L</registry>
@@ -311157,47 +311630,119 @@
     <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
-    <oui>E4:DC:16</oui>
-    <manufacturer>EM Microelectronic</manufacturer>
-    <registry>MA-L</registry>
-    <status>current</status>
-    <registered_date>2026-11-16</registered_date>
-    <sources>IEEE</sources>
-  </entry>
-  <entry>
-    <oui>74:DF:B9</oui>
-    <manufacturer>Cisco</manufacturer>
-    <registrant_raw>Cisco Systems, Inc</registrant_raw>
-    <registry>MA-L</registry>
-    <status>current</status>
-    <registered_date>2026-11-18</registered_date>
-    <sources>IEEE</sources>
-  </entry>
-  <entry>
-    <oui>F0:B8:F7</oui>
-    <manufacturer>Cisco</manufacturer>
-    <registrant_raw>Cisco Systems, Inc</registrant_raw>
-    <registry>MA-L</registry>
-    <status>current</status>
-    <registered_date>2026-11-18</registered_date>
-    <sources>IEEE</sources>
-  </entry>
-  <entry>
-    <oui>C4:55:10</oui>
-    <manufacturer>FRITZ! Technology GmbH</manufacturer>
-    <registry>MA-L</registry>
-    <status>current</status>
-    <registered_date>2026-11-19</registered_date>
-    <sources>IEEE</sources>
-  </entry>
-  <entry>
     <oui>6C:7C:FD</oui>
     <manufacturer>eero</manufacturer>
     <registrant_raw>eero inc.</registrant_raw>
     <registry>MA-L</registry>
     <status>current</status>
+    <short_name>eero</short_name>
     <registered_date>2026-11-20</registered_date>
+    <sources>IEEE,Wireshark</sources>
+  </entry>
+  <entry>
+    <oui>E8:FB:99</oui>
+    <manufacturer>Espressif</manufacturer>
+    <registrant_raw>Espressif Inc.</registrant_raw>
+    <registry>MA-L</registry>
+    <status>current</status>
+    <registered_date>2026-12-01</registered_date>
     <sources>IEEE</sources>
+  </entry>
+  <entry>
+    <oui>B8:1F:D6</oui>
+    <manufacturer>Shenzhen Inovance Technology Co.,Ltd</manufacturer>
+    <registry>MA-L</registry>
+    <status>current</status>
+    <registered_date>2026-12-01</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
+    <oui>E0:C7:DB</oui>
+    <manufacturer>Espressif</manufacturer>
+    <registrant_raw>Espressif Systems (Singapore) Pte. Ltd</registrant_raw>
+    <registry>MA-L</registry>
+    <status>current</status>
+    <registered_date>2026-12-01</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
+    <oui>58:38:DC</oui>
+    <manufacturer>SHEN ZHEN TENDA TECHNOLOGY CO.,LTD</manufacturer>
+    <registry>MA-L</registry>
+    <status>current</status>
+    <registered_date>2026-12-01</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
+    <oui>88:74:60</oui>
+    <manufacturer>Huawei</manufacturer>
+    <registrant_raw>Huawei Device Co., Ltd.</registrant_raw>
+    <registry>MA-L</registry>
+    <status>current</status>
+    <registered_date>2026-12-01</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
+    <oui>C8:91:9D</oui>
+    <manufacturer>Huawei</manufacturer>
+    <registrant_raw>Huawei Device Co., Ltd.</registrant_raw>
+    <registry>MA-L</registry>
+    <status>current</status>
+    <registered_date>2026-12-01</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
+    <oui>88:B8:99</oui>
+    <manufacturer>Huawei</manufacturer>
+    <registrant_raw>Huawei Device Co., Ltd.</registrant_raw>
+    <registry>MA-L</registry>
+    <status>current</status>
+    <registered_date>2026-12-01</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
+    <oui>A4:7A:EB</oui>
+    <manufacturer>Huawei</manufacturer>
+    <registrant_raw>Huawei Device Co., Ltd.</registrant_raw>
+    <registry>MA-L</registry>
+    <status>current</status>
+    <registered_date>2026-12-01</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
+    <oui>54:0E:30</oui>
+    <manufacturer>Huawei</manufacturer>
+    <registrant_raw>Huawei Device Co., Ltd.</registrant_raw>
+    <registry>MA-L</registry>
+    <status>current</status>
+    <registered_date>2026-12-01</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
+    <oui>0C:45:C6</oui>
+    <manufacturer>IEEE Registration Authority</manufacturer>
+    <registry>MA-L</registry>
+    <status>current</status>
+    <registered_date>2026-11-24</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
+    <oui>28:C5:0A</oui>
+    <manufacturer>u-blox</manufacturer>
+    <registrant_raw>u-blox AG</registrant_raw>
+    <registry>MA-L</registry>
+    <status>current</status>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
+    <oui>E4:DB:52</oui>
+    <manufacturer>Huawei</manufacturer>
+    <registrant_raw>HUAWEI TECHNOLOGIES CO.,LTD</registrant_raw>
+    <registry>MA-L</registry>
+    <status>current</status>
+    <short_name>HuaweiTechno</short_name>
+    <registered_date>2026-11-24</registered_date>
+    <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
     <oui>C8:5C:E2</oui>
@@ -388639,8 +389184,9 @@
     <registrant_raw>Bouffalo Lab (Nanjing) Co., Ltd.</registrant_raw>
     <registry>MA-L</registry>
     <status>current</status>
+    <short_name>BouffaloLab</short_name>
     <registered_date>2026-11-19</registered_date>
-    <sources>IEEE</sources>
+    <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
     <oui>B4:41:6B</oui>
@@ -388656,8 +389202,9 @@
     <manufacturer>EM Microelectronic</manufacturer>
     <registry>MA-L</registry>
     <status>current</status>
+    <short_name>EMMicroelect</short_name>
     <registered_date>2026-11-16</registered_date>
-    <sources>IEEE</sources>
+    <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
     <oui>70:7F:7D</oui>
@@ -388665,8 +389212,9 @@
     <registrant_raw>Infinix mobility limited</registrant_raw>
     <registry>MA-L</registry>
     <status>current</status>
+    <short_name>Infinixmobil</short_name>
     <registered_date>2026-11-18</registered_date>
-    <sources>IEEE</sources>
+    <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
     <oui>C8:4A:F0</oui>
@@ -388674,8 +389222,9 @@
     <registrant_raw>Mellanox Technologies, Inc.</registrant_raw>
     <registry>MA-L</registry>
     <status>current</status>
+    <short_name>MellanoxTech</short_name>
     <registered_date>2026-11-16</registered_date>
-    <sources>IEEE</sources>
+    <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
     <oui>2C:B5:09</oui>
@@ -388683,8 +389232,9 @@
     <registrant_raw>Mellanox Technologies, Inc.</registrant_raw>
     <registry>MA-L</registry>
     <status>current</status>
+    <short_name>MellanoxTech</short_name>
     <registered_date>2026-11-16</registered_date>
-    <sources>IEEE</sources>
+    <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
     <oui>14:F4:74</oui>
@@ -388711,41 +389261,18 @@
     <registrant_raw>Microsoft Corporation</registrant_raw>
     <registry>MA-L</registry>
     <status>current</status>
+    <short_name>Microsoft</short_name>
     <registered_date>2026-11-16</registered_date>
-    <sources>IEEE</sources>
-  </entry>
-  <entry>
-    <oui>14:BF:9A</oui>
-    <manufacturer>HavocAI, Inc.</manufacturer>
-    <registry>MA-L</registry>
-    <status>current</status>
-    <registered_date>2026-11-19</registered_date>
-    <sources>IEEE</sources>
-  </entry>
-  <entry>
-    <oui>90:B9:70</oui>
-    <manufacturer>Shenzhen V-Link Technology CO., LTD.</manufacturer>
-    <registry>MA-L</registry>
-    <status>current</status>
-    <registered_date>2026-11-20</registered_date>
-    <sources>IEEE</sources>
-  </entry>
-  <entry>
-    <oui>00:FD:05</oui>
-    <manufacturer>Silicon Labs</manufacturer>
-    <registrant_raw>Silicon Laboratories</registrant_raw>
-    <registry>MA-L</registry>
-    <status>current</status>
-    <registered_date>2026-11-20</registered_date>
-    <sources>IEEE</sources>
+    <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
     <oui>C8:2F:A4</oui>
     <manufacturer>Lyntera Singapore Pte. Ltd.</manufacturer>
     <registry>MA-L</registry>
     <status>current</status>
+    <short_name>LynteraSinga</short_name>
     <registered_date>2026-11-21</registered_date>
-    <sources>IEEE</sources>
+    <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
     <oui>E0:BC:C8</oui>
@@ -388753,8 +389280,47 @@
     <registrant_raw>nFore Technology Co.,Ltd.</registrant_raw>
     <registry>MA-L</registry>
     <status>current</status>
+    <short_name>nForeTechnol</short_name>
     <registered_date>2026-11-21</registered_date>
-    <sources>IEEE</sources>
+    <sources>IEEE,Wireshark</sources>
+  </entry>
+  <entry>
+    <oui>C4:BE:AF</oui>
+    <manufacturer>Murata</manufacturer>
+    <registrant_raw>Murata Manufacturing Co., Ltd.</registrant_raw>
+    <registry>MA-L</registry>
+    <status>current</status>
+    <short_name>MurataManufa</short_name>
+    <registered_date>2026-11-24</registered_date>
+    <sources>IEEE,Wireshark</sources>
+  </entry>
+  <entry>
+    <oui>70:3C:07</oui>
+    <manufacturer>Dongguan Huayin Electronic Technology Co., Ltd.</manufacturer>
+    <registry>MA-L</registry>
+    <status>current</status>
+    <short_name>DongguanHuay</short_name>
+    <registered_date>2026-11-25</registered_date>
+    <sources>IEEE,Wireshark</sources>
+  </entry>
+  <entry>
+    <oui>90:B9:70</oui>
+    <manufacturer>Shenzhen V-Link Technology CO., LTD.</manufacturer>
+    <registry>MA-L</registry>
+    <status>current</status>
+    <short_name>VLinkTechnol</short_name>
+    <registered_date>2026-11-20</registered_date>
+    <sources>IEEE,Wireshark</sources>
+  </entry>
+  <entry>
+    <oui>00:FD:05</oui>
+    <manufacturer>Silicon Labs</manufacturer>
+    <registrant_raw>Silicon Laboratories</registrant_raw>
+    <registry>MA-L</registry>
+    <status>current</status>
+    <short_name>SiliconLabor</short_name>
+    <registered_date>2026-11-20</registered_date>
+    <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
     <oui>7C:81:AA</oui>
@@ -388762,7 +389328,88 @@
     <registrant_raw>Shenzhen Enrigin Technology Co. ,Ltd.</registrant_raw>
     <registry>MA-L</registry>
     <status>current</status>
+    <short_name>EnriginTechn</short_name>
     <registered_date>2026-11-21</registered_date>
+    <sources>IEEE,Wireshark</sources>
+  </entry>
+  <entry>
+    <oui>BC:90:1C</oui>
+    <manufacturer>Huawei</manufacturer>
+    <registrant_raw>HUAWEI TECHNOLOGIES CO.,LTD</registrant_raw>
+    <registry>MA-L</registry>
+    <status>current</status>
+    <short_name>HuaweiTechno</short_name>
+    <registered_date>2026-11-24</registered_date>
+    <sources>IEEE,Wireshark</sources>
+  </entry>
+  <entry>
+    <oui>EC:92:0E</oui>
+    <manufacturer>Silicon Labs</manufacturer>
+    <registrant_raw>Silicon Laboratories</registrant_raw>
+    <registry>MA-L</registry>
+    <status>current</status>
+    <short_name>SiliconLabor</short_name>
+    <registered_date>2026-11-24</registered_date>
+    <sources>IEEE,Wireshark</sources>
+  </entry>
+  <entry>
+    <oui>14:BF:9A</oui>
+    <manufacturer>HavocAI, Inc.</manufacturer>
+    <registry>MA-L</registry>
+    <status>current</status>
+    <short_name>HavocAI</short_name>
+    <registered_date>2026-11-19</registered_date>
+    <sources>IEEE,Wireshark</sources>
+  </entry>
+  <entry>
+    <oui>18:79:7C</oui>
+    <manufacturer>Fujitsu, Ltd</manufacturer>
+    <registrant_raw>Fujitsu Limited</registrant_raw>
+    <registry>MA-L</registry>
+    <status>current</status>
+    <registered_date>2026-11-30</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
+    <oui>34:7A:06</oui>
+    <manufacturer>Intelbras</manufacturer>
+    <registry>MA-L</registry>
+    <status>current</status>
+    <registered_date>2026-11-30</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
+    <oui>E0:9C:05</oui>
+    <manufacturer>Arista Networks</manufacturer>
+    <registry>MA-L</registry>
+    <status>current</status>
+    <registered_date>2026-11-30</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
+    <oui>B4:FE:40</oui>
+    <manufacturer>Guangzhou Haoyang Electronic Co., Ltd.</manufacturer>
+    <registry>MA-L</registry>
+    <status>current</status>
+    <registered_date>2026-12-01</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
+    <oui>24:0E:1F</oui>
+    <manufacturer>Qingdao Hisense Mobile Communication Technology Co,Ltd</manufacturer>
+    <registrant_raw>Qingdao Hisense Mobile Communication Technology Co.,Ltd</registrant_raw>
+    <registry>MA-L</registry>
+    <status>current</status>
+    <registered_date>2026-12-01</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
+    <oui>EC:87:7C</oui>
+    <manufacturer>Huawei</manufacturer>
+    <registrant_raw>Huawei Device Co., Ltd.</registrant_raw>
+    <registry>MA-L</registry>
+    <status>current</status>
+    <registered_date>2026-12-01</registered_date>
     <sources>IEEE</sources>
   </entry>
   <entry>
@@ -401138,6 +401785,33 @@
     <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
+    <oui>5C:6C:BB:1</oui>
+    <manufacturer>Annapurna labs</manufacturer>
+    <registry>MA-M</registry>
+    <status>current</status>
+    <short_name>Annapurnalab</short_name>
+    <registered_date>2026-11-24</registered_date>
+    <sources>IEEE,Wireshark</sources>
+  </entry>
+  <entry>
+    <oui>5C:6C:BB:6</oui>
+    <manufacturer>SST AUTOMATION CO.,LTD</manufacturer>
+    <registry>MA-M</registry>
+    <status>current</status>
+    <short_name>SstAutomatio</short_name>
+    <registered_date>2026-11-24</registered_date>
+    <sources>IEEE,Wireshark</sources>
+  </entry>
+  <entry>
+    <oui>0C:45:C6:B</oui>
+    <manufacturer>Hefei BOE Vision-electronic Technology Co.,Ltd.</manufacturer>
+    <registry>MA-M</registry>
+    <status>current</status>
+    <short_name>HefeiBOEVisi</short_name>
+    <registered_date>2026-11-25</registered_date>
+    <sources>IEEE,Wireshark</sources>
+  </entry>
+  <entry>
     <oui>B8:4C:87:3</oui>
     <manufacturer>Shenzhen Link-all Technology Co., Ltd</manufacturer>
     <registry>MA-M</registry>
@@ -412729,15 +413403,48 @@
     <manufacturer>DATA KNOX DMS PRIVATE LIMITED</manufacturer>
     <registry>MA-M</registry>
     <status>current</status>
+    <short_name>DataKnoxDmsP</short_name>
     <registered_date>2026-11-19</registered_date>
-    <sources>IEEE</sources>
+    <sources>IEEE,Wireshark</sources>
+  </entry>
+  <entry>
+    <oui>5C:6C:BB:E</oui>
+    <manufacturer>Shenzhen Xiangyou IoT Co.,Ltd.</manufacturer>
+    <registry>MA-M</registry>
+    <status>current</status>
+    <short_name>XiangyouIoT</short_name>
+    <registered_date>2026-11-24</registered_date>
+    <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
     <oui>5C:6C:BB:2</oui>
     <manufacturer>Shenzhen Dangzhi Technology Co., Ltd.</manufacturer>
     <registry>MA-M</registry>
     <status>current</status>
+    <short_name>DangzhiTechn</short_name>
     <registered_date>2026-11-20</registered_date>
+    <sources>IEEE,Wireshark</sources>
+  </entry>
+  <entry>
+    <oui>0C:45:C6:9</oui>
+    <manufacturer>Freckle Technologies, Inc</manufacturer>
+    <registry>MA-M</registry>
+    <status>current</status>
+    <registered_date>2026-11-30</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
+    <oui>0C:45:C6:5</oui>
+    <manufacturer>Antillion Ltd</manufacturer>
+    <registry>MA-M</registry>
+    <status>current</status>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
+    <oui>0C:45:C6:6</oui>
+    <manufacturer>Jiangmen Xiaolu Technology Co., Ltd.</manufacturer>
+    <registry>MA-M</registry>
+    <status>current</status>
     <sources>IEEE</sources>
   </entry>
   <entry>
@@ -425255,7 +425962,42 @@
     <manufacturer>Certaintek Co.,Ltd.</manufacturer>
     <registry>MA-M</registry>
     <status>current</status>
+    <short_name>Certaintek</short_name>
     <registered_date>2026-11-18</registered_date>
+    <sources>IEEE,Wireshark</sources>
+  </entry>
+  <entry>
+    <oui>0C:45:C6:D</oui>
+    <manufacturer>Shenzhen Jingheng Digital Technology Co., Ltd.</manufacturer>
+    <registry>MA-M</registry>
+    <status>current</status>
+    <short_name>JinghengDigi</short_name>
+    <registered_date>2026-11-25</registered_date>
+    <sources>IEEE,Wireshark</sources>
+  </entry>
+  <entry>
+    <oui>5C:6C:BB:0</oui>
+    <manufacturer>DataByte Storage Technology</manufacturer>
+    <registry>MA-M</registry>
+    <status>current</status>
+    <short_name>DataByteStor</short_name>
+    <registered_date>2026-11-24</registered_date>
+    <sources>IEEE,Wireshark</sources>
+  </entry>
+  <entry>
+    <oui>0C:45:C6:1</oui>
+    <manufacturer>Tianjin Umore Technology Co.，Ltd.</manufacturer>
+    <registry>MA-M</registry>
+    <status>current</status>
+    <short_name>TianjinUmore</short_name>
+    <registered_date>2026-11-24</registered_date>
+    <sources>IEEE,Wireshark</sources>
+  </entry>
+  <entry>
+    <oui>0C:45:C6:8</oui>
+    <manufacturer>Unitrontech</manufacturer>
+    <registry>MA-M</registry>
+    <status>current</status>
     <sources>IEEE</sources>
   </entry>
   <entry>
@@ -437355,6 +438097,15 @@
     <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
+    <oui>5C:6C:BB:C</oui>
+    <manufacturer>Swegon ILTO Oy</manufacturer>
+    <registry>MA-M</registry>
+    <status>current</status>
+    <short_name>SwegonILTO</short_name>
+    <registered_date>2026-11-19</registered_date>
+    <sources>IEEE,Wireshark</sources>
+  </entry>
+  <entry>
     <oui>5C:6C:BB:5</oui>
     <manufacturer>LVT</manufacturer>
     <registry>MA-M</registry>
@@ -437364,12 +438115,13 @@
     <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
-    <oui>5C:6C:BB:C</oui>
-    <manufacturer>Swegon ILTO Oy</manufacturer>
+    <oui>0C:45:C6:4</oui>
+    <manufacturer>Nokia</manufacturer>
     <registry>MA-M</registry>
     <status>current</status>
-    <registered_date>2026-11-19</registered_date>
-    <sources>IEEE</sources>
+    <short_name>Nokia</short_name>
+    <registered_date>2026-11-24</registered_date>
+    <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
     <oui>C8:5C:E2:0</oui>
@@ -449719,11 +450471,61 @@
     <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
+    <oui>5C:6C:BB:4</oui>
+    <manufacturer>Xieneix LLC</manufacturer>
+    <registry>MA-M</registry>
+    <status>current</status>
+    <short_name>Xieneix</short_name>
+    <registered_date>2026-11-24</registered_date>
+    <sources>IEEE,Wireshark</sources>
+  </entry>
+  <entry>
+    <oui>5C:6C:BB:7</oui>
+    <manufacturer>Shenzhen Electron Technology Co., LTD.</manufacturer>
+    <registry>MA-M</registry>
+    <status>current</status>
+    <short_name>ElectronTech</short_name>
+    <registered_date>2026-11-24</registered_date>
+    <sources>IEEE,Wireshark</sources>
+  </entry>
+  <entry>
     <oui>5C:6C:BB:B</oui>
     <manufacturer>BackburnerLabs</manufacturer>
     <registry>MA-M</registry>
     <status>current</status>
+    <short_name>BackburnerLa</short_name>
     <registered_date>2026-11-19</registered_date>
+    <sources>IEEE,Wireshark</sources>
+  </entry>
+  <entry>
+    <oui>0C:45:C6:3</oui>
+    <manufacturer>ZEINDIA TECH PVT LTD</manufacturer>
+    <registry>MA-M</registry>
+    <status>current</status>
+    <short_name>ZeindiaTech</short_name>
+    <registered_date>2026-11-26</registered_date>
+    <sources>IEEE,Wireshark</sources>
+  </entry>
+  <entry>
+    <oui>0C:45:C6:7</oui>
+    <manufacturer>Ipmatika-Kazakhstan LLP</manufacturer>
+    <registry>MA-M</registry>
+    <status>current</status>
+    <registered_date>2026-12-01</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
+    <oui>0C:45:C6:A</oui>
+    <manufacturer>ASTRALINK TECHNOLOGIES PVT LTD</manufacturer>
+    <registry>MA-M</registry>
+    <status>current</status>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
+    <oui>0C:45:C6:0</oui>
+    <manufacturer>TDK SENSEI</manufacturer>
+    <registry>MA-M</registry>
+    <status>current</status>
     <sources>IEEE</sources>
   </entry>
   <entry>
@@ -462608,6 +463410,15 @@
     <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
+    <oui>8C:1F:64:A4:D</oui>
+    <manufacturer>DEUTA-WERKE GmbH</manufacturer>
+    <registry>MA-S</registry>
+    <status>current</status>
+    <short_name>DEUTAWERKE</short_name>
+    <registered_date>2026-08-21</registered_date>
+    <sources>IEEE,Wireshark</sources>
+  </entry>
+  <entry>
     <oui>8C:1F:64:13:0</oui>
     <manufacturer>Vigor Electric Corp.</manufacturer>
     <registry>MA-S</registry>
@@ -462623,15 +463434,6 @@
     <status>current</status>
     <short_name>ACDElektroni</short_name>
     <registered_date>2026-08-25</registered_date>
-    <sources>IEEE,Wireshark</sources>
-  </entry>
-  <entry>
-    <oui>8C:1F:64:A4:D</oui>
-    <manufacturer>DEUTA-WERKE GmbH</manufacturer>
-    <registry>MA-S</registry>
-    <status>current</status>
-    <short_name>DEUTAWERKE</short_name>
-    <registered_date>2026-08-21</registered_date>
     <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
@@ -462663,15 +463465,6 @@
     <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
-    <oui>8C:1F:64:B7:0</oui>
-    <manufacturer>Tesla Subsea Inc.</manufacturer>
-    <registry>MA-S</registry>
-    <status>current</status>
-    <short_name>TeslaSubsea</short_name>
-    <registered_date>2026-09-09</registered_date>
-    <sources>IEEE,Wireshark</sources>
-  </entry>
-  <entry>
     <oui>8C:1F:64:5C:8</oui>
     <manufacturer>WOTA Corp.</manufacturer>
     <registry>MA-S</registry>
@@ -462699,12 +463492,12 @@
     <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
-    <oui>8C:1F:64:40:B</oui>
-    <manufacturer>WHOI-AComms</manufacturer>
+    <oui>8C:1F:64:B7:0</oui>
+    <manufacturer>Tesla Subsea Inc.</manufacturer>
     <registry>MA-S</registry>
     <status>current</status>
-    <short_name>WHOIAComms</short_name>
-    <registered_date>2026-09-16</registered_date>
+    <short_name>TeslaSubsea</short_name>
+    <registered_date>2026-09-09</registered_date>
     <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
@@ -462714,6 +463507,15 @@
     <status>current</status>
     <short_name>AdvancedMech</short_name>
     <registered_date>2026-09-10</registered_date>
+    <sources>IEEE,Wireshark</sources>
+  </entry>
+  <entry>
+    <oui>8C:1F:64:40:B</oui>
+    <manufacturer>WHOI-AComms</manufacturer>
+    <registry>MA-S</registry>
+    <status>current</status>
+    <short_name>WHOIAComms</short_name>
+    <registered_date>2026-09-16</registered_date>
     <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
@@ -462800,15 +463602,6 @@
     <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
-    <oui>8C:1F:64:30:2</oui>
-    <manufacturer>Brandmaier Messen, Steuern, Software</manufacturer>
-    <registry>MA-S</registry>
-    <status>current</status>
-    <short_name>BrandmaierMe</short_name>
-    <registered_date>2026-10-19</registered_date>
-    <sources>IEEE,Wireshark</sources>
-  </entry>
-  <entry>
     <oui>8C:1F:64:53:2</oui>
     <manufacturer>SEONGWON ENG CO.,LTD</manufacturer>
     <registry>MA-S</registry>
@@ -462827,13 +463620,23 @@
     <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
-    <oui>8C:1F:64:D2:E</oui>
-    <manufacturer>Logital S.R.L.</manufacturer>
+    <oui>8C:1F:64:30:2</oui>
+    <manufacturer>Brandmaier Messen, Steuern, Software</manufacturer>
     <registry>MA-S</registry>
     <status>current</status>
-    <short_name>Logital</short_name>
-    <registered_date>2026-10-28</registered_date>
+    <short_name>BrandmaierMe</short_name>
+    <registered_date>2026-10-19</registered_date>
     <sources>IEEE,Wireshark</sources>
+  </entry>
+  <entry>
+    <oui>8C:1F:64:81:F</oui>
+    <manufacturer>ViewSonic Corp.</manufacturer>
+    <registrant_raw>ViewSonic Corp</registrant_raw>
+    <registry>MA-S</registry>
+    <status>current</status>
+    <short_name>ViewSonic</short_name>
+    <registered_date>2023-08-31</registered_date>
+    <sources>IEEE,Wireshark,Nmap</sources>
   </entry>
   <entry>
     <oui>8C:1F:64:5B:9</oui>
@@ -462846,14 +463649,13 @@
     <sources>IEEE,Wireshark,Nmap</sources>
   </entry>
   <entry>
-    <oui>8C:1F:64:81:F</oui>
-    <manufacturer>ViewSonic Corp.</manufacturer>
-    <registrant_raw>ViewSonic Corp</registrant_raw>
+    <oui>8C:1F:64:D2:E</oui>
+    <manufacturer>Logital S.R.L.</manufacturer>
     <registry>MA-S</registry>
     <status>current</status>
-    <short_name>ViewSonic</short_name>
-    <registered_date>2023-08-31</registered_date>
-    <sources>IEEE,Wireshark,Nmap</sources>
+    <short_name>Logital</short_name>
+    <registered_date>2026-10-28</registered_date>
+    <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
     <oui>8C:1F:64:87:3</oui>
@@ -462883,15 +463685,6 @@
     <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
-    <oui>8C:1F:64:EE:7</oui>
-    <manufacturer>CIAB Tech, LLC</manufacturer>
-    <registry>MA-S</registry>
-    <status>current</status>
-    <short_name>CIABTech</short_name>
-    <registered_date>2026-11-12</registered_date>
-    <sources>IEEE,Wireshark</sources>
-  </entry>
-  <entry>
     <oui>8C:1F:64:DF:7</oui>
     <manufacturer>Private (undisclosed IEEE registrant)</manufacturer>
     <registrant_raw>Private</registrant_raw>
@@ -462906,39 +463699,69 @@
     <manufacturer>H Nu Pty Ltd</manufacturer>
     <registry>MA-S</registry>
     <status>current</status>
+    <short_name>HNu</short_name>
     <registered_date>2026-11-16</registered_date>
-    <sources>IEEE</sources>
+    <sources>IEEE,Wireshark</sources>
+  </entry>
+  <entry>
+    <oui>8C:1F:64:EE:7</oui>
+    <manufacturer>CIAB Tech, LLC</manufacturer>
+    <registry>MA-S</registry>
+    <status>current</status>
+    <short_name>CIABTech</short_name>
+    <registered_date>2026-11-12</registered_date>
+    <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
     <oui>8C:1F:64:4E:F</oui>
     <manufacturer>Crane Nuclear</manufacturer>
     <registry>MA-S</registry>
     <status>current</status>
+    <short_name>CraneNuclear</short_name>
     <registered_date>2026-11-19</registered_date>
-    <sources>IEEE</sources>
+    <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
     <oui>8C:1F:64:57:F</oui>
     <manufacturer>BlueSpace TECHNOLOGY SA</manufacturer>
     <registry>MA-S</registry>
     <status>current</status>
+    <short_name>BlueSpaceTEC</short_name>
     <registered_date>2026-11-20</registered_date>
-    <sources>IEEE</sources>
+    <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
     <oui>8C:1F:64:B1:C</oui>
     <manufacturer>BG Systems, Inc.</manufacturer>
     <registry>MA-S</registry>
     <status>current</status>
+    <short_name>BG</short_name>
     <registered_date>2026-11-20</registered_date>
-    <sources>IEEE</sources>
+    <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
     <oui>8C:1F:64:89:B</oui>
     <manufacturer>Sensia Solutions,S.L.</manufacturer>
     <registry>MA-S</registry>
     <status>current</status>
+    <short_name>SensiaSoluti</short_name>
     <registered_date>2026-11-20</registered_date>
+    <sources>IEEE,Wireshark</sources>
+  </entry>
+  <entry>
+    <oui>8C:1F:64:DD:C</oui>
+    <manufacturer>MECT SRL</manufacturer>
+    <registry>MA-S</registry>
+    <status>current</status>
+    <short_name>Mect</short_name>
+    <registered_date>2026-11-25</registered_date>
+    <sources>IEEE,Wireshark</sources>
+  </entry>
+  <entry>
+    <oui>8C:1F:64:7C:9</oui>
+    <manufacturer>DEA SYSTEM SPA</manufacturer>
+    <registry>MA-S</registry>
+    <status>current</status>
     <sources>IEEE</sources>
   </entry>
   <entry>
@@ -475914,6 +476737,15 @@
     <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
+    <oui>8C:1F:64:34:3</oui>
+    <manufacturer>Syscom Instruments SA</manufacturer>
+    <registry>MA-S</registry>
+    <status>current</status>
+    <short_name>SyscomInstru</short_name>
+    <registered_date>2026-07-22</registered_date>
+    <sources>IEEE,Wireshark</sources>
+  </entry>
+  <entry>
     <oui>8C:1F:64:CB:4</oui>
     <manufacturer>Wi4B s.r.l.</manufacturer>
     <registry>MA-S</registry>
@@ -475929,15 +476761,6 @@
     <status>current</status>
     <short_name>GIBKorea</short_name>
     <registered_date>2026-07-21</registered_date>
-    <sources>IEEE,Wireshark</sources>
-  </entry>
-  <entry>
-    <oui>8C:1F:64:34:3</oui>
-    <manufacturer>Syscom Instruments SA</manufacturer>
-    <registry>MA-S</registry>
-    <status>current</status>
-    <short_name>SyscomInstru</short_name>
-    <registered_date>2026-07-22</registered_date>
     <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
@@ -476025,6 +476848,15 @@
     <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
+    <oui>8C:1F:64:3A:0</oui>
+    <manufacturer>Faraday4T</manufacturer>
+    <registry>MA-S</registry>
+    <status>current</status>
+    <short_name>Faraday4T</short_name>
+    <registered_date>2026-08-24</registered_date>
+    <sources>IEEE,Wireshark</sources>
+  </entry>
+  <entry>
     <oui>8C:1F:64:45:2</oui>
     <manufacturer>Beijing Yong&apos;an Xintong Technology Co.,LTD</manufacturer>
     <registry>MA-S</registry>
@@ -476061,12 +476893,12 @@
     <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
-    <oui>8C:1F:64:3A:0</oui>
-    <manufacturer>Faraday4T</manufacturer>
+    <oui>8C:1F:64:9E:3</oui>
+    <manufacturer>E-Globaledge Corporation</manufacturer>
     <registry>MA-S</registry>
     <status>current</status>
-    <short_name>Faraday4T</short_name>
-    <registered_date>2026-08-24</registered_date>
+    <short_name>EGlobaledge</short_name>
+    <registered_date>2026-09-09</registered_date>
     <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
@@ -476094,15 +476926,6 @@
     <status>current</status>
     <short_name>Brightxcom</short_name>
     <registered_date>2026-09-04</registered_date>
-    <sources>IEEE,Wireshark</sources>
-  </entry>
-  <entry>
-    <oui>8C:1F:64:9E:3</oui>
-    <manufacturer>E-Globaledge Corporation</manufacturer>
-    <registry>MA-S</registry>
-    <status>current</status>
-    <short_name>EGlobaledge</short_name>
-    <registered_date>2026-09-09</registered_date>
     <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
@@ -476187,6 +477010,15 @@
     <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
+    <oui>8C:1F:64:26:D</oui>
+    <manufacturer>Blueprint Subsea</manufacturer>
+    <registry>MA-S</registry>
+    <status>current</status>
+    <short_name>BlueprintSub</short_name>
+    <registered_date>2026-11-03</registered_date>
+    <sources>IEEE,Wireshark</sources>
+  </entry>
+  <entry>
     <oui>8C:1F:64:6D:D</oui>
     <manufacturer>ViewSonic Corp.</manufacturer>
     <registrant_raw>ViewSonic Corp</registrant_raw>
@@ -476206,12 +477038,12 @@
     <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
-    <oui>8C:1F:64:26:D</oui>
-    <manufacturer>Blueprint Subsea</manufacturer>
+    <oui>8C:1F:64:66:7</oui>
+    <manufacturer>FireHUD Inc. d.b.a SlateSafety</manufacturer>
     <registry>MA-S</registry>
     <status>current</status>
-    <short_name>BlueprintSub</short_name>
-    <registered_date>2026-11-03</registered_date>
+    <short_name>FireHUDdbaSl</short_name>
+    <registered_date>2026-11-13</registered_date>
     <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
@@ -476224,12 +477056,12 @@
     <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
-    <oui>8C:1F:64:66:7</oui>
-    <manufacturer>FireHUD Inc. d.b.a SlateSafety</manufacturer>
+    <oui>8C:1F:64:EC:7</oui>
+    <manufacturer>Linglume (Shanghai) Technology Co., Ltd</manufacturer>
     <registry>MA-S</registry>
     <status>current</status>
-    <short_name>FireHUDdbaSl</short_name>
-    <registered_date>2026-11-13</registered_date>
+    <short_name>LinglumeTech</short_name>
+    <registered_date>2026-11-19</registered_date>
     <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
@@ -476238,16 +477070,9 @@
     <registrant_raw>G.O. Engineering GmbH</registrant_raw>
     <registry>MA-S</registry>
     <status>current</status>
+    <short_name>GOEngineerin</short_name>
     <registered_date>2026-11-19</registered_date>
-    <sources>IEEE</sources>
-  </entry>
-  <entry>
-    <oui>8C:1F:64:EC:7</oui>
-    <manufacturer>Linglume (Shanghai) Technology Co., Ltd</manufacturer>
-    <registry>MA-S</registry>
-    <status>current</status>
-    <registered_date>2026-11-19</registered_date>
-    <sources>IEEE</sources>
+    <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
     <oui>70:B3:D5:A6:0</oui>
@@ -476258,6 +477083,21 @@
     <short_name>Pneumax</short_name>
     <registered_date>2019-11-22</registered_date>
     <sources>IEEE,Wireshark,Nmap</sources>
+  </entry>
+  <entry>
+    <oui>8C:1F:64:61:3</oui>
+    <manufacturer>Open System Solutions Limited</manufacturer>
+    <registry>MA-S</registry>
+    <status>current</status>
+    <registered_date>2026-11-30</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
+    <oui>8C:1F:64:8B:0</oui>
+    <manufacturer>Vites GmbH</manufacturer>
+    <registry>MA-S</registry>
+    <status>current</status>
+    <sources>IEEE</sources>
   </entry>
   <entry>
     <oui>8C:1F:64:E6:F</oui>
@@ -489303,15 +490143,6 @@
     <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
-    <oui>8C:1F:64:21:8</oui>
-    <manufacturer>Symphony Interactive Inc</manufacturer>
-    <registry>MA-S</registry>
-    <status>current</status>
-    <short_name>SymphonyInte</short_name>
-    <registered_date>2026-07-28</registered_date>
-    <sources>IEEE,Wireshark</sources>
-  </entry>
-  <entry>
     <oui>8C:1F:64:20:F</oui>
     <manufacturer>DAVE SRL</manufacturer>
     <registry>MA-S</registry>
@@ -489321,12 +490152,12 @@
     <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
-    <oui>8C:1F:64:63:7</oui>
-    <manufacturer>HwaCom Systems Inc.</manufacturer>
+    <oui>8C:1F:64:21:8</oui>
+    <manufacturer>Symphony Interactive Inc</manufacturer>
     <registry>MA-S</registry>
     <status>current</status>
-    <short_name>HwaCom</short_name>
-    <registered_date>2026-08-18</registered_date>
+    <short_name>SymphonyInte</short_name>
+    <registered_date>2026-07-28</registered_date>
     <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
@@ -489339,21 +490170,21 @@
     <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
+    <oui>8C:1F:64:63:7</oui>
+    <manufacturer>HwaCom Systems Inc.</manufacturer>
+    <registry>MA-S</registry>
+    <status>current</status>
+    <short_name>HwaCom</short_name>
+    <registered_date>2026-08-18</registered_date>
+    <sources>IEEE,Wireshark</sources>
+  </entry>
+  <entry>
     <oui>8C:1F:64:CA:A</oui>
     <manufacturer>Energom Electronic Kft.</manufacturer>
     <registry>MA-S</registry>
     <status>current</status>
     <short_name>EnergomElect</short_name>
     <registered_date>2026-08-24</registered_date>
-    <sources>IEEE,Wireshark</sources>
-  </entry>
-  <entry>
-    <oui>8C:1F:64:85:0</oui>
-    <manufacturer>Tokyo Denki Gijutsu Kogyo</manufacturer>
-    <registry>MA-S</registry>
-    <status>current</status>
-    <short_name>TokyoDenkiGi</short_name>
-    <registered_date>2026-08-28</registered_date>
     <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
@@ -489365,6 +490196,15 @@
     <short_name>Intelligrate</short_name>
     <registered_date>2020-05-28</registered_date>
     <sources>IEEE,Wireshark,Nmap</sources>
+  </entry>
+  <entry>
+    <oui>8C:1F:64:85:0</oui>
+    <manufacturer>Tokyo Denki Gijutsu Kogyo</manufacturer>
+    <registry>MA-S</registry>
+    <status>current</status>
+    <short_name>TokyoDenkiGi</short_name>
+    <registered_date>2026-08-28</registered_date>
+    <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
     <oui>8C:1F:64:D7:5</oui>
@@ -489450,21 +490290,21 @@
     <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
-    <oui>8C:1F:64:F4:0</oui>
-    <manufacturer>DORLET SAU</manufacturer>
-    <registry>MA-S</registry>
-    <status>current</status>
-    <short_name>DorletSau</short_name>
-    <registered_date>2026-10-05</registered_date>
-    <sources>IEEE,Wireshark</sources>
-  </entry>
-  <entry>
     <oui>8C:1F:64:70:F</oui>
     <manufacturer>SUS Corporation</manufacturer>
     <registry>MA-S</registry>
     <status>current</status>
     <short_name>SUS</short_name>
     <registered_date>2026-10-01</registered_date>
+    <sources>IEEE,Wireshark</sources>
+  </entry>
+  <entry>
+    <oui>8C:1F:64:F4:0</oui>
+    <manufacturer>DORLET SAU</manufacturer>
+    <registry>MA-S</registry>
+    <status>current</status>
+    <short_name>DorletSau</short_name>
+    <registered_date>2026-10-05</registered_date>
     <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
@@ -489559,6 +490399,15 @@
     <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
+    <oui>8C:1F:64:DB:C</oui>
+    <manufacturer>QHR Mothership LLC</manufacturer>
+    <registry>MA-S</registry>
+    <status>current</status>
+    <short_name>QHRMothershi</short_name>
+    <registered_date>2026-11-14</registered_date>
+    <sources>IEEE,Wireshark</sources>
+  </entry>
+  <entry>
     <oui>8C:1F:64:B4:B</oui>
     <manufacturer>Elsist Srl</manufacturer>
     <registry>MA-S</registry>
@@ -489577,29 +490426,41 @@
     <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
-    <oui>8C:1F:64:DB:C</oui>
-    <manufacturer>QHR Mothership LLC</manufacturer>
-    <registry>MA-S</registry>
-    <status>current</status>
-    <short_name>QHRMothershi</short_name>
-    <registered_date>2026-11-14</registered_date>
-    <sources>IEEE,Wireshark</sources>
-  </entry>
-  <entry>
     <oui>8C:1F:64:9F:3</oui>
     <manufacturer>Vardaan Electronics Industries Pvt. Ltd.</manufacturer>
     <registry>MA-S</registry>
     <status>current</status>
+    <short_name>VardaanElect</short_name>
     <registered_date>2026-11-19</registered_date>
-    <sources>IEEE</sources>
+    <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
     <oui>8C:1F:64:F0:0</oui>
     <manufacturer>GVision Italia S.r.l.</manufacturer>
     <registry>MA-S</registry>
     <status>current</status>
+    <short_name>GVisionItali</short_name>
     <registered_date>2026-11-19</registered_date>
-    <sources>IEEE</sources>
+    <sources>IEEE,Wireshark</sources>
+  </entry>
+  <entry>
+    <oui>8C:1F:64:12:2</oui>
+    <manufacturer>ArgusEye TECH. INC</manufacturer>
+    <registrant_raw>ArgusEye Tech. INC</registrant_raw>
+    <registry>MA-S</registry>
+    <status>current</status>
+    <short_name>ArgusEyeTech</short_name>
+    <registered_date>2026-11-24</registered_date>
+    <sources>IEEE,Wireshark</sources>
+  </entry>
+  <entry>
+    <oui>8C:1F:64:6C:0</oui>
+    <manufacturer>CU Medical Systems, Inc.</manufacturer>
+    <registry>MA-S</registry>
+    <status>current</status>
+    <short_name>CUMedical</short_name>
+    <registered_date>2026-11-24</registered_date>
+    <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
     <oui>8C:1F:64:14:3</oui>
@@ -489607,7 +490468,7 @@
     <registry>MA-S</registry>
     <status>current</status>
     <registrant_history>ChamSys | Chamsys Ltd</registrant_history>
-    <short_name>ChamSys</short_name>
+    <short_name>Chamsys</short_name>
     <registered_date>2026-01-08</registered_date>
     <sources>IEEE,Wireshark,Nmap</sources>
   </entry>
@@ -502447,15 +503308,6 @@
     <sources>IEEE,Wireshark,Nmap</sources>
   </entry>
   <entry>
-    <oui>8C:1F:64:1A:4</oui>
-    <manufacturer>Beijing Qinghong Chuangzhi Technology Co.,Ltd.</manufacturer>
-    <registry>MA-S</registry>
-    <status>current</status>
-    <short_name>QinghongChua</short_name>
-    <registered_date>2026-07-24</registered_date>
-    <sources>IEEE,Wireshark</sources>
-  </entry>
-  <entry>
     <oui>8C:1F:64:EE:C</oui>
     <manufacturer>Lumenir Inc.</manufacturer>
     <registry>MA-S</registry>
@@ -502465,12 +503317,12 @@
     <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
-    <oui>8C:1F:64:B0:7</oui>
-    <manufacturer>AeroVironment</manufacturer>
+    <oui>8C:1F:64:1A:4</oui>
+    <manufacturer>Beijing Qinghong Chuangzhi Technology Co.,Ltd.</manufacturer>
     <registry>MA-S</registry>
     <status>current</status>
-    <short_name>AeroVironmen</short_name>
-    <registered_date>2026-07-28</registered_date>
+    <short_name>QinghongChua</short_name>
+    <registered_date>2026-07-24</registered_date>
     <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
@@ -502483,12 +503335,12 @@
     <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
-    <oui>8C:1F:64:56:2</oui>
-    <manufacturer>WOLF Advanced Technology</manufacturer>
+    <oui>8C:1F:64:B0:7</oui>
+    <manufacturer>AeroVironment</manufacturer>
     <registry>MA-S</registry>
     <status>current</status>
-    <short_name>WOLFAdvanced</short_name>
-    <registered_date>2026-08-06</registered_date>
+    <short_name>AeroVironmen</short_name>
+    <registered_date>2026-07-28</registered_date>
     <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
@@ -502498,6 +503350,15 @@
     <status>current</status>
     <short_name>Grossenbache</short_name>
     <registered_date>2026-08-03</registered_date>
+    <sources>IEEE,Wireshark</sources>
+  </entry>
+  <entry>
+    <oui>8C:1F:64:56:2</oui>
+    <manufacturer>WOLF Advanced Technology</manufacturer>
+    <registry>MA-S</registry>
+    <status>current</status>
+    <short_name>WOLFAdvanced</short_name>
+    <registered_date>2026-08-06</registered_date>
     <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
@@ -502517,15 +503378,6 @@
     <status>current</status>
     <short_name>MitsubishiEl</short_name>
     <registered_date>2026-08-20</registered_date>
-    <sources>IEEE,Wireshark</sources>
-  </entry>
-  <entry>
-    <oui>8C:1F:64:F8:9</oui>
-    <manufacturer>DIGITALWAN</manufacturer>
-    <registry>MA-S</registry>
-    <status>current</status>
-    <short_name>Digitalwan</short_name>
-    <registered_date>2026-08-19</registered_date>
     <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
@@ -502557,12 +503409,12 @@
     <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
-    <oui>8C:1F:64:E5:F</oui>
-    <manufacturer>INVENTIA Sp. z o.o.</manufacturer>
+    <oui>8C:1F:64:F8:9</oui>
+    <manufacturer>DIGITALWAN</manufacturer>
     <registry>MA-S</registry>
     <status>current</status>
-    <short_name>INVENTIASp</short_name>
-    <registered_date>2026-08-25</registered_date>
+    <short_name>Digitalwan</short_name>
+    <registered_date>2026-08-19</registered_date>
     <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
@@ -502584,22 +503436,21 @@
     <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
+    <oui>8C:1F:64:E5:F</oui>
+    <manufacturer>INVENTIA Sp. z o.o.</manufacturer>
+    <registry>MA-S</registry>
+    <status>current</status>
+    <short_name>INVENTIASp</short_name>
+    <registered_date>2026-08-25</registered_date>
+    <sources>IEEE,Wireshark</sources>
+  </entry>
+  <entry>
     <oui>8C:1F:64:95:0</oui>
     <manufacturer>Breas Medical AB</manufacturer>
     <registry>MA-S</registry>
     <status>current</status>
     <short_name>BreasMedical</short_name>
     <registered_date>2026-08-27</registered_date>
-    <sources>IEEE,Wireshark</sources>
-  </entry>
-  <entry>
-    <oui>8C:1F:64:60:4</oui>
-    <manufacturer>Leaflabs</manufacturer>
-    <registrant_raw>LeafLabs, LLC</registrant_raw>
-    <registry>MA-S</registry>
-    <status>current</status>
-    <short_name>LeafLabs</short_name>
-    <registered_date>2026-09-03</registered_date>
     <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
@@ -502621,12 +503472,31 @@
     <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
+    <oui>8C:1F:64:60:4</oui>
+    <manufacturer>Leaflabs</manufacturer>
+    <registrant_raw>LeafLabs, LLC</registrant_raw>
+    <registry>MA-S</registry>
+    <status>current</status>
+    <short_name>LeafLabs</short_name>
+    <registered_date>2026-09-03</registered_date>
+    <sources>IEEE,Wireshark</sources>
+  </entry>
+  <entry>
     <oui>8C:1F:64:0A:1</oui>
     <manufacturer>Televic Rail GmbH</manufacturer>
     <registry>MA-S</registry>
     <status>current</status>
     <short_name>TelevicRail</short_name>
     <registered_date>2026-09-02</registered_date>
+    <sources>IEEE,Wireshark</sources>
+  </entry>
+  <entry>
+    <oui>8C:1F:64:37:3</oui>
+    <manufacturer>Pin Kuan Technology Co., Ltd.</manufacturer>
+    <registry>MA-S</registry>
+    <status>current</status>
+    <short_name>PinKuanTechn</short_name>
+    <registered_date>2026-09-08</registered_date>
     <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
@@ -502637,15 +503507,6 @@
     <status>current</status>
     <short_name>AbbottDiagno</short_name>
     <registered_date>2026-09-10</registered_date>
-    <sources>IEEE,Wireshark</sources>
-  </entry>
-  <entry>
-    <oui>8C:1F:64:37:3</oui>
-    <manufacturer>Pin Kuan Technology Co., Ltd.</manufacturer>
-    <registry>MA-S</registry>
-    <status>current</status>
-    <short_name>PinKuanTechn</short_name>
-    <registered_date>2026-09-08</registered_date>
     <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
@@ -502769,16 +503630,6 @@
     <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
-    <oui>8C:1F:64:62:E</oui>
-    <manufacturer>ViewSonic Corp.</manufacturer>
-    <registrant_raw>ViewSonic Corp</registrant_raw>
-    <registry>MA-S</registry>
-    <status>current</status>
-    <short_name>ViewSonic</short_name>
-    <registered_date>2023-12-14</registered_date>
-    <sources>IEEE,Wireshark,Nmap</sources>
-  </entry>
-  <entry>
     <oui>8C:1F:64:E6:C</oui>
     <manufacturer>Fuse Energy</manufacturer>
     <registry>MA-S</registry>
@@ -502815,6 +503666,16 @@
     <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
+    <oui>8C:1F:64:62:E</oui>
+    <manufacturer>ViewSonic Corp.</manufacturer>
+    <registrant_raw>ViewSonic Corp</registrant_raw>
+    <registry>MA-S</registry>
+    <status>current</status>
+    <short_name>ViewSonic</short_name>
+    <registered_date>2023-12-14</registered_date>
+    <sources>IEEE,Wireshark,Nmap</sources>
+  </entry>
+  <entry>
     <oui>8C:1F:64:85:D</oui>
     <manufacturer>Subsea Data Systems</manufacturer>
     <registry>MA-S</registry>
@@ -502843,6 +503704,25 @@
     <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
+    <oui>8C:1F:64:46:3</oui>
+    <manufacturer>Potter Electric Signal Co. LLC</manufacturer>
+    <registrant_raw>Potter Electric Signal Company</registrant_raw>
+    <registry>MA-S</registry>
+    <status>current</status>
+    <short_name>PotterElectr</short_name>
+    <registered_date>2026-11-16</registered_date>
+    <sources>IEEE,Wireshark</sources>
+  </entry>
+  <entry>
+    <oui>8C:1F:64:B5:D</oui>
+    <manufacturer>Safie Vietnam Co., Ltd.</manufacturer>
+    <registry>MA-S</registry>
+    <status>current</status>
+    <short_name>SafieVietnam</short_name>
+    <registered_date>2026-11-24</registered_date>
+    <sources>IEEE,Wireshark</sources>
+  </entry>
+  <entry>
     <oui>8C:1F:64:54:5</oui>
     <manufacturer>Open Radio Systems GmbH</manufacturer>
     <registry>MA-S</registry>
@@ -502852,13 +503732,48 @@
     <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
-    <oui>8C:1F:64:46:3</oui>
-    <manufacturer>Potter Electric Signal Co. LLC</manufacturer>
-    <registrant_raw>Potter Electric Signal Company</registrant_raw>
+    <oui>8C:1F:64:B3:8</oui>
+    <manufacturer>Foshan Xizhaode Technology Co., Ltd.</manufacturer>
     <registry>MA-S</registry>
     <status>current</status>
-    <registered_date>2026-11-16</registered_date>
+    <short_name>FoshanXizhao</short_name>
+    <registered_date>2026-11-26</registered_date>
+    <sources>IEEE,Wireshark</sources>
+  </entry>
+  <entry>
+    <oui>8C:1F:64:F5:D</oui>
+    <manufacturer>Clockwork Dog</manufacturer>
+    <registry>MA-S</registry>
+    <status>current</status>
     <sources>IEEE</sources>
+  </entry>
+  <entry>
+    <oui>8C:1F:64:75:7</oui>
+    <manufacturer>Shanghai Univista Industrial Software Group Co.,Ltd.</manufacturer>
+    <registry>MA-S</registry>
+    <status>current</status>
+    <registrant_history>Spectra Technologies India Private Limited | Shanghai Univista Industrial Software Group Co.,Ltd.</registrant_history>
+    <short_name>UnivistaIndu</short_name>
+    <registered_date>2023-06-06</registered_date>
+    <sources>IEEE,Wireshark</sources>
+  </entry>
+  <entry>
+    <oui>8C:1F:64:9F:9</oui>
+    <manufacturer>Sanchar Link Telecom Pvt Ltd</manufacturer>
+    <registry>MA-S</registry>
+    <status>current</status>
+    <registered_date>2026-11-30</registered_date>
+    <sources>IEEE</sources>
+  </entry>
+  <entry>
+    <oui>8C:1F:64:64:9</oui>
+    <manufacturer>Private (undisclosed IEEE registrant)</manufacturer>
+    <registrant_raw>Private</registrant_raw>
+    <registry>MA-S</registry>
+    <status>current</status>
+    <short_name>Private</short_name>
+    <registered_date>2026-11-24</registered_date>
+    <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
     <oui>8C:1F:64:D6:3</oui>
@@ -515755,21 +516670,21 @@
     <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
-    <oui>8C:1F:64:08:7</oui>
-    <manufacturer>Benchmark Electronics BV</manufacturer>
-    <registry>MA-S</registry>
-    <status>current</status>
-    <short_name>BenchmarkEle</short_name>
-    <registered_date>2026-09-12</registered_date>
-    <sources>IEEE,Wireshark</sources>
-  </entry>
-  <entry>
     <oui>8C:1F:64:FA:F</oui>
     <manufacturer>Goodtech Worldwide LTD ,,mobitel&apos;&apos;</manufacturer>
     <registry>MA-S</registry>
     <status>current</status>
     <short_name>GoodtechWorl</short_name>
     <registered_date>2026-09-18</registered_date>
+    <sources>IEEE,Wireshark</sources>
+  </entry>
+  <entry>
+    <oui>8C:1F:64:08:7</oui>
+    <manufacturer>Benchmark Electronics BV</manufacturer>
+    <registry>MA-S</registry>
+    <status>current</status>
+    <short_name>BenchmarkEle</short_name>
+    <registered_date>2026-09-12</registered_date>
     <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
@@ -515782,15 +516697,6 @@
     <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
-    <oui>8C:1F:64:A9:3</oui>
-    <manufacturer>eSmart Tech Inc</manufacturer>
-    <registry>MA-S</registry>
-    <status>current</status>
-    <short_name>eSmartTech</short_name>
-    <registered_date>2026-09-24</registered_date>
-    <sources>IEEE,Wireshark</sources>
-  </entry>
-  <entry>
     <oui>8C:1F:64:0F:8</oui>
     <manufacturer>INVENTIS S.r.l.</manufacturer>
     <registry>MA-S</registry>
@@ -515800,12 +516706,12 @@
     <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
-    <oui>8C:1F:64:18:9</oui>
-    <manufacturer>HERUTU ELECTRONICS CORPORATION</manufacturer>
+    <oui>8C:1F:64:A9:3</oui>
+    <manufacturer>eSmart Tech Inc</manufacturer>
     <registry>MA-S</registry>
     <status>current</status>
-    <short_name>HerutuElectr</short_name>
-    <registered_date>2026-10-08</registered_date>
+    <short_name>eSmartTech</short_name>
+    <registered_date>2026-09-24</registered_date>
     <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
@@ -515818,21 +516724,21 @@
     <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
+    <oui>8C:1F:64:18:9</oui>
+    <manufacturer>HERUTU ELECTRONICS CORPORATION</manufacturer>
+    <registry>MA-S</registry>
+    <status>current</status>
+    <short_name>HerutuElectr</short_name>
+    <registered_date>2026-10-08</registered_date>
+    <sources>IEEE,Wireshark</sources>
+  </entry>
+  <entry>
     <oui>8C:1F:64:A6:8</oui>
     <manufacturer>AvMap srlu</manufacturer>
     <registry>MA-S</registry>
     <status>current</status>
     <short_name>AvMapsrlu</short_name>
     <registered_date>2026-10-08</registered_date>
-    <sources>IEEE,Wireshark</sources>
-  </entry>
-  <entry>
-    <oui>8C:1F:64:B4:D</oui>
-    <manufacturer>OTODO</manufacturer>
-    <registry>MA-S</registry>
-    <status>current</status>
-    <short_name>Otodo</short_name>
-    <registered_date>2026-10-15</registered_date>
     <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
@@ -515845,12 +516751,12 @@
     <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
-    <oui>8C:1F:64:EA:3</oui>
-    <manufacturer>Newtouch Electronics (Shanghai) Co., LTD.</manufacturer>
+    <oui>8C:1F:64:B4:D</oui>
+    <manufacturer>OTODO</manufacturer>
     <registry>MA-S</registry>
     <status>current</status>
-    <short_name>NewtouchElec</short_name>
-    <registered_date>2026-10-24</registered_date>
+    <short_name>Otodo</short_name>
+    <registered_date>2026-10-15</registered_date>
     <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
@@ -515890,6 +516796,15 @@
     <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
+    <oui>8C:1F:64:EA:3</oui>
+    <manufacturer>Newtouch Electronics (Shanghai) Co., LTD.</manufacturer>
+    <registry>MA-S</registry>
+    <status>current</status>
+    <short_name>NewtouchElec</short_name>
+    <registered_date>2026-10-24</registered_date>
+    <sources>IEEE,Wireshark</sources>
+  </entry>
+  <entry>
     <oui>8C:1F:64:AD:D</oui>
     <manufacturer>Intermobility</manufacturer>
     <registrant_raw>Intermobility Co., Ltd.</registrant_raw>
@@ -515919,6 +516834,16 @@
     <sources>IEEE,Wireshark,Nmap</sources>
   </entry>
   <entry>
+    <oui>8C:1F:64:36:B</oui>
+    <manufacturer>ViewSonic Corp.</manufacturer>
+    <registrant_raw>ViewSonic Corp</registrant_raw>
+    <registry>MA-S</registry>
+    <status>current</status>
+    <short_name>ViewSonic</short_name>
+    <registered_date>2024-01-05</registered_date>
+    <sources>IEEE,Wireshark,Nmap</sources>
+  </entry>
+  <entry>
     <oui>8C:1F:64:C9:C</oui>
     <manufacturer>IDNEO TECHNOLOGIES,S.A.U.</manufacturer>
     <registry>MA-S</registry>
@@ -515935,16 +516860,6 @@
     <short_name>inomatic</short_name>
     <registered_date>2026-10-28</registered_date>
     <sources>IEEE,Wireshark</sources>
-  </entry>
-  <entry>
-    <oui>8C:1F:64:36:B</oui>
-    <manufacturer>ViewSonic Corp.</manufacturer>
-    <registrant_raw>ViewSonic Corp</registrant_raw>
-    <registry>MA-S</registry>
-    <status>current</status>
-    <short_name>ViewSonic</short_name>
-    <registered_date>2024-01-05</registered_date>
-    <sources>IEEE,Wireshark,Nmap</sources>
   </entry>
   <entry>
     <oui>8C:1F:64:11:C</oui>
@@ -515996,16 +516911,9 @@
     <manufacturer>Shenzhen Enatel Electronics Co,ltd.</manufacturer>
     <registry>MA-S</registry>
     <status>current</status>
+    <short_name>EnatelElectr</short_name>
     <registered_date>2026-11-19</registered_date>
-    <sources>IEEE</sources>
-  </entry>
-  <entry>
-    <oui>8C:1F:64:35:5</oui>
-    <manufacturer>FAH TECH CO.,LTD</manufacturer>
-    <registry>MA-S</registry>
-    <status>current</status>
-    <registered_date>2026-11-16</registered_date>
-    <sources>IEEE</sources>
+    <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
     <oui>8C:1F:64:ED:B</oui>
@@ -516017,14 +516925,6 @@
     <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
-    <oui>8C:1F:64:2E:9</oui>
-    <manufacturer>DataCatcher</manufacturer>
-    <registry>MA-S</registry>
-    <status>current</status>
-    <registered_date>2026-11-19</registered_date>
-    <sources>IEEE</sources>
-  </entry>
-  <entry>
     <oui>8C:1F:64:17:2</oui>
     <manufacturer>OPEN Alliance</manufacturer>
     <registry>MA-S</registry>
@@ -516034,19 +516934,74 @@
     <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
+    <oui>8C:1F:64:35:5</oui>
+    <manufacturer>FAH TECH CO.,LTD</manufacturer>
+    <registry>MA-S</registry>
+    <status>current</status>
+    <short_name>FahTech</short_name>
+    <registered_date>2026-11-16</registered_date>
+    <sources>IEEE,Wireshark</sources>
+  </entry>
+  <entry>
+    <oui>8C:1F:64:2E:9</oui>
+    <manufacturer>DataCatcher</manufacturer>
+    <registry>MA-S</registry>
+    <status>current</status>
+    <short_name>DataCatcher</short_name>
+    <registered_date>2026-11-19</registered_date>
+    <sources>IEEE,Wireshark</sources>
+  </entry>
+  <entry>
     <oui>8C:1F:64:D4:B</oui>
     <manufacturer>Rax-Tech International</manufacturer>
     <registry>MA-S</registry>
     <status>current</status>
+    <short_name>RaxTechInter</short_name>
     <registered_date>2026-11-21</registered_date>
-    <sources>IEEE</sources>
+    <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
     <oui>8C:1F:64:48:4</oui>
     <manufacturer>Shenzhen Yahboom Technology Co.,Ltd.</manufacturer>
     <registry>MA-S</registry>
     <status>current</status>
+    <short_name>YahboomTechn</short_name>
     <registered_date>2026-11-21</registered_date>
+    <sources>IEEE,Wireshark</sources>
+  </entry>
+  <entry>
+    <oui>8C:1F:64:44:6</oui>
+    <manufacturer>Hubbell Power Systems</manufacturer>
+    <registry>MA-S</registry>
+    <status>current</status>
+    <short_name>HubbellPower</short_name>
+    <registered_date>2026-11-25</registered_date>
+    <sources>IEEE,Wireshark</sources>
+  </entry>
+  <entry>
+    <oui>8C:1F:64:A5:3</oui>
+    <manufacturer>ON LX Limited</manufacturer>
+    <registry>MA-S</registry>
+    <status>current</status>
+    <short_name>ONLX</short_name>
+    <registered_date>2026-11-26</registered_date>
+    <sources>IEEE,Wireshark</sources>
+  </entry>
+  <entry>
+    <oui>8C:1F:64:CD:E</oui>
+    <manufacturer>TFE</manufacturer>
+    <registry>MA-S</registry>
+    <status>current</status>
+    <short_name>Tfe</short_name>
+    <registered_date>2026-11-26</registered_date>
+    <sources>IEEE,Wireshark</sources>
+  </entry>
+  <entry>
+    <oui>8C:1F:64:7A:8</oui>
+    <manufacturer>Eldex Corporation</manufacturer>
+    <registry>MA-S</registry>
+    <status>current</status>
+    <registered_date>2026-12-01</registered_date>
     <sources>IEEE</sources>
   </entry>
   <entry>
@@ -558111,8 +559066,18 @@
     <manufacturer>Supracontrol d.o.o.</manufacturer>
     <registry>CID</registry>
     <status>current</status>
+    <short_name>Supracontrol</short_name>
     <registered_date>2026-11-16</registered_date>
-    <sources>IEEE</sources>
+    <sources>IEEE,Wireshark</sources>
+  </entry>
+  <entry>
+    <oui>1A:B8:C1</oui>
+    <manufacturer>XVISIO TECHNOLOGY（SHANGHAI）CO.,LTD.</manufacturer>
+    <registry>CID</registry>
+    <status>current</status>
+    <short_name>XvisioTechno</short_name>
+    <registered_date>2026-11-25</registered_date>
+    <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
     <oui>CA:C2:76</oui>
@@ -558990,8 +559955,9 @@
     <manufacturer>Mirai Speaker Inc.</manufacturer>
     <registry>CID</registry>
     <status>current</status>
+    <short_name>MiraiSpeaker</short_name>
     <registered_date>2026-11-19</registered_date>
-    <sources>IEEE</sources>
+    <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
     <oui>4A:52:66</oui>
@@ -558999,8 +559965,9 @@
     <registrant_raw>Last Lock Inc</registrant_raw>
     <registry>CID</registry>
     <status>current</status>
+    <short_name>LastLock</short_name>
     <registered_date>2026-11-19</registered_date>
-    <sources>IEEE</sources>
+    <sources>IEEE,Wireshark</sources>
   </entry>
   <entry>
     <oui>DA:C4:51</oui>

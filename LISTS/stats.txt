@@ -2,50 +2,50 @@ OUI Database Merge Statistics
 ==============================
 
 IEEE Registries Processed:
-  MA-L (Large/OUI):   40,538 entries
-  MA-M (Medium):      6,693 entries
-  MA-S (Small):       7,296 entries
+  MA-L (Large/OUI):   40,605 entries
+  MA-M (Medium):      6,711 entries
+  MA-S (Small):       7,312 entries
   IAB (Individual):   4,575 entries
-  CID (Company ID):   227 entries
+  CID (Company ID):   228 entries
   ─────────────────────────────────
-  IEEE Total:         59,329 entries
+  IEEE Total:         59,431 entries
 
 Community Sources:
-  Wireshark:          58,821 entries
+  Wireshark:          58,930 entries
   Nmap:               52,085 entries
 
 Historical Data:
-  Mac-Tracker:        59,447 registration dates
+  Mac-Tracker:        59,538 registration dates
 
 Results:
-  Unique OUIs:        59,424 entries
-  Merged Entries:     110,905 (same OUI from multiple sources)
+  Unique OUIs:        59,526 entries
+  Merged Entries:     111,014 (same OUI from multiple sources)
 
 Registry Status (from IEEE listings + mac-tracker history):
-  current:            59,326 blocks IEEE lists today
+  current:            59,428 blocks IEEE lists today
   deregistered:       94 blocks IEEE has since deleted (deregistered_date)
   legacy:             4 blocks only Wireshark/Nmap still carry
-  lineage:            7,106 blocks whose registrant changed (registrant_history)
+  lineage:            7,107 blocks whose registrant changed (registrant_history)
 
 Device Types:
-  From database:      28,295 entries carry the organization's curated primary type (20,461 overrode the name-pattern guess)
+  From database:      28,635 entries carry the organization's curated primary type (20,773 overrode the name-pattern guess)
 
 Vendor Names (canonical manufacturer, raw registry text kept in registrant_raw):
-  Distinct before:    34,149 spellings
-  Distinct after:     32,473 organizations
-  Entries renamed:    26,319
-  Resolved by:        database 59,404 (exact 59,239, alias 12, key 153), build majority 20
+  Distinct before:    34,180 spellings
+  Distinct after:     32,501 organizations
+  Entries renamed:    26,377
+  Resolved by:        database 59,499 (exact 59,334, alias 12, key 153), build majority 27
 
 Output Files:
-  master_oui.txt      1.78 MB  (simple grep/awk format)
-  master_oui.csv      10.56 MB  (full data with addresses)
-  master_oui.tsv      6.60 MB  (Excel/Sheets import)
-  master_oui.json     27.88 MB  (pretty-printed)
-  master_oui.min.json 21.98 MB  (compact for scripts)
-  master_oui.xml      18.25 MB  (enterprise/Java)
-  master_oui.db       17.99 MB  (SQLite ready-to-query)
-  import-to-d1.sql    12.67 MB  (SQL import script)
-  kismet_manuf.txt    1.78 MB  (Kismet IDS format)
-  kismet_manuf.txt.gz 0.60 MB  (Kismet gzipped)
+  master_oui.txt      1.79 MB  (simple grep/awk format)
+  master_oui.csv      10.59 MB  (full data with addresses)
+  master_oui.tsv      6.61 MB  (Excel/Sheets import)
+  master_oui.json     27.93 MB  (pretty-printed)
+  master_oui.min.json 22.02 MB  (compact for scripts)
+  master_oui.xml      18.28 MB  (enterprise/Java)
+  master_oui.db       18.01 MB  (SQLite ready-to-query)
+  import-to-d1.sql    12.70 MB  (SQL import script)
+  kismet_manuf.txt    1.79 MB  (Kismet IDS format)
+  kismet_manuf.txt.gz 0.61 MB  (Kismet gzipped)
 
-Generated: 2026-11-21T10:44:01.897Z
+Generated: 2026-12-01T20:34:41.662Z
