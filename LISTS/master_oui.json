@@ -6602,7 +6602,7 @@
     ]
   },
   "F4:15:32": {
-    "manufacturer": "PETAIO INC",
+    "manufacturer": "PetaIO INC",
     "registrant_raw": "PETAiO (NanJing), Inc.",
     "status": "current",
     "deregistered_date": null,
@@ -26852,24 +26852,6 @@
     "registered_date": "2019-07-13",
     "address": "3553 31st NW Calgary Alberta CA T2L2K7",
     "country": null,
-    "sources": [
-      "IEEE",
-      "Wireshark",
-      "Nmap"
-    ]
-  },
-  "34:0F:66": {
-    "manufacturer": "Web Sensing LLC",
-    "registrant_raw": "Web Sensing LLC",
-    "status": "current",
-    "deregistered_date": null,
-    "registrant_history": "MicroArx Corporation | Web Sensing LLC",
-    "registry": "MA-L",
-    "short_name": "WebSensing",
-    "device_type": null,
-    "registered_date": "2019-07-13",
-    "address": "P.O. Box 692 Hanover NH US 03755",
-    "country": "US",
     "sources": [
       "IEEE",
       "Wireshark",
@@ -146691,13 +146673,14 @@
     "deregistered_date": null,
     "registrant_history": null,
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "TPLink",
     "device_type": "Router",
     "registered_date": "2026-12-01",
     "address": "10 Mauchly  Irvine CA US 92618",
     "country": "US",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ]
   },
   "54:EB:06": {
@@ -146707,13 +146690,14 @@
     "deregistered_date": null,
     "registrant_history": null,
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "TPLink",
     "device_type": "Router",
     "registered_date": "2026-12-01",
     "address": "10 Mauchly  Irvine CA US 92618",
     "country": "US",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ]
   },
   "E4:62:9B": {
@@ -146723,13 +146707,14 @@
     "deregistered_date": null,
     "registrant_history": null,
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "HumaxNetwork",
     "device_type": "Router",
     "registered_date": "2026-12-01",
     "address": "HUMAX VILLAGE, 216 Hwangsaeul-ro, Bundang gu Seongnam-si Gyeonggi-do KR 13595 ",
     "country": "KR",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ]
   },
   "F8:00:C6": {
@@ -146739,13 +146724,14 @@
     "deregistered_date": null,
     "registrant_history": null,
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "GDMideaAirCo",
     "device_type": "Appliance",
     "registered_date": "2026-12-01",
     "address": "Midea Global Innovation Center,Beijiao Town,Shunde Foshan Guangdong CN 528311 ",
     "country": "CN",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ]
   },
   "A8:86:46": {
@@ -146755,13 +146741,14 @@
     "deregistered_date": null,
     "registrant_history": null,
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "AltoBeam",
     "device_type": null,
     "registered_date": "2026-12-01",
     "address": "B808, Tsinghua Tongfang Hi-Tech Plaza, Haidian Beijing Beijing CN 100083 ",
     "country": "CN",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ]
   },
   "54:1B:E6": {
@@ -146771,61 +146758,14 @@
     "deregistered_date": null,
     "registrant_history": null,
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "AltoBeam",
     "device_type": null,
     "registered_date": "2026-12-01",
     "address": "B808, Tsinghua Tongfang Hi-Tech Plaza, Haidian Beijing Beijing CN 100083 ",
     "country": "CN",
     "sources": [
-      "IEEE"
-    ]
-  },
-  "B4:47:35": {
-    "manufacturer": "Espressif",
-    "registrant_raw": "Espressif Inc.",
-    "status": "current",
-    "deregistered_date": null,
-    "registrant_history": null,
-    "registry": "MA-L",
-    "short_name": null,
-    "device_type": "IoT",
-    "registered_date": "2026-12-01",
-    "address": "Vistra Corporate Services Centre, Wickhams Cay II Road Town Tortola VG VG1110 ",
-    "country": null,
-    "sources": [
-      "IEEE"
-    ]
-  },
-  "AC:0E:AB": {
-    "manufacturer": "Espressif",
-    "registrant_raw": "Espressif Inc.",
-    "status": "current",
-    "deregistered_date": null,
-    "registrant_history": null,
-    "registry": "MA-L",
-    "short_name": null,
-    "device_type": "IoT",
-    "registered_date": "2026-12-01",
-    "address": "Vistra Corporate Services Centre, Wickhams Cay II Road Town Tortola VG VG1110 ",
-    "country": null,
-    "sources": [
-      "IEEE"
-    ]
-  },
-  "68:77:46": {
-    "manufacturer": "HANSHOW TECHNOLOGY CO.,LTD.",
-    "registrant_raw": "HANSHOW TECHNOLOGY CO.,LTD.",
-    "status": "current",
-    "deregistered_date": null,
-    "registrant_history": null,
-    "registry": "MA-L",
-    "short_name": null,
-    "device_type": "IoT",
-    "registered_date": "2026-12-01",
-    "address": "The 1st Floor Podium and Floor 4 of Building 1, Floor 7 of Building 5, Jiaxing Photovoltaic Technology Innovation Park, No.1288, Kanghe Road, Xiuzhou District, Jiaxing City, Zhejiang Prov,P.R.China JIAXING  CN 314000 ",
-    "country": "CN",
-    "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ]
   },
   "E8:63:01": {
@@ -146835,13 +146775,14 @@
     "deregistered_date": null,
     "registrant_history": null,
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "ShenZhenTend",
     "device_type": "Router",
     "registered_date": "2026-12-01",
     "address": "6-8 Floor, Tower E3, No. 1001, Zhongshanyuan Road, Nanshan District, Shenzhen,China Shenzhen  CN 518052 ",
     "country": "CN",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ]
   },
   "40:09:0C": {
@@ -146851,13 +146792,14 @@
     "deregistered_date": null,
     "registrant_history": null,
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "HuaweiDevice",
     "device_type": "Phone",
     "registered_date": "2026-12-01",
     "address": "No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 ",
     "country": "CN",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ]
   },
   "D4:9B:0C": {
@@ -146867,13 +146809,14 @@
     "deregistered_date": null,
     "registrant_history": null,
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "HuaweiDevice",
     "device_type": "Phone",
     "registered_date": "2026-12-01",
     "address": "No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 ",
     "country": "CN",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ]
   },
   "74:46:0D": {
@@ -146883,10 +146826,327 @@
     "deregistered_date": null,
     "registrant_history": null,
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "HewlettPacka",
     "device_type": "Access Point",
     "registered_date": "2026-12-01",
     "address": "6280 America Center Dr San Jose CA US 95002",
+    "country": "US",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "B4:47:35": {
+    "manufacturer": "Espressif",
+    "registrant_raw": "Espressif Inc.",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-L",
+    "short_name": "Espressif",
+    "device_type": "IoT",
+    "registered_date": "2026-12-01",
+    "address": "Vistra Corporate Services Centre, Wickhams Cay II Road Town Tortola VG VG1110 ",
+    "country": null,
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "AC:0E:AB": {
+    "manufacturer": "Espressif",
+    "registrant_raw": "Espressif Inc.",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-L",
+    "short_name": "Espressif",
+    "device_type": "IoT",
+    "registered_date": "2026-12-01",
+    "address": "Vistra Corporate Services Centre, Wickhams Cay II Road Town Tortola VG VG1110 ",
+    "country": null,
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "68:77:46": {
+    "manufacturer": "HANSHOW TECHNOLOGY CO.,LTD.",
+    "registrant_raw": "HANSHOW TECHNOLOGY CO.,LTD.",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-L",
+    "short_name": "HanshowTechn",
+    "device_type": "IoT",
+    "registered_date": "2026-12-01",
+    "address": "The 1st Floor Podium and Floor 4 of Building 1, Floor 7 of Building 5, Jiaxing Photovoltaic Technology Innovation Park, No.1288, Kanghe Road, Xiuzhou District, Jiaxing City, Zhejiang Prov,P.R.China JIAXING  CN 314000 ",
+    "country": "CN",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "84:54:FD": {
+    "manufacturer": "Accton Technology Corporation USA",
+    "registrant_raw": "Accton Technology Corporation USA",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-L",
+    "short_name": "AcctonTechno",
+    "device_type": null,
+    "registered_date": "2026-12-04",
+    "address": "20 Mason Irvine CA US 92618",
+    "country": "US",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "40:12:33": {
+    "manufacturer": "Dahua",
+    "registrant_raw": "ZHEJIANG DAHUA TECHNOLOGYCO.,LTD",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-L",
+    "short_name": "ZhejiangDahu",
+    "device_type": "Camera",
+    "registered_date": "2026-12-04",
+    "address": "1st Floor, Building 1, No. 1399, Binxing Road, Changhe Street, Binjiang District Hangzhou City Zhejiang Province CN 311200 ",
+    "country": "CN",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "18:E4:F3": {
+    "manufacturer": "Cisco Meraki",
+    "registrant_raw": "Cisco Meraki",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-L",
+    "short_name": "CiscoMeraki",
+    "device_type": "Access Point",
+    "registered_date": "2026-12-03",
+    "address": "500 Terry A. Francois Blvd San Francisco  US 94158",
+    "country": "US",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "24:4B:56": {
+    "manufacturer": "BroadLink (Hangzhou) Technology Co., Ltd.",
+    "registrant_raw": "BroadLink (Hangzhou) Technology Co., Ltd.",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-L",
+    "short_name": null,
+    "device_type": "Router",
+    "registered_date": "2026-12-08",
+    "address": "Building C, 57 Jiang'er Road, Binjiang District, Hangzhou Hangzhou ZheJiang CN 310051 ",
+    "country": "CN",
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "34:0F:66": {
+    "manufacturer": "TigerByte Cyber Inc.",
+    "registrant_raw": "TigerByte Cyber Inc.",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": "MicroArx Corporation | Web Sensing LLC | TigerByte Cyber Inc.",
+    "registry": "MA-L",
+    "short_name": "WebSensing",
+    "device_type": null,
+    "registered_date": "2019-07-13",
+    "address": "P.O. Box 692 Hanover NH US 03755",
+    "country": "US",
+    "sources": [
+      "IEEE",
+      "Wireshark",
+      "Nmap"
+    ]
+  },
+  "B0:4C:26": {
+    "manufacturer": "Annapurna labs",
+    "registrant_raw": "Annapurna labs",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-L",
+    "short_name": "Annapurnalab",
+    "device_type": null,
+    "registered_date": "2026-12-05",
+    "address": "Matam Scientific Industries Center,   Building 8.2 Mail box 15123 Haifa IL 3508409 ",
+    "country": null,
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "90:2F:46": {
+    "manufacturer": "Zyxel",
+    "registrant_raw": "Zyxel Communications Corporation",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-L",
+    "short_name": "ZyxelCommuni",
+    "device_type": "Router",
+    "registered_date": "2026-12-05",
+    "address": "No. 6 Innovation Road II, Science Park Hsichu Taiwan TW 300 ",
+    "country": "TW",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "54:C7:1E": {
+    "manufacturer": "Xiaomi",
+    "registrant_raw": "Xiaomi Communications Co Ltd",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-L",
+    "short_name": "XiaomiCommun",
+    "device_type": "Phone",
+    "registered_date": "2026-12-05",
+    "address": "#019, 9th Floor, Building 6, 33 Xi'erqi Middle Road Beijing Haidian District CN 100085 ",
+    "country": "CN",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "A8:03:CC": {
+    "manufacturer": "Samsung Electronics",
+    "registrant_raw": "Samsung Electronics Co.,Ltd",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-L",
+    "short_name": null,
+    "device_type": "Phone",
+    "registered_date": "2026-12-08",
+    "address": "129, Samsung-ro, Youngtongl-Gu Suwon Gyeonggi-Do KR 16677 ",
+    "country": "KR",
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "98:C4:00": {
+    "manufacturer": "Cisco",
+    "registrant_raw": "Cisco Systems, Inc",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-L",
+    "short_name": null,
+    "device_type": "Access Point",
+    "registered_date": "2026-12-08",
+    "address": "80 West Tasman Drive San Jose  CA US 94568",
+    "country": "US",
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "64:AF:ED": {
+    "manufacturer": "StorMagic Ltd",
+    "registrant_raw": "StorMagic Ltd",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-L",
+    "short_name": "StorMagic",
+    "device_type": null,
+    "registered_date": "2026-12-04",
+    "address": "The Quadrant, 2430/2440, Aztec West Bristol  GB BS32 4AQ ",
+    "country": null,
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "64:B6:40": {
+    "manufacturer": "Bouffalo Lab",
+    "registrant_raw": "Bouffalo Lab (Nanjing) Co., Ltd.",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-L",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2026-12-11",
+    "address": "5F, Gongxiang Space, No.100 Tuanjie Road, Nanjing, China Nanjing Jiangsu CN 211800 ",
+    "country": "CN",
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "6C:4A:68": {
+    "manufacturer": "SKY UK LIMITED",
+    "registrant_raw": "SKY UK LIMITED",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-L",
+    "short_name": null,
+    "device_type": "Media Player",
+    "registered_date": "2026-12-11",
+    "address": "Grant Way Isleworth Middlesex GB TW7 5QD",
+    "country": null,
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "B0:F3:D3": {
+    "manufacturer": "Sichuan Tianyi Comheart Telecom Co.,LTD",
+    "registrant_raw": "Sichuan Tianyi Comheart Telecom Co.,LTD",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-L",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2026-12-11",
+    "address": "No.198,First Section,Snow Mountain Avenue, Jinyuan Town, Dayi County Chengdu Sichuan CN 611330 ",
+    "country": "CN",
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "D4:33:C4": {
+    "manufacturer": "Earda Technologies",
+    "registrant_raw": "Earda Technologies co Ltd",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-L",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2026-12-09",
+    "address": "Block A,Lianfeng Creative Park, #2 Jisheng Rd., Nansha District Guangzhou Guangdong CN 511455 ",
+    "country": "CN",
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "44:58:E4": {
+    "manufacturer": "Lenovo / Motorola Mobility",
+    "registrant_raw": "Motorola Mobility LLC, a Lenovo Company",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-L",
+    "short_name": null,
+    "device_type": "Phone",
+    "registered_date": "2026-12-08",
+    "address": "222 West Merchandise Mart Plaza Chicago IL US 60654",
     "country": "US",
     "sources": [
       "IEEE"
@@ -185597,24 +185857,6 @@
     "country": "US",
     "sources": [
       "IEEE",
-      "Nmap"
-    ]
-  },
-  "58:38:79": {
-    "manufacturer": "Ricoh Co Ltd",
-    "registrant_raw": "RICOH COMPANY, LTD.",
-    "status": "current",
-    "deregistered_date": null,
-    "registrant_history": null,
-    "registry": "MA-L",
-    "short_name": "Ricoh",
-    "device_type": "Printer",
-    "registered_date": "2017-06-28",
-    "address": "1005, Shimo-ogino Atsugi-City Kanagawa-Pref. JP 243-0298 ",
-    "country": null,
-    "sources": [
-      "IEEE",
-      "Wireshark",
       "Nmap"
     ]
   },
@@ -255156,24 +255398,6 @@
       "Nmap"
     ]
   },
-  "00:90:16": {
-    "manufacturer": "ZAC",
-    "registrant_raw": "ZAC",
-    "status": "current",
-    "deregistered_date": null,
-    "registrant_history": null,
-    "registry": "MA-L",
-    "short_name": "Zac",
-    "device_type": null,
-    "registered_date": "2000-09-08",
-    "address": "Stüvestraße 9 D-31141 Hildesheim  DE",
-    "country": "DE",
-    "sources": [
-      "IEEE",
-      "Wireshark",
-      "Nmap"
-    ]
-  },
   "00:90:FF": {
     "manufacturer": "TELLUS TECHNOLOGY INC.",
     "registrant_raw": "TELLUS TECHNOLOGY INC.",
@@ -284140,7 +284364,7 @@
     ]
   },
   "AC:30:19": {
-    "manufacturer": "Shenzhen Hailingwei Electronics Co., Ltd.",
+    "manufacturer": "Shenzhen Hailingwei Electronics Co.,Ltd",
     "registrant_raw": "Shenzhen Hailingwei Electronics Co., Ltd.",
     "status": "current",
     "deregistered_date": null,
@@ -291159,6 +291383,23 @@
       "Wireshark"
     ]
   },
+  "CC:DF:02": {
+    "manufacturer": "Ruijie Networks",
+    "registrant_raw": "Ruijie Networks Co.,LTD",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-L",
+    "short_name": "RuijieNetwor",
+    "device_type": null,
+    "registered_date": "2026-12-01",
+    "address": "Building 19,Juyuanzhou Industrial Park, No.618 Jinshan Avenue, Cangshan District Fuzhou  CN 35000 ",
+    "country": "CN",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
   "A0:C6:8F": {
     "manufacturer": "Extreme Networks",
     "registrant_raw": "Extreme Networks, Inc.",
@@ -291183,13 +291424,14 @@
     "deregistered_date": null,
     "registrant_history": null,
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "AristaNetwor",
     "device_type": "Switch",
     "registered_date": "2026-11-30",
     "address": "5453 Great America Parkway Santa Clara CA US 95054",
     "country": "US",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ]
   },
   "B0:D4:E6": {
@@ -291199,26 +291441,277 @@
     "deregistered_date": null,
     "registrant_history": null,
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "TPLink",
     "device_type": "Router",
     "registered_date": "2026-12-01",
     "address": "10 Mauchly  Irvine CA US 92618",
     "country": "US",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ]
   },
-  "CC:DF:02": {
-    "manufacturer": "Ruijie Networks",
-    "registrant_raw": "Ruijie Networks Co.,LTD",
+  "B0:C5:93": {
+    "manufacturer": "IEEE Registration Authority",
+    "registrant_raw": "IEEE Registration Authority",
     "status": "current",
     "deregistered_date": null,
     "registrant_history": null,
     "registry": "MA-L",
     "short_name": null,
     "device_type": null,
-    "registered_date": "2026-12-01",
-    "address": "Building 19,Juyuanzhou Industrial Park, No.618 Jinshan Avenue, Cangshan District Fuzhou  CN 35000 ",
+    "registered_date": "2026-12-05",
+    "address": "445 Hoes Lane Piscataway NJ US 08554",
+    "country": "US",
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "DC:32:97": {
+    "manufacturer": "Xiaomi",
+    "registrant_raw": "Xiaomi Communications Co Ltd",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-L",
+    "short_name": "XiaomiCommun",
+    "device_type": "Phone",
+    "registered_date": "2026-12-05",
+    "address": "#019, 9th Floor, Building 6, 33 Xi'erqi Middle Road Beijing Haidian District CN 100085 ",
+    "country": "CN",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "80:87:8F": {
+    "manufacturer": "Xiaomi",
+    "registrant_raw": "Xiaomi Communications Co Ltd",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-L",
+    "short_name": "XiaomiCommun",
+    "device_type": "Phone",
+    "registered_date": "2026-12-05",
+    "address": "#019, 9th Floor, Building 6, 33 Xi'erqi Middle Road Beijing Haidian District CN 100085 ",
+    "country": "CN",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "DC:CD:83": {
+    "manufacturer": "CJ intelligent technology LTD.",
+    "registrant_raw": "CJ intelligent technology LTD.",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-L",
+    "short_name": "CJintelligen",
+    "device_type": null,
+    "registered_date": "2026-12-05",
+    "address": "4F, No. 16, Zhongxin St., Shulin Dist. New Taipei City  TW 238035 ",
+    "country": "TW",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "70:59:F3": {
+    "manufacturer": "AM Telecom co., Ltd.",
+    "registrant_raw": "AM Telecom co., Ltd.",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-L",
+    "short_name": "AMTelecom",
+    "device_type": null,
+    "registered_date": "2026-12-05",
+    "address": "20, Gwacheon-daero 7ga-gil  Gwacheon-si  Gyeonggi-do KR 13840 ",
+    "country": "KR",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "80:77:D0": {
+    "manufacturer": "Shenzhen YOUHUA Technology Co., Ltd",
+    "registrant_raw": "Shenzhen YOUHUA Technology Co., Ltd",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-L",
+    "short_name": "YOUHUATechno",
+    "device_type": null,
+    "registered_date": "2026-12-05",
+    "address": "Room 407 Shenzhen University-town Business Park,Lishan Road,Taoyuan Street,Nanshan District Shenzhen Guangdong CN 518055 ",
+    "country": "CN",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "00:90:16": {
+    "manufacturer": "ZAC",
+    "registrant_raw": "ZAC",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-L",
+    "short_name": "Zac",
+    "device_type": null,
+    "registered_date": "2000-09-08",
+    "address": "Stralsunder Str. 21 Hildesheim   DE D-31141",
+    "country": null,
+    "sources": [
+      "IEEE",
+      "Wireshark",
+      "Nmap"
+    ]
+  },
+  "58:38:79": {
+    "manufacturer": "Ricoh Co Ltd",
+    "registrant_raw": "RICOH COMPANY, LTD.",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-L",
+    "short_name": "Ricoh",
+    "device_type": "Printer",
+    "registered_date": "2017-06-28",
+    "address": "Ricoh Technology Center 2-7-1 Izumi Ebina-shi Kanagawa JP 243-0460",
+    "country": null,
+    "sources": [
+      "IEEE",
+      "Wireshark",
+      "Nmap"
+    ]
+  },
+  "2C:53:9D": {
+    "manufacturer": "Amazon",
+    "registrant_raw": "Amazon Technologies Inc.",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-L",
+    "short_name": "AmazonTechno",
+    "device_type": "Smart Home",
+    "registered_date": "2026-12-04",
+    "address": "P.O Box 8102  Reno NV US 89507",
+    "country": "US",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "48:7E:6A": {
+    "manufacturer": "Chipsea Technologies (Shenzhen) Corp.",
+    "registrant_raw": "Chipsea Technologies (Shenzhen) Corp.",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-L",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2026-12-09",
+    "address": "3 / F, Block A, Building 2, Shenzhen Bay Innovation Technology Center, No.3156 keyuan South Road, Yuehai Street, Nanshan District, Shenzhen Shenzhen Guangdong CN 518000 ",
+    "country": "CN",
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "08:53:B1": {
+    "manufacturer": "EZVIZ",
+    "registrant_raw": "Hangzhou Ezviz Software Co.,Ltd.",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-L",
+    "short_name": null,
+    "device_type": "Camera",
+    "registered_date": "2026-12-08",
+    "address": "17th Floor, Building D, No.188 Qizhi East Stree, Xixing Subdistrict, Binjiang District Hangzhou Zhejiang CN 310051 ",
+    "country": "CN",
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "F8:07:AF": {
+    "manufacturer": "Nanjing Qinheng Microelectronics Co., Ltd.",
+    "registrant_raw": "Nanjing Qinheng Microelectronics Co., Ltd.",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-L",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2026-12-08",
+    "address": "No.18, Ningshuang Road  Nanjing Jiangsu CN 210012 ",
+    "country": "CN",
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "F8:42:4A": {
+    "manufacturer": "Espressif",
+    "registrant_raw": "Espressif Systems (Singapore) Pte. Ltd",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-L",
+    "short_name": null,
+    "device_type": "IoT",
+    "registered_date": "2026-12-08",
+    "address": "1 FUSIONOPOLIS VIEW#07-02ECLIPSE Singapore  SG 138577",
+    "country": "SG",
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "90:97:2E": {
+    "manufacturer": "Cisco",
+    "registrant_raw": "Cisco Systems, Inc",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-L",
+    "short_name": null,
+    "device_type": "Access Point",
+    "registered_date": "2026-12-08",
+    "address": "80 West Tasman Drive San Jose  CA US 94568",
+    "country": "US",
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "64:BB:8F": {
+    "manufacturer": "NUU, Inc.",
+    "registrant_raw": "NUU, Inc.",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-L",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2026-12-11",
+    "address": "8101 Ridgepoint Dr., Suite 107 Irving TX US 75063 ",
+    "country": "US",
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "FC:A2:3A": {
+    "manufacturer": "UNIONMAN TECHNOLOGY CO.,LTD",
+    "registrant_raw": "UNIONMAN TECHNOLOGY CO.,LTD",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-L",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": null,
+    "address": "No.5,Huitai Road,Huinan High-Tech Park,Huiao Highway Huizhou Guangdong CN 516025 ",
     "country": "CN",
     "sources": [
       "IEEE"
@@ -436423,13 +436916,14 @@
     "deregistered_date": null,
     "registrant_history": null,
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "TPLink",
     "device_type": "Router",
     "registered_date": "2026-12-01",
     "address": "10 Mauchly  Irvine CA US 92618",
     "country": "US",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ]
   },
   "54:C2:7D": {
@@ -436439,13 +436933,14 @@
     "deregistered_date": null,
     "registrant_history": null,
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "SkyworthDigi",
     "device_type": "Media Player",
     "registered_date": "2026-12-01",
     "address": "4F,Block A, Skyworth?Building, Shenzhen Guangdong CN 518057 ",
     "country": "CN",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ]
   },
   "AC:9B:BC": {
@@ -436567,6 +437062,23 @@
       "Wireshark"
     ]
   },
+  "38:30:0A": {
+    "manufacturer": "Mellanox Technologies",
+    "registrant_raw": "Mellanox Technologies, Inc.",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-L",
+    "short_name": "MellanoxTech",
+    "device_type": "Switch",
+    "registered_date": "2026-12-04",
+    "address": "350 Oakmead Parkway, Suite 100   Sunnyvale CA US 94085 ",
+    "country": "US",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
   "B4:41:16": {
     "manufacturer": "Espressif",
     "registrant_raw": "Espressif Inc.",
@@ -436574,13 +437086,14 @@
     "deregistered_date": null,
     "registrant_history": null,
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "Espressif",
     "device_type": "IoT",
     "registered_date": "2026-12-01",
     "address": "Vistra Corporate Services Centre, Wickhams Cay II Road Town Tortola VG VG1110 ",
     "country": null,
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ]
   },
   "84:F0:3B": {
@@ -436590,13 +437103,14 @@
     "deregistered_date": null,
     "registrant_history": null,
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "EspressifPte",
     "device_type": "IoT",
     "registered_date": "2026-12-01",
     "address": "1 FUSIONOPOLIS VIEW#07-02ECLIPSE Singapore  SG 138577",
     "country": "SG",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ]
   },
   "D0:E7:75": {
@@ -436606,13 +437120,14 @@
     "deregistered_date": null,
     "registrant_history": null,
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "HuaweiDevice",
     "device_type": "Phone",
     "registered_date": "2026-12-01",
     "address": "No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 ",
     "country": "CN",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ]
   },
   "A4:FC:E7": {
@@ -436622,29 +437137,14 @@
     "deregistered_date": null,
     "registrant_history": null,
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "HuaweiDevice",
     "device_type": "Phone",
     "registered_date": "2026-12-01",
     "address": "No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 ",
     "country": "CN",
     "sources": [
-      "IEEE"
-    ]
-  },
-  "58:53:27": {
-    "manufacturer": "Edgecore Networks",
-    "registrant_raw": "Edgecore Americas Networking Corporation",
-    "status": "current",
-    "deregistered_date": null,
-    "registrant_history": null,
-    "registry": "MA-L",
-    "short_name": null,
-    "device_type": null,
-    "registered_date": "2026-12-01",
-    "address": "20 Mason Irvine CA US 92618",
-    "country": "US",
-    "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ]
   },
   "04:C2:20": {
@@ -436654,10 +437154,193 @@
     "deregistered_date": null,
     "registrant_history": null,
     "registry": "MA-L",
+    "short_name": "AshiningTech",
+    "device_type": null,
+    "registered_date": "2026-12-02",
+    "address": "Room 208, 2nd Floor, Bulding 1, No. 898 Baicao Road, High-Tech Zone, Chengdu Chengdu Sichuan CN 610097 ",
+    "country": "CN",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "A8:DC:0F": {
+    "manufacturer": "Mellanox Technologies",
+    "registrant_raw": "Mellanox Technologies, Inc.",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-L",
+    "short_name": "MellanoxTech",
+    "device_type": "Switch",
+    "registered_date": "2026-12-04",
+    "address": "350 Oakmead Parkway, Suite 100   Sunnyvale CA US 94085 ",
+    "country": "US",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "40:DA:F5": {
+    "manufacturer": "Mellanox Technologies",
+    "registrant_raw": "Mellanox Technologies, Inc.",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-L",
+    "short_name": "MellanoxTech",
+    "device_type": "Switch",
+    "registered_date": "2026-12-04",
+    "address": "350 Oakmead Parkway, Suite 100   Sunnyvale CA US 94085 ",
+    "country": "US",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "58:53:27": {
+    "manufacturer": "Edgecore Networks",
+    "registrant_raw": "Edgecore Americas Networking Corporation",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-L",
+    "short_name": "EdgecoreAmer",
+    "device_type": null,
+    "registered_date": "2026-12-01",
+    "address": "20 Mason Irvine CA US 92618",
+    "country": "US",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "0C:93:FD": {
+    "manufacturer": "Amazon",
+    "registrant_raw": "Amazon Technologies Inc.",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-L",
+    "short_name": "AmazonTechno",
+    "device_type": "Smart Home",
+    "registered_date": "2026-12-04",
+    "address": "P.O Box 8102  Reno NV US 89507",
+    "country": "US",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "C4:3C:E7": {
+    "manufacturer": "Feasycom",
+    "registrant_raw": "Shenzhen Feasycom Co., Ltd",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-L",
+    "short_name": "Feasycom",
+    "device_type": null,
+    "registered_date": "2026-12-05",
+    "address": "Box 508, Building A, Phoenix Wisdom Valley, No. 50, Tiezi Road, Xixiang, Bao'an, Shenzhen Shenzhen  CN 518102 ",
+    "country": "CN",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "0C:F3:70": {
+    "manufacturer": "ITEL MOBILE LIMITED",
+    "registrant_raw": "ITEL MOBILE LIMITED",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-L",
+    "short_name": null,
+    "device_type": "Phone",
+    "registered_date": "2026-12-08",
+    "address": "RM B3 & B4 BLOCK B, KO FAI INDUSTRIAL BUILDING  NO.7 KO FAI ROAD, YAU TONG, KLN, H.K Hong Kong KOWLOON HK 999077 ",
+    "country": "HK",
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "58:02:E6": {
+    "manufacturer": "Nanjing RISC-V Institute Co., Ltd.",
+    "registrant_raw": "Nanjing RISC-V Institute Co., Ltd.",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-L",
     "short_name": null,
     "device_type": null,
-    "registered_date": null,
-    "address": "Room 208, 2nd Floor, Bulding 1, No. 898 Baicao Road, High-Tech Zone, Chengdu Chengdu Sichuan CN 610097 ",
+    "registered_date": "2026-12-08",
+    "address": "Room 303, Building C, 18 Ningshuang Road  Nanjing Jiangsu CN 210000 ",
+    "country": "CN",
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "50:A3:D5": {
+    "manufacturer": "Microchip Technology",
+    "registrant_raw": "Microchip Technology Inc.",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-L",
+    "short_name": null,
+    "device_type": "IoT",
+    "registered_date": "2026-12-10",
+    "address": "2355 W. Chandler Blvd. Chandler AZ US 85224",
+    "country": "US",
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "E8:E6:5D": {
+    "manufacturer": "Accton Technology Corp.",
+    "registrant_raw": "ACCTON TECHNOLOGY CORPORATION",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-L",
+    "short_name": "AcctonTechno",
+    "device_type": "Switch",
+    "registered_date": "2026-12-05",
+    "address": "No.1, Creation Road 3, Hsinchu Science Park, Hsinchu  TW 30077 ",
+    "country": "TW",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "68:F0:17": {
+    "manufacturer": "Google",
+    "registrant_raw": "Google, Inc.",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-L",
+    "short_name": null,
+    "device_type": "Router",
+    "registered_date": "2026-12-08",
+    "address": "1600 Amphitheatre Parkway Mountain View  US 94043",
+    "country": "US",
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "18:36:90": {
+    "manufacturer": "Shanghai Panelmate Electronics Co.,Ltd",
+    "registrant_raw": "Shanghai Panelmate Electronics Co.,Ltd",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-L",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2026-12-11",
+    "address": "Building 18th, No.177 Fulian 2nd Road, Baoshan District, Shanghai, 201906 Shanghai Shanghai CN 201906 ",
     "country": "CN",
     "sources": [
       "IEEE"
@@ -583278,13 +583961,14 @@
     "deregistered_date": null,
     "registrant_history": null,
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "Espressif",
     "device_type": "IoT",
     "registered_date": "2026-12-01",
     "address": "Vistra Corporate Services Centre, Wickhams Cay II Road Town Tortola VG VG1110 ",
     "country": null,
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ]
   },
   "B8:1F:D6": {
@@ -583294,13 +583978,14 @@
     "deregistered_date": null,
     "registrant_history": null,
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "InovanceTech",
     "device_type": null,
     "registered_date": "2026-12-01",
     "address": "LiuXian 2 Road Shenzhen Guangdong CN 518000",
     "country": "CN",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ]
   },
   "E0:C7:DB": {
@@ -583310,13 +583995,14 @@
     "deregistered_date": null,
     "registrant_history": null,
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "EspressifPte",
     "device_type": "IoT",
     "registered_date": "2026-12-01",
     "address": "1 FUSIONOPOLIS VIEW#07-02ECLIPSE Singapore  SG 138577",
     "country": "SG",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ]
   },
   "58:38:DC": {
@@ -583326,13 +584012,14 @@
     "deregistered_date": null,
     "registrant_history": null,
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "ShenZhenTend",
     "device_type": "Router",
     "registered_date": "2026-12-01",
     "address": "6-8 Floor, Tower E3, No. 1001, Zhongshanyuan Road, Nanshan District, Shenzhen,China Shenzhen  CN 518052 ",
     "country": "CN",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ]
   },
   "88:74:60": {
@@ -583342,13 +584029,14 @@
     "deregistered_date": null,
     "registrant_history": null,
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "HuaweiDevice",
     "device_type": "Phone",
     "registered_date": "2026-12-01",
     "address": "No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 ",
     "country": "CN",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ]
   },
   "C8:91:9D": {
@@ -583358,13 +584046,14 @@
     "deregistered_date": null,
     "registrant_history": null,
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "HuaweiDevice",
     "device_type": "Phone",
     "registered_date": "2026-12-01",
     "address": "No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 ",
     "country": "CN",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ]
   },
   "88:B8:99": {
@@ -583374,13 +584063,14 @@
     "deregistered_date": null,
     "registrant_history": null,
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "HuaweiDevice",
     "device_type": "Phone",
     "registered_date": "2026-12-01",
     "address": "No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 ",
     "country": "CN",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ]
   },
   "A4:7A:EB": {
@@ -583390,13 +584080,14 @@
     "deregistered_date": null,
     "registrant_history": null,
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "HuaweiDevice",
     "device_type": "Phone",
     "registered_date": "2026-12-01",
     "address": "No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 ",
     "country": "CN",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ]
   },
   "54:0E:30": {
@@ -583406,13 +584097,14 @@
     "deregistered_date": null,
     "registrant_history": null,
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "HuaweiDevice",
     "device_type": "Phone",
     "registered_date": "2026-12-01",
     "address": "No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 ",
     "country": "CN",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ]
   },
   "0C:45:C6": {
@@ -583438,13 +584130,14 @@
     "deregistered_date": null,
     "registrant_history": null,
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "ublox",
     "device_type": null,
-    "registered_date": null,
+    "registered_date": "2026-12-02",
     "address": "Zuercherstrasse, 68  Thalwil Switzerland CH CH-8800 ",
     "country": null,
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ]
   },
   "E4:DB:52": {
@@ -583462,6 +584155,251 @@
     "sources": [
       "IEEE",
       "Wireshark"
+    ]
+  },
+  "A4:72:58": {
+    "manufacturer": "Quectel",
+    "registrant_raw": "Quectel Wireless Solutions Co.,Ltd.",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-L",
+    "short_name": "QuectelWirel",
+    "device_type": null,
+    "registered_date": "2026-12-05",
+    "address": "7th Floor, Hongye Building, No.1801 Hongmei Road, Xuhui District Shanghai  CN 200233 ",
+    "country": "CN",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "5C:F6:16": {
+    "manufacturer": "Phyplus Technology (Shanghai) Co., Ltd",
+    "registrant_raw": "Phyplus Technology (Shanghai) Co., Ltd",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-L",
+    "short_name": "PhyplusTechn",
+    "device_type": null,
+    "registered_date": "2026-12-05",
+    "address": "3th Floor, Building 23, 676 Wuxing Road, Pudong New District, Shanghai Shanghai Shanghai CN 201204 ",
+    "country": "CN",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "34:E2:FC": {
+    "manufacturer": "Hegel Music System AS",
+    "registrant_raw": "Hegel Music System AS",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-L",
+    "short_name": "HegelMusicSy",
+    "device_type": null,
+    "registered_date": "2026-12-05",
+    "address": "Børrestuveien 3 Oslo  NO 0373",
+    "country": "NO",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "E8:68:EC": {
+    "manufacturer": "China Dragon Technology",
+    "registrant_raw": "CHINA DRAGON TECHNOLOGY LIMITED",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-L",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2026-12-08",
+    "address": "B4 Building,No.3 First industrial Zone,Nanpu Road,Lao Community,Xinqian Street,Baoan District,Shenzhen,City ShenZhen  CN 518100 ",
+    "country": "CN",
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "EC:1B:F1": {
+    "manufacturer": "Sagemcom",
+    "registrant_raw": "Sagemcom Broadband SAS",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-L",
+    "short_name": null,
+    "device_type": "Router",
+    "registered_date": "2026-12-07",
+    "address": "4 Allée des Messageries Bois-Colombes haut de seine FR 92270",
+    "country": "FR",
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "8C:D6:89": {
+    "manufacturer": "Sagemcom",
+    "registrant_raw": "Sagemcom Broadband SAS",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-L",
+    "short_name": null,
+    "device_type": "Router",
+    "registered_date": "2026-12-07",
+    "address": "4 Allée des Messageries Bois-Colombes haut de seine FR 92270",
+    "country": "FR",
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "48:84:12": {
+    "manufacturer": "NEC Platforms, Ltd.",
+    "registrant_raw": "NEC Platforms, Ltd.",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-L",
+    "short_name": "NECPlatforms",
+    "device_type": "Router",
+    "registered_date": "2026-12-03",
+    "address": "14-1, Shiba 4-chome Minato-ku Tokyo JP 108-8556 ",
+    "country": null,
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "64:FF:06": {
+    "manufacturer": "Cisco Meraki",
+    "registrant_raw": "Cisco Meraki",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-L",
+    "short_name": "CiscoMeraki",
+    "device_type": "Access Point",
+    "registered_date": "2026-12-03",
+    "address": "500 Terry A. Francois Blvd San Francisco  US 94158",
+    "country": "US",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "E0:38:B0": {
+    "manufacturer": "Cisco",
+    "registrant_raw": "Cisco Systems, Inc",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-L",
+    "short_name": null,
+    "device_type": "Access Point",
+    "registered_date": "2026-12-08",
+    "address": "80 West Tasman Drive San Jose  CA US 94568",
+    "country": "US",
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "C0:BA:ED": {
+    "manufacturer": "Baovix Technology Co., Ltd",
+    "registrant_raw": "Baovix Technology Co.,Ltd",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-L",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2026-12-08",
+    "address": "No.1, 1st Floor, Building 3, No.62 Donggang 3rd Road Quzhou Zhejiang CN 324000 ",
+    "country": "CN",
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "A8:D8:8D": {
+    "manufacturer": "Lenovo / Motorola Mobility",
+    "registrant_raw": "Motorola Mobility LLC, a Lenovo Company",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-L",
+    "short_name": null,
+    "device_type": "Phone",
+    "registered_date": "2026-12-08",
+    "address": "222 West Merchandise Mart Plaza Chicago IL US 60654",
+    "country": "US",
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "24:89:10": {
+    "manufacturer": "TECNO MOBILE LIMITED",
+    "registrant_raw": "TECNO MOBILE LIMITED",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-L",
+    "short_name": null,
+    "device_type": "Phone",
+    "registered_date": "2026-12-09",
+    "address": "ROOMS 05-15, 13A/F., SOUTH TOWER, WORLD FINANCE CENTRE, HARBOUR CITY, 17 CANTON ROAD, TSIM SHA TSUI, KOWLOON, HONG KONG Hong Kong Hong Kong HK 999077 ",
+    "country": "HK",
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "28:47:47": {
+    "manufacturer": "GSD VIET NAM TECHNOLOGY COMPANY LIMITED",
+    "registrant_raw": "GSD VIET NAM TECHNOLOGY COMPANY LIMITED",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-L",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2026-12-10",
+    "address": "PART OF FACTORY 2, LOT C2.10, D1 STREET, DONG AN 2 INDUSTRIAL PARK, BINHDUONG WARD HO CHI MINH CITY HO CHI MINH VN 820000 ",
+    "country": "VN",
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "8C:1A:47": {
+    "manufacturer": "Liteon",
+    "registrant_raw": "Liteon Technology Corporation",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-L",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2026-12-11",
+    "address": "4F, 90, Chien 1 Road New Taipei City Taiwan TW 23585 ",
+    "country": "TW",
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "D8:9E:81": {
+    "manufacturer": "SKY UK LIMITED",
+    "registrant_raw": "SKY UK LIMITED",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-L",
+    "short_name": null,
+    "device_type": "Media Player",
+    "registered_date": "2026-12-11",
+    "address": "Grant Way Isleworth Middlesex GB TW7 5QD",
+    "country": null,
+    "sources": [
+      "IEEE"
     ]
   },
   "C8:5C:E2": {
@@ -632401,24 +633339,6 @@
     "registered_date": "2016-01-14",
     "address": "129, Samsung-ro, Youngtongl-Gu Suwon Gyeonggi-Do KR 16677 ",
     "country": "KR",
-    "sources": [
-      "IEEE",
-      "Wireshark",
-      "Nmap"
-    ]
-  },
-  "00:23:60": {
-    "manufacturer": "Lookit Technology Co., Ltd",
-    "registrant_raw": "Lookit Technology Co., Ltd",
-    "status": "current",
-    "deregistered_date": null,
-    "registrant_history": null,
-    "registry": "MA-L",
-    "short_name": "LookitTechno",
-    "device_type": null,
-    "registered_date": "2008-10-08",
-    "address": "FL 8 Seashore Mansion Shenzhen Guangdong CN 518100",
-    "country": "CN",
     "sources": [
       "IEEE",
       "Wireshark",
@@ -685392,7 +686312,7 @@
     ]
   },
   "00:04:A6": {
-    "manufacturer": "SAF Tehnika Ltd.",
+    "manufacturer": "SAF Tehnika A/S",
     "registrant_raw": "SAF Tehnika Ltd.",
     "status": "current",
     "deregistered_date": null,
@@ -728580,54 +729500,6 @@
       "Wireshark"
     ]
   },
-  "18:79:7C": {
-    "manufacturer": "Fujitsu, Ltd",
-    "registrant_raw": "Fujitsu Limited",
-    "status": "current",
-    "deregistered_date": null,
-    "registrant_history": null,
-    "registry": "MA-L",
-    "short_name": null,
-    "device_type": "Laptop",
-    "registered_date": "2026-11-30",
-    "address": "4-1-1 Kamikodanaka, Nakahara-ku Kawasaki-shi Kanagawa JP 211-8588 ",
-    "country": null,
-    "sources": [
-      "IEEE"
-    ]
-  },
-  "34:7A:06": {
-    "manufacturer": "Intelbras",
-    "registrant_raw": "Intelbras",
-    "status": "current",
-    "deregistered_date": null,
-    "registrant_history": null,
-    "registry": "MA-L",
-    "short_name": null,
-    "device_type": "Camera",
-    "registered_date": "2026-11-30",
-    "address": "BR 101, km 210, S/N° São José Santa Catarina BR 88104800 ",
-    "country": null,
-    "sources": [
-      "IEEE"
-    ]
-  },
-  "E0:9C:05": {
-    "manufacturer": "Arista Networks",
-    "registrant_raw": "Arista Networks",
-    "status": "current",
-    "deregistered_date": null,
-    "registrant_history": null,
-    "registry": "MA-L",
-    "short_name": null,
-    "device_type": "Switch",
-    "registered_date": "2026-11-30",
-    "address": "5453 Great America Parkway Santa Clara CA US 95054",
-    "country": "US",
-    "sources": [
-      "IEEE"
-    ]
-  },
   "B4:FE:40": {
     "manufacturer": "Guangzhou Haoyang Electronic Co., Ltd.",
     "registrant_raw": "Guangzhou Haoyang Electronic Co., Ltd.",
@@ -728635,13 +729507,14 @@
     "deregistered_date": null,
     "registrant_history": null,
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "GuangzhouHao",
     "device_type": null,
     "registered_date": "2026-12-01",
     "address": "No. 18, Lianyun 1st Cross Road, Shiqi Town, Panyu District Guangzhou Guangdong CN 511450 ",
     "country": "CN",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ]
   },
   "24:0E:1F": {
@@ -728651,13 +729524,14 @@
     "deregistered_date": null,
     "registrant_history": null,
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "QingdaoHisen",
     "device_type": "Phone",
     "registered_date": "2026-12-01",
     "address": "218 Qianwangang Road,Huangdao District Qingdao Shandong CN 266510 ",
     "country": "CN",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ]
   },
   "EC:87:7C": {
@@ -728667,11 +729541,407 @@
     "deregistered_date": null,
     "registrant_history": null,
     "registry": "MA-L",
-    "short_name": null,
+    "short_name": "HuaweiDevice",
     "device_type": "Phone",
     "registered_date": "2026-12-01",
     "address": "No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 ",
     "country": "CN",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "18:79:7C": {
+    "manufacturer": "Fujitsu, Ltd",
+    "registrant_raw": "Fujitsu Limited",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-L",
+    "short_name": "Fujitsu",
+    "device_type": "Laptop",
+    "registered_date": "2026-11-30",
+    "address": "4-1-1 Kamikodanaka, Nakahara-ku Kawasaki-shi Kanagawa JP 211-8588 ",
+    "country": null,
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "34:7A:06": {
+    "manufacturer": "Intelbras",
+    "registrant_raw": "Intelbras",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-L",
+    "short_name": "Intelbras",
+    "device_type": "Camera",
+    "registered_date": "2026-11-30",
+    "address": "BR 101, km 210, S/N° São José Santa Catarina BR 88104800 ",
+    "country": null,
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "5C:2D:4A": {
+    "manufacturer": "Micro-Star INTL CO., LTD.",
+    "registrant_raw": "Micro-Star INTL CO., LTD.",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-L",
+    "short_name": "MicroStarINT",
+    "device_type": "Laptop",
+    "registered_date": "2026-12-03",
+    "address": "No.69, Lide St., Zhonghe Dist., New Taipei City TW 235 ",
+    "country": "TW",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "E0:9C:05": {
+    "manufacturer": "Arista Networks",
+    "registrant_raw": "Arista Networks",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-L",
+    "short_name": "AristaNetwor",
+    "device_type": "Switch",
+    "registered_date": "2026-11-30",
+    "address": "5453 Great America Parkway Santa Clara CA US 95054",
+    "country": "US",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "20:8D:04": {
+    "manufacturer": "UNIONMAN TECHNOLOGY CO.,LTD",
+    "registrant_raw": "UNIONMAN TECHNOLOGY CO.,LTD",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-L",
+    "short_name": "UnionmanTech",
+    "device_type": null,
+    "registered_date": "2026-12-05",
+    "address": "No.5,Huitai Road,Huinan High-Tech Park,Huiao Highway Huizhou Guangdong CN 516025 ",
+    "country": "CN",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "A4:39:A2": {
+    "manufacturer": "IoTronix Technologies Sdn. Bhd.",
+    "registrant_raw": "IoTronix Technologies Sdn. Bhd.",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-L",
+    "short_name": "IoTronixTech",
+    "device_type": null,
+    "registered_date": "2026-12-05",
+    "address": "No. 85A, Lintang Bayan Lepas 11, Bayan Lepas Industri Park, Phase IV. Bayan Lepas Penang MY 11900 ",
+    "country": "MY",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "E0:C7:1B": {
+    "manufacturer": "Iton Technology",
+    "registrant_raw": "Iton Technology Corp.",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-L",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2026-12-08",
+    "address": "Room 1302, Block A, Building 4, Tianan Cyber Park, Huangge Road,Longgang District Shenzhen Guangdong CN  518116 ",
+    "country": "CN",
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "54:A2:C2": {
+    "manufacturer": "Mellanox Technologies",
+    "registrant_raw": "Mellanox Technologies, Inc.",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-L",
+    "short_name": "MellanoxTech",
+    "device_type": "Switch",
+    "registered_date": "2026-12-04",
+    "address": "350 Oakmead Parkway, Suite 100   Sunnyvale CA US 94085 ",
+    "country": "US",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "00:23:60": {
+    "manufacturer": "SHENZHEN ZHEREN TECHNOLOGY CO., LTD.",
+    "registrant_raw": "SHENZHEN ZHEREN TECHNOLOGY CO., LTD.",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": "Lookit Technology Co., Ltd | SHENZHEN ZHEREN TECHNOLOGY CO., LTD.",
+    "registry": "MA-L",
+    "short_name": "ZherenTechno",
+    "device_type": null,
+    "registered_date": "2008-10-08",
+    "address": "Unit 820Z3, Building A, International Chamber of Commerce Tower, No. 138 Fuhua 1st Road, Futian District Shenzhen Guangdong CN 518100 ",
+    "country": "CN",
+    "sources": [
+      "IEEE",
+      "Wireshark",
+      "Nmap"
+    ]
+  },
+  "7C:7A:0B": {
+    "manufacturer": "Synaptics, Inc.",
+    "registrant_raw": "Synaptics Incorporated.",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-L",
+    "short_name": "Synaptics",
+    "device_type": null,
+    "registered_date": "2026-12-03",
+    "address": "1109 McKay Drive San Jose CA US 95131-1709",
+    "country": "US",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "6C:00:1E": {
+    "manufacturer": "Accton Technology Corp.",
+    "registrant_raw": "ACCTON TECHNOLOGY CORPORATION",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-L",
+    "short_name": "AcctonTechno",
+    "device_type": "Switch",
+    "registered_date": "2026-12-05",
+    "address": "No.1, Creation Road 3, Hsinchu Science Park, Hsinchu  TW 30077 ",
+    "country": "TW",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "84:C9:76": {
+    "manufacturer": "Shanghai Qinyun Electronic Technology Co., Ltd.",
+    "registrant_raw": "Shanghai Qinyun Electronic Technology Co., Ltd.",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-L",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2026-12-08",
+    "address": "No. 699 Lvke Road, Beicai Town, Pudong New Area Shanghai Shanghai CN 201203 ",
+    "country": "CN",
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "4C:5A:40": {
+    "manufacturer": "CIG Shanghai",
+    "registrant_raw": "CIG SHANGHAI CO LTD",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-L",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2026-12-08",
+    "address": "5th Floor, Building 8 No 2388 Chenhang Road  SHANGHAI  CN 201114 ",
+    "country": "CN",
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "FC:DC:55": {
+    "manufacturer": "Espressif",
+    "registrant_raw": "Espressif Systems (Singapore) Pte. Ltd",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-L",
+    "short_name": null,
+    "device_type": "IoT",
+    "registered_date": "2026-12-08",
+    "address": "1 FUSIONOPOLIS VIEW#07-02ECLIPSE Singapore  SG 138577",
+    "country": "SG",
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "F0:52:4D": {
+    "manufacturer": "Samsung Electronics",
+    "registrant_raw": "Samsung Electronics Co.,Ltd",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-L",
+    "short_name": null,
+    "device_type": "Phone",
+    "registered_date": "2026-12-08",
+    "address": "129, Samsung-ro, Youngtongl-Gu Suwon Gyeonggi-Do KR 16677 ",
+    "country": "KR",
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "AC:6F:73": {
+    "manufacturer": "Xiaomi",
+    "registrant_raw": "Beijing Xiaomi Mobile Software Co., Ltd",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-L",
+    "short_name": null,
+    "device_type": "Phone",
+    "registered_date": "2026-12-11",
+    "address": "The Rainbow City Office Building, 68 Qinghe Middle Street Haidian District Beijing Beijing CN 100085 ",
+    "country": "CN",
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "3C:EF:59": {
+    "manufacturer": "Xiaomi",
+    "registrant_raw": "Beijing Xiaomi Mobile Software Co., Ltd",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-L",
+    "short_name": null,
+    "device_type": "Phone",
+    "registered_date": "2026-12-11",
+    "address": "The Rainbow City Office Building, 68 Qinghe Middle Street Haidian District Beijing Beijing CN 100085 ",
+    "country": "CN",
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "90:A2:5D": {
+    "manufacturer": "Shenzhen Hailingwei Electronics Co.,Ltd",
+    "registrant_raw": "Shenzhen Hailingwei Electronics Co.,Ltd",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-L",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2026-04-17",
+    "address": "Building 9, Longwangmiao Industrial Zone,Baishixia Community,Fuyong Sub-district,Bao'an District,Shenzhen City Shenzhen Guangdong CN 518100 ",
+    "country": "CN",
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "04:4B:C5": {
+    "manufacturer": "Welink Robotics Technology (Shenzhen) Co., Ltd.",
+    "registrant_raw": "Welink Robotics Technology (Shenzhen) Co., Ltd.",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-L",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2026-12-10",
+    "address": "Room 1507, Bay Area Industrial Investment Building, No. 2100, Haixiu Road, Haibin Community, Xin'an Subdistrict, Bao'an District Shenzhen City CN 518000 ",
+    "country": "CN",
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "24:D9:76": {
+    "manufacturer": "MikroTik",
+    "registrant_raw": "Routerboard.com",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-L",
+    "short_name": null,
+    "device_type": "Router",
+    "registered_date": "2026-12-08",
+    "address": "Mikrotikls SIA Riga Riga LV LV1009",
+    "country": null,
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "38:EE:C4": {
+    "manufacturer": "Google",
+    "registrant_raw": "Google, Inc.",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-L",
+    "short_name": null,
+    "device_type": "Router",
+    "registered_date": "2026-12-08",
+    "address": "1600 Amphitheatre Parkway Mountain View  US 94043",
+    "country": "US",
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "E8:2F:C6": {
+    "manufacturer": "Sichuan Tianyi Comheart Telecom Co.,LTD",
+    "registrant_raw": "Sichuan Tianyi Comheart Telecom Co.,LTD",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-L",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2026-12-11",
+    "address": "No.198,First Section,Snow Mountain Avenue, Jinyuan Town, Dayi County Chengdu Sichuan CN 611330 ",
+    "country": "CN",
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "74:5F:12": {
+    "manufacturer": "WUXI FUNIDE DIGITAL CO.,LTD",
+    "registrant_raw": "WUXI FUNIDE DIGITAL CO.,LTD",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-L",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": null,
+    "address": "No.55 Youshen Road, Yunlin Street, Xishan District WUXI JIANGSU CN 214101 ",
+    "country": "CN",
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "08:A7:E9": {
+    "manufacturer": "Cisco",
+    "registrant_raw": "Cisco Systems, Inc",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-L",
+    "short_name": null,
+    "device_type": "Access Point",
+    "registered_date": "2026-12-08",
+    "address": "80 West Tasman Drive San Jose  CA US 94568",
+    "country": "US",
     "sources": [
       "IEEE"
     ]
@@ -752442,23 +753712,6 @@
       "Wireshark"
     ]
   },
-  "D0:DA:24:B": {
-    "manufacturer": "CJMS LLC",
-    "registrant_raw": "CJMS LLC",
-    "status": "current",
-    "deregistered_date": null,
-    "registrant_history": null,
-    "registry": "MA-M",
-    "short_name": "Cjms",
-    "device_type": null,
-    "registered_date": "2026-08-03",
-    "address": "14545 South Military Trail Suite J #360 Delray Beach FL US 33484",
-    "country": "US",
-    "sources": [
-      "IEEE",
-      "Wireshark"
-    ]
-  },
   "D0:DA:24:0": {
     "manufacturer": "Beijing Deeprift Technologies Co., Ltd.",
     "registrant_raw": "Beijing Deeprift Technologies Co., Ltd.",
@@ -752493,23 +753746,6 @@
       "Wireshark"
     ]
   },
-  "D0:DA:24:3": {
-    "manufacturer": "Hangzhou Arcvideo Technology Co., Ltd.",
-    "registrant_raw": "Hangzhou Arcvideo Technology Co., Ltd.",
-    "status": "current",
-    "deregistered_date": null,
-    "registrant_history": null,
-    "registry": "MA-M",
-    "short_name": "ArcvideoTech",
-    "device_type": "Audio",
-    "registered_date": "2026-08-07",
-    "address": "Danghong Building,No. 309 Zhongchuang Road, Changhe Street, Binjiang District HangZhou  CN 310000 ",
-    "country": "CN",
-    "sources": [
-      "IEEE",
-      "Wireshark"
-    ]
-  },
   "D0:DA:24:C": {
     "manufacturer": "Alloop（Hong kong）Limited",
     "registrant_raw": "Alloop（Hong kong）Limited",
@@ -752527,6 +753763,23 @@
       "Wireshark"
     ]
   },
+  "D0:DA:24:B": {
+    "manufacturer": "CJMS LLC",
+    "registrant_raw": "CJMS LLC",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-M",
+    "short_name": "Cjms",
+    "device_type": null,
+    "registered_date": "2026-08-03",
+    "address": "14545 South Military Trail Suite J #360 Delray Beach FL US 33484",
+    "country": "US",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
   "30:BB:28:B": {
     "manufacturer": "JiangSu Shenzhou Semiconductor Technology Co.,Ltd",
     "registrant_raw": "JiangSu Shenzhou Semiconductor Technology Co.,Ltd",
@@ -752538,6 +753791,23 @@
     "device_type": null,
     "registered_date": "2026-08-11",
     "address": "No.19 West Shugang Road, Hanjiang District, Yangzhou,Jiangsu,China Yangzhou Jiangsu CN 225000 ",
+    "country": "CN",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "D0:DA:24:3": {
+    "manufacturer": "Hangzhou Arcvideo Technology Co., Ltd.",
+    "registrant_raw": "Hangzhou Arcvideo Technology Co., Ltd.",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-M",
+    "short_name": "ArcvideoTech",
+    "device_type": "Audio",
+    "registered_date": "2026-08-07",
+    "address": "Danghong Building,No. 309 Zhongchuang Road, Changhe Street, Binjiang District HangZhou  CN 310000 ",
     "country": "CN",
     "sources": [
       "IEEE",
@@ -752578,6 +753848,23 @@
       "Wireshark"
     ]
   },
+  "04:EC:A9:A": {
+    "manufacturer": "Leegiot Intelligent Technology Co., Ltd.",
+    "registrant_raw": "Leegiot Intelligent Technology Co., Ltd.",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-M",
+    "short_name": "LeegiotIntel",
+    "device_type": null,
+    "registered_date": "2026-08-18",
+    "address": "Room 1M-C02, Building 1,No. 95, Lane 85, Cailun Road,Zhangjiang Town, Pudong New Area Shanghai  CN 201210 ",
+    "country": "CN",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
   "30:BB:28:E": {
     "manufacturer": "StarTop Era (Shanghai ) Intelligent Technology Co., Ltd.",
     "registrant_raw": "StarTop Era (Shanghai ) Intelligent Technology Co., Ltd.",
@@ -752595,17 +753882,17 @@
       "Wireshark"
     ]
   },
-  "04:EC:A9:A": {
-    "manufacturer": "Leegiot Intelligent Technology Co., Ltd.",
-    "registrant_raw": "Leegiot Intelligent Technology Co., Ltd.",
+  "04:EC:A9:8": {
+    "manufacturer": "Guangzhou Xinhong Communication Technology Co.,Ltd",
+    "registrant_raw": "Guangzhou Xinhong Communication Technology Co.,Ltd",
     "status": "current",
     "deregistered_date": null,
     "registrant_history": null,
     "registry": "MA-M",
-    "short_name": "LeegiotIntel",
+    "short_name": "GuangzhouXin",
     "device_type": null,
-    "registered_date": "2026-08-18",
-    "address": "Room 1M-C02, Building 1,No. 95, Lane 85, Cailun Road,Zhangjiang Town, Pudong New Area Shanghai  CN 201210 ",
+    "registered_date": "2026-08-21",
+    "address": "Unit 1303, Building B2, Creative Building, No. 162 Science Avenue, Guangzhou Development Zone Guangzhou  CN 51000 ",
     "country": "CN",
     "sources": [
       "IEEE",
@@ -752629,18 +753916,18 @@
       "Wireshark"
     ]
   },
-  "04:EC:A9:8": {
-    "manufacturer": "Guangzhou Xinhong Communication Technology Co.,Ltd",
-    "registrant_raw": "Guangzhou Xinhong Communication Technology Co.,Ltd",
+  "EC:BA:34:D": {
+    "manufacturer": "Scenario Automation",
+    "registrant_raw": "Scenario Automation",
     "status": "current",
     "deregistered_date": null,
     "registrant_history": null,
     "registry": "MA-M",
-    "short_name": "GuangzhouXin",
+    "short_name": "ScenarioAuto",
     "device_type": null,
-    "registered_date": "2026-08-21",
-    "address": "Unit 1303, Building B2, Creative Building, No. 162 Science Avenue, Guangzhou Development Zone Guangzhou  CN 51000 ",
-    "country": "CN",
+    "registered_date": "2026-08-27",
+    "address": "Rua Paulo Elias, 216 São Carlos São Paulo BR 13564400 ",
+    "country": null,
     "sources": [
       "IEEE",
       "Wireshark"
@@ -752663,23 +753950,6 @@
       "Wireshark"
     ]
   },
-  "EC:BA:34:D": {
-    "manufacturer": "Scenario Automation",
-    "registrant_raw": "Scenario Automation",
-    "status": "current",
-    "deregistered_date": null,
-    "registrant_history": null,
-    "registry": "MA-M",
-    "short_name": "ScenarioAuto",
-    "device_type": null,
-    "registered_date": "2026-08-27",
-    "address": "Rua Paulo Elias, 216 São Carlos São Paulo BR 13564400 ",
-    "country": null,
-    "sources": [
-      "IEEE",
-      "Wireshark"
-    ]
-  },
   "A0:C5:F2:A": {
     "manufacturer": "e2ip Technologies",
     "registrant_raw": "e2ip Technologies",
@@ -752696,6 +753966,23 @@
       "IEEE",
       "Wireshark",
       "Nmap"
+    ]
+  },
+  "4C:81:BE:9": {
+    "manufacturer": "Shenzhen Jooan Technology Co., Ltd",
+    "registrant_raw": "Shenzhen Jooan Technology Co., Ltd",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-M",
+    "short_name": "JooanTechnol",
+    "device_type": "Camera",
+    "registered_date": "2026-10-03",
+    "address": "Area B, Floor 101-2, Floor 3, Floor 5 and Floor 6 of area B, Building No. 8, Guixiang Community Plaza Road, Guanlan Street, Longhua District, Shenzhen.  Shenzhen Guangdong CN 518000 ",
+    "country": "CN",
+    "sources": [
+      "IEEE",
+      "Wireshark"
     ]
   },
   "4C:81:BE:6": {
@@ -752732,23 +754019,6 @@
       "Wireshark"
     ]
   },
-  "4C:81:BE:9": {
-    "manufacturer": "Shenzhen Jooan Technology Co., Ltd",
-    "registrant_raw": "Shenzhen Jooan Technology Co., Ltd",
-    "status": "current",
-    "deregistered_date": null,
-    "registrant_history": null,
-    "registry": "MA-M",
-    "short_name": "JooanTechnol",
-    "device_type": "Camera",
-    "registered_date": "2026-10-03",
-    "address": "Area B, Floor 101-2, Floor 3, Floor 5 and Floor 6 of area B, Building No. 8, Guixiang Community Plaza Road, Guanlan Street, Longhua District, Shenzhen.  Shenzhen Guangdong CN 518000 ",
-    "country": "CN",
-    "sources": [
-      "IEEE",
-      "Wireshark"
-    ]
-  },
   "CC:F7:22:5": {
     "manufacturer": "Foritec GmbH",
     "registrant_raw": "Foritec GmbH",
@@ -752761,6 +754031,23 @@
     "registered_date": "2026-10-08",
     "address": "Hammer Deich 10 Hamburg  DE 20537",
     "country": "DE",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "5C:AB:22:9": {
+    "manufacturer": "KIWEE BROADBAND",
+    "registrant_raw": "KIWEE BROADBAND",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-M",
+    "short_name": "KiweeBroadba",
+    "device_type": "Router",
+    "registered_date": "2026-10-19",
+    "address": "5130 Spring Blossom CT  Las Vegas NV US 89118-1188",
+    "country": "US",
     "sources": [
       "IEEE",
       "Wireshark"
@@ -752834,35 +754121,18 @@
       "Wireshark"
     ]
   },
-  "5C:AB:22:9": {
-    "manufacturer": "KIWEE BROADBAND",
-    "registrant_raw": "KIWEE BROADBAND",
+  "B8:F4:53:1": {
+    "manufacturer": "GANZHOU DEHUIDA TECHNOLOGY CO., LTD",
+    "registrant_raw": "GANZHOU DEHUIDA TECHNOLOGY CO., LTD",
     "status": "current",
     "deregistered_date": null,
     "registrant_history": null,
     "registry": "MA-M",
-    "short_name": "KiweeBroadba",
-    "device_type": "Router",
-    "registered_date": "2026-10-19",
-    "address": "5130 Spring Blossom CT  Las Vegas NV US 89118-1188",
-    "country": "US",
-    "sources": [
-      "IEEE",
-      "Wireshark"
-    ]
-  },
-  "B8:F4:53:A": {
-    "manufacturer": "Skeleton Technologies OÜ",
-    "registrant_raw": "Skeleton Technologies OÜ",
-    "status": "current",
-    "deregistered_date": null,
-    "registrant_history": null,
-    "registry": "MA-M",
-    "short_name": "SkeletonTech",
-    "device_type": null,
-    "registered_date": "2026-10-27",
-    "address": "Sepise 7 Tallinn  EE 11415",
-    "country": "EE",
+    "short_name": "GanzhouDehui",
+    "device_type": "Audio",
+    "registered_date": "2026-10-28",
+    "address": "Dehuida Science and Technology Park, Huoyanshan Road, Anyuan District Ganzhou Jiangxi CN 342100 ",
+    "country": "CN",
     "sources": [
       "IEEE",
       "Wireshark"
@@ -752880,23 +754150,6 @@
     "registered_date": "2026-10-27",
     "address": null,
     "country": null,
-    "sources": [
-      "IEEE",
-      "Wireshark"
-    ]
-  },
-  "B8:F4:53:1": {
-    "manufacturer": "GANZHOU DEHUIDA TECHNOLOGY CO., LTD",
-    "registrant_raw": "GANZHOU DEHUIDA TECHNOLOGY CO., LTD",
-    "status": "current",
-    "deregistered_date": null,
-    "registrant_history": null,
-    "registry": "MA-M",
-    "short_name": "GanzhouDehui",
-    "device_type": "Audio",
-    "registered_date": "2026-10-28",
-    "address": "Dehuida Science and Technology Park, Huoyanshan Road, Anyuan District Ganzhou Jiangxi CN 342100 ",
-    "country": "CN",
     "sources": [
       "IEEE",
       "Wireshark"
@@ -752937,18 +754190,18 @@
       "Wireshark"
     ]
   },
-  "B8:F4:53:D": {
-    "manufacturer": "Withusnet Co., Ltd",
-    "registrant_raw": "Withusnet Co., Ltd",
+  "B8:F4:53:A": {
+    "manufacturer": "Skeleton Technologies OÜ",
+    "registrant_raw": "Skeleton Technologies OÜ",
     "status": "current",
     "deregistered_date": null,
     "registrant_history": null,
     "registry": "MA-M",
-    "short_name": "Withusnet",
+    "short_name": "SkeletonTech",
     "device_type": null,
-    "registered_date": "2026-10-29",
-    "address": "#1003, 285, Digital-ro, Guro-gu, Seoul, Republic of Korea Seoul  KR 08381 ",
-    "country": "KR",
+    "registered_date": "2026-10-27",
+    "address": "Sepise 7 Tallinn  EE 11415",
+    "country": "EE",
     "sources": [
       "IEEE",
       "Wireshark"
@@ -752966,6 +754219,23 @@
     "registered_date": "2026-11-05",
     "address": "Floor, Building BC, Weixinda Industry zone, Tenglong Community, Xixiang Street, Bao’an district, Shenzhen, China Shenzhen Guangdong CN 518102 ",
     "country": "CN",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "B8:F4:53:D": {
+    "manufacturer": "Withusnet Co., Ltd",
+    "registrant_raw": "Withusnet Co., Ltd",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-M",
+    "short_name": "Withusnet",
+    "device_type": null,
+    "registered_date": "2026-10-29",
+    "address": "#1003, 285, Digital-ro, Guro-gu, Seoul, Republic of Korea Seoul  KR 08381 ",
+    "country": "KR",
     "sources": [
       "IEEE",
       "Wireshark"
@@ -753088,6 +754358,39 @@
     "sources": [
       "IEEE",
       "Wireshark"
+    ]
+  },
+  "0C:45:C6:2": {
+    "manufacturer": "RADA Technologies LLC",
+    "registrant_raw": "RADA Technologies LLC",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-M",
+    "short_name": "RADATechnolo",
+    "device_type": null,
+    "registered_date": "2026-12-03",
+    "address": "20511 Seneca Meadows Parkway, Suite 100  Germantown MD US 20876 ",
+    "country": "US",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "B0:C5:93:C": {
+    "manufacturer": "ESAVVO INTERNATIONAL LIMITED",
+    "registrant_raw": "ESAVVO INTERNATIONAL LIMITED",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-M",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2026-12-08",
+    "address": "FLAT A, 6/F KIU YIN COMMERCIAL BUILDING NOS. 361AND 363 LOCKHART ROAD WANCHAI HONG KONG Hong Kong  HK 000000 ",
+    "country": "HK",
+    "sources": [
+      "IEEE"
     ]
   },
   "B8:4C:87:3": {
@@ -775269,23 +776572,6 @@
       "Wireshark"
     ]
   },
-  "B4:DF:43:B": {
-    "manufacturer": "HUATEN INTERNATIONAL TECHNOLOGY LIMITED",
-    "registrant_raw": "HUATEN INTERNATIONAL TECHNOLOGY LIMITED",
-    "status": "current",
-    "deregistered_date": null,
-    "registrant_history": null,
-    "registry": "MA-M",
-    "short_name": "HuatenIntern",
-    "device_type": null,
-    "registered_date": "2026-07-30",
-    "address": "FLAT/RM A 15/F MANLY COMMERCIAL BUILDING 15 SOY STREET MONG KOK KL HK HK  CN 518000",
-    "country": "CN",
-    "sources": [
-      "IEEE",
-      "Wireshark"
-    ]
-  },
   "B4:DF:43:4": {
     "manufacturer": "Shenzhen Huizhen Fishery Co., Ltd.",
     "registrant_raw": "Shenzhen Huizhen Fishery Co., Ltd.",
@@ -775303,22 +776589,21 @@
       "Wireshark"
     ]
   },
-  "F4:3A:FA:2": {
-    "manufacturer": "Ruijie Networks",
-    "registrant_raw": "Ruijie Networks Co.,LTD",
+  "B4:DF:43:B": {
+    "manufacturer": "HUATEN INTERNATIONAL TECHNOLOGY LIMITED",
+    "registrant_raw": "HUATEN INTERNATIONAL TECHNOLOGY LIMITED",
     "status": "current",
     "deregistered_date": null,
-    "registrant_history": "Private | Ruijie Networks Co.,LTD",
+    "registrant_history": null,
     "registry": "MA-M",
-    "short_name": "RuijieNetwor",
+    "short_name": "HuatenIntern",
     "device_type": null,
-    "registered_date": "2024-08-17",
-    "address": "Building 19,Juyuanzhou Industrial Park, No.618 Jinshan Avenue, Cangshan District Fuzhou  CN 35000 ",
+    "registered_date": "2026-07-30",
+    "address": "FLAT/RM A 15/F MANLY COMMERCIAL BUILDING 15 SOY STREET MONG KOK KL HK HK  CN 518000",
     "country": "CN",
     "sources": [
       "IEEE",
-      "Wireshark",
-      "Nmap"
+      "Wireshark"
     ]
   },
   "B4:DF:43:C": {
@@ -775353,6 +776638,24 @@
     "sources": [
       "IEEE",
       "Wireshark"
+    ]
+  },
+  "F4:3A:FA:2": {
+    "manufacturer": "Ruijie Networks",
+    "registrant_raw": "Ruijie Networks Co.,LTD",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": "Private | Ruijie Networks Co.,LTD",
+    "registry": "MA-M",
+    "short_name": "RuijieNetwor",
+    "device_type": null,
+    "registered_date": "2024-08-17",
+    "address": "Building 19,Juyuanzhou Industrial Park, No.618 Jinshan Avenue, Cangshan District Fuzhou  CN 35000 ",
+    "country": "CN",
+    "sources": [
+      "IEEE",
+      "Wireshark",
+      "Nmap"
     ]
   },
   "30:BB:28:2": {
@@ -775508,23 +776811,6 @@
       "Wireshark"
     ]
   },
-  "C8:F1:0A:3": {
-    "manufacturer": "CiDi Inc.",
-    "registrant_raw": "CiDi Inc.",
-    "status": "current",
-    "deregistered_date": null,
-    "registrant_history": null,
-    "registry": "MA-M",
-    "short_name": "CiDi",
-    "device_type": null,
-    "registered_date": "2026-09-22",
-    "address": "Room 101, Building 1, Intelligent Driving Industrial Park, No.60 Hebaotang West Road, Yuelu District, Changsha City, Hunan Province, P.R.China Changsha  Hunan CN 410205 ",
-    "country": "CN",
-    "sources": [
-      "IEEE",
-      "Wireshark"
-    ]
-  },
   "CC:82:7B:E": {
     "manufacturer": "Applied Materials",
     "registrant_raw": "Applied Materials",
@@ -775542,40 +776828,6 @@
       "Wireshark"
     ]
   },
-  "C8:F1:0A:6": {
-    "manufacturer": "Nanjing Brome Communications Technology CO.,LTD",
-    "registrant_raw": "Nanjing Brome Communications Technology CO.,LTD",
-    "status": "current",
-    "deregistered_date": null,
-    "registrant_history": null,
-    "registry": "MA-M",
-    "short_name": "NanjingBrome",
-    "device_type": null,
-    "registered_date": "2026-09-22",
-    "address": "Room 618, building B, No.6 Yongzhi Road, Qinhuai District, Nanjing, P.R.China Nanjing  CN 210014 ",
-    "country": "CN",
-    "sources": [
-      "IEEE",
-      "Wireshark"
-    ]
-  },
-  "C8:F1:0A:8": {
-    "manufacturer": "BWELL TECHNOLOGY INTERNATIONAL LIMITED",
-    "registrant_raw": "BWELL TECHNOLOGY INTERNATIONAL LIMITED",
-    "status": "current",
-    "deregistered_date": null,
-    "registrant_history": null,
-    "registry": "MA-M",
-    "short_name": "BwellTechnol",
-    "device_type": null,
-    "registered_date": "2026-09-25",
-    "address": "Room 1201, Block 2, Golden Industrial Building, 16-26 Kwai Tak Street, Kwai Chung, Kwai Tsing District, HongKong HongKong  HK 999077 ",
-    "country": "HK",
-    "sources": [
-      "IEEE",
-      "Wireshark"
-    ]
-  },
   "C8:F1:0A:4": {
     "manufacturer": "Wislink Vision (Hongkong) Technologies Co., Limited",
     "registrant_raw": "Wislink Vision (Hongkong) Technologies Co., Limited",
@@ -775588,6 +776840,40 @@
     "registered_date": "2026-09-25",
     "address": "RM E25 4/F HENG SANG INDUSTRIAL BUILDING 185-187 WAI YIP STREET KWUN TONG KOWLOON HONG KONG Hong Kong  HK 000000",
     "country": "HK",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "C8:F1:0A:3": {
+    "manufacturer": "CiDi Inc.",
+    "registrant_raw": "CiDi Inc.",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-M",
+    "short_name": "CiDi",
+    "device_type": null,
+    "registered_date": "2026-09-22",
+    "address": "Room 101, Building 1, Intelligent Driving Industrial Park, No.60 Hebaotang West Road, Yuelu District, Changsha City, Hunan Province, P.R.China Changsha  Hunan CN 410205 ",
+    "country": "CN",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "C8:F1:0A:6": {
+    "manufacturer": "Nanjing Brome Communications Technology CO.,LTD",
+    "registrant_raw": "Nanjing Brome Communications Technology CO.,LTD",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-M",
+    "short_name": "NanjingBrome",
+    "device_type": null,
+    "registered_date": "2026-09-22",
+    "address": "Room 618, building B, No.6 Yongzhi Road, Qinhuai District, Nanjing, P.R.China Nanjing  CN 210014 ",
+    "country": "CN",
     "sources": [
       "IEEE",
       "Wireshark"
@@ -775627,6 +776913,23 @@
       "Wireshark"
     ]
   },
+  "C8:F1:0A:8": {
+    "manufacturer": "BWELL TECHNOLOGY INTERNATIONAL LIMITED",
+    "registrant_raw": "BWELL TECHNOLOGY INTERNATIONAL LIMITED",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-M",
+    "short_name": "BwellTechnol",
+    "device_type": null,
+    "registered_date": "2026-09-25",
+    "address": "Room 1201, Block 2, Golden Industrial Building, 16-26 Kwai Tak Street, Kwai Chung, Kwai Tsing District, HongKong HongKong  HK 999077 ",
+    "country": "HK",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
   "4C:81:BE:A": {
     "manufacturer": "Shenzhen Sinevolt Technology Co., Ltd",
     "registrant_raw": "Shenzhen Sinevolt Technology Co., Ltd",
@@ -775638,6 +776941,23 @@
     "device_type": null,
     "registered_date": "2026-10-03",
     "address": "Room 509, Building B, Huashengda Building, No. 22 Bagua 4th Road, Shanglin Community, Yuanling Street, Futian District, Shenzhen City, Guangdong Province, China Shenzhen Guangdong CN 518029 ",
+    "country": "CN",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "4C:81:BE:3": {
+    "manufacturer": "Beijing REMANG Technology Co., Ltd.",
+    "registrant_raw": "Beijing REMANG Technology Co., Ltd.",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-M",
+    "short_name": "REMANGTechno",
+    "device_type": null,
+    "registered_date": "2026-10-08",
+    "address": "Room 219, F/2, Building 1, No.1, Qiaoyuan Road Beijing Shilong Industrial Zone, Mentougou District CN 102300 ",
     "country": "CN",
     "sources": [
       "IEEE",
@@ -775661,23 +776981,6 @@
       "Wireshark"
     ]
   },
-  "4C:81:BE:3": {
-    "manufacturer": "Beijing REMANG Technology Co., Ltd.",
-    "registrant_raw": "Beijing REMANG Technology Co., Ltd.",
-    "status": "current",
-    "deregistered_date": null,
-    "registrant_history": null,
-    "registry": "MA-M",
-    "short_name": "REMANGTechno",
-    "device_type": null,
-    "registered_date": "2026-10-08",
-    "address": "Room 219, F/2, Building 1, No.1, Qiaoyuan Road Beijing Shilong Industrial Zone, Mentougou District CN 102300 ",
-    "country": "CN",
-    "sources": [
-      "IEEE",
-      "Wireshark"
-    ]
-  },
   "CC:F7:22:A": {
     "manufacturer": "WIWORLD CO.,LTD",
     "registrant_raw": "WIWORLD CO.,LTD",
@@ -775695,23 +776998,6 @@
       "Wireshark"
     ]
   },
-  "5C:AB:22:D": {
-    "manufacturer": "Stadium Grow Lighting B.V",
-    "registrant_raw": "Stadium Grow Lighting B.V",
-    "status": "current",
-    "deregistered_date": null,
-    "registrant_history": null,
-    "registry": "MA-M",
-    "short_name": "StadiumGrowL",
-    "device_type": null,
-    "registered_date": "2026-10-21",
-    "address": "Piet Stuurmanweg 7 Waddinxveen Zuid Holland NL 2742JX",
-    "country": null,
-    "sources": [
-      "IEEE",
-      "Wireshark"
-    ]
-  },
   "5C:AB:22:3": {
     "manufacturer": "Xiamen Joint Tech. CO.,Ltd.",
     "registrant_raw": "Xiamen Joint Tech. CO.,Ltd.",
@@ -775724,6 +777010,23 @@
     "registered_date": "2026-10-17",
     "address": "Building #2, No. 9 Yangtai Road, Haicang Distric Xiamen Fujian CN 361000 ",
     "country": "CN",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "5C:AB:22:D": {
+    "manufacturer": "Stadium Grow Lighting B.V",
+    "registrant_raw": "Stadium Grow Lighting B.V",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-M",
+    "short_name": "StadiumGrowL",
+    "device_type": null,
+    "registered_date": "2026-10-21",
+    "address": "Piet Stuurmanweg 7 Waddinxveen Zuid Holland NL 2742JX",
+    "country": null,
     "sources": [
       "IEEE",
       "Wireshark"
@@ -775865,23 +777168,6 @@
       "Wireshark"
     ]
   },
-  "04:7B:43:9": {
-    "manufacturer": "Xthings Industry LLC",
-    "registrant_raw": "Xthings Industry LLC",
-    "status": "current",
-    "deregistered_date": null,
-    "registrant_history": null,
-    "registry": "MA-M",
-    "short_name": "XthingsIndus",
-    "device_type": "Smart Home",
-    "registered_date": "2026-11-10",
-    "address": "47703 Fremont Boulevard Fremont CA US 94538",
-    "country": "US",
-    "sources": [
-      "IEEE",
-      "Wireshark"
-    ]
-  },
   "04:7B:43:6": {
     "manufacturer": "CZUR TECH CO., LTD",
     "registrant_raw": "CZUR TECH CO., LTD",
@@ -775894,6 +777180,23 @@
     "registered_date": "2026-11-11",
     "address": "ROM722,Block B,Podium of Buiding NO. 12 shenzhen bay Eco-Technology Park  shenzhen  CN 518066 ",
     "country": "CN",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "04:7B:43:9": {
+    "manufacturer": "Xthings Industry LLC",
+    "registrant_raw": "Xthings Industry LLC",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-M",
+    "short_name": "XthingsIndus",
+    "device_type": "Smart Home",
+    "registered_date": "2026-11-10",
+    "address": "47703 Fremont Boulevard Fremont CA US 94538",
+    "country": "US",
     "sources": [
       "IEEE",
       "Wireshark"
@@ -775916,6 +777219,23 @@
       "Wireshark"
     ]
   },
+  "5C:6C:BB:2": {
+    "manufacturer": "Shenzhen Dangzhi Technology Co., Ltd.",
+    "registrant_raw": "Shenzhen Dangzhi Technology Co., Ltd.",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-M",
+    "short_name": "DangzhiTechn",
+    "device_type": null,
+    "registered_date": "2026-11-20",
+    "address": "Room 1309, Building A7, Chuangzhi Cloud City, Xili Street, Nanshan District, Shenzhen, China Shenzhen Guangdong CN 518000 ",
+    "country": "CN",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
   "5C:6C:BB:3": {
     "manufacturer": "DATA KNOX DMS PRIVATE LIMITED",
     "registrant_raw": "DATA KNOX DMS PRIVATE LIMITED",
@@ -775928,6 +777248,23 @@
     "registered_date": "2026-11-19",
     "address": "MAHAPE TTC INDUSTRIAL AREA  NAVI MUMBAI MAHARASHTRA IN 400709",
     "country": "IN",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "0C:45:C6:9": {
+    "manufacturer": "Freckle Technologies, Inc",
+    "registrant_raw": "Freckle Technologies, Inc",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-M",
+    "short_name": "FreckleTechn",
+    "device_type": null,
+    "registered_date": "2026-11-30",
+    "address": "277 Broadway STE 100 New York NY US 10007",
+    "country": "US",
     "sources": [
       "IEEE",
       "Wireshark"
@@ -775950,39 +777287,6 @@
       "Wireshark"
     ]
   },
-  "5C:6C:BB:2": {
-    "manufacturer": "Shenzhen Dangzhi Technology Co., Ltd.",
-    "registrant_raw": "Shenzhen Dangzhi Technology Co., Ltd.",
-    "status": "current",
-    "deregistered_date": null,
-    "registrant_history": null,
-    "registry": "MA-M",
-    "short_name": "DangzhiTechn",
-    "device_type": null,
-    "registered_date": "2026-11-20",
-    "address": "Room 1309, Building A7, Chuangzhi Cloud City, Xili Street, Nanshan District, Shenzhen, China Shenzhen Guangdong CN 518000 ",
-    "country": "CN",
-    "sources": [
-      "IEEE",
-      "Wireshark"
-    ]
-  },
-  "0C:45:C6:9": {
-    "manufacturer": "Freckle Technologies, Inc",
-    "registrant_raw": "Freckle Technologies, Inc",
-    "status": "current",
-    "deregistered_date": null,
-    "registrant_history": null,
-    "registry": "MA-M",
-    "short_name": null,
-    "device_type": null,
-    "registered_date": "2026-11-30",
-    "address": "277 Broadway STE 100 New York NY US 10007",
-    "country": "US",
-    "sources": [
-      "IEEE"
-    ]
-  },
   "0C:45:C6:5": {
     "manufacturer": "Antillion Ltd",
     "registrant_raw": "Antillion Ltd",
@@ -775990,13 +777294,14 @@
     "deregistered_date": null,
     "registrant_history": null,
     "registry": "MA-M",
-    "short_name": null,
+    "short_name": "Antillion",
     "device_type": null,
-    "registered_date": null,
+    "registered_date": "2026-12-02",
     "address": "Rio House, 715 Waterside Drive, Aztec West Bristol City of Bristol GB BS32 4UD ",
     "country": null,
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ]
   },
   "0C:45:C6:6": {
@@ -776006,11 +777311,45 @@
     "deregistered_date": null,
     "registrant_history": null,
     "registry": "MA-M",
-    "short_name": null,
+    "short_name": "JiangmenXiao",
     "device_type": null,
-    "registered_date": null,
+    "registered_date": "2026-12-02",
     "address": "4F, Bldg 1, No. 1, Nanhua East Road 10th Street, Hetang Town, Pengjiang District, Jiangmen City, Guangdong Province, China Jiangmen Guangdong CN 529000 ",
     "country": "CN",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "0C:45:C6:E": {
+    "manufacturer": "Depths For Safety international and investment",
+    "registrant_raw": "Depths For Safety international and investment",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-M",
+    "short_name": "DepthsForSaf",
+    "device_type": null,
+    "registered_date": "2026-12-05",
+    "address": "Unit 601 • No. 896 • Tathmeer T8 • 51 Way • Block 255 • South Al Khuwair • Bawsher • Muscat • Oman muscat  OM 111",
+    "country": null,
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "B0:C5:93:D": {
+    "manufacturer": "AMKmotion GmbH + Co. KG",
+    "registrant_raw": "AMKmotion GmbH + Co. KG",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-M",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2026-12-07",
+    "address": "Gaussstrasse 37-39 Kirchheim unter Teck Baden-Wuerttemberg DE 73230",
+    "country": "DE",
     "sources": [
       "IEEE"
     ]
@@ -800120,18 +801459,18 @@
       "Wireshark"
     ]
   },
-  "04:EC:A9:6": {
-    "manufacturer": "SHANGHAI CHENZHU INSTRUMENT CO., LTD.",
-    "registrant_raw": "SHANGHAI CHENZHU INSTRUMENT CO., LTD.",
+  "04:EC:A9:0": {
+    "manufacturer": "Moultrie Mobile",
+    "registrant_raw": "Moultrie Mobile",
     "status": "current",
     "deregistered_date": null,
     "registrant_history": null,
     "registry": "MA-M",
-    "short_name": "ChenzhuInstr",
-    "device_type": null,
-    "registered_date": "2026-08-23",
-    "address": "Building 6, 201 Minyi Road, Songjiang District Shanghai  CN 201612 ",
-    "country": "CN",
+    "short_name": "MoultrieMobi",
+    "device_type": "Camera",
+    "registered_date": "2026-08-24",
+    "address": "5724 Highway 280 East Birmingham AL US 35242",
+    "country": "US",
     "sources": [
       "IEEE",
       "Wireshark"
@@ -800154,18 +801493,18 @@
       "Wireshark"
     ]
   },
-  "04:EC:A9:0": {
-    "manufacturer": "Moultrie Mobile",
-    "registrant_raw": "Moultrie Mobile",
+  "04:EC:A9:6": {
+    "manufacturer": "SHANGHAI CHENZHU INSTRUMENT CO., LTD.",
+    "registrant_raw": "SHANGHAI CHENZHU INSTRUMENT CO., LTD.",
     "status": "current",
     "deregistered_date": null,
     "registrant_history": null,
     "registry": "MA-M",
-    "short_name": "MoultrieMobi",
-    "device_type": "Camera",
-    "registered_date": "2026-08-24",
-    "address": "5724 Highway 280 East Birmingham AL US 35242",
-    "country": "US",
+    "short_name": "ChenzhuInstr",
+    "device_type": null,
+    "registered_date": "2026-08-23",
+    "address": "Building 6, 201 Minyi Road, Songjiang District Shanghai  CN 201612 ",
+    "country": "CN",
     "sources": [
       "IEEE",
       "Wireshark"
@@ -800308,24 +801647,6 @@
       "Wireshark"
     ]
   },
-  "84:B3:86:D": {
-    "manufacturer": "Dongguan Amsamotion Automation Technology Co.,Ltd.",
-    "registrant_raw": "Dongguan Amsamotion Automation Technology Co.,Ltd.",
-    "status": "current",
-    "deregistered_date": null,
-    "registrant_history": "Dongguan Amsamotion Automation Technology Co., Ltd | Dongguan Amsamotion Automation Technology Co.,Ltd.",
-    "registry": "MA-M",
-    "short_name": "DongguanAmsa",
-    "device_type": null,
-    "registered_date": "2022-10-12",
-    "address": "Block A, Zosun Intelligence Creation Zone, No.9 Yizhan Road, Yuanwubian Street Nancheng District Dongguan Guangdong CN 523000 ",
-    "country": "CN",
-    "sources": [
-      "IEEE",
-      "Wireshark",
-      "Nmap"
-    ]
-  },
   "C8:F1:0A:C": {
     "manufacturer": "Changzhou Siri Electric Technology Co.,Ltd.",
     "registrant_raw": "Changzhou Siri Electric Technology Co.,Ltd.",
@@ -800358,6 +801679,24 @@
     "sources": [
       "IEEE",
       "Wireshark"
+    ]
+  },
+  "84:B3:86:D": {
+    "manufacturer": "Dongguan Amsamotion Automation Technology Co.,Ltd.",
+    "registrant_raw": "Dongguan Amsamotion Automation Technology Co.,Ltd.",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": "Dongguan Amsamotion Automation Technology Co., Ltd | Dongguan Amsamotion Automation Technology Co.,Ltd.",
+    "registry": "MA-M",
+    "short_name": "DongguanAmsa",
+    "device_type": null,
+    "registered_date": "2022-10-12",
+    "address": "Block A, Zosun Intelligence Creation Zone, No.9 Yizhan Road, Yuanwubian Street Nancheng District Dongguan Guangdong CN 523000 ",
+    "country": "CN",
+    "sources": [
+      "IEEE",
+      "Wireshark",
+      "Nmap"
     ]
   },
   "C8:F1:0A:B": {
@@ -800394,6 +801733,23 @@
       "Wireshark"
     ]
   },
+  "4C:81:BE:0": {
+    "manufacturer": "Polaris Elektronik",
+    "registrant_raw": "Polaris Elektronik",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-M",
+    "short_name": "PolarisElekt",
+    "device_type": "Wearable",
+    "registered_date": "2026-10-08",
+    "address": "Mahmutbey Mh. 2581 Sk No:6 İstanbul Bağcılar TR 34218",
+    "country": "TR",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
   "CC:F7:22:1": {
     "manufacturer": "Lucky Tone Technology Co., Ltd.",
     "registrant_raw": "Lucky Tone Technology Co., Ltd.",
@@ -800423,23 +801779,6 @@
     "registered_date": "2026-10-13",
     "address": "100, Saneopro 92beongil,Gwonseongu Suwon  KR 16643 ",
     "country": "KR",
-    "sources": [
-      "IEEE",
-      "Wireshark"
-    ]
-  },
-  "4C:81:BE:0": {
-    "manufacturer": "Polaris Elektronik",
-    "registrant_raw": "Polaris Elektronik",
-    "status": "current",
-    "deregistered_date": null,
-    "registrant_history": null,
-    "registry": "MA-M",
-    "short_name": "PolarisElekt",
-    "device_type": "Wearable",
-    "registered_date": "2026-10-08",
-    "address": "Mahmutbey Mh. 2581 Sk No:6 İstanbul Bağcılar TR 34218",
-    "country": "TR",
     "sources": [
       "IEEE",
       "Wireshark"
@@ -800547,23 +801886,6 @@
       "Wireshark"
     ]
   },
-  "B8:F4:53:3": {
-    "manufacturer": "Annapurna labs",
-    "registrant_raw": "Annapurna labs",
-    "status": "current",
-    "deregistered_date": null,
-    "registrant_history": null,
-    "registry": "MA-M",
-    "short_name": "Annapurnalab",
-    "device_type": null,
-    "registered_date": "2026-11-03",
-    "address": "Matam Scientific Industries Center,   Building 8.2 Mail box 15123 Haifa IL 3508409 ",
-    "country": null,
-    "sources": [
-      "IEEE",
-      "Wireshark"
-    ]
-  },
   "B8:F4:53:5": {
     "manufacturer": "EMPIRETECH HK LIMITED",
     "registrant_raw": "EMPIRETECH HK LIMITED",
@@ -800576,6 +801898,23 @@
     "registered_date": "2026-11-04",
     "address": "ROOM B78，19/F YHC TOWER 1, SHEUNG YUET ROAD KOWLOON BAY KOWLOON BAY  HK 999077 ",
     "country": "HK",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "B8:F4:53:3": {
+    "manufacturer": "Annapurna labs",
+    "registrant_raw": "Annapurna labs",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-M",
+    "short_name": "Annapurnalab",
+    "device_type": null,
+    "registered_date": "2026-11-03",
+    "address": "Matam Scientific Industries Center,   Building 8.2 Mail box 15123 Haifa IL 3508409 ",
+    "country": null,
     "sources": [
       "IEEE",
       "Wireshark"
@@ -800684,23 +802023,6 @@
       "Wireshark"
     ]
   },
-  "0C:45:C6:D": {
-    "manufacturer": "Shenzhen Jingheng Digital Technology Co., Ltd.",
-    "registrant_raw": "Shenzhen Jingheng Digital Technology Co., Ltd.",
-    "status": "current",
-    "deregistered_date": null,
-    "registrant_history": null,
-    "registry": "MA-M",
-    "short_name": "JinghengDigi",
-    "device_type": null,
-    "registered_date": "2026-11-25",
-    "address": "Room 201, Block B, Zhantao Commercial Plaza, Tenglong Rd, Longhua,Shenzhen Shenzhen GuangDong CN 518000 ",
-    "country": "CN",
-    "sources": [
-      "IEEE",
-      "Wireshark"
-    ]
-  },
   "5C:6C:BB:0": {
     "manufacturer": "DataByte Storage Technology",
     "registrant_raw": "DataByte Storage Technology",
@@ -800713,6 +802035,23 @@
     "registered_date": "2026-11-24",
     "address": "4F.-6, No. 77, Sec. 1, Xintai 5th Rd., New Taipei City  TW 22145 ",
     "country": "TW",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "0C:45:C6:D": {
+    "manufacturer": "Shenzhen Jingheng Digital Technology Co., Ltd.",
+    "registrant_raw": "Shenzhen Jingheng Digital Technology Co., Ltd.",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-M",
+    "short_name": "JinghengDigi",
+    "device_type": null,
+    "registered_date": "2026-11-25",
+    "address": "Room 201, Block B, Zhantao Commercial Plaza, Tenglong Rd, Longhua,Shenzhen Shenzhen GuangDong CN 518000 ",
+    "country": "CN",
     "sources": [
       "IEEE",
       "Wireshark"
@@ -800742,11 +802081,95 @@
     "deregistered_date": null,
     "registrant_history": null,
     "registry": "MA-M",
+    "short_name": "Unitrontech",
+    "device_type": null,
+    "registered_date": "2026-12-02",
+    "address": "4F, 638(Sambo Bldg.), Yeongdong-daero, Gangnam-gu seoul  KR 06080 ",
+    "country": "KR",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "B0:C5:93:7": {
+    "manufacturer": "Shenzhen Macloud Intelligent Technology Co.,Ltd",
+    "registrant_raw": "Shenzhen Macloud Intelligent Technology Co.,Ltd",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-M",
+    "short_name": "MacloudIntel",
+    "device_type": null,
+    "registered_date": "2026-12-05",
+    "address": "8th Floor, Building 2, Jiuzhou (Shenzhen) Industrial Park, Tongren Road, Yutang Subdistrict, Guangming District, Shenzhen City Shenzhen Guangdong CN 518107 ",
+    "country": "CN",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "B0:C5:93:5": {
+    "manufacturer": "Lens Technology (Xiangtan) Co.,Ltd",
+    "registrant_raw": "Lens Technology (Xiangtan) Co.,Ltd",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-M",
+    "short_name": "LensTechnolo",
+    "device_type": null,
+    "registered_date": "2026-12-05",
+    "address": "16 Baishi West Road, Xiangtan Economic and Technological Development Zone Xiangtan Hunan CN 411100 ",
+    "country": "CN",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "B0:C5:93:A": {
+    "manufacturer": "Suzhou Inovance Automotive Co.,Ltd",
+    "registrant_raw": "Suzhou Inovance Automotive Co.,Ltd",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-M",
+    "short_name": "SuzhouInovan",
+    "device_type": null,
+    "registered_date": "2026-12-05",
+    "address": "No.52, Tian'eddang Road, Yuexi, Wuzhong District, Suzhou City Suzhou Jiangsu CN 215104 ",
+    "country": "CN",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "B0:C5:93:2": {
+    "manufacturer": "MB SRL",
+    "registrant_raw": "MB SRL",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-M",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2026-12-08",
+    "address": "Via Santa Margherita 8 Alba CN IT 12051",
+    "country": "IT",
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "B0:C5:93:E": {
+    "manufacturer": "HighFinesse Laser and Electronic Systems GmbH",
+    "registrant_raw": "HighFinesse Laser and Electronic Systems GmbH",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-M",
     "short_name": null,
     "device_type": null,
     "registered_date": null,
-    "address": "4F, 638(Sambo Bldg.), Yeongdong-daero, Gangnam-gu seoul  KR 06080 ",
-    "country": "KR",
+    "address": "Neckarsulmer Straße 5 Tübingen  DE 72072",
+    "country": "DE",
     "sources": [
       "IEEE"
     ]
@@ -823888,23 +825311,6 @@
       "Nmap"
     ]
   },
-  "7C:E4:A1:7": {
-    "manufacturer": "Keenfinity S.A.",
-    "registrant_raw": "Keenfinity S.A.",
-    "status": "current",
-    "deregistered_date": null,
-    "registrant_history": null,
-    "registry": "MA-M",
-    "short_name": "Keenfinity",
-    "device_type": "Camera",
-    "registered_date": "2026-07-23",
-    "address": "Estrada Nacional 109/IC 1  Zona Industrial de Ovar, Pardala  Ovar Aveiro PT 3880-728 ",
-    "country": null,
-    "sources": [
-      "IEEE",
-      "Wireshark"
-    ]
-  },
   "7C:E4:A1:B": {
     "manufacturer": "Cummins Inc",
     "registrant_raw": "Cummins Inc",
@@ -823939,6 +825345,23 @@
       "Wireshark"
     ]
   },
+  "7C:E4:A1:7": {
+    "manufacturer": "Keenfinity S.A.",
+    "registrant_raw": "Keenfinity S.A.",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-M",
+    "short_name": "Keenfinity",
+    "device_type": "Camera",
+    "registered_date": "2026-07-23",
+    "address": "Estrada Nacional 109/IC 1  Zona Industrial de Ovar, Pardala  Ovar Aveiro PT 3880-728 ",
+    "country": null,
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
   "7C:E4:A1:0": {
     "manufacturer": "ALTOS COMPUTING (INDIA) PRIVATE LIMITED",
     "registrant_raw": "ALTOS COMPUTING (INDIA) PRIVATE LIMITED",
@@ -823950,40 +825373,6 @@
     "device_type": "Server",
     "registered_date": "2026-07-27",
     "address": "Ground Floor , No.13, B-Block, Embassy Heights, Magrath Road, Near Hosmat Hospital Bengaluru Karnataka IN 560025 ",
-    "country": "IN",
-    "sources": [
-      "IEEE",
-      "Wireshark"
-    ]
-  },
-  "B4:DF:43:0": {
-    "manufacturer": "Metatronix srl",
-    "registrant_raw": "Metatronix srl",
-    "status": "current",
-    "deregistered_date": null,
-    "registrant_history": null,
-    "registry": "MA-M",
-    "short_name": "Metatronix",
-    "device_type": null,
-    "registered_date": "2026-07-31",
-    "address": "Via Achille Grandi 10 Grugliasco Torino IT 10095",
-    "country": "IT",
-    "sources": [
-      "IEEE",
-      "Wireshark"
-    ]
-  },
-  "D0:DA:24:6": {
-    "manufacturer": "AHEESA DIGITAL INNOVATIONS PRIVATE LIMITED",
-    "registrant_raw": "AHEESA DIGITAL INNOVATIONS PRIVATE LIMITED",
-    "status": "current",
-    "deregistered_date": null,
-    "registrant_history": null,
-    "registry": "MA-M",
-    "short_name": "AheesaDigita",
-    "device_type": null,
-    "registered_date": "2026-08-04",
-    "address": "Plot 772, Sri Ganapathy Nagar Colony, 5th Main Road, Semmencherry Chennai Tamil Nadu IN 600119 ",
     "country": "IN",
     "sources": [
       "IEEE",
@@ -824007,18 +825396,18 @@
       "Wireshark"
     ]
   },
-  "D0:DA:24:7": {
-    "manufacturer": "CANLAB CO., LTD.",
-    "registrant_raw": "CANLAB CO., LTD.",
+  "B4:DF:43:0": {
+    "manufacturer": "Metatronix srl",
+    "registrant_raw": "Metatronix srl",
     "status": "current",
     "deregistered_date": null,
     "registrant_history": null,
     "registry": "MA-M",
-    "short_name": "Canlab",
+    "short_name": "Metatronix",
     "device_type": null,
-    "registered_date": "2026-08-04",
-    "address": "Room 206, Jiwon-dong, 125 Jisiksaneop-ro, Hayang-eup Gyeongsan-si Gyeongsangbuk-do KR 38408 ",
-    "country": "KR",
+    "registered_date": "2026-07-31",
+    "address": "Via Achille Grandi 10 Grugliasco Torino IT 10095",
+    "country": "IT",
     "sources": [
       "IEEE",
       "Wireshark"
@@ -824036,6 +825425,74 @@
     "registered_date": "2026-08-07",
     "address": "no 2/36 sungavar street , chintadripet, mount road chennai tamilnadu IN 600002 ",
     "country": "IN",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "D0:DA:24:6": {
+    "manufacturer": "AHEESA DIGITAL INNOVATIONS PRIVATE LIMITED",
+    "registrant_raw": "AHEESA DIGITAL INNOVATIONS PRIVATE LIMITED",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-M",
+    "short_name": "AheesaDigita",
+    "device_type": null,
+    "registered_date": "2026-08-04",
+    "address": "Plot 772, Sri Ganapathy Nagar Colony, 5th Main Road, Semmencherry Chennai Tamil Nadu IN 600119 ",
+    "country": "IN",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "D0:DA:24:7": {
+    "manufacturer": "CANLAB CO., LTD.",
+    "registrant_raw": "CANLAB CO., LTD.",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-M",
+    "short_name": "Canlab",
+    "device_type": null,
+    "registered_date": "2026-08-04",
+    "address": "Room 206, Jiwon-dong, 125 Jisiksaneop-ro, Hayang-eup Gyeongsan-si Gyeongsangbuk-do KR 38408 ",
+    "country": "KR",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "30:BB:28:1": {
+    "manufacturer": "Fairphone",
+    "registrant_raw": "FairPhone B.V.",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-M",
+    "short_name": "FairPhone",
+    "device_type": "Phone",
+    "registered_date": "2026-08-13",
+    "address": "VanDiemenstraat 200 Amsterdam  NL 1013 CP",
+    "country": "CP",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "30:BB:28:A": {
+    "manufacturer": "Bull Creek Technologies",
+    "registrant_raw": "Bull Creek Technologies",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-M",
+    "short_name": "BullCreekTec",
+    "device_type": "Storage",
+    "registered_date": "2026-08-13",
+    "address": "3575 Far West Blvd #26051 AUSTIN TX US 78755",
+    "country": "US",
     "sources": [
       "IEEE",
       "Wireshark"
@@ -824109,35 +825566,18 @@
       "Wireshark"
     ]
   },
-  "30:BB:28:1": {
-    "manufacturer": "Fairphone",
-    "registrant_raw": "FairPhone B.V.",
+  "EC:BA:34:7": {
+    "manufacturer": "MEVA AVİYONİK SİSTEMLER TEKNOLOJİ SANAYİ VE TİCARET A.Ş.",
+    "registrant_raw": "MEVA AVİYONİK SİSTEMLER TEKNOLOJİ SANAYİ VE TİCARET A.Ş.",
     "status": "current",
     "deregistered_date": null,
     "registrant_history": null,
     "registry": "MA-M",
-    "short_name": "FairPhone",
-    "device_type": "Phone",
-    "registered_date": "2026-08-13",
-    "address": "VanDiemenstraat 200 Amsterdam  NL 1013 CP",
-    "country": "CP",
-    "sources": [
-      "IEEE",
-      "Wireshark"
-    ]
-  },
-  "30:BB:28:A": {
-    "manufacturer": "Bull Creek Technologies",
-    "registrant_raw": "Bull Creek Technologies",
-    "status": "current",
-    "deregistered_date": null,
-    "registrant_history": null,
-    "registry": "MA-M",
-    "short_name": "BullCreekTec",
-    "device_type": "Storage",
-    "registered_date": "2026-08-13",
-    "address": "3575 Far West Blvd #26051 AUSTIN TX US 78755",
-    "country": "US",
+    "short_name": "MevaAvi̇yoni",
+    "device_type": "Automotive",
+    "registered_date": "2026-08-27",
+    "address": "Üniversiteler Mahallesi İhsan Doğramacı Bulvarı No:23/B Teknokent ODTÜ, Çankaya/Ankara Çankaya Ankara TR 06800 ",
+    "country": "TR",
     "sources": [
       "IEEE",
       "Wireshark"
@@ -824160,23 +825600,6 @@
       "Wireshark"
     ]
   },
-  "EC:BA:34:7": {
-    "manufacturer": "MEVA AVİYONİK SİSTEMLER TEKNOLOJİ SANAYİ VE TİCARET A.Ş.",
-    "registrant_raw": "MEVA AVİYONİK SİSTEMLER TEKNOLOJİ SANAYİ VE TİCARET A.Ş.",
-    "status": "current",
-    "deregistered_date": null,
-    "registrant_history": null,
-    "registry": "MA-M",
-    "short_name": "MevaAvi̇yoni",
-    "device_type": "Automotive",
-    "registered_date": "2026-08-27",
-    "address": "Üniversiteler Mahallesi İhsan Doğramacı Bulvarı No:23/B Teknokent ODTÜ, Çankaya/Ankara Çankaya Ankara TR 06800 ",
-    "country": "TR",
-    "sources": [
-      "IEEE",
-      "Wireshark"
-    ]
-  },
   "EC:BA:34:0": {
     "manufacturer": "femrice",
     "registrant_raw": "femrice",
@@ -824194,23 +825617,6 @@
       "Wireshark"
     ]
   },
-  "CC:82:7B:D": {
-    "manufacturer": "Good Trend Technology Co.Ltd.(Shanghai).",
-    "registrant_raw": "Good Trend Technology Co.Ltd.(Shanghai).",
-    "status": "current",
-    "deregistered_date": null,
-    "registrant_history": null,
-    "registry": "MA-M",
-    "short_name": "GoodTrendTec",
-    "device_type": null,
-    "registered_date": "2026-09-17",
-    "address": "Room A902 & A903, Building 6, No. 1618 Yishan Road, Minhang District Shanghai  CN 201100 ",
-    "country": "CN",
-    "sources": [
-      "IEEE",
-      "Wireshark"
-    ]
-  },
   "CC:82:7B:C": {
     "manufacturer": "RNL Technology(Shenzhen) Co., Ltd",
     "registrant_raw": "RNL Technology(Shenzhen) Co., Ltd",
@@ -824222,6 +825628,23 @@
     "device_type": null,
     "registered_date": "2026-09-10",
     "address": "39th Floor, Building 12A, Shenzhen Bay Science and Technology Ecological Park, Nanshan District Shenzhen guangdong CN 158000 ",
+    "country": "CN",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "CC:82:7B:D": {
+    "manufacturer": "Good Trend Technology Co.Ltd.(Shanghai).",
+    "registrant_raw": "Good Trend Technology Co.Ltd.(Shanghai).",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-M",
+    "short_name": "GoodTrendTec",
+    "device_type": null,
+    "registered_date": "2026-09-17",
+    "address": "Room A902 & A903, Building 6, No. 1618 Yishan Road, Minhang District Shanghai  CN 201100 ",
     "country": "CN",
     "sources": [
       "IEEE",
@@ -824262,40 +825685,6 @@
       "Wireshark"
     ]
   },
-  "C8:F1:0A:0": {
-    "manufacturer": "Clever Logger Technologies Pty Ltd",
-    "registrant_raw": "Clever Logger Technologies Pty Ltd",
-    "status": "current",
-    "deregistered_date": null,
-    "registrant_history": null,
-    "registry": "MA-M",
-    "short_name": "CleverLogger",
-    "device_type": null,
-    "registered_date": "2026-09-23",
-    "address": "PO Box 1007 Baulkham Hills NSW AU 1755",
-    "country": "AU",
-    "sources": [
-      "IEEE",
-      "Wireshark"
-    ]
-  },
-  "C8:F1:0A:D": {
-    "manufacturer": "I2V Systems Pvt. Ltd.",
-    "registrant_raw": "I2V Systems Pvt. Ltd.",
-    "status": "current",
-    "deregistered_date": null,
-    "registrant_history": null,
-    "registry": "MA-M",
-    "short_name": "I2V",
-    "device_type": null,
-    "registered_date": "2026-09-23",
-    "address": "CP-07, Sector 8, IMT Manesar Gurugram  IN 122050 ",
-    "country": "IN",
-    "sources": [
-      "IEEE",
-      "Wireshark"
-    ]
-  },
   "C8:F1:0A:5": {
     "manufacturer": "Shenzhen DO Intelligent Technology Co., Ltd",
     "registrant_raw": "Shenzhen DO Intelligent Technology Co., Ltd",
@@ -824325,6 +825714,40 @@
     "registered_date": "2026-09-25",
     "address": "UNIT 4504, 45/F TOWER 1 LIPPOCENTRE 89 QUEENSWAY HK Hong Kong  HK 000000 ",
     "country": "HK",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "C8:F1:0A:0": {
+    "manufacturer": "Clever Logger Technologies Pty Ltd",
+    "registrant_raw": "Clever Logger Technologies Pty Ltd",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-M",
+    "short_name": "CleverLogger",
+    "device_type": null,
+    "registered_date": "2026-09-23",
+    "address": "PO Box 1007 Baulkham Hills NSW AU 1755",
+    "country": "AU",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "C8:F1:0A:D": {
+    "manufacturer": "I2V Systems Pvt. Ltd.",
+    "registrant_raw": "I2V Systems Pvt. Ltd.",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-M",
+    "short_name": "I2V",
+    "device_type": null,
+    "registered_date": "2026-09-23",
+    "address": "CP-07, Sector 8, IMT Manesar Gurugram  IN 122050 ",
+    "country": "IN",
     "sources": [
       "IEEE",
       "Wireshark"
@@ -824364,40 +825787,6 @@
       "Wireshark"
     ]
   },
-  "4C:81:BE:7": {
-    "manufacturer": "Renson NV",
-    "registrant_raw": "Renson NV",
-    "status": "current",
-    "deregistered_date": null,
-    "registrant_history": null,
-    "registry": "MA-M",
-    "short_name": "Renson",
-    "device_type": null,
-    "registered_date": "2026-10-02",
-    "address": "Maalbeekstraat 10 Waregem West-Vlaanderen BE 8790",
-    "country": "BE",
-    "sources": [
-      "IEEE",
-      "Wireshark"
-    ]
-  },
-  "CC:F7:22:C": {
-    "manufacturer": "Walnut Medical Private Limited",
-    "registrant_raw": "Walnut Medical Private Limited",
-    "status": "current",
-    "deregistered_date": null,
-    "registrant_history": null,
-    "registry": "MA-M",
-    "short_name": "WalnutMedica",
-    "device_type": "Medical",
-    "registered_date": "2026-10-08",
-    "address": "Walnut Medical Private Limited, Plot No. 132, JLPL Industrial Park Sector 82, SAS Nagar (Mohali), Punjab - Mohali Punjab IN 160055 ",
-    "country": "IN",
-    "sources": [
-      "IEEE",
-      "Wireshark"
-    ]
-  },
   "4C:81:BE:E": {
     "manufacturer": "Nidec corporation",
     "registrant_raw": "Nidec corporation",
@@ -824410,6 +825799,23 @@
     "registered_date": "2026-10-08",
     "address": "Bldg. C, 33 Nidec Park Muko-shi Kyoto JP 617-0007 ",
     "country": null,
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "4C:81:BE:7": {
+    "manufacturer": "Renson NV",
+    "registrant_raw": "Renson NV",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-M",
+    "short_name": "Renson",
+    "device_type": null,
+    "registered_date": "2026-10-02",
+    "address": "Maalbeekstraat 10 Waregem West-Vlaanderen BE 8790",
+    "country": "BE",
     "sources": [
       "IEEE",
       "Wireshark"
@@ -824432,18 +825838,18 @@
       "Wireshark"
     ]
   },
-  "5C:AB:22:7": {
-    "manufacturer": "Chubb France",
-    "registrant_raw": "Chubb France",
+  "CC:F7:22:C": {
+    "manufacturer": "Walnut Medical Private Limited",
+    "registrant_raw": "Walnut Medical Private Limited",
     "status": "current",
     "deregistered_date": null,
     "registrant_history": null,
     "registry": "MA-M",
-    "short_name": "ChubbFrance",
-    "device_type": null,
-    "registered_date": "2026-10-20",
-    "address": "10 Avenue de l’Entreprise Cergy  FR 95800",
-    "country": "FR",
+    "short_name": "WalnutMedica",
+    "device_type": "Medical",
+    "registered_date": "2026-10-08",
+    "address": "Walnut Medical Private Limited, Plot No. 132, JLPL Industrial Park Sector 82, SAS Nagar (Mohali), Punjab - Mohali Punjab IN 160055 ",
+    "country": "IN",
     "sources": [
       "IEEE",
       "Wireshark"
@@ -824466,6 +825872,23 @@
       "Wireshark"
     ]
   },
+  "5C:AB:22:7": {
+    "manufacturer": "Chubb France",
+    "registrant_raw": "Chubb France",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-M",
+    "short_name": "ChubbFrance",
+    "device_type": null,
+    "registered_date": "2026-10-20",
+    "address": "10 Avenue de l’Entreprise Cergy  FR 95800",
+    "country": "FR",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
   "5C:AB:22:8": {
     "manufacturer": "FEEL Group LLC",
     "registrant_raw": "FEEL Group LLC",
@@ -824478,23 +825901,6 @@
     "registered_date": "2026-10-21",
     "address": "2125 Biscayne Blvd, Ste 204 #25454 Miami FL US FL 33137 ",
     "country": "FL",
-    "sources": [
-      "IEEE",
-      "Wireshark"
-    ]
-  },
-  "5C:AB:22:5": {
-    "manufacturer": "Cyngrox Private Limited",
-    "registrant_raw": "Cyngrox Private Limited",
-    "status": "current",
-    "deregistered_date": null,
-    "registrant_history": null,
-    "registry": "MA-M",
-    "short_name": "CyngroxPriva",
-    "device_type": null,
-    "registered_date": "2026-10-27",
-    "address": "1st Floor, F-312, Sector-63 Noida Uttar Pradesh IN 201301 ",
-    "country": "IN",
     "sources": [
       "IEEE",
       "Wireshark"
@@ -824518,6 +825924,23 @@
       "Nmap"
     ]
   },
+  "5C:AB:22:5": {
+    "manufacturer": "Cyngrox Private Limited",
+    "registrant_raw": "Cyngrox Private Limited",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-M",
+    "short_name": "CyngroxPriva",
+    "device_type": null,
+    "registered_date": "2026-10-27",
+    "address": "1st Floor, F-312, Sector-63 Noida Uttar Pradesh IN 201301 ",
+    "country": "IN",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
   "B8:F4:53:9": {
     "manufacturer": "PA Technology Solutions Ltd",
     "registrant_raw": "PA Technology Solutions Ltd",
@@ -824529,6 +825952,23 @@
     "device_type": null,
     "registered_date": "2026-10-31",
     "address": "Global Innovation And Technology CentreBack Lane Melbourn Hertfordshire GB SG86DP",
+    "country": null,
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "04:7B:43:B": {
+    "manufacturer": "ACADEMY FOR FUTURE HEALTH LTD",
+    "registrant_raw": "ACADEMY FOR FUTURE HEALTH LTD",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-M",
+    "short_name": "AcademyForFu",
+    "device_type": null,
+    "registered_date": "2026-11-06",
+    "address": "Eastcastle House, 27/28 Eastcastle Street London  GB W1W 8DH ",
     "country": null,
     "sources": [
       "IEEE",
@@ -824547,23 +825987,6 @@
     "registered_date": "2026-11-12",
     "address": "10F, 5, Teheran-ro 44-gil, Gangnam-gu, Seoul, Republic of Korea 06211  Seoul Gangnam-gu KR 06211 ",
     "country": "KR",
-    "sources": [
-      "IEEE",
-      "Wireshark"
-    ]
-  },
-  "04:7B:43:B": {
-    "manufacturer": "ACADEMY FOR FUTURE HEALTH LTD",
-    "registrant_raw": "ACADEMY FOR FUTURE HEALTH LTD",
-    "status": "current",
-    "deregistered_date": null,
-    "registrant_history": null,
-    "registry": "MA-M",
-    "short_name": "AcademyForFu",
-    "device_type": null,
-    "registered_date": "2026-11-06",
-    "address": "Eastcastle House, 27/28 Eastcastle Street London  GB W1W 8DH ",
-    "country": null,
     "sources": [
       "IEEE",
       "Wireshark"
@@ -824615,6 +826038,56 @@
     "registered_date": "2026-11-24",
     "address": "600 March Road Kanata Ontario CA K2K 2E6",
     "country": null,
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "B0:C5:93:1": {
+    "manufacturer": "NSComm Technology Limited",
+    "registrant_raw": "NSComm Technology Limited",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-M",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2026-12-08",
+    "address": "D2106A, Building 3, ABCD Sections, Cloud Park Phase 1, Gangtou Community, Bantian Street Shenzhen Guangdong CN 518129 ",
+    "country": "CN",
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "B0:C5:93:8": {
+    "manufacturer": "ShenZhen Rti-Tek co., Ltd.",
+    "registrant_raw": "ShenZhen Rti-Tek co., Ltd.",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-M",
+    "short_name": "RtiTek",
+    "device_type": null,
+    "registered_date": "2026-12-05",
+    "address": "802, Building A, Huizhi Research and Development Center, Xixiang Street, Baoan District, Shenzhen, China Shenzhen Guangdong CN 518102 ",
+    "country": "CN",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "B0:C5:93:9": {
+    "manufacturer": "FlexHome.Energy GmbH",
+    "registrant_raw": "FlexHome.Energy GmbH",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-M",
+    "short_name": "FlexHomeEner",
+    "device_type": null,
+    "registered_date": "2026-12-05",
+    "address": "Reiterweg 2 Altenstadt  DE 86972",
+    "country": "DE",
     "sources": [
       "IEEE",
       "Wireshark"
@@ -848185,21 +849658,22 @@
       "Wireshark"
     ]
   },
-  "D0:DA:24:1": {
-    "manufacturer": "WITSTEK HONGKONG LIMITED",
-    "registrant_raw": "WITSTEK HONGKONG LIMITED",
+  "84:E0:F4:9": {
+    "manufacturer": "SHENZHEN HCN.ELECTRONICS CO.,LTD.",
+    "registrant_raw": "SHENZHEN HCN.ELECTRONICS CO.,LTD.",
     "status": "current",
     "deregistered_date": null,
     "registrant_history": null,
     "registry": "MA-M",
-    "short_name": "WitstekHongk",
+    "short_name": "HcnElectroni",
     "device_type": null,
-    "registered_date": "2026-07-31",
-    "address": "Rm.1902,Easey Comm.Bldg.,253-261 Hemnessy Road, Wanchai, Hong Kong Hong Kong Wanchai, Hong Kong CN 999077 ",
+    "registered_date": "2016-05-29",
+    "address": "Room 902, Block A, Tian'an Tech Pioneer Park, No.9 Tairan 5th Rd, Tian'an Community, Shatou Subdist,Futian Distric,t shenzhen guangdong CN 518040 ",
     "country": "CN",
     "sources": [
       "IEEE",
-      "Wireshark"
+      "Wireshark",
+      "Nmap"
     ]
   },
   "B4:DF:43:8": {
@@ -848214,6 +849688,23 @@
     "registered_date": "2026-07-30",
     "address": "Room 901, Building 3, COFCO Chuangzhi Factory Area, Zone 67, Xingdong Community, Xin 'an Street, Bao' an District, Shenzhen City Shenzhen  CN 518000 ",
     "country": "CN",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "B4:DF:43:1": {
+    "manufacturer": "UTA WIRELESS S.R.L.",
+    "registrant_raw": "UTA WIRELESS S.R.L.",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-M",
+    "short_name": "UtaWireless",
+    "device_type": null,
+    "registered_date": "2026-07-30",
+    "address": "Via Privata Bastia Nr. 5 MILANO  IT 20121",
+    "country": "IT",
     "sources": [
       "IEEE",
       "Wireshark"
@@ -848236,22 +849727,21 @@
       "Wireshark"
     ]
   },
-  "84:E0:F4:9": {
-    "manufacturer": "SHENZHEN HCN.ELECTRONICS CO.,LTD.",
-    "registrant_raw": "SHENZHEN HCN.ELECTRONICS CO.,LTD.",
+  "D0:DA:24:1": {
+    "manufacturer": "WITSTEK HONGKONG LIMITED",
+    "registrant_raw": "WITSTEK HONGKONG LIMITED",
     "status": "current",
     "deregistered_date": null,
     "registrant_history": null,
     "registry": "MA-M",
-    "short_name": "HcnElectroni",
+    "short_name": "WitstekHongk",
     "device_type": null,
-    "registered_date": "2016-05-29",
-    "address": "Room 902, Block A, Tian'an Tech Pioneer Park, No.9 Tairan 5th Rd, Tian'an Community, Shatou Subdist,Futian Distric,t shenzhen guangdong CN 518040 ",
+    "registered_date": "2026-07-31",
+    "address": "Rm.1902,Easey Comm.Bldg.,253-261 Hemnessy Road, Wanchai, Hong Kong Hong Kong Wanchai, Hong Kong CN 999077 ",
     "country": "CN",
     "sources": [
       "IEEE",
-      "Wireshark",
-      "Nmap"
+      "Wireshark"
     ]
   },
   "B4:DF:43:2": {
@@ -848266,23 +849756,6 @@
     "registered_date": "2026-07-30",
     "address": "1835 Kramer Ln, Ste A100 Austin TX US 78758 ",
     "country": "US",
-    "sources": [
-      "IEEE",
-      "Wireshark"
-    ]
-  },
-  "B4:DF:43:1": {
-    "manufacturer": "UTA WIRELESS S.R.L.",
-    "registrant_raw": "UTA WIRELESS S.R.L.",
-    "status": "current",
-    "deregistered_date": null,
-    "registrant_history": null,
-    "registry": "MA-M",
-    "short_name": "UtaWireless",
-    "device_type": null,
-    "registered_date": "2026-07-30",
-    "address": "Via Privata Bastia Nr. 5 MILANO  IT 20121",
-    "country": "IT",
     "sources": [
       "IEEE",
       "Wireshark"
@@ -848441,23 +849914,6 @@
       "Wireshark"
     ]
   },
-  "EC:BA:34:2": {
-    "manufacturer": "Safety electronic technology(huizhou) Co.,Ltd",
-    "registrant_raw": "Safety electronic technology(huizhou) Co.,Ltd",
-    "status": "current",
-    "deregistered_date": null,
-    "registrant_history": null,
-    "registry": "MA-M",
-    "short_name": "Safetyelectr",
-    "device_type": null,
-    "registered_date": "2026-08-26",
-    "address": "7th Floor, Unit 1, Building C1-3, Qunyi intelligent Manufacturing industrial Park, South of Sanhe Avenue, Tonghu Tow, Zhongkai High tech Zone, Huizhou，Guangdong, China huizhou  Guangdong  CN 516039 ",
-    "country": "CN",
-    "sources": [
-      "IEEE",
-      "Wireshark"
-    ]
-  },
   "EC:BA:34:1": {
     "manufacturer": "Heizomat Gerätebau GmbH",
     "registrant_raw": "Heizomat Gerätebau GmbH",
@@ -848470,6 +849926,23 @@
     "registered_date": "2026-08-27",
     "address": "Maicha 21 Gunzenhausen  DE 91710",
     "country": "DE",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "EC:BA:34:2": {
+    "manufacturer": "Safety electronic technology(huizhou) Co.,Ltd",
+    "registrant_raw": "Safety electronic technology(huizhou) Co.,Ltd",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-M",
+    "short_name": "Safetyelectr",
+    "device_type": null,
+    "registered_date": "2026-08-26",
+    "address": "7th Floor, Unit 1, Building C1-3, Qunyi intelligent Manufacturing industrial Park, South of Sanhe Avenue, Tonghu Tow, Zhongkai High tech Zone, Huizhou，Guangdong, China huizhou  Guangdong  CN 516039 ",
+    "country": "CN",
     "sources": [
       "IEEE",
       "Wireshark"
@@ -848526,6 +849999,23 @@
       "Wireshark"
     ]
   },
+  "EC:BA:34:4": {
+    "manufacturer": "CITIZEN T.I.C. CO., LTD.",
+    "registrant_raw": "CITIZEN T.I.C. CO., LTD.",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-M",
+    "short_name": "CitizenTIC",
+    "device_type": null,
+    "registered_date": "2026-09-04",
+    "address": "5-6-12 Maehara-cho Koganei-shi Tokyo (東京都) JP 1840013",
+    "country": null,
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
   "EC:BA:34:8": {
     "manufacturer": "Dongguan Neith Electronic Industry Co., LTD",
     "registrant_raw": "Dongguan Neith Electronic Industry Co., LTD",
@@ -848577,23 +850067,6 @@
       "Wireshark"
     ]
   },
-  "EC:BA:34:4": {
-    "manufacturer": "CITIZEN T.I.C. CO., LTD.",
-    "registrant_raw": "CITIZEN T.I.C. CO., LTD.",
-    "status": "current",
-    "deregistered_date": null,
-    "registrant_history": null,
-    "registry": "MA-M",
-    "short_name": "CitizenTIC",
-    "device_type": null,
-    "registered_date": "2026-09-04",
-    "address": "5-6-12 Maehara-cho Koganei-shi Tokyo (東京都) JP 1840013",
-    "country": null,
-    "sources": [
-      "IEEE",
-      "Wireshark"
-    ]
-  },
   "CC:82:7B:5": {
     "manufacturer": "TALENTPROS SYSTEM INNOVATION CO., LTD.",
     "registrant_raw": "TALENTPROS SYSTEM INNOVATION CO., LTD.",
@@ -848627,6 +850100,40 @@
       "IEEE",
       "Wireshark",
       "Nmap"
+    ]
+  },
+  "4C:81:BE:D": {
+    "manufacturer": "BEIJING CUNYIN CHENGQI TECHNOLOGY CO., LTD.",
+    "registrant_raw": "BEIJING CUNYIN CHENGQI TECHNOLOGY CO., LTD.",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-M",
+    "short_name": "CunyinChengq",
+    "device_type": null,
+    "registered_date": "2026-10-08",
+    "address": "1201-02,12th Floor,Building 1,No.13,Linyin North Street,Pinggu District Beijing  CN 101200 ",
+    "country": "CN",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "C8:F1:0A:E": {
+    "manufacturer": "SHENZHEN EMEET INTELLIGENT TECHNOLOGY CO., LTD.",
+    "registrant_raw": "SHENZHEN EMEET INTELLIGENT TECHNOLOGY CO., LTD.",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-M",
+    "short_name": "EmeetIntelli",
+    "device_type": "VoIP",
+    "registered_date": "2026-10-01",
+    "address": "Unit 2C,Building A6,Guangming Science Park,Guangming Road 3009 Shenzhen Guangdong CN 518000 ",
+    "country": "CN",
+    "sources": [
+      "IEEE",
+      "Wireshark"
     ]
   },
   "4C:81:BE:1": {
@@ -848680,23 +850187,6 @@
       "Wireshark"
     ]
   },
-  "C8:F1:0A:E": {
-    "manufacturer": "SHENZHEN EMEET INTELLIGENT TECHNOLOGY CO., LTD.",
-    "registrant_raw": "SHENZHEN EMEET INTELLIGENT TECHNOLOGY CO., LTD.",
-    "status": "current",
-    "deregistered_date": null,
-    "registrant_history": null,
-    "registry": "MA-M",
-    "short_name": "EmeetIntelli",
-    "device_type": "VoIP",
-    "registered_date": "2026-10-01",
-    "address": "Unit 2C,Building A6,Guangming Science Park,Guangming Road 3009 Shenzhen Guangdong CN 518000 ",
-    "country": "CN",
-    "sources": [
-      "IEEE",
-      "Wireshark"
-    ]
-  },
   "4C:81:BE:2": {
     "manufacturer": "Annapurna labs",
     "registrant_raw": "Annapurna labs",
@@ -848714,21 +850204,22 @@
       "Wireshark"
     ]
   },
-  "4C:81:BE:D": {
-    "manufacturer": "BEIJING CUNYIN CHENGQI TECHNOLOGY CO., LTD.",
-    "registrant_raw": "BEIJING CUNYIN CHENGQI TECHNOLOGY CO., LTD.",
+  "8C:51:09:D": {
+    "manufacturer": "Surpedia Technologies Co., Ltd.",
+    "registrant_raw": "Surpedia Technologies Co., Ltd.",
     "status": "current",
     "deregistered_date": null,
     "registrant_history": null,
     "registry": "MA-M",
-    "short_name": "CunyinChengq",
+    "short_name": "SurpediaTech",
     "device_type": null,
-    "registered_date": "2026-10-08",
-    "address": "1201-02,12th Floor,Building 1,No.13,Linyin North Street,Pinggu District Beijing  CN 101200 ",
-    "country": "CN",
+    "registered_date": "2022-04-07",
+    "address": "5F-1, No.212, Sec 3, Datong Rd. Xizhi Dist. New Taipei City TW 22103 ",
+    "country": "TW",
     "sources": [
       "IEEE",
-      "Wireshark"
+      "Wireshark",
+      "Nmap"
     ]
   },
   "CC:F7:22:D": {
@@ -848780,24 +850271,6 @@
     "sources": [
       "IEEE",
       "Wireshark"
-    ]
-  },
-  "8C:51:09:D": {
-    "manufacturer": "Surpedia Technologies Co., Ltd.",
-    "registrant_raw": "Surpedia Technologies Co., Ltd.",
-    "status": "current",
-    "deregistered_date": null,
-    "registrant_history": null,
-    "registry": "MA-M",
-    "short_name": "SurpediaTech",
-    "device_type": null,
-    "registered_date": "2022-04-07",
-    "address": "5F-1, No.212, Sec 3, Datong Rd. Xizhi Dist. New Taipei City TW 22103 ",
-    "country": "TW",
-    "sources": [
-      "IEEE",
-      "Wireshark",
-      "Nmap"
     ]
   },
   "5C:AB:22:A": {
@@ -848902,6 +850375,23 @@
       "Wireshark"
     ]
   },
+  "5C:6C:BB:B": {
+    "manufacturer": "BackburnerLabs",
+    "registrant_raw": "BackburnerLabs",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-M",
+    "short_name": "BackburnerLa",
+    "device_type": null,
+    "registered_date": "2026-11-19",
+    "address": "2327 WYCLIFF ST, STE 330 SAINT PAUL MN US 55114 ",
+    "country": "US",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
   "5C:6C:BB:4": {
     "manufacturer": "Xieneix LLC",
     "registrant_raw": "Xieneix LLC",
@@ -848936,23 +850426,6 @@
       "Wireshark"
     ]
   },
-  "5C:6C:BB:B": {
-    "manufacturer": "BackburnerLabs",
-    "registrant_raw": "BackburnerLabs",
-    "status": "current",
-    "deregistered_date": null,
-    "registrant_history": null,
-    "registry": "MA-M",
-    "short_name": "BackburnerLa",
-    "device_type": null,
-    "registered_date": "2026-11-19",
-    "address": "2327 WYCLIFF ST, STE 330 SAINT PAUL MN US 55114 ",
-    "country": "US",
-    "sources": [
-      "IEEE",
-      "Wireshark"
-    ]
-  },
   "0C:45:C6:3": {
     "manufacturer": "ZEINDIA TECH PVT LTD",
     "registrant_raw": "ZEINDIA TECH PVT LTD",
@@ -848970,36 +850443,21 @@
       "Wireshark"
     ]
   },
-  "0C:45:C6:7": {
-    "manufacturer": "Ipmatika-Kazakhstan LLP",
-    "registrant_raw": "Ipmatika-Kazakhstan LLP",
+  "0C:45:C6:C": {
+    "manufacturer": "LambdaConcept",
+    "registrant_raw": "LambdaConcept",
     "status": "current",
     "deregistered_date": null,
     "registrant_history": null,
     "registry": "MA-M",
-    "short_name": null,
+    "short_name": "LambdaConcep",
     "device_type": null,
-    "registered_date": "2026-12-01",
-    "address": "Fuzuli, 19 Almaty  KZ 050040 ",
-    "country": "KZ",
+    "registered_date": "2026-12-04",
+    "address": "42 Rue Monge PARIS  FR 75005",
+    "country": "FR",
     "sources": [
-      "IEEE"
-    ]
-  },
-  "0C:45:C6:A": {
-    "manufacturer": "ASTRALINK TECHNOLOGIES PVT LTD",
-    "registrant_raw": "ASTRALINK TECHNOLOGIES PVT LTD",
-    "status": "current",
-    "deregistered_date": null,
-    "registrant_history": null,
-    "registry": "MA-M",
-    "short_name": null,
-    "device_type": null,
-    "registered_date": null,
-    "address": "A29 SECTOR 57 NOIDA NOIDA  IN 201301",
-    "country": "IN",
-    "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ]
   },
   "0C:45:C6:0": {
@@ -849009,11 +850467,130 @@
     "deregistered_date": null,
     "registrant_history": null,
     "registry": "MA-M",
-    "short_name": null,
+    "short_name": "TdkSensei",
     "device_type": null,
-    "registered_date": null,
+    "registered_date": "2026-12-02",
     "address": "9 Temasek Boulevard #16-03A, Suntec Tower 2 Singapore Singapore SG 038989 ",
     "country": "SG",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "0C:45:C6:A": {
+    "manufacturer": "ASTRALINK TECHNOLOGIES PVT LTD",
+    "registrant_raw": "ASTRALINK TECHNOLOGIES PVT LTD",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-M",
+    "short_name": "AstralinkTec",
+    "device_type": null,
+    "registered_date": "2026-12-02",
+    "address": "A29 SECTOR 57 NOIDA NOIDA  IN 201301",
+    "country": "IN",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "0C:45:C6:7": {
+    "manufacturer": "Ipmatika-Kazakhstan LLP",
+    "registrant_raw": "Ipmatika-Kazakhstan LLP",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-M",
+    "short_name": "IpmatikaKaza",
+    "device_type": null,
+    "registered_date": "2026-12-01",
+    "address": "Fuzuli, 19 Almaty  KZ 050040 ",
+    "country": "KZ",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "B0:C5:93:0": {
+    "manufacturer": "Chengdu Zhongchuang Chengye Technology Co., Ltd.",
+    "registrant_raw": "Chengdu Zhongchuang Chengye Technology Co., Ltd.",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-M",
+    "short_name": "ZhongchuangC",
+    "device_type": null,
+    "registered_date": "2026-12-05",
+    "address": "No. 1218, Hezuo Street, Pidu District, Chengdu City, Sichuan Province chengdu Sichuan CN 611730 ",
+    "country": "CN",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "B0:C5:93:3": {
+    "manufacturer": "Rongmeng Yueshi (Shanghai) Sports Technology Co., Ltd.",
+    "registrant_raw": "Rongmeng Yueshi (Shanghai) Sports Technology Co., Ltd.",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-M",
+    "short_name": "RongmengYues",
+    "device_type": null,
+    "registered_date": "2026-12-05",
+    "address": "10F, Tower T1, Xinyao Center, No. 12 Cangwu Road, Hongmei Road Sub-district, Xuhui District,Shanghai Shanghai Shanghai CN 200233 ",
+    "country": "CN",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "B0:C5:93:4": {
+    "manufacturer": "LANDERT Group AG",
+    "registrant_raw": "LANDERT Group AG",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-M",
+    "short_name": "LANDERTGroup",
+    "device_type": null,
+    "registered_date": "2026-12-05",
+    "address": "Unterweg 14 Bülach Zurich CH 8180",
+    "country": "CH",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "B0:C5:93:B": {
+    "manufacturer": "Henan Yuxin Precision Technology Co.,Ltd",
+    "registrant_raw": "Henan Yuxin Precision Technology Co.,Ltd",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-M",
+    "short_name": "HenanYuxinPr",
+    "device_type": null,
+    "registered_date": "2026-12-05",
+    "address": "Building No.5,intersection of Xingang Avenue and Rutu Road, Zhengzhou Airpor District, Henan zhengzhou Henan CN 451162 ",
+    "country": "CN",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "B0:C5:93:6": {
+    "manufacturer": "Ganzhou Lingganxin Technology Co., Ltd.",
+    "registrant_raw": "Ganzhou Lingganxin Technology Co., Ltd.",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-M",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2026-12-11",
+    "address": "Workshop No.1, Jiangxi Hongyaoda Communication Co., Ltd., No.66 Jiangao Road, Hubian Town, Ganzhou Economic and Technological Development Zone Ganzhou Jiangxi CN 341000 ",
+    "country": "CN",
     "sources": [
       "IEEE"
     ]
@@ -853457,24 +855034,6 @@
     "device_type": null,
     "registered_date": "2021-06-13",
     "address": "7600 ADVANCED GATEWAY HUNTSVILLE AL US 35808",
-    "country": "US",
-    "sources": [
-      "IEEE",
-      "Wireshark",
-      "Nmap"
-    ]
-  },
-  "8C:1F:64:61:1": {
-    "manufacturer": "Siemens Industry Software Inc.",
-    "registrant_raw": "Siemens Industry Software Inc.",
-    "status": "current",
-    "deregistered_date": null,
-    "registrant_history": null,
-    "registry": "MA-S",
-    "short_name": "SiemensIndus",
-    "device_type": null,
-    "registered_date": "2021-05-21",
-    "address": "46871 Bayside Parkway Fremont CA US 94538",
     "country": "US",
     "sources": [
       "IEEE",
@@ -875140,6 +876699,57 @@
       "Wireshark"
     ]
   },
+  "8C:1F:64:40:3": {
+    "manufacturer": "Wicher Digital Technik Helmut Wicher e.K.",
+    "registrant_raw": "Wicher Digital Technik Helmut Wicher e.K.",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-S",
+    "short_name": "WicherDigita",
+    "device_type": null,
+    "registered_date": "2026-12-03",
+    "address": "Am Hüttberg 38 Flörsbachtal Hessen DE 63639",
+    "country": "DE",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "8C:1F:64:32:5": {
+    "manufacturer": "Pneumax Spa",
+    "registrant_raw": "Pneumax Spa",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-S",
+    "short_name": "Pneumax",
+    "device_type": null,
+    "registered_date": "2026-12-03",
+    "address": "via cascina barbellina, 10 Lurano Bergamo IT 24050 ",
+    "country": "IT",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "8C:1F:64:51:B": {
+    "manufacturer": "Seisgadget Ltd.",
+    "registrant_raw": "Seisgadget Ltd.",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-S",
+    "short_name": "Seisgadget",
+    "device_type": null,
+    "registered_date": "2026-12-04",
+    "address": "3-31-11 Omorikita Ota-ku Tokyo  JP 143-0016",
+    "country": null,
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
   "8C:1F:64:7C:9": {
     "manufacturer": "DEA SYSTEM SPA",
     "registrant_raw": "DEA SYSTEM SPA",
@@ -875147,11 +876757,128 @@
     "deregistered_date": null,
     "registrant_history": null,
     "registry": "MA-S",
-    "short_name": null,
+    "short_name": "DeaSystem",
     "device_type": "Smart Home",
-    "registered_date": null,
+    "registered_date": "2026-12-02",
     "address": "VIA DELLA TECNICA 6 PIOVENE ROCCHETTE VICENZA IT 36013",
     "country": "IT",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "8C:1F:64:ED:E": {
+    "manufacturer": "Immutable Synergy",
+    "registrant_raw": "Immutable Synergy",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-S",
+    "short_name": "ImmutableSyn",
+    "device_type": null,
+    "registered_date": "2026-12-05",
+    "address": "8A402 Alica Nagar, Lokhandwala Township, Kandivali East, Mumbai Maharashtra IN 400101 ",
+    "country": "IN",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "8C:1F:64:7A:C": {
+    "manufacturer": "Entron Technology (Shanghai) Inc.",
+    "registrant_raw": "Entron Technology (Shanghai) Inc.",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-S",
+    "short_name": "EntronTechno",
+    "device_type": null,
+    "registered_date": "2026-12-05",
+    "address": "Room 406, 570 Shengxia Road, Pudong District, Shanghai, 201203, China Shanghai  CN 201203 ",
+    "country": "CN",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "8C:1F:64:0D:B": {
+    "manufacturer": "GBS COMMUNICATIONS, LLC",
+    "registrant_raw": "GBS COMMUNICATIONS, LLC",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-S",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2026-12-08",
+    "address": "10773 NW 58TH STREET, STE 712 DORAL FL US 33178 ",
+    "country": "US",
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "8C:1F:64:61:1": {
+    "manufacturer": "Siemens Industry Software Inc.",
+    "registrant_raw": "Siemens Industry Software Inc.",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-S",
+    "short_name": "SiemensIndus",
+    "device_type": null,
+    "registered_date": "2021-05-21",
+    "address": "46897 Bayside Parkway Fremont CA US 94538",
+    "country": "US",
+    "sources": [
+      "IEEE",
+      "Wireshark",
+      "Nmap"
+    ]
+  },
+  "8C:1F:64:71:E": {
+    "manufacturer": "ATrack Technology Inc.",
+    "registrant_raw": "ATrack Technology Inc.",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-S",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2026-12-10",
+    "address": "6F., No. 539, Tanmei St., Neihu Dist., Taipei City 114044 , Taiwan (R.O.C.) Taipei  TW 114044 ",
+    "country": "TW",
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "8C:1F:64:2B:D": {
+    "manufacturer": "SEVENSTAX GmbH",
+    "registrant_raw": "SEVENSTAX GmbH",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-S",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2026-12-11",
+    "address": "Günther-Wagner-Allee 19 Hannover Niedersachsen DE 30177",
+    "country": "DE",
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "8C:1F:64:78:8": {
+    "manufacturer": "SURUGA SEIKI CO.,LTD.",
+    "registrant_raw": "SURUGA SEIKI CO.,LTD.",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-S",
+    "short_name": null,
+    "device_type": "Industrial",
+    "registered_date": "2026-12-10",
+    "address": "505, Nanatsushinya, Shimizu-ku Shizuoka-shi Shizuoka 424-8566 JP Shizuoka  JP 424-8566 ",
+    "country": null,
     "sources": [
       "IEEE"
     ]
@@ -901458,13 +903185,31 @@
     "deregistered_date": null,
     "registrant_history": null,
     "registry": "MA-S",
-    "short_name": null,
+    "short_name": "OpenSystemSo",
     "device_type": null,
     "registered_date": "2026-11-30",
     "address": "Unit 33, Mitchell Point, Ensign Way Southampton Hampshire GB SO31 4RF ",
     "country": null,
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "8C:1F:64:EF:3": {
+    "manufacturer": "Pneumax Spa",
+    "registrant_raw": "Pneumax Spa",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-S",
+    "short_name": "Pneumax",
+    "device_type": null,
+    "registered_date": "2026-12-03",
+    "address": "via cascina barbellina, 10 Lurano Bergamo IT 24050 ",
+    "country": "IT",
+    "sources": [
+      "IEEE",
+      "Wireshark"
     ]
   },
   "8C:1F:64:8B:0": {
@@ -901474,11 +903219,129 @@
     "deregistered_date": null,
     "registrant_history": null,
     "registry": "MA-S",
-    "short_name": null,
+    "short_name": "Vites",
     "device_type": null,
-    "registered_date": null,
+    "registered_date": "2026-12-02",
     "address": "Einsteinstraße 32 Ottobrunn  DE 85521",
     "country": "DE",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "8C:1F:64:A2:A": {
+    "manufacturer": "SRGNXT LLP",
+    "registrant_raw": "SRGNXT LLP",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-S",
+    "short_name": "SrgnxtLlp",
+    "device_type": null,
+    "registered_date": "2026-12-05",
+    "address": "Plot No 5, Aryabhatta Technology Park, Navanagar Hubballi Karnataka IN 580025 ",
+    "country": "IN",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "8C:1F:64:87:D": {
+    "manufacturer": "YNERLAB",
+    "registrant_raw": "YNERLAB",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-S",
+    "short_name": "Ynerlab",
+    "device_type": null,
+    "registered_date": "2026-12-05",
+    "address": "4, rue de la croix des rameaux FEURS  FR 42110 ",
+    "country": "FR",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "8C:1F:64:9B:1": {
+    "manufacturer": "Falco Systems LLC",
+    "registrant_raw": "Falco Systems LLC",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-S",
+    "short_name": "Falco",
+    "device_type": null,
+    "registered_date": "2026-12-05",
+    "address": "10, Bandery Str. Ivano-Frankivsk Kharkiv Oblast UA 76014 ",
+    "country": "UA",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "8C:1F:64:EA:9": {
+    "manufacturer": "I.S.A. - Altanova group srl",
+    "registrant_raw": "I.S.A. - Altanova group srl",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-S",
+    "short_name": "IAltanovagro",
+    "device_type": "Industrial",
+    "registered_date": "2026-12-04",
+    "address": "via Freguglia 2 Milano MI IT 20122",
+    "country": "IT",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "8C:1F:64:D6:E": {
+    "manufacturer": "Mobile Technologies",
+    "registrant_raw": "Mobile Technologies Inc",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-S",
+    "short_name": "MobileTechno",
+    "device_type": null,
+    "registered_date": "2026-12-05",
+    "address": "6850 NE Campus Way Hillsboro  US 97124",
+    "country": "US",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "8C:1F:64:39:C": {
+    "manufacturer": "Breas Medical AB",
+    "registrant_raw": "Breas Medical AB",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": "HBTECH | Breas Medical AB",
+    "registry": "MA-S",
+    "short_name": null,
+    "device_type": "Medical",
+    "registered_date": "2026-06-17",
+    "address": "Företagsvägen 1 Mölnlycke  SE SE-435 33",
+    "country": null,
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "8C:1F:64:71:7": {
+    "manufacturer": "SpinDrive Oy",
+    "registrant_raw": "SpinDrive Oy",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-S",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2026-12-11",
+    "address": "Laserkatu 6 Lappeenranta  FI 53850",
+    "country": "FI",
     "sources": [
       "IEEE"
     ]
@@ -927833,6 +929696,104 @@
       "Nmap"
     ]
   },
+  "8C:1F:64:3A:8": {
+    "manufacturer": "Hiwin Mikrosystem Corp.",
+    "registrant_raw": "Hiwin Mikrosystem Corp.",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-S",
+    "short_name": "HiwinMikrosy",
+    "device_type": null,
+    "registered_date": "2026-12-04",
+    "address": "NO 6 JINGKE CENTRAL RD  TAICHUNG CITY TAIWAN 40841 TAICHUNG  TW 40841",
+    "country": "TW",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "8C:1F:64:9E:B": {
+    "manufacturer": "Breas Medical AB",
+    "registrant_raw": "Breas Medical AB",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-S",
+    "short_name": "BreasMedical",
+    "device_type": "Medical",
+    "registered_date": "2026-12-03",
+    "address": "Företagsvägen 1 Mölnlycke  SE SE-435 33",
+    "country": null,
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "8C:1F:64:63:2": {
+    "manufacturer": "Di-Nikko Engineering Co., Ltd.",
+    "registrant_raw": "Di-Nikko Engineering Co., Ltd.",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-S",
+    "short_name": null,
+    "device_type": "Smart Home",
+    "registered_date": "2026-12-10",
+    "address": "697-1, Nemuro Nikko Tochigi JP 3212342 ",
+    "country": null,
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "8C:1F:64:E8:4": {
+    "manufacturer": "HEMONA ELECTROACOUSTICS PRIVATE LIMITED",
+    "registrant_raw": "HEMONA ELECTROACOUSTICS PRIVATE LIMITED",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-S",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2026-12-10",
+    "address": "PLOT NO 4R S NO 561 P1 TALGAJARDA MAHUVA Gujarat IN 364290",
+    "country": "IN",
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "8C:1F:64:EF:7": {
+    "manufacturer": "Jonas services, s.r.o.",
+    "registrant_raw": "Jonas services, s.r.o.",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-S",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2026-12-10",
+    "address": "Bořivojova 878/35 Praha 3  CZ 13000",
+    "country": "CZ",
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "8C:1F:64:52:F": {
+    "manufacturer": "CONTROL SYSTEMS Srl",
+    "registrant_raw": "CONTROL SYSTEMS Srl",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-S",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": null,
+    "address": "Via del Brolo, 14 Cremona CR IT 26100 ",
+    "country": "IT",
+    "sources": [
+      "IEEE"
+    ]
+  },
   "8C:1F:64:82:B": {
     "manufacturer": "Flow Power",
     "registrant_raw": "Flow Power",
@@ -936618,7 +938579,7 @@
     ]
   },
   "70:B3:D5:9F:E": {
-    "manufacturer": "SURUGA SEIKI CO., LTD.",
+    "manufacturer": "SURUGA SEIKI CO.,LTD.",
     "registrant_raw": "SURUGA SEIKI CO., LTD.",
     "status": "current",
     "deregistered_date": null,
@@ -954036,13 +955997,14 @@
     "deregistered_date": null,
     "registrant_history": null,
     "registry": "MA-S",
-    "short_name": null,
+    "short_name": "ClockworkDog",
     "device_type": null,
-    "registered_date": null,
+    "registered_date": "2026-12-02",
     "address": "5-7 Buck Street London  GB NW1 8NJ",
     "country": null,
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ]
   },
   "8C:1F:64:75:7": {
@@ -954069,13 +956031,14 @@
     "deregistered_date": null,
     "registrant_history": null,
     "registry": "MA-S",
-    "short_name": null,
+    "short_name": "SancharLinkT",
     "device_type": null,
     "registered_date": "2026-11-30",
     "address": "3rd Floor, B-108, Okhla Industrial Area, Phase-1 Delhi  IN 110020 ",
     "country": "IN",
     "sources": [
-      "IEEE"
+      "IEEE",
+      "Wireshark"
     ]
   },
   "8C:1F:64:64:9": {
@@ -954093,6 +956056,121 @@
     "sources": [
       "IEEE",
       "Wireshark"
+    ]
+  },
+  "8C:1F:64:A3:7": {
+    "manufacturer": "Superb Optotronics Ltd.",
+    "registrant_raw": "Superb Optotronics Ltd.",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-S",
+    "short_name": "SuperbOptotr",
+    "device_type": null,
+    "registered_date": "2026-12-05",
+    "address": "5th Floor, No. 5, Technology Road, HSIN CHU CITY  TW 30078 ",
+    "country": "TW",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "8C:1F:64:38:6": {
+    "manufacturer": "BRX Sistemas Indústria e Comércio LTDA",
+    "registrant_raw": "BRX Sistemas Indústria e Comércio LTDA",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-S",
+    "short_name": "BRXSistemasI",
+    "device_type": null,
+    "registered_date": "2026-12-04",
+    "address": "Rua Antônio Ovídio Rodrigues, 571 Lote 14A Jundiaí São Paulo BR 13213180 ",
+    "country": null,
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "8C:1F:64:4C:8": {
+    "manufacturer": "Cailabs",
+    "registrant_raw": "Cailabs",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-S",
+    "short_name": "Cailabs",
+    "device_type": null,
+    "registered_date": "2026-12-04",
+    "address": "1 RUE NICOLAS-JOSEPH CUGNOT, 35000 Rennes  FR 35000 ",
+    "country": "FR",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "8C:1F:64:20:0": {
+    "manufacturer": "Power Electronics Espana, S.L.",
+    "registrant_raw": "Power Electronics Espana, S.L.",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-S",
+    "short_name": null,
+    "device_type": "Smart Home",
+    "registered_date": "2026-12-08",
+    "address": "RONDA DEL CAMP DE AVIACIO, NO. 4 CARRASES INDUSTRIAL ESTATE LLÍRIA  Valencia ES 46160  ",
+    "country": "ES",
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "8C:1F:64:33:9": {
+    "manufacturer": "European Engineering & Consultancy Ltd",
+    "registrant_raw": "European Engineering & Consultancy Ltd",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-S",
+    "short_name": null,
+    "device_type": "Smart Home",
+    "registered_date": "2026-12-10",
+    "address": "European Engineering & Consultancy Limited 1 Princess Court Horace Road Kingston upon Thames Surrey GB KT1 2SL",
+    "country": null,
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "8C:1F:64:C3:C": {
+    "manufacturer": "MB connect line GmbH",
+    "registrant_raw": "MB connect line GmbH",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-S",
+    "short_name": null,
+    "device_type": "Industrial",
+    "registered_date": "2026-12-11",
+    "address": "Winnettener Strasse 6 Dinkelsbuehl Bavaria DE 91550",
+    "country": "DE",
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "8C:1F:64:5A:5": {
+    "manufacturer": "Condor Elektronik Scharco GmbH",
+    "registrant_raw": "Condor Elektronik Scharco GmbH",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-S",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": null,
+    "address": "Tilsiter Str. 8 Wuppertal  DE 42277",
+    "country": "DE",
+    "sources": [
+      "IEEE"
     ]
   },
   "8C:1F:64:D6:3": {
@@ -966203,24 +968281,6 @@
     "registered_date": "2017-05-07",
     "address": "Leipziger Str. 126 Berlin Berlin DE 10117",
     "country": "DE",
-    "sources": [
-      "IEEE",
-      "Wireshark",
-      "Nmap"
-    ]
-  },
-  "70:B3:D5:3F:E": {
-    "manufacturer": "Siemens Industry Software Inc.",
-    "registrant_raw": "Siemens Industry Software Inc.",
-    "status": "current",
-    "deregistered_date": null,
-    "registrant_history": "Mentor Graphics | Siemens Industry Software Inc.",
-    "registry": "MA-S",
-    "short_name": "SiemensIndus",
-    "device_type": null,
-    "registered_date": "2017-04-30",
-    "address": "46871 Bayside Parkway Fremont CA US 94538",
-    "country": "US",
     "sources": [
       "IEEE",
       "Wireshark",
@@ -980199,13 +982259,64 @@
     "deregistered_date": null,
     "registrant_history": null,
     "registry": "MA-S",
-    "short_name": null,
+    "short_name": "Eldex",
     "device_type": null,
     "registered_date": "2026-12-01",
     "address": "30 Executive Court Napa CA US 94558",
     "country": "US",
     "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "8C:1F:64:73:0": {
+    "manufacturer": "LLC Trikom",
+    "registrant_raw": "LLC Trikom",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-S",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2026-12-08",
+    "address": "Lenina Perm  RU 614068",
+    "country": "RU",
+    "sources": [
       "IEEE"
+    ]
+  },
+  "8C:1F:64:EE:4": {
+    "manufacturer": "Siemens Industry Software Inc.",
+    "registrant_raw": "Siemens Industry Software Inc.",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "MA-S",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2026-12-10",
+    "address": "46897 Bayside Parkway Fremont CA US 94538",
+    "country": "US",
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "70:B3:D5:3F:E": {
+    "manufacturer": "Siemens Industry Software Inc.",
+    "registrant_raw": "Siemens Industry Software Inc.",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": "Mentor Graphics | Siemens Industry Software Inc.",
+    "registry": "MA-S",
+    "short_name": "SiemensIndus",
+    "device_type": null,
+    "registered_date": "2017-04-30",
+    "address": "46897 Bayside Parkway Fremont CA US 94538",
+    "country": "US",
+    "sources": [
+      "IEEE",
+      "Wireshark",
+      "Nmap"
     ]
   },
   "40:D8:55:0D:7": {
@@ -1058764,6 +1060875,38 @@
       "Wireshark"
     ]
   },
+  "DA:14:97": {
+    "manufacturer": "PDQ Industries LLC",
+    "registrant_raw": "PDQ Industries LLC",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "CID",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2026-12-08",
+    "address": "2230 Embassy Dr Lancaster PA US 17603",
+    "country": "US",
+    "sources": [
+      "IEEE"
+    ]
+  },
+  "5A:30:C3": {
+    "manufacturer": "Wuxi Micro Innovation Integrated Circuit Design Co., Ltd",
+    "registrant_raw": "Wuxi Micro Innovation Integrated Circuit Design Co., Ltd",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "CID",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2026-12-11",
+    "address": "12th Floor A3 Building, No. 777, West Jianzhu Road, Binhu District, Wuxi City, Jiangsu Province Jiangsu  CN 214028 ",
+    "country": "CN",
+    "sources": [
+      "IEEE"
+    ]
+  },
   "CA:C2:76": {
     "manufacturer": "Saab Seaeye Ltd",
     "registrant_raw": "Saab Seaeye Ltd",
@@ -1058929,23 +1061072,6 @@
     "registered_date": "2020-10-18",
     "address": "1221 Brickell Avenue, Suite 900 Miami FL US 33131 ",
     "country": "US",
-    "sources": [
-      "IEEE",
-      "Wireshark"
-    ]
-  },
-  "EA:2A:DB": {
-    "manufacturer": "Labs Network Industrie 4. 0 e.V.",
-    "registrant_raw": "Labs Network Industrie 4. 0 e.V.",
-    "status": "current",
-    "deregistered_date": null,
-    "registrant_history": null,
-    "registry": "CID",
-    "short_name": "LabsNetworkI",
-    "device_type": null,
-    "registered_date": "2019-11-27",
-    "address": "Ernst-Reuter-Platz 7 Berlin  DE 10587",
-    "country": "DE",
     "sources": [
       "IEEE",
       "Wireshark"
@@ -1059563,7 +1061689,7 @@
       "Wireshark"
     ]
   },
-  "FA:94:F1": {
+  "3A:A3:F8": {
     "manufacturer": "IEEE 802.1 Working Group",
     "registrant_raw": "IEEE 802.1 Working Group",
     "status": "current",
@@ -1059580,7 +1061706,7 @@
       "Wireshark"
     ]
   },
-  "3A:A3:F8": {
+  "FA:94:F1": {
     "manufacturer": "IEEE 802.1 Working Group",
     "registrant_raw": "IEEE 802.1 Working Group",
     "status": "current",
@@ -1059609,6 +1061735,23 @@
     "registered_date": "2026-10-28",
     "address": "340 East Middlefield Road Mountain View CA US 94043",
     "country": "US",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "EA:2A:DB": {
+    "manufacturer": "University of Stuttgart",
+    "registrant_raw": "University of Stuttgart",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": "Labs Network Industrie 4. 0 e.V. | University of Stuttgart",
+    "registry": "CID",
+    "short_name": "LabsNetworkI",
+    "device_type": null,
+    "registered_date": "2019-11-27",
+    "address": "ISW - Institute for Control Engineering of Machine Tools and Manufacturing Units Seidenstr. 36  Stuttgart DE 70174",
+    "country": "DE",
     "sources": [
       "IEEE",
       "Wireshark"
@@ -1061195,6 +1063338,22 @@
       "Wireshark"
     ]
   },
+  "9A:13:B1": {
+    "manufacturer": "Newracom Inc.",
+    "registrant_raw": "Newracom Inc.",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "CID",
+    "short_name": null,
+    "device_type": null,
+    "registered_date": "2026-12-11",
+    "address": "505 Technology Dr., Suite 100 Irvine CA US 92618 ",
+    "country": "US",
+    "sources": [
+      "IEEE"
+    ]
+  },
   "8A:7D:B3": {
     "manufacturer": "Evolv Technology, Inc.",
     "registrant_raw": "Evolv Technology, Inc.",
@@ -1061853,6 +1064012,23 @@
     "registered_date": "2026-10-28",
     "address": "B5-1201, Fulitaoyuan, Jiancaicheng east road, Beijing  CN 100096 ",
     "country": "CN",
+    "sources": [
+      "IEEE",
+      "Wireshark"
+    ]
+  },
+  "1A:63:3A": {
+    "manufacturer": "VSORA",
+    "registrant_raw": "VSORA",
+    "status": "current",
+    "deregistered_date": null,
+    "registrant_history": null,
+    "registry": "CID",
+    "short_name": "Vsora",
+    "device_type": null,
+    "registered_date": "2026-12-03",
+    "address": "13 Rue Jeanne Braconnier MEUDON  FR 92360",
+    "country": "FR",
     "sources": [
       "IEEE",
       "Wireshark"
