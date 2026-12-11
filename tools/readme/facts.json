@@ -1,0 +1,145 @@
+{
+ "built": "2026-12-01",
+ "total": 59526,
+ "sources": [
+  "IEEE Registries Processed:",
+  "  MA-L (Large/OUI):   40,605 entries",
+  "  MA-M (Medium):      6,711 entries",
+  "  MA-S (Small):       7,312 entries",
+  "  IAB (Individual):   4,575 entries",
+  "  CID (Company ID):   228 entries",
+  "  ─────────────────────────────────",
+  "  IEEE Total:         59,431 entries",
+  "",
+  "Community Sources:",
+  "  Wireshark:          58,930 entries",
+  "  Nmap:               52,085 entries",
+  "",
+  "Historical Data:",
+  "  Mac-Tracker:        59,538 registration dates",
+  "",
+  "Results:",
+  "  Unique OUIs:        59,526 entries",
+  "  Merged Entries:     111,014 (same OUI from multiple sources)"
+ ],
+ "names": [
+  "Vendor Names (canonical manufacturer, raw registry text kept in registrant_raw):",
+  "  Distinct before:    34,180 spellings",
+  "  Distinct after:     32,501 organizations",
+  "  Entries renamed:    26,377",
+  "  Resolved by:        database 59,499 (exact 59,334, alias 12, key 153), build majority 27"
+ ],
+ "files": [
+  "Output Files:",
+  "  master_oui.txt      1.79 MB  (simple grep/awk format)",
+  "  master_oui.csv      10.59 MB  (full data with addresses)",
+  "  master_oui.tsv      6.61 MB  (Excel/Sheets import)",
+  "  master_oui.json     27.93 MB  (pretty-printed)",
+  "  master_oui.min.json 22.02 MB  (compact for scripts)",
+  "  master_oui.xml      18.28 MB  (enterprise/Java)",
+  "  master_oui.db       18.01 MB  (SQLite ready-to-query)",
+  "  import-to-d1.sql    12.70 MB  (SQL import script)",
+  "  kismet_manuf.txt    1.79 MB  (Kismet IDS format)",
+  "  kismet_manuf.txt.gz 0.61 MB  (Kismet gzipped)"
+ ],
+ "devices": [
+  [
+   "Phone",
+   6752
+  ],
+  [
+   "Industrial",
+   4078
+  ],
+  [
+   "Router",
+   3841
+  ],
+  [
+   "IoT",
+   2297
+  ],
+  [
+   "Access Point",
+   2216
+  ],
+  [
+   "Smart Home",
+   2194
+  ],
+  [
+   "Automotive",
+   1208
+  ],
+  [
+   "Laptop",
+   1154
+  ],
+  [
+   "Camera",
+   1080
+  ]
+ ],
+ "device_types": 25,
+ "unclassified": 28145,
+ "sql": {
+  "names": [
+   {
+    "q": "SELECT registrant_raw, COUNT(*) FROM oui_registry WHERE manufacturer = 'Nintendo' GROUP BY 1;",
+    "rows": [
+     "Nintendo Co., Ltd.|47",
+     "Nintendo Co.,Ltd|64"
+    ]
+   }
+  ],
+  "status": [
+   {
+    "q": "SELECT status, COUNT(*) FROM oui_registry GROUP BY 1;",
+    "rows": [
+     "current|59428",
+     "deregistered|94",
+     "legacy|4"
+    ]
+   },
+   {
+    "q": "SELECT oui, manufacturer, registrant_history FROM oui_registry WHERE oui = '00:00:17';",
+    "rows": [
+     "00:00:17|Oracle Corporation|TEKELEC | PRIVATE | TEKELEC | Oracle"
+    ]
+   },
+   {
+    "q": "SELECT oui, status, deregistered_date FROM oui_registry WHERE status = 'deregistered' ORDER BY 3 DESC LIMIT 2;",
+    "rows": [
+     "98:2A:69|deregistered|2018-01-05",
+     "9C:25:50|deregistered|2015-12-19"
+    ]
+   }
+  ]
+ },
+ "cli": [
+  "Loading OUI database...",
+  "Loaded 59,526 OUI entries",
+  "",
+  "------------------------------------------------------------",
+  "MAC Address:    3C:D9:2B:12:34:56",
+  "OUI:            3C:D9:2B",
+  "Manufacturer:   HP Inc.",
+  "Short Name:     HewlettPacka",
+  "Device Type:    Printer",
+  "Country:        US",
+  "Address:        11445 Compaq Center Drive Houston  US 77070",
+  "Registry:       MA-L",
+  "Registered:     2011-03-30",
+  "Sources:        IEEE, Wireshark, Nmap"
+ ],
+ "cron": "- cron: '0 3 1,11,21 * *'",
+ "history": [
+  "date,total,ieee,wireshark,nmap,hdm",
+  "2026-10-11,59065,58969,58482,52085,59087",
+  "2026-10-21,59134,59039,58575,52085,59157",
+  "2026-11-01,59237,59142,58645,52085,59260",
+  "2026-11-11,59320,59225,58752,52085,59343",
+  "2026-11-21,59424,59329,58821,52085,59447",
+  "2026-12-01,59526,59431,58930,52085,59538"
+ ]
+}

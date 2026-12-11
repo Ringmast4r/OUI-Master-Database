@@ -1,0 +1,6 @@
+The pictures in this folder are not under the MIT licence that this project's README names.
+
+The top hat, the database drum, the address cards, the tiles and the film belong to Ringmast4r. You may show them when you
+write about this project or link to it. Please don't use them for anything else, don't change them and don't sell them.
+
+The two typefaces in them, Cinzel Decorative and DM Mono, are under the SIL Open Font License (see tools/readme/vendor/fonts).

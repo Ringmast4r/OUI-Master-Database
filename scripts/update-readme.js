@@ -3,13 +3,15 @@
  * update-readme.js
  *
  * Regenerates every data-driven block in README.md from:
- *   - LISTS/stats.txt        (source counts, totals)
+ *   - LISTS/stats.txt        (source counts, totals, file sizes, build date)
  *   - LISTS/master_oui.db    (source/registry/device-type breakdowns via SQL)
  *   - .github/oui-history.csv (append-only running log for the growth chart)
  *
  * Replaces:
- *   - Inline counts in capsule-render header URL, typing-SVG URL, OUI badge URL
+ *   - The count in the OUIs badge under the hero
  *   - Block sections wrapped in <!-- AUTO:NAME --> ... <!-- /AUTO:NAME -->
+ *
+ * The pictures (docs/media/) are not made here: see tools/readme/.
  *
  * Run automatically by .github/workflows/update-database.yml after merge.
  */
@@ -27,11 +29,30 @@ const HISTORY_PATH = path.join(ROOT, '.github', 'oui-history.csv');
 const fmt = (n) => Number(n).toLocaleString('en-US');
 const urlEnc = (s) => String(s).replace(/,/g, '%2C');
 
+const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+// "2026-12-01" -> "December 1, 2026"
+const longDate = (iso) => `${MONTHS[+iso.slice(5, 7) - 1]} ${+iso.slice(8, 10)}, ${iso.slice(0, 4)}`;
+// The workflow runs on the 1st, 11th and 21st: the first of those days after `iso`.
+function nextRebuild(iso) {
+  const y = +iso.slice(0, 4);
+  const m = +iso.slice(5, 7);
+  const d = +iso.slice(8, 10);
+  const pad = (n) => String(n).padStart(2, '0');
+  for (const day of [1, 11, 21]) {
+    if (day > d) return longDate(`${y}-${pad(m)}-${pad(day)}`);
+  }
+  return m === 12 ? longDate(`${y + 1}-01-01`) : longDate(`${y}-${pad(m + 1)}-01`);
+}
+
 function parseStats(txt) {
   const grab = (re) => {
     const m = txt.match(re);
     return m ? parseInt(m[1].replace(/,/g, ''), 10) : 0;
   };
+  const built = txt.match(/Generated: (\d{4}-\d\d-\d\d)/);
+  // "  master_oui.txt      1.79 MB  (simple grep/awk format)" -> { 'master_oui.txt': '1.79 MB' }
+  const sizes = {};
+  for (const m of txt.matchAll(/^\s+(\S+)\s+([\d.]+ MB)\s+\(/gm)) sizes[m[1]] = m[2];
   return {
     total: grab(/Unique OUIs:\s+([\d,]+)/),
     merged: grab(/Merged Entries:\s+([\d,]+)/),
@@ -44,6 +65,8 @@ function parseStats(txt) {
     wireshark: grab(/Wireshark:\s+([\d,]+)/),
     nmap: grab(/Nmap:\s+([\d,]+)/),
     hdm: grab(/Mac-Tracker:\s+([\d,]+)/),
+    built: built ? built[1] : null,
+    sizes,
   };
 }
 
@@ -74,7 +97,7 @@ function updateHistory(date, s) {
       .split('\n')
       .slice(1)
       .filter(Boolean)
-      .map((line) => line.split(','));
+      .map((line) => line.trim().split(','));
   }
   rows = rows.filter(([d]) => d !== date);
   rows.push([date, s.total, s.ieeeTotal, s.wireshark, s.nmap, s.hdm]);
@@ -85,36 +108,44 @@ function updateHistory(date, s) {
   return rows;
 }
 
-function buildGrowthChart(history) {
+// How fast the list grew over the last six builds in the history.
+function growth(history) {
   const lastN = history.slice(-6);
+  const nums = lastN.map((r) => parseInt(r[1], 10));
+  const totalDelta = nums[nums.length - 1] - nums[0];
+  const weeksSpan = Math.max(
+    1,
+    Math.round((new Date(lastN[lastN.length - 1][0]) - new Date(lastN[0][0])) / (7 * 86400000))
+  );
+  return { lastN, nums, totalDelta, weeksSpan, monthlyAvg: Math.round((totalDelta / weeksSpan) * 4.33) };
+}
+
+function buildStatusLine(s, built) {
+  const dot = '&nbsp;&nbsp;·&nbsp;&nbsp;';
+  return `<p align="center"><b>RINGMAST4R</b>${dot}${fmt(s.total)} OUIS${dot}4 SOURCES MERGED${dot}10 FORMATS${dot}BUILT ${longDate(built).toUpperCase()}</p>`;
+}
+
+function buildGrowthChart(history, built) {
+  const { lastN, nums, totalDelta, weeksSpan, monthlyAvg } = growth(history);
   const dates = lastN.map((r) => `"${r[0]}"`).join(', ');
   const values = lastN.map((r) => r[1]).join(', ');
-  const nums = lastN.map((r) => parseInt(r[1], 10));
   const yMin = Math.floor(Math.min(...nums) / 100) * 100 - 100;
   const yMax = Math.ceil(Math.max(...nums) / 100) * 100 + 100;
-  const span = lastN.length;
-  const totalDelta = nums[nums.length - 1] - nums[0];
-  const weeksSpan =
-    Math.round(
-      (new Date(lastN[lastN.length - 1][0]) - new Date(lastN[0][0])) / (7 * 86400000)
-    ) || 1;
-  const monthlyAvg = Math.round((totalDelta / weeksSpan) * 4.33);
 
   return `\`\`\`mermaid
 %%{init: {'theme':'dark', 'themeVariables': {'xyChart': {'backgroundColor':'#00000000','plotColorPalette':'#1E40AF','titleColor':'#1E40AF','xAxisLabelColor':'#ffffff','yAxisLabelColor':'#ffffff'}}}}%%
 xychart-beta
-    title "OUI Count Growth (Last ${span} Auto-Updates)"
+    title "OUI Count Growth (Last ${lastN.length} Auto-Updates)"
     x-axis [${dates}]
     y-axis "Total OUIs" ${yMin} --> ${yMax}
     bar [${values}]
     line [${values}]
 \`\`\`
 
-**+${fmt(totalDelta)} OUIs in ~${weeksSpan} weeks** · IEEE assigns roughly **${fmt(monthlyAvg)} new vendors/month** · Next refresh: **first of next month**`;
+**+${fmt(totalDelta)} OUIs in ~${weeksSpan} weeks** · roughly **${fmt(monthlyAvg)} more each month** · next rebuild: **${nextRebuild(built)}**`;
 }
 
 function buildSourcesPie(rows) {
-  const top = rows.slice(0, 6).map((r) => `    "${r.sources}" : ${r.n}`);
   const totalAll = rows.reduce((a, r) => a + r.n, 0);
   const allThreeRow = rows.find((r) => r.sources.includes('IEEE') && r.sources.includes('Wireshark') && r.sources.includes('Nmap') && r.sources.split('+').length === 3);
   const allThree = allThreeRow ? allThreeRow.n : 0;
@@ -196,7 +227,7 @@ ${lines.join('\n')}
 }
 
 function buildDeviceTable(devices) {
-  // 2-column layout, alphabetized within rows by count-desc filling
+  // 2-column layout, largest first, the left column filled before the right
   const rows = [];
   const half = Math.ceil(devices.length / 2);
   const left = devices.slice(0, half);
@@ -213,8 +244,7 @@ function buildDeviceTable(devices) {
   return rows.join('\n');
 }
 
-function buildStatsTable(s, deviceCount) {
-  // Rolling delta from history (will be filled after history append)
+function buildStatsTable(s, deviceCount, monthlyAvg) {
   return `| METRIC | COUNT | NOTES |
 |:------:|:-----:|:-----:|
 | **Total Unique OUIs** | \`${fmt(s.total)}\` | Deduplicated across 4 sources |
@@ -222,26 +252,47 @@ function buildStatsTable(s, deviceCount) {
 | **IEEE Registry Total** | \`${fmt(s.ieeeTotal)}\` | MA-L + MA-M + MA-S + IAB + CID |
 | **Device Categories** | \`${deviceCount}\` | Auto-classified |
 | **File Formats** | \`10\` | TXT to SQLite |
-| **Monthly New OUIs** | \`~${MONTHLY_AVG_PLACEHOLDER}\` | IEEE assignments |`;
+| **Monthly New OUIs** | \`~${fmt(monthlyAvg)}\` | Over the last six builds |`;
 }
 
-function buildWhatIsThis(s) {
+function buildWhatIsThis(s, built) {
   return `\`\`\`bash
 ringmast4r@github:~$ cat oui-master-db.txt
 
-  PURPOSE:        MAC address vendor lookup, the comprehensive way
-  SCOPE:          Every IEEE registry + Wireshark + Nmap + HDM Mac-Tracker
-  COVERAGE:       ${fmt(s.total)} unique OUIs, ${fmt(s.merged)} cross-validated entries
-  FORMATS:        TXT, CSV, TSV, JSON, JSON-min, XML, SQLite, SQL, Kismet, Kismet.gz
-  UPDATES:        First of every month via GitHub Actions
-  USE CASES:      Wardriving | Network forensics | IoT discovery | Threat intel
-
-  STATUS:         [ LIVE & AUTO-UPDATING ]
+  NAME:      OUI // Master Database
+  DOES:      names the maker behind a MAC address from its first bytes (the OUI)
+  MERGES:    IEEE (MA-L, MA-M, MA-S, IAB, CID) + Wireshark + Nmap + mac-tracker
+  HOLDS:     ${fmt(s.total)} OUIs, each with its sources, status and history
+  GIVES:     TXT, CSV, TSV, JSON, JSON-min, XML, SQLite, SQL, Kismet, Kismet.gz
+  REBUILT:   the 1st, 11th and 21st of every month, by GitHub Actions
+  STATUS:    [ LIVE ] last build ${longDate(built)}
 \`\`\``;
 }
 
-function buildFooter(today, total) {
-  return `**Last updated:** \`${today}\` · **Total OUIs:** \`${fmt(total)}\` · **Maintained by** [@Ringmast4r](https://github.com/Ringmast4r)`;
+// The ten files, in the order and with the sizes LISTS/stats.txt gives them.
+const DOWNLOADS = [
+  ['TXT', 'master_oui.txt', '`grep` and `awk`, older tools'],
+  ['CSV', 'master_oui.csv', 'Spreadsheets and dataframes, every field'],
+  ['TSV', 'master_oui.tsv', 'Excel and Sheets, no quoting trouble'],
+  ['JSON', 'master_oui.json', 'Reading by eye, APIs'],
+  ['JSON-min', 'master_oui.min.json', 'Scripts; the lookup page and the CLI read this one'],
+  ['XML', 'master_oui.xml', 'Java, XSLT'],
+  ['SQLite', 'master_oui.db', 'A database, indexed and ready to query'],
+  ['SQL', 'import-to-d1.sql', 'A script that builds the same table (SQLite, Cloudflare D1)'],
+  ['Kismet', 'kismet_manuf.txt', 'Kismet, and tools that read Wireshark\'s manuf notation'],
+  ['Kismet.gz', 'kismet_manuf.txt.gz', 'The same, gzipped'],
+];
+
+function buildDownloads(s) {
+  const rows = DOWNLOADS.map(
+    ([format, file, use]) => `| **${format}** | \`${s.sizes[file] || '?'}\` | ${use} | [${file}](LISTS/${file}) |`
+  );
+  return ['| FORMAT | SIZE | BEST FOR | DOWNLOAD |', '|:-------|-----:|:---------|:---------|', ...rows].join('\n');
+}
+
+function buildFooter(s, built) {
+  const dot = '&nbsp;&nbsp;·&nbsp;&nbsp;';
+  return `<p align="center"><b>Last build</b> ${longDate(built)}${dot}<b>${fmt(s.total)}</b> OUIs${dot}maintained by <a href="https://github.com/Ringmast4r">@Ringmast4r</a></p>`;
 }
 
 function replaceBlock(readme, name, content) {
@@ -250,67 +301,34 @@ function replaceBlock(readme, name, content) {
     console.warn(`[warn] marker AUTO:${name} not found in README — skipping`);
     return readme;
   }
-  return readme.replace(re, `<!-- AUTO:${name} -->\n${content}\n<!-- /AUTO:${name} -->`);
+  // A function as the replacement, so that a "$" in the content is never read as a pattern.
+  return readme.replace(re, () => `<!-- AUTO:${name} -->\n${content}\n<!-- /AUTO:${name} -->`);
 }
-
-// Need to pre-compute monthly average for stats table — refactor placeholder
-let MONTHLY_AVG_PLACEHOLDER = '365';
 
 function main() {
   const today = new Date().toISOString().slice(0, 10);
 
   const stats = parseStats(fs.readFileSync(STATS_PATH, 'utf8'));
+  const built = stats.built || today;
   const { sourcesPie, devices, unclassified } = queryDb(DB_PATH);
   const classified = stats.total - unclassified;
 
-  const history = updateHistory(today, stats);
-  const lastN = history.slice(-6);
-  const totalDelta =
-    lastN.length >= 2
-      ? parseInt(lastN[lastN.length - 1][1], 10) - parseInt(lastN[0][1], 10)
-      : 0;
-  const weeksSpan = Math.max(
-    1,
-    Math.round(
-      (new Date(lastN[lastN.length - 1][0]) - new Date(lastN[0][0])) / (7 * 86400000)
-    )
-  );
-  MONTHLY_AVG_PLACEHOLDER = String(Math.round((totalDelta / weeksSpan) * 4.33) || 365);
+  // The row is logged under the day the lists were built, not the day this script ran, so running it
+  // again by hand between builds changes nothing.
+  const history = updateHistory(built, stats);
+  const monthlyAvg = growth(history).monthlyAvg || 365;
 
   let readme = fs.readFileSync(README_PATH, 'utf8');
 
-  // --- Inline replacements (URLs / badges) ---
-  const totalFmt = fmt(stats.total);
-  const totalEnc = urlEnc(totalFmt);
-
-  // Capsule header desc=NN,NNN%20vendors
-  readme = readme.replace(
-    /(desc=)[\d,]+(%20vendors)/,
-    `$1${totalFmt}$2`
-  );
-  // Typing SVG line: 88%2C577+OUIs
-  readme = readme.replace(
-    /([\d%2C]+)(\+OUIs%E2%80%94monthly|\+OUIs\+%E2%80%94|%2B[Oo][Uu][Ii][Ss])/,
-    (m) => m // no-op fallback; precise match below
-  );
-  readme = readme.replace(
-    /(lines=[^"]*?;)([\d%2C]+)(\+OUIs)/,
-    `$1${totalEnc}$3`
-  );
-  // OUI badge: OUIs-NN%2CNNN-1E40AF
-  readme = readme.replace(
-    /(OUIs-)[\d%2C]+(-1E40AF)/,
-    `$1${totalEnc}$2`
-  );
+  // --- Inline replacement: the OUIs badge under the hero (OUIs-NN%2CNNN-1E40AF) ---
+  readme = readme.replace(/(OUIs-)[\d%2C]+(-1E40AF)/, `$1${urlEnc(fmt(stats.total))}$2`);
 
   // --- Block replacements ---
-  readme = replaceBlock(readme, 'WHAT_IS_THIS', buildWhatIsThis(stats));
-  readme = replaceBlock(
-    readme,
-    'STATS_TABLE',
-    buildStatsTable(stats, devices.length)
-  );
-  readme = replaceBlock(readme, 'GROWTH_CHART', buildGrowthChart(history));
+  readme = replaceBlock(readme, 'STATUS_LINE', buildStatusLine(stats, built));
+  readme = replaceBlock(readme, 'WHAT_IS_THIS', buildWhatIsThis(stats, built));
+  readme = replaceBlock(readme, 'DOWNLOADS', buildDownloads(stats));
+  readme = replaceBlock(readme, 'STATS_TABLE', buildStatsTable(stats, devices.length, monthlyAvg));
+  readme = replaceBlock(readme, 'GROWTH_CHART', buildGrowthChart(history, built));
   readme = replaceBlock(readme, 'SOURCES_PIE', buildSourcesPie(sourcesPie));
   readme = replaceBlock(readme, 'SOURCE_ROSTER', buildSourceRoster(stats));
   readme = replaceBlock(readme, 'IEEE_PIE', buildIeeePie(stats));
@@ -326,10 +344,10 @@ function main() {
     buildDevicePie(devices, stats.total, classified)
   );
   readme = replaceBlock(readme, 'DEVICE_TABLE', buildDeviceTable(devices));
-  readme = replaceBlock(readme, 'FOOTER', buildFooter(today, stats.total));
+  readme = replaceBlock(readme, 'FOOTER', buildFooter(stats, built));
 
   fs.writeFileSync(README_PATH, readme);
-  console.log(`[update-readme] OK — total=${fmt(stats.total)} on ${today}`);
+  console.log(`[update-readme] OK — total=${fmt(stats.total)}, build of ${built}, run on ${today}`);
 }
 
 main();

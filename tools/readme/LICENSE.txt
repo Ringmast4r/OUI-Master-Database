@@ -1,0 +1,8 @@
+The drawings in this folder are not under the MIT licence that this project's README names.
+
+hero.html, hero.js, type.html and tiles.html draw the top hat, the database drum, the address cards and the tiles. They belong
+to Ringmast4r: you may read them and learn from them, but please don't use the drawings for anything else.
+
+The scripts here (the Python files) are under the MIT licence, like the rest of the project. facts.json and prefixes.txt are
+read out of the lists by collect_facts.py. three.js and the typefaces in vendor/ come with their own licences, which are next
+to them.
