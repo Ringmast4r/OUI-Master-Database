@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-20T19:56:59+00:00",
+ "generated": "2026-12-21T05:57:04+00:00",
  "source": "hardware-devices.db (Types of Hardware Devices)",
- "registries_listed": "2026-12-20",
- "organizations": 39569,
+ "registries_listed": "2026-12-21",
+ "organizations": 39570,
  "curated": 456,
  "raw": {
   "(UN)MANNED": "(UN)MANNED",
@@ -33227,6 +33227,7 @@
   "Shanghai Xiaoyi Technology Co., Ltd.": "YI Technology",
   "Shanghai Xiaoyi Technology Co.,Ltd.": "YI Technology",
   "Shanghai XinMiaoLink Technology Co., Ltd": "Shanghai XinMiaoLink Technology Co., Ltd",
+  "Shanghai Xinjingwei Intelligent Technology Co., Ltd.": "Shanghai Xinjingwei Intelligent Technology Co., Ltd.",
   "Shanghai Xinyou Information Technology Ltd. Co.": "Shanghai Xinyou Information Technology Ltd. Co.",
   "Shanghai Xinyuzhou Intelligent Technology Co., Ltd.": "Shanghai Xinyuzhou Intelligent Technology Co., Ltd.",
   "Shanghai Xizhi Technology Co., Ltd.": "Shanghai Xizhi Technology Co., Ltd.",
@@ -74276,6 +74277,7 @@
   "shanghai xiaoyi technology": "YI Technology",
   "shanghai xietong technology": "SHANGHAI XIETONG TECHNOLOGY INC.",
   "shanghai ximei electronic technology": "Shanghai XiMei Electronic Technology Co. Ltd",
+  "shanghai xinjingwei intelligent technology": "Shanghai Xinjingwei Intelligent Technology Co., Ltd.",
   "shanghai xinmiaolink technology": "Shanghai XinMiaoLink Technology Co., Ltd",
   "shanghai xinyou information technology": "Shanghai Xinyou Information Technology Ltd. Co.",
   "shanghai xinyuzhou intelligent technology": "Shanghai Xinyuzhou Intelligent Technology Co., Ltd.",
