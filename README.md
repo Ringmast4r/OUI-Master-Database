@@ -3,11 +3,11 @@
 </p>
 
 <!-- AUTO:STATUS_LINE -->
-<p align="center"><b>RINGMAST4R</b>&nbsp;&nbsp;·&nbsp;&nbsp;59,655 OUIS&nbsp;&nbsp;·&nbsp;&nbsp;4 SOURCES MERGED&nbsp;&nbsp;·&nbsp;&nbsp;10 FORMATS&nbsp;&nbsp;·&nbsp;&nbsp;BUILT DECEMBER 11, 2026</p>
+<p align="center"><b>RINGMAST4R</b>&nbsp;&nbsp;·&nbsp;&nbsp;59,769 OUIS&nbsp;&nbsp;·&nbsp;&nbsp;4 SOURCES MERGED&nbsp;&nbsp;·&nbsp;&nbsp;10 FORMATS&nbsp;&nbsp;·&nbsp;&nbsp;BUILT DECEMBER 21, 2026</p>
 <!-- /AUTO:STATUS_LINE -->
 
 <p align="center">
-<a href="LISTS/master_oui.csv"><img src="https://img.shields.io/badge/OUIs-59%2C655-1E40AF?style=for-the-badge&labelColor=000000" alt="Number of OUIs in the list"></a>
+<a href="LISTS/master_oui.csv"><img src="https://img.shields.io/badge/OUIs-59%2C769-1E40AF?style=for-the-badge&labelColor=000000" alt="Number of OUIs in the list"></a>
 <a href="#-the_numbers"><img src="https://img.shields.io/badge/Sources-4_merged-1E40AF?style=for-the-badge&labelColor=000000" alt="4 sources merged"></a>
 <a href="#-ls-lists"><img src="https://img.shields.io/badge/Formats-10-000000?style=for-the-badge&labelColor=000000" alt="10 formats"></a>
 <a href="#-update_schedule"><img src="https://img.shields.io/badge/Rebuilt-3_times_a_month-000000?style=for-the-badge&labelColor=000000" alt="Rebuilt 3 times a month"></a>
@@ -32,10 +32,10 @@ ringmast4r@github:~$ cat oui-master-db.txt
   NAME:      OUI // Master Database
   DOES:      names the maker behind a MAC address from its first bytes (the OUI)
   MERGES:    IEEE (MA-L, MA-M, MA-S, IAB, CID) + Wireshark + Nmap + mac-tracker
-  HOLDS:     59,655 OUIs, each with its sources, status and history
+  HOLDS:     59,769 OUIs, each with its sources, status and history
   GIVES:     TXT, CSV, TSV, JSON, JSON-min, XML, SQLite, SQL, Kismet, Kismet.gz
   REBUILT:   the 1st, 11th and 21st of every month, by GitHub Actions
-  STATUS:    [ LIVE ] last build December 11, 2026
+  STATUS:    [ LIVE ] last build December 21, 2026
 ```
 <!-- /AUTO:WHAT_IS_THIS -->
 
@@ -149,15 +149,15 @@ flowchart LR
 <!-- AUTO:DOWNLOADS -->
 | FORMAT | SIZE | BEST FOR | DOWNLOAD |
 |:-------|-----:|:---------|:---------|
-| **TXT** | `1.79 MB` | `grep` and `awk`, older tools | [master_oui.txt](LISTS/master_oui.txt) |
-| **CSV** | `10.61 MB` | Spreadsheets and dataframes, every field | [master_oui.csv](LISTS/master_oui.csv) |
-| **TSV** | `6.63 MB` | Excel and Sheets, no quoting trouble | [master_oui.tsv](LISTS/master_oui.tsv) |
-| **JSON** | `27.99 MB` | Reading by eye, APIs | [master_oui.json](LISTS/master_oui.json) |
-| **JSON-min** | `22.07 MB` | Scripts; the lookup page and the CLI read this one | [master_oui.min.json](LISTS/master_oui.min.json) |
-| **XML** | `18.32 MB` | Java, XSLT | [master_oui.xml](LISTS/master_oui.xml) |
-| **SQLite** | `18.08 MB` | A database, indexed and ready to query | [master_oui.db](LISTS/master_oui.db) |
-| **SQL** | `12.73 MB` | A script that builds the same table (SQLite, Cloudflare D1) | [import-to-d1.sql](LISTS/import-to-d1.sql) |
-| **Kismet** | `1.79 MB` | Kismet, and tools that read Wireshark's manuf notation | [kismet_manuf.txt](LISTS/kismet_manuf.txt) |
+| **TXT** | `1.80 MB` | `grep` and `awk`, older tools | [master_oui.txt](LISTS/master_oui.txt) |
+| **CSV** | `10.63 MB` | Spreadsheets and dataframes, every field | [master_oui.csv](LISTS/master_oui.csv) |
+| **TSV** | `6.64 MB` | Excel and Sheets, no quoting trouble | [master_oui.tsv](LISTS/master_oui.tsv) |
+| **JSON** | `28.04 MB` | Reading by eye, APIs | [master_oui.json](LISTS/master_oui.json) |
+| **JSON-min** | `22.11 MB` | Scripts; the lookup page and the CLI read this one | [master_oui.min.json](LISTS/master_oui.min.json) |
+| **XML** | `18.35 MB` | Java, XSLT | [master_oui.xml](LISTS/master_oui.xml) |
+| **SQLite** | `18.09 MB` | A database, indexed and ready to query | [master_oui.db](LISTS/master_oui.db) |
+| **SQL** | `12.75 MB` | A script that builds the same table (SQLite, Cloudflare D1) | [import-to-d1.sql](LISTS/import-to-d1.sql) |
+| **Kismet** | `1.80 MB` | Kismet, and tools that read Wireshark's manuf notation | [kismet_manuf.txt](LISTS/kismet_manuf.txt) |
 | **Kismet.gz** | `0.61 MB` | The same, gzipped | [kismet_manuf.txt.gz](LISTS/kismet_manuf.txt.gz) |
 <!-- /AUTO:DOWNLOADS -->
 
@@ -324,12 +324,12 @@ Everything in this section is rewritten by [`scripts/update-readme.js`](scripts/
 <!-- AUTO:STATS_TABLE -->
 | METRIC | COUNT | NOTES |
 |:------:|:-----:|:-----:|
-| **Total Unique OUIs** | `59,655` | Deduplicated across 4 sources |
-| **Cross-Validated** | `111,126` | Same OUI from multiple sources |
-| **IEEE Registry Total** | `59,560` | MA-L + MA-M + MA-S + IAB + CID |
+| **Total Unique OUIs** | `59,769` | Deduplicated across 4 sources |
+| **Cross-Validated** | `111,195` | Same OUI from multiple sources |
+| **IEEE Registry Total** | `59,674` | MA-L + MA-M + MA-S + IAB + CID |
 | **Device Categories** | `25` | Auto-classified |
 | **File Formats** | `10` | TXT to SQLite |
-| **Monthly New OUIs** | `~322` | Over the last six builds |
+| **Monthly New OUIs** | `~329` | Over the last six builds |
 <!-- /AUTO:STATS_TABLE -->
 
 </div>
@@ -343,13 +343,13 @@ Everything in this section is rewritten by [`scripts/update-readme.js`](scripts/
 %%{init: {'theme':'dark', 'themeVariables': {'xyChart': {'backgroundColor':'#00000000','plotColorPalette':'#1E40AF','titleColor':'#1E40AF','xAxisLabelColor':'#ffffff','yAxisLabelColor':'#ffffff'}}}}%%
 xychart-beta
     title "OUI Count Growth (Last 6 Auto-Updates)"
-    x-axis ["2026-10-21", "2026-11-01", "2026-11-11", "2026-11-21", "2026-12-01", "2026-12-11"]
-    y-axis "Total OUIs" 59000 --> 59800
-    bar [59134, 59237, 59320, 59424, 59526, 59655]
-    line [59134, 59237, 59320, 59424, 59526, 59655]
+    x-axis ["2026-11-01", "2026-11-11", "2026-11-21", "2026-12-01", "2026-12-11", "2026-12-21"]
+    y-axis "Total OUIs" 59100 --> 59900
+    bar [59237, 59320, 59424, 59526, 59655, 59769]
+    line [59237, 59320, 59424, 59526, 59655, 59769]
 ```
 
-**+521 OUIs in ~7 weeks** · roughly **322 more each month** · next rebuild: **December 21, 2026**
+**+532 OUIs in ~7 weeks** · roughly **329 more each month** · next rebuild: **January 1, 2027**
 <!-- /AUTO:GROWTH_CHART -->
 
 </div>
@@ -364,14 +364,14 @@ xychart-beta
 pie showData
     title Where Each OUI Comes From
     "All 3 (IEEE+Wireshark+Nmap)" : 51666
-    "IEEE+Wireshark" : 7376
+    "IEEE+Wireshark" : 7445
     "IEEE+Nmap" : 415
-    "IEEE only" : 100
+    "IEEE only" : 145
     "mac-tracker" : 94
     "Nmap only" : 4
 ```
 
-**51,666 OUIs (87%)** are confirmed by all three primary sources. The remaining single-source entries
+**51,666 OUIs (86%)** are confirmed by all three primary sources. The remaining single-source entries
 fill gaps that *no individual database* would catch on its own. That's the point.
 <!-- /AUTO:SOURCES_PIE -->
 
@@ -380,10 +380,10 @@ fill gaps that *no individual database* would catch on its own. That's the point
 <!-- AUTO:SOURCE_ROSTER -->
 | SOURCE | ENTRIES | LICENSE | URL |
 |:-------|:-------:|:-------:|:----|
-| ![IEEE](https://img.shields.io/badge/IEEE-Official-1E40AF?style=flat-square) | `59,560` | Public Domain | [standards-oui.ieee.org](https://standards-oui.ieee.org/) |
-| ![Wireshark](https://img.shields.io/badge/Wireshark-Community-1679A7?style=flat-square&logo=wireshark&logoColor=white) | `59,042` | GPLv2 | [wireshark.org](https://www.wireshark.org/download/automated/data/manuf.gz) |
+| ![IEEE](https://img.shields.io/badge/IEEE-Official-1E40AF?style=flat-square) | `59,674` | Public Domain | [standards-oui.ieee.org](https://standards-oui.ieee.org/) |
+| ![Wireshark](https://img.shields.io/badge/Wireshark-Community-1679A7?style=flat-square&logo=wireshark&logoColor=white) | `59,111` | GPLv2 | [wireshark.org](https://www.wireshark.org/download/automated/data/manuf.gz) |
 | ![Nmap](https://img.shields.io/badge/Nmap-Community-7B68EE?style=flat-square&logo=nmap&logoColor=white) | `52,085` | GPLv2 (mod.) | [nmap-mac-prefixes](https://github.com/nmap/nmap/raw/master/nmap-mac-prefixes) |
-| ![HDM](https://img.shields.io/badge/HDM%20Mac--Tracker-Historical-FFD700?style=flat-square) | `59,670` | MIT | [hdm/mac-tracker](https://github.com/hdm/mac-tracker) |
+| ![HDM](https://img.shields.io/badge/HDM%20Mac--Tracker-Historical-FFD700?style=flat-square) | `59,789` | MIT | [hdm/mac-tracker](https://github.com/hdm/mac-tracker) |
 <!-- /AUTO:SOURCE_ROSTER -->
 
 ### `> registries --ieee`
@@ -394,23 +394,23 @@ fill gaps that *no individual database* would catch on its own. That's the point
 ```mermaid
 %%{init: {'theme':'dark', 'themeVariables': {'pie1':'#1E40AF','pie2':'#3B82F6','pie3':'#60A5FA','pie4':'#93C5FD','pie5':'#FFD700','pieTitleTextSize':'18px','pieLegendTextSize':'14px'}}}%%
 pie showData
-    title IEEE Registry Distribution (59,560 entries)
-    "MA-L (Large, ~16M each)" : 40680
-    "MA-S (Small, ~4K each)" : 7344
-    "MA-M (Medium, ~1M each)" : 6729
+    title IEEE Registry Distribution (59,674 entries)
+    "MA-L (Large, ~16M each)" : 40756
+    "MA-S (Small, ~4K each)" : 7360
+    "MA-M (Medium, ~1M each)" : 6750
     "IAB (Individual Block)" : 4575
-    "CID (Company ID)" : 232
+    "CID (Company ID)" : 233
 ```
 <!-- /AUTO:IEEE_PIE -->
 
 <!-- AUTO:IEEE_TABLE -->
 | REGISTRY | ENTRIES | BLOCK SIZE | TYPICAL USE |
 |:--------:|:-------:|:----------:|:------------|
-| **MA-L** | `40,680` | 24-bit (~16M MACs) | Large-scale manufacturers |
-| **MA-S** | `7,344`  | 36-bit (~4K MACs) | IoT, niche hardware |
-| **MA-M** | `6,729`  | 28-bit (~1M MACs) | Mid-volume vendors |
+| **MA-L** | `40,756` | 24-bit (~16M MACs) | Large-scale manufacturers |
+| **MA-S** | `7,360`  | 36-bit (~4K MACs) | IoT, niche hardware |
+| **MA-M** | `6,750`  | 28-bit (~1M MACs) | Mid-volume vendors |
 | **IAB**  | `4,575`  | Individual | Legacy individual blocks |
-| **CID**  | `232`    | Company-only ID | Non-MAC company markers |
+| **CID**  | `233`    | Company-only ID | Non-MAC company markers |
 <!-- /AUTO:IEEE_TABLE -->
 
 </div>
@@ -419,8 +419,8 @@ pie showData
 
 <!-- AUTO:DEVICE_CAVEAT -->
 > ⚠ IEEE doesn't expose device category. Our classifier is a heuristic on company name +
-> known-vendor lookups, so **only 31,430 of 59,655 OUIs** (52.7%) get a category. The
-> remaining 28,225 stay `Unclassified` rather than guessed.
+> known-vendor lookups, so **only 31,477 of 59,769 OUIs** (52.7%) get a category. The
+> remaining 28,292 stay `Unclassified` rather than guessed.
 <!-- /AUTO:DEVICE_CAVEAT -->
 
 <div align="center">
@@ -429,19 +429,19 @@ pie showData
 ```mermaid
 %%{init: {'theme':'dark', 'themeVariables': {'pie1':'#1E40AF','pie2':'#3B82F6','pie3':'#60A5FA','pie4':'#93C5FD','pie5':'#FFD700','pie6':'#1E3A8A','pie7':'#00D4FF','pie8':'#9FEF00','pie9':'#FF00FF','pie10':'#8B5CF6','pie11':'#FF6B6B','pie12':'#00FF88','pieTitleTextSize':'16px','pieLegendTextSize':'12px'}}}%%
 pie showData
-    title Classified Device Types (31,430 of 59,655)
-    "Phone" : 6763
-    "Industrial" : 4081
-    "Router" : 3849
-    "IoT" : 2300
-    "Access Point" : 2222
-    "Smart Home" : 2199
-    "Automotive" : 1208
-    "Laptop" : 1155
-    "Camera" : 1082
-    "Medical" : 872
+    title Classified Device Types (31,477 of 59,769)
+    "Phone" : 6780
+    "Industrial" : 4083
+    "Router" : 3856
+    "IoT" : 2302
+    "Access Point" : 2226
+    "Smart Home" : 2201
+    "Automotive" : 1209
+    "Laptop" : 1156
+    "Camera" : 1084
+    "Medical" : 874
     "Audio" : 850
-    "Other (14 cats)" : 4849
+    "Other (14 cats)" : 4856
 ```
 <!-- /AUTO:DEVICE_PIE -->
 
@@ -453,16 +453,16 @@ pie showData
 <!-- AUTO:DEVICE_TABLE -->
 | CATEGORY | COUNT | CATEGORY | COUNT |
 |:---------|:-----:|:---------|:-----:|
-| Phone        | `6,763` | Modem        | `599` |
-| Industrial   | `4,081` | Media Player | `504` |
-| Router       | `3,849` | Printer      | `460` |
-| IoT          | `2,300` | Switch       | `420` |
-| Access Point | `2,222` | VoIP         | `342` |
-| Smart Home   | `2,199` | Appliance    | `302` |
-| Automotive   | `1,208` | Gaming       | `253` |
-| Laptop       | `1,155` | Storage      | `219` |
-| Camera       | `1,082` | Server       | `158` |
-| Medical      | `872` | Wearable     | `150` |
+| Phone        | `6,780` | Modem        | `600` |
+| Industrial   | `4,083` | Media Player | `505` |
+| Router       | `3,856` | Printer      | `460` |
+| IoT          | `2,302` | Switch       | `424` |
+| Access Point | `2,226` | VoIP         | `342` |
+| Smart Home   | `2,201` | Appliance    | `303` |
+| Automotive   | `1,209` | Gaming       | `253` |
+| Laptop       | `1,156` | Storage      | `219` |
+| Camera       | `1,084` | Server       | `158` |
+| Medical      | `874` | Wearable     | `150` |
 | Audio        | `850` | Tablet       | `54` |
 | TV           | `700` | Thermostat   | `36` |
 | Computer     | `652` |               |  |
@@ -521,7 +521,7 @@ Issues and pull requests are welcome. Most wanted:
 <br>
 
 <!-- AUTO:FOOTER -->
-<p align="center"><b>Last build</b> December 11, 2026&nbsp;&nbsp;·&nbsp;&nbsp;<b>59,655</b> OUIs&nbsp;&nbsp;·&nbsp;&nbsp;maintained by <a href="https://github.com/Ringmast4r">@Ringmast4r</a></p>
+<p align="center"><b>Last build</b> December 21, 2026&nbsp;&nbsp;·&nbsp;&nbsp;<b>59,769</b> OUIs&nbsp;&nbsp;·&nbsp;&nbsp;maintained by <a href="https://github.com/Ringmast4r">@Ringmast4r</a></p>
 <!-- /AUTO:FOOTER -->
 
 <p align="center"><img src="docs/media/foot.webp" width="100%" alt="OUI // Master Database · Ringmast4r · look it up, pull the list"></p>
