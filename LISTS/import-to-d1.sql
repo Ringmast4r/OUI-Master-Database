@@ -1,6 +1,6 @@
 -- Master OUI Database Import
--- Generated: 2026-12-21T10:11:17.441Z
--- Total Entries: 59769
+-- Generated: 2027-01-01T10:46:08.032Z
+-- Total Entries: 59872
 
 CREATE TABLE IF NOT EXISTS oui_registry (
   oui TEXT PRIMARY KEY,
@@ -911,7 +911,6 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('68:F0:D0', 'SkyBell Technologies Inc.', 'MA-L', 'SkyBellTechn', 'Camera', '2021-05-13', '1 Jenner  Irvine CA US 92618', 'IEEE+Wireshark+Nmap', 'SkyBell Technologies Inc.', 'current', NULL, NULL),
   ('FC:A8:9B', 'Texas Instruments', 'MA-L', 'TexasInstrum', 'IoT', '2021-05-13', '12500 TI Blvd Dallas TX US 75243', 'IEEE+Wireshark+Nmap', 'Texas Instruments', 'current', NULL, NULL),
   ('98:F0:7B', 'Texas Instruments', 'MA-L', 'TexasInstrum', 'IoT', '2021-05-13', '12500 TI Blvd Dallas TX US 75243', 'IEEE+Wireshark+Nmap', 'Texas Instruments', 'current', NULL, NULL),
-  ('CC:89:6C', 'GN Hearing', 'MA-L', 'GNHearing', 'Medical', '2021-04-25', 'Lautrupbjerg 7 Ballerup  DK 2750', 'IEEE+Wireshark+Nmap', 'GN Hearing A/S', 'current', NULL, NULL),
   ('A4:FF:95', 'Nokia', 'MA-L', 'Nokia', 'Router', '2021-05-01', '600 March Road Kanata Ontario CA K2K 2E6', 'IEEE+Wireshark+Nmap', 'Nokia', 'current', NULL, NULL),
   ('D4:73:50', 'DBG Commnunications Technology Co., Ltd.', 'MA-L', 'DBGCommnunic', NULL, '2021-04-30', 'Building A, No. 5 (DBG Factory), Yongda Road, Xiangshui River,West District of Daya Bay Huizhou Guangdong CN 516083 ', 'IEEE+Wireshark+Nmap', 'DBG Commnunications Technology Co., Ltd.', 'current', NULL, NULL),
   ('70:DA:17', 'Austrian Audio GmbH', 'MA-L', 'AustrianAudi', 'Audio', '2021-04-30', 'Eitnergasse 15 Vienna Vienna AT 1230', 'IEEE+Wireshark+Nmap', 'Austrian Audio GmbH', 'current', NULL, NULL),
@@ -1026,11 +1025,11 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('A0:70:B7', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2021-01-14', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark+Nmap', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
   ('78:B5:54', 'Huawei', 'MA-L', 'HuaweiDevice', 'Phone', '2021-01-14', 'No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 ', 'IEEE+Wireshark+Nmap', 'Huawei Device Co., Ltd.', 'current', NULL, NULL),
   ('68:9E:6A', 'Huawei', 'MA-L', 'HuaweiDevice', 'Phone', '2021-01-14', 'No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 ', 'IEEE+Wireshark+Nmap', 'Huawei Device Co., Ltd.', 'current', NULL, NULL),
-  ('28:2B:96', 'Huawei', 'MA-L', 'HuaweiDevice', 'Phone', '2021-01-14', 'No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 ', 'IEEE+Wireshark+Nmap', 'Huawei Device Co., Ltd.', 'current', NULL, NULL);
+  ('28:2B:96', 'Huawei', 'MA-L', 'HuaweiDevice', 'Phone', '2021-01-14', 'No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 ', 'IEEE+Wireshark+Nmap', 'Huawei Device Co., Ltd.', 'current', NULL, NULL),
+  ('A4:39:B6', 'SHENZHEN PEIZHE MICROELECTRONICS CO .LTD', 'MA-L', 'PeizheMicroe', NULL, '2021-01-13', '1110 Nanshan Street, Nanshan District, Shenzhen, China Petroleum Building 2012 Shenzhen  CN 518000 ', 'IEEE+Wireshark+Nmap', 'SHENZHEN PEIZHE MICROELECTRONICS CO .LTD', 'current', NULL, NULL);
 
 -- Batch 3 (500 entries)
 INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
-  ('A4:39:B6', 'SHENZHEN PEIZHE MICROELECTRONICS CO .LTD', 'MA-L', 'PeizheMicroe', NULL, '2021-01-13', '1110 Nanshan Street, Nanshan District, Shenzhen, China Petroleum Building 2012 Shenzhen  CN 518000 ', 'IEEE+Wireshark+Nmap', 'SHENZHEN PEIZHE MICROELECTRONICS CO .LTD', 'current', NULL, NULL),
   ('00:04:AD', 'Malibu Networks', 'MA-L', 'MalibuNetwor', NULL, '2000-12-04', '26637 Agoura Rd. Calabasas CA US 91302', 'IEEE+Wireshark+Nmap', 'Malibu Networks', 'current', NULL, NULL),
   ('00:26:18', 'ASUS', 'MA-L', 'ASUSTekCOMPU', 'Router', '2009-05-03', '15,Li-Te Rd.,Peitou,Taipei 112 ,Taiwan Taipei Taiwan TW 112 ', 'IEEE+Wireshark+Nmap', 'ASUSTek COMPUTER INC.', 'current', NULL, NULL),
   ('CC:33:31', 'Texas Instruments', 'MA-L', 'TexasInstrum', 'IoT', '2021-01-14', '12500 TI Blvd Dallas TX US 75243', 'IEEE+Wireshark+Nmap', 'Texas Instruments', 'current', NULL, NULL),
@@ -1529,11 +1528,11 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('D8:97:90', 'Commonwealth Scientific and Industrial Research Organisation', 'MA-L', 'Commonwealth', NULL, '2019-06-25', 'GPO Box 1700 Canberra ACT AU 2601', 'IEEE+Wireshark+Nmap', 'Commonwealth Scientific and Industrial Research Organisation', 'current', NULL, NULL),
   ('40:55:82', 'Nokia', 'MA-L', 'Nokia', 'Router', '2019-06-18', '600 March Road Kanata Ontario CA K2K 2E6', 'IEEE+Wireshark+Nmap', 'Nokia', 'current', NULL, NULL),
   ('A4:E3:1B', 'Nokia', 'MA-L', 'Nokia', 'Router', '2019-06-18', '600 March Road Kanata Ontario CA K2K 2E6', 'IEEE+Wireshark+Nmap', 'Nokia', 'current', NULL, NULL),
-  ('B8:A5:8D', 'Axe Group Holdings Limited', 'MA-L', 'AxeGroupHold', NULL, '2019-06-18', 'Road Town tortola  VG VG1110', 'IEEE+Wireshark+Nmap', 'Axe Group Holdings Limited', 'current', NULL, NULL);
+  ('B8:A5:8D', 'Axe Group Holdings Limited', 'MA-L', 'AxeGroupHold', NULL, '2019-06-18', 'Road Town tortola  VG VG1110', 'IEEE+Wireshark+Nmap', 'Axe Group Holdings Limited', 'current', NULL, NULL),
+  ('50:CE:E3', 'Gigafirm.co.LTD', 'MA-L', 'Gigafirm', NULL, '2019-06-18', '3-21-8,kisonishi machida-city tokyo JP 1940037 ', 'IEEE+Wireshark+Nmap', 'Gigafirm.co.LTD', 'current', NULL, NULL);
 
 -- Batch 4 (500 entries)
 INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
-  ('50:CE:E3', 'Gigafirm.co.LTD', 'MA-L', 'Gigafirm', NULL, '2019-06-18', '3-21-8,kisonishi machida-city tokyo JP 1940037 ', 'IEEE+Wireshark+Nmap', 'Gigafirm.co.LTD', 'current', NULL, NULL),
   ('F4:97:C2', 'Nebulon Inc', 'MA-L', 'Nebulon', 'Storage', '2019-06-14', '3089 Skyway Court Fremont CA US 94539', 'IEEE+Wireshark+Nmap', 'Nebulon Inc', 'current', NULL, NULL),
   ('30:FB:B8', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2019-06-13', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark+Nmap', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
   ('F4:BD:9E', 'Cisco', 'MA-L', 'Cisco', 'Access Point', '2019-07-01', '80 West Tasman Drive San Jose CA US 94568', 'IEEE+Wireshark+Nmap', 'Cisco Systems, Inc', 'current', NULL, NULL),
@@ -2032,11 +2031,11 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('80:35:C1', 'Xiaomi', 'MA-L', 'XiaomiCommun', 'Phone', '2017-12-20', 'The Rainbow City of China Resources NO.68, Qinghe Middle Street Haidian District, Beijing CN 100085 ', 'IEEE+Wireshark+Nmap', 'Xiaomi Communications Co Ltd', 'current', NULL, NULL),
   ('9C:E8:95', 'New H3C Technologies Co., Ltd', 'MA-L', 'NewH3CTechno', 'Access Point', '2017-12-30', '466 Changhe Road, Binjiang District Hangzhou Zhejiang CN 310052 ', 'IEEE+Wireshark+Nmap', 'New H3C Technologies Co., Ltd', 'current', NULL, NULL),
   ('00:58:3F', 'PC Aquarius', 'MA-L', 'PCAquarius', NULL, '2017-12-27', 'Comcity Office Park, Kievskoe shosse, est.6, bld. 1, Rumyantsevo, Moscow, 108811, RF Moscow  RU 108811 ', 'IEEE+Wireshark+Nmap', 'PC Aquarius', 'current', NULL, NULL),
-  ('90:3D:68', 'G-Printec, Inc.', 'MA-L', 'GPrintec', 'Printer', '2017-12-27', 'Kawasaki Tech Center 5F, 580-16, Horikawacho Saiwai-ku, Kawasaki-shi Kanagawa JP 212-0013 ', 'IEEE+Wireshark+Nmap', 'G-Printec, Inc.', 'current', NULL, NULL);
+  ('90:3D:68', 'G-Printec, Inc.', 'MA-L', 'GPrintec', 'Printer', '2017-12-27', 'Kawasaki Tech Center 5F, 580-16, Horikawacho Saiwai-ku, Kawasaki-shi Kanagawa JP 212-0013 ', 'IEEE+Wireshark+Nmap', 'G-Printec, Inc.', 'current', NULL, NULL),
+  ('10:94:BB', 'Apple', 'MA-L', 'Apple', 'Phone', '2017-12-23', '1 Infinite Loop Cupertino CA US 95014', 'IEEE+Wireshark+Nmap', 'Apple, Inc.', 'current', NULL, NULL);
 
 -- Batch 5 (500 entries)
 INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
-  ('10:94:BB', 'Apple', 'MA-L', 'Apple', 'Phone', '2017-12-23', '1 Infinite Loop Cupertino CA US 95014', 'IEEE+Wireshark+Nmap', 'Apple, Inc.', 'current', NULL, NULL),
   ('08:DF:CB', 'Systrome Networks', 'MA-L', 'SystromeNetw', NULL, '2017-12-20', 'Sohna Road Gurgaon Haryana IN 122018', 'IEEE+Wireshark+Nmap', 'Systrome Networks', 'current', NULL, NULL),
   ('A4:93:3F', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2017-12-20', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark+Nmap', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
   ('34:E8:94', 'TP-Link', 'MA-L', 'TpLinkTechno', 'Router', '2017-12-23', 'Building 24(floors 1,3,4,5)and 28(floors 1-4)Central Science and Technology Park,Shennan Road,Nanshan Shenzhen Guangdong CN 518057 ', 'IEEE+Wireshark+Nmap', 'TP-LINK TECHNOLOGIES CO.,LTD.', 'current', NULL, NULL),
@@ -2535,11 +2534,11 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('44:4E:1A', 'Samsung Electronics', 'MA-L', 'SamsungElect', 'Phone', '2010-02-06', '#94-1, Imsoo-Dong Gumi Gyeongbuk KR 730-350 ', 'IEEE+Wireshark+Nmap', 'Samsung Electronics Co.,Ltd', 'current', NULL, 'Samsung Electronics Co.,Ltd | 5481 | Samsung Electronics Co.,Ltd'),
   ('00:23:41', 'Vanderbilt International (SWE) AB', 'MA-L', 'VanderbiltIn', 'Smart Home', '2008-10-08', 'Englundavaegen 7 Solna  SE SE-171 41', 'IEEE+Wireshark+Nmap', 'Vanderbilt International (SWE) AB', 'current', NULL, 'Siemens Building Technologies Fire & Security Products GmbH & Co. oHG | Siemens AG | Siemens AG, Infrastructure & Cities Sector, Building Technologies Division | Siemens AB, Infrastructure & Cities, Building Technologies Division, IC BT SSP SP BA PR | Vanderbilt International (SWE) AB'),
   ('40:7C:7D', 'Nokia', 'MA-L', 'Nokia', 'Router', '2016-06-09', '600 March Road Kanata Ontario CA K2K 2E6', 'IEEE+Wireshark+Nmap', 'Nokia', 'current', NULL, NULL),
-  ('24:59:0B', 'White Sky Inc. Limited', 'MA-L', 'WhiteSky', NULL, '2016-06-08', 'Floor 5, Building 1, No. 6, Lane 365, Xinhua Road Shanghai  CN 200052 ', 'IEEE+Wireshark+Nmap', 'White Sky Inc. Limited', 'current', NULL, NULL);
+  ('24:59:0B', 'White Sky Inc. Limited', 'MA-L', 'WhiteSky', NULL, '2016-06-08', 'Floor 5, Building 1, No. 6, Lane 365, Xinhua Road Shanghai  CN 200052 ', 'IEEE+Wireshark+Nmap', 'White Sky Inc. Limited', 'current', NULL, NULL),
+  ('14:33:65', 'TEM Mobile Limited', 'MA-L', 'TEMMobile', NULL, '2016-06-08', 'RM1703, North Block, Cangsong Building, Tairan 6 road, Futian District, Shenzhen. Shenzhen Guangdong CN 518000 ', 'IEEE+Wireshark+Nmap', 'TEM Mobile Limited', 'current', NULL, NULL);
 
 -- Batch 6 (500 entries)
 INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
-  ('14:33:65', 'TEM Mobile Limited', 'MA-L', 'TEMMobile', NULL, '2016-06-08', 'RM1703, North Block, Cangsong Building, Tairan 6 road, Futian District, Shenzhen. Shenzhen Guangdong CN 518000 ', 'IEEE+Wireshark+Nmap', 'TEM Mobile Limited', 'current', NULL, NULL),
   ('D8:EC:5E', 'Belkin', 'MA-L', 'BelkinIntern', 'Router', '2020-12-10', '12045 East Waterfront Drive Playa Vista null US 90094', 'IEEE+Wireshark+Nmap', 'Belkin International Inc.', 'current', NULL, NULL),
   ('E8:9F:80', 'Belkin', 'MA-L', 'BelkinIntern', 'Router', '2020-06-21', '12045 East Waterfront Drive Playa Vista null US 90094', 'IEEE+Wireshark+Nmap', 'Belkin International Inc.', 'current', NULL, NULL),
   ('00:50:CB', 'Bucher Automation AG', 'MA-L', 'BucherAutoma', 'Industrial', '2000-09-08', 'GRAETERSTRASSE 2 Ludwigsburg  DE 71642', 'IEEE+Wireshark+Nmap', 'Bucher Automation AG', 'current', NULL, 'JETTER | Bucher Automation AG'),
@@ -3038,11 +3037,11 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('04:78:63', 'Shanghai MXCHIP Information Technology Co., Ltd.', 'MA-L', 'MXCHIPInform', NULL, '2015-09-30', '9th Floor, No. 5 Building, 2145 Jinshajiang Rd., Putuo District Shanghai  CN 200333 ', 'IEEE+Wireshark+Nmap', 'Shanghai MXCHIP Information Technology Co., Ltd.', 'current', NULL, NULL),
   ('80:6A:B0', 'Shenzhen TINNO Mobile Technology Corp.', 'MA-L', 'TINNOMobileT', 'Phone', '2014-12-06', 'Building, No.33, Xiandong Rd, Xili Nanshan District, Shenzhen PRC CN 518053 ', 'IEEE+Wireshark+Nmap', 'Shenzhen TINNO Mobile Technology Corp.', 'current', NULL, 'Tinno Mobile Technology Corp | Shenzhen TINNO Mobile Technology Corp.'),
   ('48:AD:08', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2015-09-25', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark+Nmap', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
-  ('3C:5A:B4', 'Google', 'MA-L', 'Google', 'Router', '2014-06-14', '1600 Amphitheatre Parkway Mountain View  US 94043', 'IEEE+Wireshark+Nmap', 'Google, Inc.', 'current', NULL, 'Google | Google, Inc.');
+  ('3C:5A:B4', 'Google', 'MA-L', 'Google', 'Router', '2014-06-14', '1600 Amphitheatre Parkway Mountain View  US 94043', 'IEEE+Wireshark+Nmap', 'Google, Inc.', 'current', NULL, 'Google | Google, Inc.'),
+  ('F4:F5:E8', 'Google', 'MA-L', 'Google', 'Router', '2014-03-12', '1600 Amphitheatre Parkway Mountain View  US 94043', 'IEEE+Wireshark+Nmap', 'Google, Inc.', 'current', NULL, 'Google | Google, Inc.');
 
 -- Batch 7 (500 entries)
 INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
-  ('F4:F5:E8', 'Google', 'MA-L', 'Google', 'Router', '2014-03-12', '1600 Amphitheatre Parkway Mountain View  US 94043', 'IEEE+Wireshark+Nmap', 'Google, Inc.', 'current', NULL, 'Google | Google, Inc.'),
   ('94:EB:2C', 'Google', 'MA-L', 'Google', 'Router', '2013-08-17', '1600 Amphitheatre Parkway Mountain View  US 94043', 'IEEE+Wireshark+Nmap', 'Google, Inc.', 'current', NULL, 'Google Inc. | Google, Inc.'),
   ('4C:FB:45', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2015-09-25', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan Guangdong CN 523808  ', 'IEEE+Wireshark+Nmap', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
   ('00:9A:CD', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2015-09-25', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan Guangdong CN 523808  ', 'IEEE+Wireshark+Nmap', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
@@ -3541,11 +3540,11 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('68:78:48', 'WESTUNITIS CO., LTD.', 'MA-L', 'Westunitis', NULL, '2013-11-22', '29F Grand Front Osaka Tower-A, 4-20, Ofukacho, Osaka Kita-ku JP 530-0011 ', 'IEEE+Wireshark+Nmap', 'WESTUNITIS CO., LTD.', 'current', NULL, 'Westunitis Co., Ltd. | WESTUNITIS CO., LTD.'),
   ('48:D0:CF', 'Universal Electronics', 'MA-L', 'UniversalEle', NULL, '2013-11-22', '201 E. Sandpointe Ave Santa Ana CA US 92707', 'IEEE+Wireshark+Nmap', 'Universal Electronics, Inc.', 'current', NULL, NULL),
   ('DC:C7:93', 'Nokia (mobile phones, legacy)', 'MA-L', 'Nokia', 'Router', '2013-11-19', 'Joensuunkatu 7 Salo N.A. FI 24101', 'IEEE+Wireshark+Nmap', 'Nokia Corporation', 'current', NULL, NULL),
-  ('44:48:91', 'HDMI Licensing, LLC', 'MA-L', 'HDMILicensin', NULL, '2013-11-19', '1140 East Arques, Suite 100 Sunnyvale CA US 94085 ', 'IEEE+Wireshark+Nmap', 'HDMI Licensing, LLC', 'current', NULL, NULL);
+  ('44:48:91', 'HDMI Licensing, LLC', 'MA-L', 'HDMILicensin', NULL, '2013-11-19', '1140 East Arques, Suite 100 Sunnyvale CA US 94085 ', 'IEEE+Wireshark+Nmap', 'HDMI Licensing, LLC', 'current', NULL, NULL),
+  ('FC:92:3B', 'Nokia (mobile phones, legacy)', 'MA-L', 'Nokia', 'Router', '2013-11-19', 'Joensuunkatu 7 Salo N.A. FI 24101', 'IEEE+Wireshark+Nmap', 'Nokia Corporation', 'current', NULL, NULL);
 
 -- Batch 8 (500 entries)
 INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
-  ('FC:92:3B', 'Nokia (mobile phones, legacy)', 'MA-L', 'Nokia', 'Router', '2013-11-19', 'Joensuunkatu 7 Salo N.A. FI 24101', 'IEEE+Wireshark+Nmap', 'Nokia Corporation', 'current', NULL, NULL),
   ('E0:3F:49', 'ASUS', 'MA-L', 'ASUSTekCOMPU', 'Router', '2013-11-16', '15,Li-Te Rd., Peitou, Taipei 112, Taiwan Taipei Taiwan TW 112 ', 'IEEE+Wireshark+Nmap', 'ASUSTek COMPUTER INC.', 'current', NULL, NULL),
   ('28:65:6B', 'Keystone Microtech Corporation', 'MA-L', 'KeystoneMicr', NULL, '2013-12-14', '9F., No.255, Dong Sec. 1, Jhubei City, Hsinchu County  TW 302 ', 'IEEE+Wireshark+Nmap', 'Keystone Microtech Corporation', 'current', NULL, NULL),
   ('CC:9F:35', 'Transbit Sp. z o.o.', 'MA-L', 'TransbitSp', NULL, '2013-12-14', 'Przyczolkowa 109A Warsaw   PL 02-968', 'IEEE+Wireshark+Nmap', 'Transbit Sp. z o.o.', 'current', NULL, NULL),
@@ -4044,11 +4043,11 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('34:A5:5D', 'TECHNOSOFT INTERNATIONAL SRL', 'MA-L', 'TechnosoftIn', NULL, '2011-05-05', 'RO6640904  Bucuresti - Sector 6 RO 061992', 'IEEE+Wireshark+Nmap', 'TECHNOSOFT INTERNATIONAL SRL', 'current', NULL, NULL),
   ('4C:77:4F', 'Embedded Wireless Labs', 'MA-L', 'EmbeddedWire', NULL, '2011-05-04', '702 Level 7 Uptown 2 No.2  Petaling Jaya Selangor MY 47400', 'IEEE+Wireshark+Nmap', 'Embedded Wireless Labs', 'current', NULL, NULL),
   ('EC:BD:09', 'FUSION Electronics Ltd', 'MA-L', 'FUSIONElectr', 'Automotive', '2011-05-11', 'PO Box 137 - 142 Auckland  NZ 1151', 'IEEE+Wireshark+Nmap', 'FUSION Electronics Ltd', 'current', NULL, NULL),
-  ('94:46:96', 'BaudTec Corporation', 'MA-L', 'BaudTec', NULL, '2011-05-11', '12F, No.181, Sec.1.Tatung Rd. Hsi-chih Taipei TW 221 ', 'IEEE+Wireshark+Nmap', 'BaudTec Corporation', 'current', NULL, NULL);
+  ('94:46:96', 'BaudTec Corporation', 'MA-L', 'BaudTec', NULL, '2011-05-11', '12F, No.181, Sec.1.Tatung Rd. Hsi-chih Taipei TW 221 ', 'IEEE+Wireshark+Nmap', 'BaudTec Corporation', 'current', NULL, NULL),
+  ('54:84:7B', 'Digital Devices GmbH', 'MA-L', 'DigitalDevic', 'Audio', '2011-05-10', 'Moewestr 45 A Muenchen  DE 81827', 'IEEE+Wireshark+Nmap', 'Digital Devices GmbH', 'current', NULL, NULL);
 
 -- Batch 9 (500 entries)
 INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
-  ('54:84:7B', 'Digital Devices GmbH', 'MA-L', 'DigitalDevic', 'Audio', '2011-05-10', 'Moewestr 45 A Muenchen  DE 81827', 'IEEE+Wireshark+Nmap', 'Digital Devices GmbH', 'current', NULL, NULL),
   ('84:3F:4E', 'Tri-Tech Manufacturing, Inc.', 'MA-L', 'TriTechManuf', 'TV', '2011-05-21', '333 Turbine Drive Rapid City SD US 57703', 'IEEE+Wireshark+Nmap', 'Tri-Tech Manufacturing, Inc.', 'current', NULL, NULL),
   ('C8:32:32', 'Hunting Innova', 'MA-L', 'HuntingInnov', NULL, '2011-05-20', '8383 N Sam Houston Pkwy West Houston Texas US 77064', 'IEEE+Wireshark+Nmap', 'Hunting Innova', 'current', NULL, NULL),
   ('D4:53:AF', 'VIGO System S.A.', 'MA-L', 'VIGOSystem', NULL, '2011-05-28', '129/133 Poznanska str Ozarow Mazowiecki Mazowieckie PL 05-850', 'IEEE+Wireshark+Nmap', 'VIGO System S.A.', 'current', NULL, NULL),
@@ -4547,11 +4546,11 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('00:23:3F', 'Purechoice Inc', 'MA-L', 'Purechoice', 'Smart Home', '2008-10-08', '11481 Rupp Drive Burnsville MN US 55337', 'IEEE+Wireshark+Nmap', 'Purechoice Inc', 'current', NULL, NULL),
   ('00:22:CB', 'IONODES Inc.', 'MA-L', 'IONODES', NULL, '2008-07-19', '4001 boulevard Industriel Laval Quebec CA H7L4S3', 'IEEE+Wireshark+Nmap', 'IONODES Inc.', 'current', NULL, NULL),
   ('00:22:C6', 'Sutus Inc', 'MA-L', 'Sutus', NULL, '2008-07-19', '301-3999 Henning Drive Burnaby British Columbia CA V5C 6P9', 'IEEE+Wireshark+Nmap', 'Sutus Inc', 'current', NULL, NULL),
-  ('00:22:C0', 'Shenzhen Forcelink Electronic Co, Ltd', 'MA-L', 'ForcelinkEle', NULL, '2008-07-19', '2nd and 3rd floor, Hasse manufacture building, Hasee industrial park Shenzhen Guangdong CN 518112 ', 'IEEE+Wireshark+Nmap', 'Shenzhen Forcelink Electronic Co, Ltd', 'current', NULL, NULL);
+  ('00:22:C0', 'Shenzhen Forcelink Electronic Co, Ltd', 'MA-L', 'ForcelinkEle', NULL, '2008-07-19', '2nd and 3rd floor, Hasse manufacture building, Hasee industrial park Shenzhen Guangdong CN 518112 ', 'IEEE+Wireshark+Nmap', 'Shenzhen Forcelink Electronic Co, Ltd', 'current', NULL, NULL),
+  ('00:22:96', 'LinoWave Corporation', 'MA-L', 'LinoWave', NULL, '2008-06-21', '1001-101 Champlain Avenue Burlington Ontario CA L7L 5Z4', 'IEEE+Wireshark+Nmap', 'LinoWave Corporation', 'current', NULL, NULL);
 
 -- Batch 10 (500 entries)
 INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
-  ('00:22:96', 'LinoWave Corporation', 'MA-L', 'LinoWave', NULL, '2008-06-21', '1001-101 Champlain Avenue Burlington Ontario CA L7L 5Z4', 'IEEE+Wireshark+Nmap', 'LinoWave Corporation', 'current', NULL, NULL),
   ('00:22:CD', 'Ared Technology Co., Ltd.', 'MA-L', 'AredTechnolo', NULL, '2008-07-19', '6F-8 No.83 Sec.1, Nankan Rd. Luzhu Shiang Taoyuan County Taiwan TW 33859 ', 'IEEE+Wireshark+Nmap', 'Ared Technology Co., Ltd.', 'current', NULL, NULL),
   ('00:22:CC', 'SciLog, Inc.', 'MA-L', 'SciLog', NULL, '2008-07-19', '8845 South Greenview Drive Middleton Wisconsin US 53562', 'IEEE+Wireshark+Nmap', 'SciLog, Inc.', 'current', NULL, NULL),
   ('00:22:EB', 'Data Respons A/S', 'MA-L', 'DataRespons', NULL, '2008-07-30', 'Ellekær 6 Herlev  DK 2730', 'IEEE+Wireshark+Nmap', 'Data Respons A/S', 'current', NULL, NULL),
@@ -5050,11 +5049,11 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('00:15:5E', 'Morgan Stanley', 'MA-L', 'MorganStanle', NULL, '2005-08-04', '750 7th Avenue New York NY US 10019', 'IEEE+Wireshark+Nmap', 'Morgan Stanley', 'current', NULL, NULL),
   ('00:15:02', 'BETA tech', 'MA-L', 'BETAtech', NULL, '2005-06-25', '15 rue d''apollo L''UNION  FR 31240', 'IEEE+Wireshark+Nmap', 'BETA tech', 'current', NULL, NULL),
   ('00:14:FD', 'Thecus Technology Corp.', 'MA-L', 'ThecusTechno', 'Storage', '2005-06-25', '15F.,No. 79,Sec. 1,Sintai 5th RD., Sijhih City Taipei County TW 221 ', 'IEEE+Wireshark+Nmap', 'Thecus Technology Corp.', 'current', NULL, NULL),
-  ('00:14:FC', 'Extandon, Inc.', 'MA-L', 'Extandon', NULL, '2005-06-25', '39350 Civic Center Drive Ste. 160 Fremont CA US 94538', 'IEEE+Wireshark+Nmap', 'Extandon, Inc.', 'current', NULL, NULL);
+  ('00:14:FC', 'Extandon, Inc.', 'MA-L', 'Extandon', NULL, '2005-06-25', '39350 Civic Center Drive Ste. 160 Fremont CA US 94538', 'IEEE+Wireshark+Nmap', 'Extandon, Inc.', 'current', NULL, NULL),
+  ('00:14:F8', 'Cisco SPVTG (Scientific Atlanta)', 'MA-L', 'ScientificAt', NULL, '2005-06-19', '5030 Sugarloaf Parkway Lawrenceville Ga US 30042', 'IEEE+Wireshark+Nmap', 'Scientific Atlanta', 'current', NULL, NULL);
 
 -- Batch 11 (500 entries)
 INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
-  ('00:14:F8', 'Cisco SPVTG (Scientific Atlanta)', 'MA-L', 'ScientificAt', NULL, '2005-06-19', '5030 Sugarloaf Parkway Lawrenceville Ga US 30042', 'IEEE+Wireshark+Nmap', 'Scientific Atlanta', 'current', NULL, NULL),
   ('00:14:F7', 'CREVIS Co., LTD', 'MA-L', 'CREVIS', NULL, '2005-06-19', '157-1, Hagal-Dong Youngin Kyungki KR 446930 ', 'IEEE+Wireshark+Nmap', 'CREVIS Co., LTD', 'current', NULL, 'Crevis | CREVIS Co., LTD'),
   ('00:15:0F', 'mingjong', 'MA-L', 'mingjong', NULL, '2005-06-25', '8F,NO.1,LANE 16,SZE CHUAN ROAD,SEC.2,PANCHIAO CITY. TAIPEI  TW 220 ', 'IEEE+Wireshark+Nmap', 'mingjong', 'current', NULL, NULL),
   ('00:15:0B', 'SAGE INFOTECH LTD.', 'MA-L', 'SageInfotech', NULL, '2005-06-25', '3F, No30, INDUSTRY E. 9TH RD.,SCIENCE-BASED HSIN-CHU TAIWAN TW 300 ', 'IEEE+Wireshark+Nmap', 'SAGE INFOTECH LTD.', 'current', NULL, 'SAGE INFOTECH LED. | SAGE INFOTECH LTD.'),
@@ -5553,11 +5552,11 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('00:08:21', 'Cisco', 'MA-L', 'Cisco', 'Access Point', '2001-12-14', '80 West Tasman Drive San Jose CA US 94568', 'IEEE+Wireshark+Nmap', 'Cisco Systems, Inc', 'current', NULL, 'Cisco Systems Inc. | CISCO SYSTEMS, INC. | Cisco Systems Inc. | CISCO SYSTEMS, INC. | Cisco Systems, Inc'),
   ('00:08:22', 'InPro Comm', 'MA-L', 'InProComm', NULL, '2001-12-14', '11F, No. 93 Shuei-Yuan Street   TW  ', 'IEEE+Wireshark+Nmap', 'InPro Comm', 'current', NULL, NULL),
   ('00:08:1D', 'Ipsil, Incorporated', 'MA-L', 'Ipsil', NULL, '2001-12-14', '7945 MacArthur Blvd. Cabin John MD US 20818', 'IEEE+Wireshark+Nmap', 'Ipsil, Incorporated', 'current', NULL, NULL),
-  ('00:08:23', 'TEXA', 'MA-L', 'Texa', NULL, '2001-12-14', 'Nara Bldg. 3F, 2-2-8 Shin-Yokohama,   JP 222-0033 ', 'IEEE+Wireshark+Nmap', 'Texa Corp.', 'current', NULL, NULL);
+  ('00:08:23', 'TEXA', 'MA-L', 'Texa', NULL, '2001-12-14', 'Nara Bldg. 3F, 2-2-8 Shin-Yokohama,   JP 222-0033 ', 'IEEE+Wireshark+Nmap', 'Texa Corp.', 'current', NULL, NULL),
+  ('00:08:28', 'Koei Engineering Ltd.', 'MA-L', 'KoeiEngineer', 'Smart Home', '2001-12-14', '3-40, 5-Chome Osaku  JP 547-0026 ', 'IEEE+Wireshark+Nmap', 'Koei Engineering Ltd.', 'current', NULL, NULL);
 
 -- Batch 12 (500 entries)
 INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
-  ('00:08:28', 'Koei Engineering Ltd.', 'MA-L', 'KoeiEngineer', 'Smart Home', '2001-12-14', '3-40, 5-Chome Osaku  JP 547-0026 ', 'IEEE+Wireshark+Nmap', 'Koei Engineering Ltd.', 'current', NULL, NULL),
   ('00:08:2D', 'Indus Teqsite Private Limited', 'MA-L', 'IndusTeqsite', NULL, '2001-12-14', '#7, Arya Gowder Road, Tamil Nadu  IN 600033 ', 'IEEE+Wireshark+Nmap', 'Indus Teqsite Private Limited', 'current', NULL, NULL),
   ('00:08:20', 'Cisco', 'MA-L', 'Cisco', 'Access Point', '2001-12-14', '80 West Tasman Drive San Jose CA US 94568', 'IEEE+Wireshark+Nmap', 'Cisco Systems, Inc', 'current', NULL, 'Cisco Systems Inc. | CISCO SYSTEMS, INC. | Cisco Systems Inc. | CISCO SYSTEMS, INC. | Cisco Systems, Inc'),
   ('00:08:24', 'Nuance Document Imaging', 'MA-L', 'NuanceDocume', NULL, '2001-12-14', '8390 Mayrand Street Montreal  Quebec CA H4P 2C9', 'IEEE+Wireshark+Nmap', 'Nuance Document Imaging', 'current', NULL, 'Promatek Industries Ltd. | Copitrak Inc | Nuance Document Imaging'),
@@ -6056,11 +6055,11 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('00:50:C5', 'ADS Technologies, Inc.', 'MA-L', 'ADSTechnolog', NULL, '2000-09-08', '12627 Hiddencreek Way Cerritos CA US 90703', 'IEEE+Wireshark+Nmap', 'ADS Technologies, Inc', 'current', NULL, 'ADS TECHNOLOGIES, INC. | ADS Technologies, Inc'),
   ('00:50:8E', 'OPTIMATION, INC.', 'MA-L', 'Optimation', NULL, '2000-09-08', 'P.O. BOX 14357 HUNTSVILLE AL US 35815', 'IEEE+Wireshark+Nmap', 'OPTIMATION, INC.', 'current', NULL, NULL),
   ('00:50:28', 'AVAL COMMUNICATIONS', 'MA-L', 'AvalCommunic', NULL, '2000-09-08', '1777 NORTH CALIFORNIA BLVD. WALNUT CREEK CA US 94596', 'IEEE+Wireshark+Nmap', 'AVAL COMMUNICATIONS', 'current', NULL, NULL),
-  ('00:50:2F', 'TollBridge Technologies, Inc.', 'MA-L', 'TollBridgeTe', NULL, '2000-09-08', '872 HERMOSA DRIVE SUNNYVALE CA US 94086', 'IEEE+Wireshark+Nmap', 'TollBridge Technologies, Inc.', 'current', NULL, 'TOLLBRIDGE TECHNOLOGIES, INC. | TollBridge Technologies, Inc.');
+  ('00:50:2F', 'TollBridge Technologies, Inc.', 'MA-L', 'TollBridgeTe', NULL, '2000-09-08', '872 HERMOSA DRIVE SUNNYVALE CA US 94086', 'IEEE+Wireshark+Nmap', 'TollBridge Technologies, Inc.', 'current', NULL, 'TOLLBRIDGE TECHNOLOGIES, INC. | TollBridge Technologies, Inc.'),
+  ('00:50:74', 'ADVANCED HI-TECH CORP.', 'MA-L', 'AdvancedHiTe', NULL, '2000-09-08', '1990 EAST GRAND AVE. EL SEGUNDO CA US 90505', 'IEEE+Wireshark+Nmap', 'ADVANCED HI-TECH CORP.', 'current', NULL, NULL);
 
 -- Batch 13 (500 entries)
 INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
-  ('00:50:74', 'ADVANCED HI-TECH CORP.', 'MA-L', 'AdvancedHiTe', NULL, '2000-09-08', '1990 EAST GRAND AVE. EL SEGUNDO CA US 90505', 'IEEE+Wireshark+Nmap', 'ADVANCED HI-TECH CORP.', 'current', NULL, NULL),
   ('00:50:0A', 'IRIS TECHNOLOGIES, INC.', 'MA-L', 'IrisTechnolo', NULL, '2000-09-08', 'WESTMORELAND INDUSRIAL PARK GREENSBURG PA US 15601', 'IEEE+Wireshark+Nmap', 'IRIS TECHNOLOGIES, INC.', 'current', NULL, NULL),
   ('00:50:70', 'Chaintech Computer Co. Ltd', 'MA-L', 'ChaintechCom', 'Computer', '2000-09-08', '5TH F, ALLEY 2, LANE 222  TAIWAN TW R.O.C. ', 'IEEE+Wireshark+Nmap', 'CHAINTECH COMPUTER CO., LTD.', 'current', NULL, NULL),
   ('00:50:3F', 'ANCHOR GAMES', 'MA-L', 'AnchorGames', NULL, '2000-09-08', '815 PILOT ROAD - STE LAS VEGAS NV US 89119', 'IEEE+Wireshark+Nmap', 'ANCHOR GAMES', 'current', NULL, NULL),
@@ -6559,11 +6558,11 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('08:00:0F', 'Mitel', 'MA-L', 'Mitel', 'VoIP', '1998-09-25', '350 LEGGET DRIVE CANADA K2K CA 1X3', 'IEEE+Wireshark+Nmap', 'MITEL CORPORATION', 'current', NULL, NULL),
   ('02:70:B0', 'M/A-COM INC. COMPANIES', 'MA-L', 'MAComCompani', NULL, '2000-09-08', '11717 EXPLORATION LANE GERMANTOWN MD US 20767', 'IEEE+Wireshark+Nmap', 'M/A-COM INC. COMPANIES', 'current', NULL, NULL),
   ('00:00:53', 'COMPUCORP', 'MA-L', 'Compucorp', NULL, '2000-09-08', '2211 MICHIGAN AVENUE SANTA MONICA CA US 90404', 'IEEE+Wireshark+Nmap', 'COMPUCORP', 'current', NULL, NULL),
-  ('08:00:0A', 'NESTAR SYSTEMS INCORPORATED', 'MA-L', 'Nestar', 'Smart Home', '1998-09-25', '2585 EAST BAYSHORE ROAD PALO ALTO CA US 94303', 'IEEE+Wireshark+Nmap', 'NESTAR SYSTEMS INCORPORATED', 'current', NULL, NULL);
+  ('08:00:0A', 'NESTAR SYSTEMS INCORPORATED', 'MA-L', 'Nestar', 'Smart Home', '1998-09-25', '2585 EAST BAYSHORE ROAD PALO ALTO CA US 94303', 'IEEE+Wireshark+Nmap', 'NESTAR SYSTEMS INCORPORATED', 'current', NULL, NULL),
+  ('00:00:04', 'Xerox', 'MA-L', 'Xerox', 'Printer', '2000-09-08', 'M/S 105-50C WEBSTER NY US 14580', 'IEEE+Wireshark+Nmap', 'XEROX CORPORATION', 'current', NULL, NULL);
 
 -- Batch 14 (500 entries)
 INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
-  ('00:00:04', 'Xerox', 'MA-L', 'Xerox', 'Printer', '2000-09-08', 'M/S 105-50C WEBSTER NY US 14580', 'IEEE+Wireshark+Nmap', 'XEROX CORPORATION', 'current', NULL, NULL),
   ('00:DD:0E', 'UNGERMANN-BASS INC.', 'MA-L', 'UngermannBas', NULL, '2000-09-08', '3900 FREEDOM CIRCLE SANTA CLARA CA US 95054', 'IEEE+Wireshark+Nmap', 'UNGERMANN-BASS INC.', 'current', NULL, NULL),
   ('08:00:18', 'PIRELLI FOCOM NETWORKS', 'MA-L', 'PirelliFocom', NULL, '2000-09-08', 'DENTON DRIVE   GB ENGLAND', 'IEEE+Wireshark+Nmap', 'PIRELLI FOCOM NETWORKS', 'current', NULL, NULL),
   ('00:00:A6', 'Network General Corp.', 'MA-L', 'NetworkGener', 'Industrial', '2000-09-08', '1296 B LAWRENCE STATION ROAD SUNNYVALE CA US 94089', 'IEEE+Wireshark+Nmap', 'NETWORK GENERAL CORPORATION', 'current', NULL, NULL),
@@ -6868,7 +6867,6 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('98:08:02', 'ORBIS BV', 'MA-L', 'Orbis', NULL, '2024-04-17', 'de Regge 32 Dronten  NL 8253PG', 'IEEE+Wireshark+Nmap', 'ORBIS BV', 'current', NULL, NULL),
   ('FC:B3:87', 'Leapmotor (Jinhua) New Energy Vehicle Parts Technology Co., Ltd.', 'MA-L', 'LeapmotorNew', 'Automotive', '2024-04-30', 'Room 303, E, Vitality Center, 1098 Jinxing South Street, Wucheng District Jinhua Zhejiang CN 321000 ', 'IEEE+Wireshark+Nmap', 'Leapmotor (Jinhua) New Energy Vehicle Parts Technology Co., Ltd.', 'current', NULL, NULL),
   ('70:35:7B', 'vivo', 'MA-L', 'vivoMobileCo', 'Phone', '2024-04-26', 'No.1, vivo Road, Chang''an Dongguan Guangdong CN 523860 ', 'IEEE+Wireshark+Nmap', 'vivo Mobile Communication Co., Ltd.', 'current', NULL, NULL),
-  ('A8:A9:13', 'GN Hearing', 'MA-L', 'GNHearing', 'Medical', '2024-04-26', 'Lautrupbjerg 7 Ballerup  DK 2750', 'IEEE+Wireshark+Nmap', 'GN Hearing A/S', 'current', NULL, NULL),
   ('BC:29:78', 'Hikvision', 'MA-L', 'PramaHikvisi', 'Camera', '2024-04-26', 'Prama Hikvision India Pvt Ltd, Akurli Cross Road No 1, Kandivali East Mumbai Maharashtra IN 400101 ', 'IEEE+Wireshark+Nmap', 'Prama Hikvision India Private Limited', 'current', NULL, NULL),
   ('14:23:F3', 'Broadcom', 'MA-L', 'Broadcom', NULL, '2024-04-26', '15191 Alton Parkway Irvine CA US 92618', 'IEEE+Wireshark+Nmap', 'Broadcom Limited', 'current', NULL, NULL),
   ('9C:0E:51', 'Schneider Electric', 'MA-L', 'SchneiderEle', 'Industrial', '2024-04-27', '35 Rue Joseph Monier Rueil Malmaison  FR 92500', 'IEEE+Wireshark+Nmap', 'Schneider Electric', 'current', NULL, NULL),
@@ -7062,12 +7060,12 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('54:E4:ED', 'Intel', 'MA-L', 'Intel', 'Laptop', '2024-10-15', 'Lot 8, Jalan Hi-Tech 2/3   Kulim Kedah MY 09000 ', 'IEEE+Wireshark+Nmap', 'Intel Corporate', 'current', NULL, NULL),
   ('38:F0:BB', 'CompuSoft A/S', 'MA-L', 'CompuSoft', NULL, '2024-10-11', 'Sunekær 9 Søndersø  DK 5471', 'IEEE+Wireshark+Nmap', 'CompuSoft A/S', 'current', NULL, NULL),
   ('08:B8:D0', 'Chipsea Technologies (Shenzhen) Corp.', 'MA-L', 'ChipseaTechn', NULL, '2024-10-17', '3 / F, Block A, Building 2, Shenzhen Bay Innovation Technology Center, No.3156 keyuan South Road, Yuehai Street, Nanshan District, Shenzhen Shenzhen Guangdong CN 518000 ', 'IEEE+Wireshark+Nmap', 'Chipsea Technologies (Shenzhen) Corp.', 'current', NULL, NULL),
-  ('00:15:D1', 'CommScope (ARRIS)', 'MA-L', 'Commscope', 'Router', '2005-09-09', '6450 Sequence Drive San Diego CA US 92121', 'IEEE+Wireshark+Nmap', 'Commscope', 'current', NULL, 'ARRIS International | ARRIS Group, Inc. | Commscope');
+  ('00:15:D1', 'CommScope (ARRIS)', 'MA-L', 'Commscope', 'Router', '2005-09-09', '6450 Sequence Drive San Diego CA US 92121', 'IEEE+Wireshark+Nmap', 'Commscope', 'current', NULL, 'ARRIS International | ARRIS Group, Inc. | Commscope'),
+  ('00:00:CA', 'CommScope (ARRIS)', 'MA-L', 'Commscope', 'Router', '2000-09-08', '6450 Sequence Drive San Diego CA US 92121', 'IEEE+Wireshark+Nmap', 'Commscope', 'current', NULL, 'APPLITEK | ARRIS International | ARRIS Group, Inc. | Commscope'),
+  ('00:15:A4', 'CommScope (ARRIS)', 'MA-L', 'Commscope', 'Router', '2005-08-24', '6450 Sequence Drive San Diego CA US 92121', 'IEEE+Wireshark+Nmap', 'Commscope', 'current', NULL, 'ARRIS International | ARRIS Group, Inc. | Commscope');
 
 -- Batch 15 (500 entries)
 INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
-  ('00:00:CA', 'CommScope (ARRIS)', 'MA-L', 'Commscope', 'Router', '2000-09-08', '6450 Sequence Drive San Diego CA US 92121', 'IEEE+Wireshark+Nmap', 'Commscope', 'current', NULL, 'APPLITEK | ARRIS International | ARRIS Group, Inc. | Commscope'),
-  ('00:15:A4', 'CommScope (ARRIS)', 'MA-L', 'Commscope', 'Router', '2005-08-24', '6450 Sequence Drive San Diego CA US 92121', 'IEEE+Wireshark+Nmap', 'Commscope', 'current', NULL, 'ARRIS International | ARRIS Group, Inc. | Commscope'),
   ('00:15:A3', 'CommScope (ARRIS)', 'MA-L', 'Commscope', 'Router', '2005-08-24', '6450 Sequence Drive San Diego CA US 92121', 'IEEE+Wireshark+Nmap', 'Commscope', 'current', NULL, 'ARRIS International | ARRIS Group, Inc. | Commscope'),
   ('00:15:A2', 'CommScope (ARRIS)', 'MA-L', 'Commscope', 'Router', '2005-08-24', '6450 Sequence Drive San Diego CA US 92121', 'IEEE+Wireshark+Nmap', 'Commscope', 'current', NULL, 'ARRIS International | ARRIS Group, Inc. | Commscope'),
   ('00:0F:CC', 'CommScope (ARRIS)', 'MA-L', 'Commscope', 'Router', '2004-03-17', '6450 Sequence Drive San Diego CA US 92121', 'IEEE+Wireshark+Nmap', 'Commscope', 'current', NULL, 'Netopia, Inc. | ARRIS Group, Inc. | Commscope'),
@@ -7565,12 +7563,12 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('3C:24:0A', 'Huawei', 'MA-L', 'HuaweiDevice', 'Phone', '2025-09-17', 'No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 ', 'IEEE+Wireshark+Nmap', 'Huawei Device Co., Ltd.', 'current', NULL, NULL),
   ('E4:AE:E4', 'Tuya', 'MA-L', 'TuyaSmart', 'Smart Home', '2025-09-17', '160 Greentree Drive, Suite 101 Dover DE US 19904 ', 'IEEE+Wireshark+Nmap', 'Tuya Smart Inc.', 'current', NULL, NULL),
   ('0C:EB:25', 'Power Plus Communications AG', 'MA-L', 'PowerPlusCom', NULL, '2025-09-17', 'Dudenstrasse 6 Mannheim  DE 68167', 'IEEE+Wireshark+Nmap', 'Power Plus Communications AG', 'current', NULL, NULL),
-  ('80:48:63', 'Electralsys Networks', 'MA-L', 'ElectralsysN', NULL, '2025-09-18', '45 Bharat Nagar, New Friends Colony NEW DELHI DELHI IN 110025 ', 'IEEE+Wireshark+Nmap', 'Electralsys Networks', 'current', NULL, NULL);
+  ('80:48:63', 'Electralsys Networks', 'MA-L', 'ElectralsysN', NULL, '2025-09-18', '45 Bharat Nagar, New Friends Colony NEW DELHI DELHI IN 110025 ', 'IEEE+Wireshark+Nmap', 'Electralsys Networks', 'current', NULL, NULL),
+  ('7C:CF:4E', 'FINE TRIUMPH TECHNOLOGY CORP.,LTD.', 'MA-L', 'FineTriumphT', NULL, '2025-09-18', 'kihitech Industrial Park,DongChen Town, RuGao,jiangsu RuGao,jiangsu  CN 226571 ', 'IEEE+Wireshark+Nmap', 'FINE TRIUMPH TECHNOLOGY CORP.,LTD.', 'current', NULL, NULL),
+  ('70:F3:95', 'USI (Universal Global Scientific Industrial)', 'MA-L', 'UniversalGlo', NULL, '2010-03-05', '141, LANE 351,SEC.1, TAIPING RD. TSAOTUEN, NANTOU TW 54261 ', 'IEEE+Wireshark+Nmap', 'Universal Global Scientific Industrial., Ltd', 'current', NULL, 'USI | Universal Global Scientific Industrial Co., Ltd. | Universal Global Scientific Industrial., Ltd');
 
 -- Batch 16 (500 entries)
 INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
-  ('7C:CF:4E', 'FINE TRIUMPH TECHNOLOGY CORP.,LTD.', 'MA-L', 'FineTriumphT', NULL, '2025-09-18', 'kihitech Industrial Park,DongChen Town, RuGao,jiangsu RuGao,jiangsu  CN 226571 ', 'IEEE+Wireshark+Nmap', 'FINE TRIUMPH TECHNOLOGY CORP.,LTD.', 'current', NULL, NULL),
-  ('70:F3:95', 'USI (Universal Global Scientific Industrial)', 'MA-L', 'UniversalGlo', NULL, '2010-03-05', '141, LANE 351,SEC.1, TAIPING RD. TSAOTUEN, NANTOU TW 54261 ', 'IEEE+Wireshark+Nmap', 'Universal Global Scientific Industrial., Ltd', 'current', NULL, 'USI | Universal Global Scientific Industrial Co., Ltd. | Universal Global Scientific Industrial., Ltd'),
   ('E0:2A:82', 'USI (Universal Global Scientific Industrial)', 'MA-L', 'UniversalGlo', NULL, '2010-08-28', '141, LANE 351,SEC.1, TAIPING RD. TSAOTUEN, NANTOU TW 54261 ', 'IEEE+Wireshark+Nmap', 'Universal Global Scientific Industrial., Ltd', 'current', NULL, 'USI | Universal Global Scientific Industrial Co., Ltd. | Universal Global Scientific Industrial., Ltd'),
   ('3C:E1:A1', 'USI (Universal Global Scientific Industrial)', 'MA-L', 'UniversalGlo', NULL, '2018-01-09', '141, Lane 351, Taiping Road, Sec.1,Tsao Tuen Nan-Tou Taiwan TW 54261 ', 'IEEE+Wireshark+Nmap', 'Universal Global Scientific Industrial., Ltd', 'current', NULL, 'Universal Global Scientific Industrial Co., Ltd. | Universal Global Scientific Industrial., Ltd'),
   ('8C:3B:4A', 'USI (Universal Global Scientific Industrial)', 'MA-L', 'UniversalGlo', NULL, '2023-04-19', '141, Lane 351, Taiping Road, Sec.1,Tsao Tuen Nan-Tou Taiwan TW 54261 ', 'IEEE+Wireshark+Nmap', 'Universal Global Scientific Industrial., Ltd', 'current', NULL, 'Universal Global Scientific Industrial Co., Ltd. | Universal Global Scientific Industrial., Ltd'),
@@ -7616,7 +7614,6 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('B8:53:84', 'Xiaomi', 'MA-L', 'XiaomiCommun', 'Phone', '2025-10-11', '#019, 9th Floor, Building 6, 33 Xi''erqi Middle Road Beijing Haidian District CN 100085 ', 'IEEE+Wireshark+Nmap', 'Xiaomi Communications Co Ltd', 'current', NULL, NULL),
   ('CC:2D:D2', 'Ruckus Networks', 'MA-L', 'RuckusWirele', 'Access Point', '2025-10-16', '350 West Java Drive Sunnyvale CA US 94089', 'IEEE+Wireshark+Nmap', 'Ruckus Wireless', 'current', NULL, NULL),
   ('B0:D7:DE', 'Hangzhou Linovision Co., Ltd.', 'MA-L', 'Linovision', 'Camera', '2025-10-16', 'No. 181 Wuchang Road   Hangzhou Zhejiang CN 310023', 'IEEE+Wireshark+Nmap', 'Hangzhou Linovision Co., Ltd.', 'current', NULL, NULL),
-  ('98:42:AB', 'GN Hearing', 'MA-L', 'GNHearing', 'Medical', '2025-10-16', 'Lautrupbjerg 7 Ballerup  DK 2750', 'IEEE+Wireshark+Nmap', 'GN Hearing A/S', 'current', NULL, NULL),
   ('5C:33:B1', 'EM Microelectronic', 'MA-L', 'EMMicroelect', NULL, '2025-10-13', 'Rue des Sors 3 Marin-Epagnier Neuchatel CH 2074', 'IEEE+Wireshark+Nmap', 'EM Microelectronic', 'current', NULL, NULL),
   ('E0:FA:5B', 'Arista Networks', 'MA-L', 'AristaNetwor', 'Switch', '2025-10-10', '5453 Great America Parkway Santa Clara CA US 95054', 'IEEE+Wireshark+Nmap', 'Arista Networks', 'current', NULL, NULL),
   ('74:33:36', 'IEEE Registration Authority', 'MA-L', NULL, NULL, '2025-10-10', '445 Hoes Lane Piscataway NJ US 08554', 'IEEE+Nmap', 'IEEE Registration Authority', 'current', NULL, NULL),
@@ -8068,13 +8065,13 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('00:A0:B0', 'I-O DATA, INC.', 'MA-L', 'IOData', 'Storage', '1998-04-22', '24-1, SAKURADA-MACHI KANAZAWA, ISHIKAWA 920  JP na ', 'IEEE+Wireshark+Nmap', 'I-O DATA, INC.', 'current', NULL, 'I-O DATA DEVICE, INC. | I-O DATA DEVICE,INC. | I-O DATA, INC.'),
   ('88:0A:BD', 'Wuhan Nexphoton Technology Co.,Ltd', 'MA-L', 'NexphotonTec', NULL, '2026-07-14', 'Room 312, 3rd Floor, Area C, Guanggu Innovation Industrial Park (Yunke Town),No. 22, Gaoxin 4th Road, East Lake High-Tech Development Zone,Wuhan City, Hubei Province, P.R.China Wuhan Hubei CN 430070 ', 'IEEE+Wireshark', 'Wuhan Nexphoton Technology Co.,Ltd', 'current', NULL, NULL),
   ('5C:E7:53', 'Govee (Shenzhen Intellirocks)', 'MA-L', 'Intellirocks', 'Smart Home', '2025-06-07', 'No. 3301, Block C, Section 1, Chuangzhi Yuncheng Building, Liuxian Avenue,Xili Community, Xili Street, Nanshan District Shenzhen Guangdong CN 518000 ', 'IEEE+Wireshark+Nmap', 'Shenzhen Intellirocks Tech. Co. Ltd.', 'current', NULL, 'Private | Shenzhen Intellirocks Tech. Co. Ltd.'),
-  ('80:9B:31', 'XIN LINK INTERNAITONAL CO LIMITED', 'MA-L', 'XinLinkInter', NULL, '2026-07-15', 'Room 902, 9/F, ONE MIDTOWN, 11 Hoi Shing Road, Tsuen Wan, New Territories, Hong Kong HONGKONG  CN 999077 ', 'IEEE+Wireshark', 'XIN LINK INTERNAITONAL CO LIMITED', 'current', NULL, NULL);
+  ('80:9B:31', 'XIN LINK INTERNAITONAL CO LIMITED', 'MA-L', 'XinLinkInter', NULL, '2026-07-15', 'Room 902, 9/F, ONE MIDTOWN, 11 Hoi Shing Road, Tsuen Wan, New Territories, Hong Kong HONGKONG  CN 999077 ', 'IEEE+Wireshark', 'XIN LINK INTERNAITONAL CO LIMITED', 'current', NULL, NULL),
+  ('90:B3:39', 'Espressif', 'MA-L', 'Espressif', 'IoT', '2026-07-14', 'Vistra Corporate Services Centre, Wickhams Cay II Road Town Tortola VG VG1110 ', 'IEEE+Wireshark', 'Espressif Inc.', 'current', NULL, NULL),
+  ('50:12:5C', 'Sony', 'MA-L', 'Sony', 'TV', '2026-07-14', 'Sony City Osaki 2-10-1 Shinagawa-ku  Tokyo JP 141-8610', 'IEEE+Wireshark', 'Sony Corporation', 'current', NULL, NULL),
+  ('F0:F8:32', 'Google', 'MA-L', 'Google', 'Router', '2026-07-13', '1600 Amphitheatre Parkway Mountain View CA US 94043', 'IEEE+Wireshark', 'Google, Inc.', 'current', NULL, NULL);
 
 -- Batch 17 (500 entries)
 INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
-  ('90:B3:39', 'Espressif', 'MA-L', 'Espressif', 'IoT', '2026-07-14', 'Vistra Corporate Services Centre, Wickhams Cay II Road Town Tortola VG VG1110 ', 'IEEE+Wireshark', 'Espressif Inc.', 'current', NULL, NULL),
-  ('50:12:5C', 'Sony', 'MA-L', 'Sony', 'TV', '2026-07-14', 'Sony City Osaki 2-10-1 Shinagawa-ku  Tokyo JP 141-8610', 'IEEE+Wireshark', 'Sony Corporation', 'current', NULL, NULL),
-  ('F0:F8:32', 'Google', 'MA-L', 'Google', 'Router', '2026-07-13', '1600 Amphitheatre Parkway Mountain View CA US 94043', 'IEEE+Wireshark', 'Google, Inc.', 'current', NULL, NULL),
   ('60:62:9A', 'Juniper Networks', 'MA-L', 'JuniperNetwo', 'Router', '2026-07-09', '1133 Innovation Way Sunnyvale CA US 94089', 'IEEE+Wireshark', 'Juniper Networks', 'current', NULL, NULL),
   ('C0:0A:CA', 'SafeSquare GmbH', 'MA-L', 'SafeSquare', NULL, '2026-07-13', 'Am Graben 2-6 Radevormwald  DE 42477', 'IEEE+Wireshark', 'SafeSquare GmbH', 'current', NULL, NULL),
   ('BC:24:92', 'New H3C Technologies Co., Ltd', 'MA-L', 'NewH3CTechno', 'Access Point', '2026-07-18', '466 Changhe Road, Binjiang District Hangzhou Zhejiang CN 310052 ', 'IEEE+Wireshark', 'New H3C Technologies Co., Ltd', 'current', NULL, NULL),
@@ -8084,119 +8081,120 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('34:47:63', 'Comtrend Corporation', 'MA-L', 'Comtrend', 'Modem', '2026-07-16', '3F-1,10 Lane 609, Chung Hsin Road, Section 5 Taipei Hsien  TW 241  New Taipei City  TW 241 ', 'IEEE+Wireshark', 'Comtrend Corporation', 'current', NULL, NULL),
   ('D8:ED:A8', 'Xiaomi', 'MA-L', 'XiaomiCommun', 'Phone', '2026-07-18', '#019, 9th Floor, Building 6, 33 Xi''erqi Middle Road Beijing Haidian District CN 100085 ', 'IEEE+Wireshark', 'Xiaomi Communications Co Ltd', 'current', NULL, NULL),
   ('1C:25:75', 'Xiaomi', 'MA-L', 'XiaomiCommun', 'Phone', '2026-07-18', '#019, 9th Floor, Building 6, 33 Xi''erqi Middle Road Beijing Haidian District CN 100085 ', 'IEEE+Wireshark', 'Xiaomi Communications Co Ltd', 'current', NULL, NULL),
-  ('6C:D5:52', 'SHENZHEN BILIAN', 'MA-L', 'BilianElectr', NULL, '2025-12-15', 'Room 501, Building 3, No.32 Dafu Road, Zhangge Community, Fucheng Subdistrict, Longhua District, Shenzhen City Guangdong Province CN 518000 ', 'IEEE+Wireshark+Nmap', 'SHENZHEN BILIAN ELECTRONIC CO.，LTD', 'current', NULL, NULL),
   ('CC:64:1A', 'SHENZHEN BILIAN', 'MA-L', 'BilianElectr', NULL, '2024-01-26', 'Room 501, Building 3, No.32 Dafu Road, Zhangge Community, Fucheng Subdistrict, Longhua District, Shenzhen City Guangdong Province CN 518000 ', 'IEEE+Wireshark+Nmap', 'SHENZHEN BILIAN ELECTRONIC CO.，LTD', 'current', NULL, NULL),
   ('14:5D:34', 'SHENZHEN BILIAN', 'MA-L', 'BilianElectr', NULL, '2024-10-23', 'Room 501, Building 3, No.32 Dafu Road, Zhangge Community, Fucheng Subdistrict, Longhua District, Shenzhen City Guangdong Province CN 518000 ', 'IEEE+Wireshark+Nmap', 'SHENZHEN BILIAN ELECTRONIC CO.，LTD', 'current', NULL, NULL),
+  ('6C:D5:52', 'SHENZHEN BILIAN', 'MA-L', 'BilianElectr', NULL, '2025-12-15', 'Room 501, Building 3, No.32 Dafu Road, Zhangge Community, Fucheng Subdistrict, Longhua District, Shenzhen City Guangdong Province CN 518000 ', 'IEEE+Wireshark+Nmap', 'SHENZHEN BILIAN ELECTRONIC CO.，LTD', 'current', NULL, NULL),
   ('10:A4:BE', 'SHENZHEN BILIAN', 'MA-L', 'BilianElectr', NULL, '2017-07-29', 'Room 501, Building 3, No.32 Dafu Road, Zhangge Community, Fucheng Subdistrict, Longhua District, Shenzhen City Guangdong Province CN 518000 ', 'IEEE+Wireshark+Nmap', 'SHENZHEN BILIAN ELECTRONIC CO.，LTD', 'current', NULL, NULL),
-  ('CC:C2:53', 'ZTE', 'MA-L', 'zte', 'Phone', '2026-07-24', '12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China shenzhen  guangdong CN 518057 ', 'IEEE+Wireshark', 'zte corporation', 'current', NULL, NULL),
+  ('F0:FA:BA', 'NVIDIA', 'MA-L', 'NVIDIA', 'Computer', '2026-07-22', '2701 San Tomas Expressway Santa Clara CA US 95050', 'IEEE+Wireshark', 'NVIDIA Corporation', 'current', NULL, NULL),
   ('60:1F:56', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2026-07-24', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
   ('90:C9:7E', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2026-07-24', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
+  ('CC:C2:53', 'ZTE', 'MA-L', 'zte', 'Phone', '2026-07-24', '12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China shenzhen  guangdong CN 518057 ', 'IEEE+Wireshark', 'zte corporation', 'current', NULL, NULL),
   ('64:42:C2', 'Mellanox Technologies', 'MA-L', 'MellanoxTech', 'Switch', '2026-07-28', '350 Oakmead Parkway, Suite 100   Sunnyvale CA US 94085 ', 'IEEE+Wireshark', 'Mellanox Technologies, Inc.', 'current', NULL, NULL),
-  ('84:00:EC', 'Shelly', 'MA-L', 'ShellyEurope', 'Smart Home', '2026-07-28', '51 Cherni Vrah Blvd Sofia  BG 1407', 'IEEE+Wireshark', 'Shelly Europe LTD', 'current', NULL, NULL),
   ('9C:DC:99', 'Extreme Networks', 'MA-L', 'ExtremeNetwo', 'Access Point', '2026-07-22', '2121 RDU Center Drive  Morrisville NC US 27560', 'IEEE+Wireshark', 'Extreme Networks, Inc.', 'current', NULL, NULL),
-  ('F0:FA:BA', 'NVIDIA', 'MA-L', 'NVIDIA', 'Computer', '2026-07-22', '2701 San Tomas Expressway Santa Clara CA US 95050', 'IEEE+Wireshark', 'NVIDIA Corporation', 'current', NULL, NULL),
   ('88:C3:B2', 'ROTEK LLC', 'MA-L', 'Rotek', NULL, '2026-07-25', 'Room B 16/F Eubank Plaza 9 Chiu Lung Street, Central Hong Kong Hong Kong  HK 999077 ', 'IEEE+Wireshark', 'ROTEK LLC', 'current', NULL, NULL),
-  ('60:F6:20', 'Sonos', 'MA-L', 'Sonos', 'Audio', '2026-07-28', '301 Coromar Drive Goleta CA US 93117', 'IEEE+Wireshark', 'Sonos Inc.', 'current', NULL, NULL),
+  ('84:00:EC', 'Shelly', 'MA-L', 'ShellyEurope', 'Smart Home', '2026-07-28', '51 Cherni Vrah Blvd Sofia  BG 1407', 'IEEE+Wireshark', 'Shelly Europe LTD', 'current', NULL, NULL),
   ('FC:26:40', 'Huawei', 'MA-L', 'HuaweiDevice', 'Phone', '2026-07-31', 'No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 ', 'IEEE+Wireshark', 'Huawei Device Co., Ltd.', 'current', NULL, NULL),
   ('14:D1:D4', 'Huawei', 'MA-L', 'HuaweiDevice', 'Phone', '2026-07-31', 'No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 ', 'IEEE+Wireshark', 'Huawei Device Co., Ltd.', 'current', NULL, NULL),
   ('B8:00:5B', 'Huawei', 'MA-L', 'HuaweiDevice', 'Phone', '2026-07-31', 'No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 ', 'IEEE+Wireshark', 'Huawei Device Co., Ltd.', 'current', NULL, NULL),
   ('8C:21:14', 'Huawei', 'MA-L', 'HuaweiDevice', 'Phone', '2026-07-31', 'No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 ', 'IEEE+Wireshark', 'Huawei Device Co., Ltd.', 'current', NULL, NULL),
-  ('18:B8:3D', 'Samsung Electronics', 'MA-L', 'SamsungElect', 'Phone', '2026-07-29', '#94-1, Imsoo-Dong Gumi Gyeongbuk KR 730-350 ', 'IEEE+Wireshark', 'Samsung Electronics Co.,Ltd', 'current', NULL, NULL),
   ('D4:2C:A6', 'Samsung Electronics', 'MA-L', 'SamsungElect', 'Phone', '2026-07-29', '#94-1, Imsoo-Dong Gumi Gyeongbuk KR 730-350 ', 'IEEE+Wireshark', 'Samsung Electronics Co.,Ltd', 'current', NULL, NULL),
   ('80:89:43', 'Samsung Electronics', 'MA-L', 'SamsungElect', 'Phone', '2026-07-29', '#94-1, Imsoo-Dong Gumi Gyeongbuk KR 730-350 ', 'IEEE+Wireshark', 'Samsung Electronics Co.,Ltd', 'current', NULL, NULL),
-  ('98:C5:B3', 'New H3C Technologies Co., Ltd', 'MA-L', 'NewH3CTechno', 'Access Point', '2026-07-31', '466 Changhe Road, Binjiang District Hangzhou Zhejiang CN 310052 ', 'IEEE+Wireshark', 'New H3C Technologies Co., Ltd', 'current', NULL, NULL),
   ('64:56:B5', 'Samsung Electronics', 'MA-L', 'SamsungElect', 'Phone', '2026-07-29', '#94-1, Imsoo-Dong Gumi Gyeongbuk KR 730-350 ', 'IEEE+Wireshark', 'Samsung Electronics Co.,Ltd', 'current', NULL, NULL),
+  ('98:C5:B3', 'New H3C Technologies Co., Ltd', 'MA-L', 'NewH3CTechno', 'Access Point', '2026-07-31', '466 Changhe Road, Binjiang District Hangzhou Zhejiang CN 310052 ', 'IEEE+Wireshark', 'New H3C Technologies Co., Ltd', 'current', NULL, NULL),
+  ('18:B8:3D', 'Samsung Electronics', 'MA-L', 'SamsungElect', 'Phone', '2026-07-29', '#94-1, Imsoo-Dong Gumi Gyeongbuk KR 730-350 ', 'IEEE+Wireshark', 'Samsung Electronics Co.,Ltd', 'current', NULL, NULL),
   ('D4:0C:9D', 'SiFly Aviation, Inc', 'MA-L', 'SiFlyAviatio', 'IoT', '2026-07-30', '3350 Scott Blvd Building 39-01 Santa Clara CA US 95054', 'IEEE+Wireshark', 'SiFly Aviation, Inc', 'current', NULL, NULL),
   ('B0:1B:FC', 'Cisco', 'MA-L', 'Cisco', 'Access Point', '2026-07-29', '80 West Tasman Drive San Jose CA US 94568', 'IEEE+Wireshark', 'Cisco Systems, Inc', 'current', NULL, NULL),
   ('44:EA:54', 'Nanit', 'MA-L', 'UdisenseDbaN', 'Smart Home', '2026-08-01', '244 5th Ave #2702 NEW YORK NY US 10001', 'IEEE+Wireshark', 'UDISENSE DBA NANIT', 'current', NULL, NULL),
+  ('60:F6:20', 'Sonos', 'MA-L', 'Sonos', 'Audio', '2026-07-28', '301 Coromar Drive Goleta CA US 93117', 'IEEE+Wireshark', 'Sonos Inc.', 'current', NULL, NULL),
   ('DC:EB:5D', 'Shandong SinoChip Semiconductors Co., Ltd', 'MA-L', 'ShandongSino', NULL, '2026-08-06', '210A, Building A2-3, HanYu Finance Valley, No.7000, Jingshi East Road, High Tech District, Jinan, Shandong Province, P.R.C Jinan Shandong CN 250101 ', 'IEEE+Wireshark', 'Shandong Sinochip Semiconductors Co.,Ltd.', 'current', NULL, NULL),
   ('B0:82:AB', 'Guangdong Welland Technology Co.,Ltd', 'MA-L', 'WellandTechn', NULL, '2026-08-04', 'No. 7 Minke East Road, Minying Science & Technology Park, Shiqi Zhongshan Guangdong CN 528400 ', 'IEEE+Wireshark', 'Guangdong Welland Technology Co.,Ltd', 'current', NULL, NULL),
   ('3C:DA:6D', 'Tiandy Technologies Co.,LTD', 'MA-L', 'TiandyTechno', 'Camera', '2019-11-12', 'NO.8,haitai huake rd2 (outside ring road),huayuan new technology industrial park Tianjin Tianjin CN 300384 ', 'IEEE+Wireshark+Nmap', 'Tiandy Technologies Co.,LTD', 'current', NULL, NULL),
   ('AC:40:B5', 'Lumiva Inc.', 'MA-L', 'Lumiva', NULL, '2026-08-04', '20085 Stevens Creek Boulevard Cupertino CA US 95014', 'IEEE+Wireshark', 'Lumiva Inc.', 'current', NULL, NULL),
   ('44:14:04', 'eero', 'MA-L', 'eero', 'Router', '2026-08-11', '660 3rd Street  San Francisco CA US 94107', 'IEEE+Wireshark', 'eero inc.', 'current', NULL, NULL),
+  ('24:A9:37', 'Everpure, Inc.', 'MA-L', 'Everpure', 'Storage', '2010-02-25', '2555 Augustine Drive Santa Clara CA US 95054', 'IEEE+Wireshark+Nmap', 'Everpure, Inc.', 'current', NULL, 'PURE Storage | Everpure, Inc.'),
+  ('D8:76:02', 'NXJ INC.', 'MA-L', 'Nxj', NULL, '2026-08-08', '1111B S Governors Ave, Suite 54141 Dover DE US 19904 ', 'IEEE+Wireshark', 'NXJ INC.', 'current', NULL, NULL),
   ('54:47:81', 'Quectel', 'MA-L', 'QuectelWirel', NULL, '2026-08-13', 'Building 5, Shanghai Business Park Phase III (Area B), No.1016 Tianlin Road, Minhang District Shanghai  CN 200233 ', 'IEEE+Wireshark', 'Quectel Wireless Solutions Co.,Ltd.', 'current', NULL, NULL),
   ('04:D6:34', 'Nanjing RISC-V Institute Co., Ltd.', 'MA-L', 'NanjingRISCV', NULL, '2026-08-13', 'Room 303, Building C, 18 Ningshuang Road Nanjing Jiangsu CN 210000 ', 'IEEE+Wireshark', 'Nanjing RISC-V Institute Co., Ltd.', 'current', NULL, NULL),
-  ('D8:76:02', 'NXJ INC.', 'MA-L', 'Nxj', NULL, '2026-08-08', '1111B S Governors Ave, Suite 54141 Dover DE US 19904 ', 'IEEE+Wireshark', 'NXJ INC.', 'current', NULL, NULL),
   ('30:BB:28', 'IEEE Registration Authority', 'MA-L', NULL, NULL, '2026-08-11', '445 Hoes Lane Piscataway NJ US 08554', 'IEEE', 'IEEE Registration Authority', 'current', NULL, NULL),
   ('34:03:3D', 'HP Inc.', 'MA-L', 'HP', 'Printer', '2026-08-10', '10300 Energy Dr Spring TX US 77389', 'IEEE+Wireshark', 'HP Inc.', 'current', NULL, NULL),
-  ('24:A9:37', 'Everpure, Inc.', 'MA-L', 'Everpure', 'Storage', '2010-02-25', '2555 Augustine Drive Santa Clara CA US 95054', 'IEEE+Wireshark+Nmap', 'Everpure, Inc.', 'current', NULL, 'PURE Storage | Everpure, Inc.'),
   ('C4:58:78', 'AltoBeam', 'MA-L', 'AltoBeam', NULL, '2026-08-15', 'B808, Tsinghua Tongfang Hi-Tech Plaza, Haidian Beijing Beijing CN 100083 ', 'IEEE+Wireshark', 'AltoBeam Inc.', 'current', NULL, NULL),
   ('EC:83:06', 'GooWi Wireless Technology Co., Limited', 'MA-L', 'GooWiWireles', NULL, '2026-08-15', 'RM1601 East CreativeTech Plaza II, Tianan Digital Tech, Futian District  Shenzhen Guangdong CN 518000 ', 'IEEE+Wireshark', 'GooWi Wireless Technology Co., Limited', 'current', NULL, NULL),
-  ('50:44:72', 'Lenovo / Motorola Mobility', 'MA-L', 'MotorolaMobi', 'Phone', '2026-08-14', '222 West Merchandise Mart Plaza Chicago IL US 60654', 'IEEE+Wireshark', 'Motorola Mobility LLC, a Lenovo Company', 'current', NULL, NULL),
-  ('68:24:F9', 'VIOLET AUDIO PTE. LTD.', 'MA-L', 'VioletAudioP', 'Automotive', '2026-08-19', '68 CIRCULAR ROAD, #02-01 SINGAPORE Singapore SG 049422 ', 'IEEE+Wireshark', 'VIOLET AUDIO PTE. LTD.', 'current', NULL, NULL),
   ('C4:4B:31', 'Cisco', 'MA-L', 'Cisco', 'Access Point', '2026-08-14', '80 West Tasman Drive San Jose  CA US 94568', 'IEEE+Wireshark', 'Cisco Systems, Inc', 'current', NULL, NULL),
+  ('50:44:72', 'Lenovo / Motorola Mobility', 'MA-L', 'MotorolaMobi', 'Phone', '2026-08-14', '222 West Merchandise Mart Plaza Chicago IL US 60654', 'IEEE+Wireshark', 'Motorola Mobility LLC, a Lenovo Company', 'current', NULL, NULL),
+  ('F8:34:E5', 'vivo', 'MA-L', 'vivoMobileCo', 'Phone', '2026-08-19', 'No.1, vivo Road, Chang''an Dongguan Guangdong CN 523860 ', 'IEEE+Wireshark', 'vivo Mobile Communication Co., Ltd.', 'current', NULL, NULL),
+  ('68:24:F9', 'VIOLET AUDIO PTE. LTD.', 'MA-L', 'VioletAudioP', 'Automotive', '2026-08-19', '68 CIRCULAR ROAD, #02-01 SINGAPORE Singapore SG 049422 ', 'IEEE+Wireshark', 'VIOLET AUDIO PTE. LTD.', 'current', NULL, NULL),
+  ('5C:A2:A2', 'Texas Instruments', 'MA-L', 'TexasInstrum', 'IoT', '2026-08-20', '12500 TI Blvd Dallas TX US 75243', 'IEEE+Wireshark', 'Texas Instruments', 'current', NULL, NULL),
+  ('6C:02:8C', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2026-08-25', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
+  ('40:EE:6D', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2026-08-25', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
+  ('7C:96:A0', 'Ningbo Shunyun Electronics Co.,Ltd.', 'MA-L', 'NingboShunyu', NULL, '2026-08-25', '96 Sihai Avenue, Simen Town Industrial Park, Yuyao City, Zhejiang Province Yuyao Zhejiang CN 315470 ', 'IEEE+Wireshark', 'Ningbo Shunyun Electronics Co.,Ltd.', 'current', NULL, NULL),
   ('DC:30:52', 'ZTE', 'MA-L', 'zte', 'Phone', '2026-08-23', '12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China shenzhen  guangdong CN 518057 ', 'IEEE+Wireshark', 'zte corporation', 'current', NULL, NULL),
   ('DC:9F:1F', 'Aseko, spol. s r.o.', 'MA-L', 'Asekospolsro', 'Smart Home', '2026-08-23', 'Videnska 340 Vestec u Prahy  CZ 25250', 'IEEE+Wireshark', 'Aseko, spol. s r.o.', 'current', NULL, NULL),
-  ('F8:34:E5', 'vivo', 'MA-L', 'vivoMobileCo', 'Phone', '2026-08-19', 'No.1, vivo Road, Chang''an Dongguan Guangdong CN 523860 ', 'IEEE+Wireshark', 'vivo Mobile Communication Co., Ltd.', 'current', NULL, NULL),
-  ('5C:A2:A2', 'Texas Instruments', 'MA-L', 'TexasInstrum', 'IoT', '2026-08-20', '12500 TI Blvd Dallas TX US 75243', 'IEEE+Wireshark', 'Texas Instruments', 'current', NULL, NULL),
+  ('48:A1:7A', 'EM Microelectronic', 'MA-L', 'EMMicroelect', NULL, '2026-09-04', 'Rue des Sors 3 Marin-Epagnier Neuchatel CH 2074', 'IEEE+Wireshark', 'EM Microelectronic', 'current', NULL, NULL),
+  ('94:47:EE', 'Fiberhome Telecommunication Technologies Co.,LTD', 'MA-L', 'FiberhomeTel', 'Modem', '2026-09-04', 'No.5 DongXin Road Wuhan Hubei CN 430074', 'IEEE+Wireshark', 'Fiberhome Telecommunication Technologies Co.,LTD', 'current', NULL, NULL),
+  ('C0:E8:EA', 'Fiberhome Telecommunication Technologies Co.,LTD', 'MA-L', 'FiberhomeTel', 'Modem', '2026-09-04', 'No.5 DongXin Road Wuhan Hubei CN 430074', 'IEEE+Wireshark', 'Fiberhome Telecommunication Technologies Co.,LTD', 'current', NULL, NULL),
   ('F8:A9:86', 'Microsoft', 'MA-L', 'Microsoft', 'Laptop', '2026-08-27', 'One Microsoft Way REDMOND WA US 98052', 'IEEE+Wireshark', 'Microsoft Corporation', 'current', NULL, NULL),
   ('64:41:FF', 'Shenzhen Wolf Technology Co., Ltd.', 'MA-L', 'WolfTechnolo', NULL, '2026-08-27', 'Room 201, Block C1, Zhu''ao Intelligent Manufacturing Park, Guxing Community, Xixiang Subdistrict, Bao''an District Shenzhen City  CN 51800 ', 'IEEE+Wireshark', 'Shenzhen Wolf Technology Co., Ltd.', 'current', NULL, NULL),
   ('78:1A:32', 'Huawei', 'MA-L', 'HuaweiDevice', 'Phone', '2026-09-01', 'No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 ', 'IEEE+Wireshark', 'Huawei Device Co., Ltd.', 'current', NULL, NULL),
   ('64:A9:63', 'Huawei', 'MA-L', 'HuaweiDevice', 'Phone', '2026-09-01', 'No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 ', 'IEEE+Wireshark', 'Huawei Device Co., Ltd.', 'current', NULL, NULL),
   ('98:51:FC', 'Huawei', 'MA-L', 'HuaweiDevice', 'Phone', '2026-09-01', 'No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 ', 'IEEE+Wireshark', 'Huawei Device Co., Ltd.', 'current', NULL, NULL),
-  ('00:D1:8C', 'Guang zhou Xradio Technology Co., Ltd', 'MA-L', 'GuangzhouXra', NULL, '2026-09-03', 'Room 405 ,BuildingB, No. 18 Science Avenue, Guangzhou Science City, Huangpu District Guangzhou Guangdong CN 510700 ', 'IEEE+Wireshark', 'Guang zhou Xradio Technology Co., Ltd', 'current', NULL, NULL),
-  ('7C:96:A0', 'Ningbo Shunyun Electronics Co.,Ltd.', 'MA-L', 'NingboShunyu', NULL, '2026-08-25', '96 Sihai Avenue, Simen Town Industrial Park, Yuyao City, Zhejiang Province Yuyao Zhejiang CN 315470 ', 'IEEE+Wireshark', 'Ningbo Shunyun Electronics Co.,Ltd.', 'current', NULL, NULL),
-  ('6C:02:8C', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2026-08-25', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
-  ('40:EE:6D', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2026-08-25', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
-  ('74:36:75', 'Juniper Networks', 'MA-L', 'JuniperNetwo', 'Router', '2026-08-31', '1133 Innovation Way Sunnyvale CA US 94089', 'IEEE+Wireshark', 'Juniper Networks', 'current', NULL, NULL),
-  ('48:A1:7A', 'EM Microelectronic', 'MA-L', 'EMMicroelect', NULL, '2026-09-04', 'Rue des Sors 3 Marin-Epagnier Neuchatel CH 2074', 'IEEE+Wireshark', 'EM Microelectronic', 'current', NULL, NULL),
-  ('94:47:EE', 'Fiberhome Telecommunication Technologies Co.,LTD', 'MA-L', 'FiberhomeTel', 'Modem', '2026-09-04', 'No.5 DongXin Road Wuhan Hubei CN 430074', 'IEEE+Wireshark', 'Fiberhome Telecommunication Technologies Co.,LTD', 'current', NULL, NULL),
-  ('1C:35:76', 'Samsung Electronics', 'MA-L', 'SamsungElect', 'Phone', '2026-09-04', '129, Samsung-ro, Youngtongl-Gu Suwon Gyeonggi-Do KR 16677 ', 'IEEE+Wireshark', 'Samsung Electronics Co.,Ltd', 'current', NULL, NULL),
-  ('00:8E:16', 'Milwaukee Tool', 'MA-L', 'MilwaukeeToo', 'Industrial', '2026-09-04', '433 W Van Buren St, Suite 310S chicago IL US 60607 ', 'IEEE+Wireshark', 'Milwaukee Tool', 'current', NULL, NULL),
   ('0C:EA:BF', 'Mellanox Technologies', 'MA-L', 'MellanoxTech', 'Switch', '2026-09-03', '350 Oakmead Parkway, Suite 100   Sunnyvale CA US 94085 ', 'IEEE+Wireshark', 'Mellanox Technologies, Inc.', 'current', NULL, NULL),
   ('A4:EF:0C', 'Mellanox Technologies', 'MA-L', 'MellanoxTech', 'Switch', '2026-09-03', '350 Oakmead Parkway, Suite 100   Sunnyvale CA US 94085 ', 'IEEE+Wireshark', 'Mellanox Technologies, Inc.', 'current', NULL, NULL),
   ('58:0E:E6', 'Mellanox Technologies', 'MA-L', 'MellanoxTech', 'Switch', '2026-09-03', '350 Oakmead Parkway, Suite 100   Sunnyvale CA US 94085 ', 'IEEE+Wireshark', 'Mellanox Technologies, Inc.', 'current', NULL, NULL),
   ('F4:A9:A7', 'Honor', 'MA-L', 'HonorDevice', 'Phone', '2026-09-03', 'Suite 3401, Unit A, Building 6, Shum Yip Sky Park, No. 8089, Hongli West Road, Xiangmihu Street, Futian District  Shenzhen  Guangdong CN 518040 ', 'IEEE+Wireshark', 'Honor Device Co., Ltd.', 'current', NULL, NULL),
-  ('C0:E8:EA', 'Fiberhome Telecommunication Technologies Co.,LTD', 'MA-L', 'FiberhomeTel', 'Modem', '2026-09-04', 'No.5 DongXin Road Wuhan Hubei CN 430074', 'IEEE+Wireshark', 'Fiberhome Telecommunication Technologies Co.,LTD', 'current', NULL, NULL),
+  ('00:D1:8C', 'Guang zhou Xradio Technology Co., Ltd', 'MA-L', 'GuangzhouXra', NULL, '2026-09-03', 'Room 405 ,BuildingB, No. 18 Science Avenue, Guangzhou Science City, Huangpu District Guangzhou Guangdong CN 510700 ', 'IEEE+Wireshark', 'Guang zhou Xradio Technology Co., Ltd', 'current', NULL, NULL),
+  ('74:36:75', 'Juniper Networks', 'MA-L', 'JuniperNetwo', 'Router', '2026-08-31', '1133 Innovation Way Sunnyvale CA US 94089', 'IEEE+Wireshark', 'Juniper Networks', 'current', NULL, NULL),
+  ('1C:35:76', 'Samsung Electronics', 'MA-L', 'SamsungElect', 'Phone', '2026-09-04', '129, Samsung-ro, Youngtongl-Gu Suwon Gyeonggi-Do KR 16677 ', 'IEEE+Wireshark', 'Samsung Electronics Co.,Ltd', 'current', NULL, NULL),
+  ('00:8E:16', 'Milwaukee Tool', 'MA-L', 'MilwaukeeToo', 'Industrial', '2026-09-04', '433 W Van Buren St, Suite 310S chicago IL US 60607 ', 'IEEE+Wireshark', 'Milwaukee Tool', 'current', NULL, NULL),
+  ('B4:BE:56', 'Camnex Innovations Private Limited', 'MA-L', 'CamnexInnova', NULL, '2026-09-09', '8th Floor, Platina Heights, C24, Sector 62 Noida UTTAR PRADESH IN 201301 ', 'IEEE+Wireshark', 'Camnex Innovations Private Limited', 'current', NULL, NULL),
   ('74:1B:13', 'New H3C Technologies Co., Ltd', 'MA-L', 'NewH3CTechno', 'Access Point', '2026-09-05', '466 Changhe Road, Binjiang District Hangzhou Zhejiang CN 310052 ', 'IEEE+Wireshark', 'New H3C Technologies Co., Ltd', 'current', NULL, NULL),
   ('20:26:80', 'Samsung Electronics', 'MA-L', 'SamsungElect', 'Phone', '2026-09-09', '#94-1, Imsoo-Dong Gumi Gyeongbuk KR 730-350 ', 'IEEE+Wireshark', 'Samsung Electronics Co.,Ltd', 'current', NULL, NULL),
+  ('98:87:CC', 'AltoBeam', 'MA-L', 'AltoBeam', NULL, '2026-09-10', 'B808, Tsinghua Tongfang Hi-Tech Plaza, Haidian Beijing Beijing CN 100083 ', 'IEEE+Wireshark', 'AltoBeam Inc.', 'current', NULL, NULL),
+  ('2C:A2:E5', 'Cisco', 'MA-L', 'Cisco', 'Access Point', '2026-09-09', '80 West Tasman Drive San Jose  CA US 94568', 'IEEE+Wireshark', 'Cisco Systems, Inc', 'current', NULL, NULL),
   ('C4:61:9A', 'Texas Instruments', 'MA-L', 'TexasInstrum', 'IoT', '2026-09-04', '12500 TI Blvd Dallas TX US 75243', 'IEEE+Wireshark', 'Texas Instruments', 'current', NULL, NULL),
-  ('B4:BE:56', 'Camnex Innovations Private Limited', 'MA-L', 'CamnexInnova', NULL, '2026-09-09', '8th Floor, Platina Heights, C24, Sector 62 Noida UTTAR PRADESH IN 201301 ', 'IEEE+Wireshark', 'Camnex Innovations Private Limited', 'current', NULL, NULL),
+  ('10:7E:59', 'Calix', 'MA-L', 'Calix', 'Router', '2026-09-16', '2777 Orchard Pkwy San Jose CA US 95131', 'IEEE+Wireshark', 'Calix Inc.', 'current', NULL, NULL),
   ('B8:32:50', 'Suzhou Comay Information Technology Co., LTD', 'MA-L', 'SuzhouComayI', NULL, '2026-09-15', '3F,Zhujiawan Street Suzhou Jiangsu CN 215008 ', 'IEEE+Wireshark', 'Suzhou Comay Information Technology Co., LTD', 'current', NULL, NULL),
   ('A8:40:21', 'ZTE', 'MA-L', 'zte', 'Phone', '2026-09-15', '12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China shenzhen  guangdong CN 518057 ', 'IEEE+Wireshark', 'zte corporation', 'current', NULL, NULL),
-  ('98:87:CC', 'AltoBeam', 'MA-L', 'AltoBeam', NULL, '2026-09-10', 'B808, Tsinghua Tongfang Hi-Tech Plaza, Haidian Beijing Beijing CN 100083 ', 'IEEE+Wireshark', 'AltoBeam Inc.', 'current', NULL, NULL),
+  ('38:C6:12', 'Phytium Technology Co., Ltd.', 'MA-L', 'PhytiumTechn', NULL, '2026-09-16', 'Building5,XinAn Business Square,Haiyuan Middle Road Binhai New District, Tianjin  CN 300450 ', 'IEEE+Wireshark', 'Phytium Technology Co.,Ltd.', 'current', NULL, NULL),
+  ('C4:55:0D', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2026-09-17', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
   ('94:3B:31', 'Arista Networks', 'MA-L', 'AristaNetwor', 'Switch', '2026-09-12', '5453 Great America Parkway Santa Clara CA US 95054', 'IEEE+Wireshark', 'Arista Networks', 'current', NULL, NULL),
-  ('2C:A2:E5', 'Cisco', 'MA-L', 'Cisco', 'Access Point', '2026-09-09', '80 West Tasman Drive San Jose  CA US 94568', 'IEEE+Wireshark', 'Cisco Systems, Inc', 'current', NULL, NULL),
+  ('54:D2:99', 'TP-Link', 'MA-L', 'TPLink', 'Router', '2026-09-17', '10 Mauchly  Irvine CA US 92618', 'IEEE+Wireshark', 'TP-Link Systems Inc.', 'current', NULL, NULL),
   ('BC:36:F7', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2026-09-17', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
   ('E0:15:0B', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2026-09-17', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
   ('54:70:AB', 'China Mobile Group Device Co.,Ltd.', 'MA-L', 'ChinaMobileG', 'Media Player', '2026-09-17', '32 Xuanwumen West Street,Xicheng District  Beijing  CN 100053 ', 'IEEE+Wireshark', 'China Mobile Group Device Co.,Ltd.', 'current', NULL, NULL),
-  ('10:7E:59', 'Calix', 'MA-L', 'Calix', 'Router', '2026-09-16', '2777 Orchard Pkwy San Jose CA US 95131', 'IEEE+Wireshark', 'Calix Inc.', 'current', NULL, NULL),
   ('CC:37:A9', 'ASKEY Computer', 'MA-L', 'AskeyCompute', 'Router', '2026-09-19', '10F,No.119,JIANKANG RD,ZHONGHE DIST NEW TAIPEI TAIWAN TW 23585 ', 'IEEE+Wireshark', 'ASKEY COMPUTER CORP', 'current', NULL, NULL),
-  ('38:C6:12', 'Phytium Technology Co., Ltd.', 'MA-L', 'PhytiumTechn', NULL, '2026-09-16', 'Building5,XinAn Business Square,Haiyuan Middle Road Binhai New District, Tianjin  CN 300450 ', 'IEEE+Wireshark', 'Phytium Technology Co.,Ltd.', 'current', NULL, NULL),
-  ('C4:55:0D', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2026-09-17', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
   ('FC:1C:E6', 'PSG Germany GmbH', 'MA-L', 'PSGGermany', NULL, '2026-09-20', 'Hochstraße 150-152  Duisburg North Rhine-Westphalia DE 47228', 'IEEE+Wireshark', 'PSG Germany GmbH', 'current', NULL, NULL),
   ('C4:23:E2', 'WNC (Wistron NeWeb)', 'MA-L', 'WNC', 'Automotive', '2026-09-18', 'No.20,Park Avenue II,Hsinchu Science Park Hsin-Chu R.O.C. TW 308 ', 'IEEE+Wireshark', 'WNC Corporation', 'current', NULL, NULL),
-  ('54:D2:99', 'TP-Link', 'MA-L', 'TPLink', 'Router', '2026-09-17', '10 Mauchly  Irvine CA US 92618', 'IEEE+Wireshark', 'TP-Link Systems Inc.', 'current', NULL, NULL),
   ('1C:C2:12', 'Fortinet', 'MA-L', 'Fortinet', 'Router', '2026-09-18', '899 Kifer Road Sunnyvale  US 94086', 'IEEE+Wireshark', 'Fortinet, Inc.', 'current', NULL, NULL),
+  ('40:A7:46', 'Broadcom', 'MA-L', 'Broadcom', NULL, '2026-09-24', '15191 Alton Parkway Irvine CA US 92618', 'IEEE+Wireshark', 'Broadcom Limited', 'current', NULL, NULL),
+  ('94:3F:68', 'Nanjing RISC-V Institute Co., Ltd.', 'MA-L', 'NanjingRISCV', NULL, '2026-09-24', 'Room 303, Building C, 18 Ningshuang Road  Nanjing Jiangsu CN 210000 ', 'IEEE+Wireshark', 'Nanjing RISC-V Institute Co., Ltd.', 'current', NULL, NULL),
+  ('AC:D4:00', 'Cisco', 'MA-L', 'Cisco', 'Access Point', '2026-09-25', '80 West Tasman Drive San Jose  CA US 94568', 'IEEE+Wireshark', 'Cisco Systems, Inc', 'current', NULL, NULL),
   ('8C:F6:7D', 'NETGEAR', 'MA-L', 'Netgear', 'Router', '2026-09-23', '3553 N. First Street San Jose CA US 95134', 'IEEE+Wireshark', 'NETGEAR', 'current', NULL, NULL),
   ('94:97:22', 'AzureWave', 'MA-L', 'AzureWaveTec', NULL, '2026-09-23', '8F., No. 94, Baozhong Rd. New Taipei City Taiwan TW 231 ', 'IEEE+Wireshark', 'AzureWave Technology Inc.', 'current', NULL, NULL),
-  ('14:B6:53', 'Apple', 'MA-L', 'Apple', 'Phone', '2026-09-21', '1 Infinite Loop Cupertino CA US 95014', 'IEEE+Wireshark', 'Apple, Inc.', 'current', NULL, NULL),
   ('98:07:6A', 'Apple', 'MA-L', 'Apple', 'Phone', '2026-09-21', '1 Infinite Loop Cupertino CA US 95014', 'IEEE+Wireshark', 'Apple, Inc.', 'current', NULL, NULL),
   ('98:CA:B5', 'Apple', 'MA-L', 'Apple', 'Phone', '2026-09-21', '1 Infinite Loop Cupertino CA US 95014', 'IEEE+Wireshark', 'Apple, Inc.', 'current', NULL, NULL),
   ('34:82:96', 'Apple', 'MA-L', 'Apple', 'Phone', '2026-09-21', '1 Infinite Loop Cupertino CA US 95014', 'IEEE+Wireshark', 'Apple, Inc.', 'current', NULL, NULL),
-  ('20:D4:76', 'Amazon', 'MA-L', 'AmazonTechno', 'Smart Home', '2026-09-24', 'P.O Box 8102  Reno NV US 89507', 'IEEE+Wireshark', 'Amazon Technologies Inc.', 'current', NULL, NULL),
-  ('40:A7:46', 'Broadcom', 'MA-L', 'Broadcom', NULL, '2026-09-24', '15191 Alton Parkway Irvine CA US 92618', 'IEEE+Wireshark', 'Broadcom Limited', 'current', NULL, NULL),
   ('18:32:DE', 'Apple', 'MA-L', 'Apple', 'Phone', '2026-09-21', '1 Infinite Loop Cupertino CA US 95014', 'IEEE+Wireshark', 'Apple, Inc.', 'current', NULL, NULL),
-  ('04:EF:61', 'Dell', 'MA-L', 'Dell', 'Laptop', '2026-09-21', 'One Dell Way Round Rock  TX US 78682', 'IEEE+Wireshark', 'Dell Inc.', 'current', NULL, NULL),
-  ('AC:D4:00', 'Cisco', 'MA-L', 'Cisco', 'Access Point', '2026-09-25', '80 West Tasman Drive San Jose  CA US 94568', 'IEEE+Wireshark', 'Cisco Systems, Inc', 'current', NULL, NULL),
-  ('94:FC:04', 'Dongguan Amsamotion Automation Technology Co.,Ltd.', 'MA-L', 'DongguanAmsa', NULL, '2026-09-25', '501F, Building 1, Yonglida Intelligent Manufacturing Park, No.1 Xinwen Third Street, Daojiao Town Dongguan Guangdong CN 523000 ', 'IEEE+Wireshark', 'Dongguan Amsamotion Automation Technology Co.,Ltd.', 'current', NULL, NULL),
-  ('94:3F:68', 'Nanjing RISC-V Institute Co., Ltd.', 'MA-L', 'NanjingRISCV', NULL, '2026-09-24', 'Room 303, Building C, 18 Ningshuang Road  Nanjing Jiangsu CN 210000 ', 'IEEE+Wireshark', 'Nanjing RISC-V Institute Co., Ltd.', 'current', NULL, NULL),
-  ('38:56:B5', 'Peerbridge Health Inc', 'MA-L', 'PeerbridgeHe', NULL, '2018-02-27', '1000 Corporate Centre Dr Ste 390 Franklin TN US 37067-6669', 'IEEE+Wireshark+Nmap', 'Peerbridge Health Inc', 'current', NULL, NULL),
   ('0C:12:AD', 'HPE Aruba Networking', 'MA-L', 'HewlettPacka', 'Access Point', '2026-09-24', '6280 America Center Dr San Jose CA US 95002', 'IEEE+Wireshark', 'Hewlett Packard Enterprise', 'current', NULL, NULL),
-  ('6C:E2:10', 'Espressif', 'MA-L', 'EspressifPte', 'IoT', '2026-09-26', '1 FUSIONOPOLIS VIEW#07-02ECLIPSE Singapore  SG 138577', 'IEEE+Wireshark', 'Espressif Systems (Singapore) Pte. Ltd', 'current', NULL, NULL),
-  ('94:FA:57', 'Equalizer Technologies', 'MA-L', 'EqualizerTec', NULL, '2026-09-25', 'Room 6 2/F, One Vista Summit, 3 San Hop Lane, Tuen Mun Hong Kong  HK NA ', 'IEEE+Wireshark', 'Equalizer Technologies', 'current', NULL, NULL),
+  ('20:D4:76', 'Amazon', 'MA-L', 'AmazonTechno', 'Smart Home', '2026-09-24', 'P.O Box 8102  Reno NV US 89507', 'IEEE+Wireshark', 'Amazon Technologies Inc.', 'current', NULL, NULL),
+  ('14:B6:53', 'Apple', 'MA-L', 'Apple', 'Phone', '2026-09-21', '1 Infinite Loop Cupertino CA US 95014', 'IEEE+Wireshark', 'Apple, Inc.', 'current', NULL, NULL),
+  ('04:EF:61', 'Dell', 'MA-L', 'Dell', 'Laptop', '2026-09-21', 'One Dell Way Round Rock  TX US 78682', 'IEEE+Wireshark', 'Dell Inc.', 'current', NULL, NULL),
+  ('B0:96:48', 'Vantiva (Technicolor)', 'MA-L', 'VantivaUSA', 'Router', '2026-09-29', '4855 Peachtree Industrial Blvd, Suite 200 Norcross GA US 30902 ', 'IEEE+Wireshark', 'Vantiva USA LLC', 'current', NULL, NULL),
+  ('94:FC:04', 'Dongguan Amsamotion Automation Technology Co.,Ltd.', 'MA-L', 'DongguanAmsa', NULL, '2026-09-25', '501F, Building 1, Yonglida Intelligent Manufacturing Park, No.1 Xinwen Third Street, Daojiao Town Dongguan Guangdong CN 523000 ', 'IEEE+Wireshark', 'Dongguan Amsamotion Automation Technology Co.,Ltd.', 'current', NULL, NULL),
   ('8C:A2:29', 'Huawei', 'MA-L', 'HuaweiDevice', 'Phone', '2026-09-29', 'No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 ', 'IEEE+Wireshark', 'Huawei Device Co., Ltd.', 'current', NULL, NULL),
+  ('38:56:B5', 'Peerbridge Health Inc', 'MA-L', 'PeerbridgeHe', NULL, '2018-02-27', '1000 Corporate Centre Dr Ste 390 Franklin TN US 37067-6669', 'IEEE+Wireshark+Nmap', 'Peerbridge Health Inc', 'current', NULL, NULL),
+  ('6C:E2:10', 'Espressif', 'MA-L', 'EspressifPte', 'IoT', '2026-09-26', '1 FUSIONOPOLIS VIEW#07-02ECLIPSE Singapore  SG 138577', 'IEEE+Wireshark', 'Espressif Systems (Singapore) Pte. Ltd', 'current', NULL, NULL),
+  ('E0:C4:01', 'EM Microelectronic', 'MA-L', 'EMMicroelect', NULL, '2026-09-29', 'Rue des Sors 3 Marin-Epagnier Neuchatel CH 2074', 'IEEE+Wireshark', 'EM Microelectronic', 'current', NULL, NULL),
+  ('94:FA:57', 'Equalizer Technologies', 'MA-L', 'EqualizerTec', NULL, '2026-09-25', 'Room 6 2/F, One Vista Summit, 3 San Hop Lane, Tuen Mun Hong Kong  HK NA ', 'IEEE+Wireshark', 'Equalizer Technologies', 'current', NULL, NULL),
   ('E0:C0:B4', 'Huawei', 'MA-L', 'HuaweiDevice', 'Phone', '2026-09-29', 'No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 ', 'IEEE+Wireshark', 'Huawei Device Co., Ltd.', 'current', NULL, NULL),
   ('0C:2F:D1', 'Huawei', 'MA-L', 'HuaweiDevice', 'Phone', '2026-09-29', 'No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 ', 'IEEE+Wireshark', 'Huawei Device Co., Ltd.', 'current', NULL, NULL),
-  ('B0:96:48', 'Vantiva (Technicolor)', 'MA-L', 'VantivaUSA', 'Router', '2026-09-29', '4855 Peachtree Industrial Blvd, Suite 200 Norcross GA US 30902 ', 'IEEE+Wireshark', 'Vantiva USA LLC', 'current', NULL, NULL),
   ('30:07:EB', 'Xiaomi', 'MA-L', 'XiaomiCommun', 'Phone', '2026-10-02', '#019, 9th Floor, Building 6, 33 Xi''erqi Middle Road Beijing Haidian District CN 100085 ', 'IEEE+Wireshark', 'Xiaomi Communications Co Ltd', 'current', NULL, NULL),
   ('D0:27:91', 'TP-Link', 'MA-L', 'TPLink', 'Router', '2026-10-01', '10 Mauchly  Irvine CA US 92618', 'IEEE+Wireshark', 'TP-Link Systems Inc.', 'current', NULL, NULL),
   ('34:B1:26', 'TP-Link', 'MA-L', 'TPLink', 'Router', '2026-10-01', '10 Mauchly  Irvine CA US 92618', 'IEEE+Wireshark', 'TP-Link Systems Inc.', 'current', NULL, NULL),
   ('18:DB:88', 'HPE Aruba Networking', 'MA-L', 'HewlettPacka', 'Access Point', '2026-09-29', '6280 America Center Dr San Jose CA US 95002', 'IEEE+Wireshark', 'Hewlett Packard Enterprise', 'current', NULL, NULL),
-  ('E0:C4:01', 'EM Microelectronic', 'MA-L', 'EMMicroelect', NULL, '2026-09-29', 'Rue des Sors 3 Marin-Epagnier Neuchatel CH 2074', 'IEEE+Wireshark', 'EM Microelectronic', 'current', NULL, NULL),
   ('68:15:E4', 'Cisco', 'MA-L', 'Cisco', 'Access Point', '2026-10-01', '80 West Tasman Drive San Jose  CA US 94568', 'IEEE+Wireshark', 'Cisco Systems, Inc', 'current', NULL, NULL),
   ('94:BA:9A', 'Flex (Flextronics)', 'MA-L', 'FlextronicsT', NULL, '2026-10-08', 'Carretera Base Aerea 5850 Int 13. Colonia la Mora Zapopan Jalisco MX 45136', 'IEEE+Wireshark', 'FLEXTRONICS TECHNOLOGIES MEXICO', 'current', NULL, NULL),
   ('D8:AC:2D', 'Mellanox Technologies', 'MA-L', 'MellanoxTech', 'Switch', '2026-10-05', '350 Oakmead Parkway, Suite 100   Sunnyvale CA US 94085 ', 'IEEE+Wireshark', 'Mellanox Technologies, Inc.', 'current', NULL, NULL),
+  ('E4:C2:18', 'Silicon Labs', 'MA-L', 'SiliconLabor', NULL, '2026-10-13', '400 West Cesar Chavez Austin TX US 78701', 'IEEE+Wireshark', 'Silicon Laboratories', 'current', NULL, NULL),
   ('00:71:EA', 'Qisda', 'MA-L', 'Qisda', NULL, '2026-10-08', 'No. 157, Shanying Rd., Gueishan Dist., Taoyuan City 33341, Taiwan Taoyuan  TW 33341 ', 'IEEE+Wireshark', 'Qisda Corporation', 'current', NULL, NULL),
   ('24:91:23', 'DJI', 'MA-L', 'SZDJIRoninTe', 'IoT', '2026-10-17', 'Skyworth Semiconductor Design Building 18 Gaoxin South 4th Avenue, Nanshan District shenzhen Guangdong CN 518057 ', 'IEEE+Wireshark', 'SZ DJI Ronin Technology Co., Ltd.', 'current', NULL, NULL),
   ('20:51:A5', 'NetApp', 'MA-L', 'NetApp', 'Storage', '2026-10-17', '3060 Olsen Dr. San Jose CA US 95128', 'IEEE+Wireshark', 'NetApp, Inc.', 'current', NULL, NULL),
@@ -8204,46 +8202,41 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('EC:50:2A', 'Funshion Online Technologies Co.,Ltd', 'MA-L', 'FunshionOnli', NULL, '2026-10-17', '2101, Floor 1-2, Building 9, Anzhen Xili District 3, Chaoyang District, Beijing Beijing   CN 100029 ', 'IEEE+Wireshark', 'Funshion Online Technologies Co.,Ltd', 'current', NULL, NULL),
   ('F4:F0:32', 'Ciena Corporation', 'MA-L', 'Ciena', NULL, '2026-10-17', '7035 Ridge Road Hanover MD US 21076', 'IEEE+Wireshark', 'Ciena Corporation', 'current', NULL, NULL),
   ('14:AB:7E', 'Ciena Corporation', 'MA-L', 'Ciena', NULL, '2026-10-17', '7035 Ridge Road Hanover MD US 21076', 'IEEE+Wireshark', 'Ciena Corporation', 'current', NULL, NULL),
-  ('E4:C2:18', 'Silicon Labs', 'MA-L', 'SiliconLabor', NULL, '2026-10-13', '400 West Cesar Chavez Austin TX US 78701', 'IEEE+Wireshark', 'Silicon Laboratories', 'current', NULL, NULL),
   ('00:1E:B8', 'ATLAS LINK INC.', 'MA-L', 'AtlasLink', NULL, '2007-11-20', ' #11F, 31, Hwangsaeul-ro 205beon-gil, Seongnam-si Gyeonggi-do KR 13595 ', 'IEEE+Wireshark+Nmap', 'ATLAS LINK INC.', 'current', NULL, 'Fortis, Inc. | Aloys, Inc | ATLAS LINK INC.'),
-  ('A8:0F:CA', 'Juniper Networks', 'MA-L', 'JuniperNetwo', 'Router', '2026-10-24', '1133 Innovation Way Sunnyvale CA US 94089', 'IEEE+Wireshark', 'Juniper Networks', 'current', NULL, NULL),
-  ('58:57:F0', 'Celestica Platform and Cloud Solution Malaysia Sdn Bhd', 'MA-L', 'CelesticaPla', NULL, '2026-10-24', 'Plot 1, No 13, Jalan Hi-Tech 9/1 Zon Industri Fasa 3A, Kulim Hi-Tech Park Kulim Kulim  MY 09090 ', 'IEEE+Wireshark', 'Celestica Platform and Cloud Solution Malaysia Sdn Bhd', 'current', NULL, NULL),
-  ('EC:E6:0E', 'Apple', 'MA-L', 'Apple', 'Phone', '2026-10-23', '1 Infinite Loop Cupertino CA US 95014', 'IEEE+Wireshark', 'Apple, Inc.', 'current', NULL, NULL),
-  ('40:4E:9E', 'Apple', 'MA-L', 'Apple', 'Phone', '2026-10-23', '1 Infinite Loop Cupertino CA US 95014', 'IEEE+Wireshark', 'Apple, Inc.', 'current', NULL, NULL),
   ('44:1E:B0', 'Apple', 'MA-L', 'Apple', 'Phone', '2026-10-23', '1 Infinite Loop Cupertino CA US 95014', 'IEEE+Wireshark', 'Apple, Inc.', 'current', NULL, NULL),
   ('0C:FB:CF', 'Apple', 'MA-L', 'Apple', 'Phone', '2026-10-23', '1 Infinite Loop Cupertino CA US 95014', 'IEEE+Wireshark', 'Apple, Inc.', 'current', NULL, NULL),
   ('34:E8:CB', 'Apple', 'MA-L', 'Apple', 'Phone', '2026-10-23', '1 Infinite Loop Cupertino CA US 95014', 'IEEE+Wireshark', 'Apple, Inc.', 'current', NULL, NULL),
   ('0C:CE:6B', 'Apple', 'MA-L', 'Apple', 'Phone', '2026-10-23', '1 Infinite Loop Cupertino CA US 95014', 'IEEE+Wireshark', 'Apple, Inc.', 'current', NULL, NULL),
   ('74:8E:9C', 'Shenzhen Yingchen Technology Co., Ltd.', 'MA-L', 'YingchenTech', NULL, '2026-10-21', 'Room 201A-H2, Building 1, Yujingwan, N16 District, Haiyu Community, Xin''an Street, Bao''an District, Shenzhen Shenzhen  CN 518000 ', 'IEEE+Wireshark', 'Shenzhen Yingchen Technology Co., Ltd.', 'current', NULL, NULL),
+  ('EC:E6:0E', 'Apple', 'MA-L', 'Apple', 'Phone', '2026-10-23', '1 Infinite Loop Cupertino CA US 95014', 'IEEE+Wireshark', 'Apple, Inc.', 'current', NULL, NULL),
+  ('40:4E:9E', 'Apple', 'MA-L', 'Apple', 'Phone', '2026-10-23', '1 Infinite Loop Cupertino CA US 95014', 'IEEE+Wireshark', 'Apple, Inc.', 'current', NULL, NULL),
   ('3C:31:0A', 'METRO ELECTRONICS', 'MA-L', 'MetroElectro', NULL, '2026-10-23', 'D-74, SECTOR 63, NOIDA UTTAR PRADESH IN 201301 ', 'IEEE+Wireshark', 'METRO ELECTRONICS', 'current', NULL, NULL),
+  ('A8:0F:CA', 'Juniper Networks', 'MA-L', 'JuniperNetwo', 'Router', '2026-10-24', '1133 Innovation Way Sunnyvale CA US 94089', 'IEEE+Wireshark', 'Juniper Networks', 'current', NULL, NULL),
   ('64:56:47', 'Nokia', 'MA-L', 'Nokia', 'Router', '2026-10-21', '600 March Road Kanata Ontario CA K2K 2E6', 'IEEE+Wireshark', 'Nokia', 'current', NULL, NULL),
-  ('4C:51:49', 'GSD VIET NAM TECHNOLOGY COMPANY LIMITED', 'MA-L', 'GsdVietNamTe', NULL, '2026-10-27', 'PART OF FACTORY 2, LOT C2.10, D1 STREET, DONG AN 2 INDUSTRIAL PARK, BINHDUONG WARD HO CHI MINH CITY HO CHI MINH VN 820000 ', 'IEEE+Wireshark', 'GSD VIET NAM TECHNOLOGY COMPANY LIMITED', 'current', NULL, NULL),
   ('24:1F:BE', 'Xiaomi', 'MA-L', 'XiaomiMobile', 'Phone', '2026-10-28', 'The Rainbow City Office Building, 68 Qinghe Middle Street Haidian District Beijing Beijing CN 100085 ', 'IEEE+Wireshark', 'Beijing Xiaomi Mobile Software Co., Ltd', 'current', NULL, NULL),
   ('74:BC:BC', 'PHOTONIC TECHNOLOGIES(SHANGHAI) CO.,LTD.', 'MA-L', 'PhotonicTech', NULL, '2026-10-28', 'Room 701A-701B, Building B, No.112, Liangxiu Road, China (shanghai) pilot Free Trade Zone Shanghai  CN 201203 ', 'IEEE+Wireshark', 'PHOTONIC TECHNOLOGIES(SHANGHAI) CO.,LTD.', 'current', NULL, NULL),
+  ('58:57:F0', 'Celestica Platform and Cloud Solution Malaysia Sdn Bhd', 'MA-L', 'CelesticaPla', NULL, '2026-10-24', 'Plot 1, No 13, Jalan Hi-Tech 9/1 Zon Industri Fasa 3A, Kulim Hi-Tech Park Kulim Kulim  MY 09090 ', 'IEEE+Wireshark', 'Celestica Platform and Cloud Solution Malaysia Sdn Bhd', 'current', NULL, NULL),
   ('D0:C2:16', 'Decawave Ltd', 'MA-L', 'Decawave', NULL, '2026-10-24', 'Adelaide Chambers,Peter Street Dublin Leinster IE D08T6YA ', 'IEEE+Wireshark', 'Decawave Ltd', 'current', NULL, NULL),
+  ('4C:51:49', 'GSD VIET NAM TECHNOLOGY COMPANY LIMITED', 'MA-L', 'GsdVietNamTe', NULL, '2026-10-27', 'PART OF FACTORY 2, LOT C2.10, D1 STREET, DONG AN 2 INDUSTRIAL PARK, BINHDUONG WARD HO CHI MINH CITY HO CHI MINH VN 820000 ', 'IEEE+Wireshark', 'GSD VIET NAM TECHNOLOGY COMPANY LIMITED', 'current', NULL, NULL),
   ('FC:F6:84', 'MatX', 'MA-L', 'MatX', NULL, '2026-10-28', '490 East Middlefield Road Mountain View CA US 94043', 'IEEE+Wireshark', 'MatX', 'current', NULL, NULL),
   ('00:CE:39', 'MeLE Technologies(Shenzhen)Co.,Ltd.', 'MA-L', 'MeLETechnolo', NULL, '2026-11-05', '3FW, Mele Building,No.28 Cuijing Road, Pingshan District, Shenzhen Guangdong CN 518118 ', 'IEEE+Wireshark', 'MeLE Technologies(Shenzhen)Co.,Ltd.', 'current', NULL, NULL),
-  ('54:43:87', 'Huawei', 'MA-L', 'HuaweiDevice', 'Phone', '2026-11-03', 'No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 ', 'IEEE+Wireshark', 'Huawei Device Co., Ltd.', 'current', NULL, NULL),
   ('2C:EB:66', 'Huawei', 'MA-L', 'HuaweiDevice', 'Phone', '2026-11-03', 'No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 ', 'IEEE+Wireshark', 'Huawei Device Co., Ltd.', 'current', NULL, NULL),
   ('00:A0:57', 'Rohde & Schwarz Networks and Cybersecurity GmbH', 'MA-L', 'RohdeSchwarz', NULL, '2000-02-09', 'Adenauer Straße 20 /B2 Würselen  DE 52146', 'IEEE+Wireshark+Nmap', 'Rohde & Schwarz Networks and Cybersecurity GmbH', 'current', NULL, 'ELSA AG | LANCOM Systems GmbH | Rohde & Schwarz Networks and Cybersecurity GmbH'),
-  ('D4:D9:6A', 'Xiaomi', 'MA-L', 'XiaomiCommun', 'Phone', '2026-11-06', '#019, 9th Floor, Building 6, 33 Xi''erqi Middle Road Beijing Haidian District CN 100085 ', 'IEEE+Wireshark', 'Xiaomi Communications Co Ltd', 'current', NULL, NULL),
-  ('50:EE:F8', 'Xiaomi', 'MA-L', 'XiaomiCommun', 'Phone', '2026-11-06', '#019, 9th Floor, Building 6, 33 Xi''erqi Middle Road Beijing Haidian District CN 100085 ', 'IEEE+Wireshark', 'Xiaomi Communications Co Ltd', 'current', NULL, NULL),
+  ('54:43:87', 'Huawei', 'MA-L', 'HuaweiDevice', 'Phone', '2026-11-03', 'No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 ', 'IEEE+Wireshark', 'Huawei Device Co., Ltd.', 'current', NULL, NULL),
   ('9C:E0:87', 'Espressif', 'MA-L', 'EspressifPte', 'IoT', '2026-11-06', '1 FUSIONOPOLIS VIEW#07-02ECLIPSE Singapore  SG 138577', 'IEEE+Wireshark', 'Espressif Systems (Singapore) Pte. Ltd', 'current', NULL, NULL),
   ('10:25:13', 'LG Electronics', 'MA-L', 'LGElectronic', 'TV', '2026-11-05', '222 LG-ro, JINWI-MYEON Pyeongtaek-si Gyeonggi-do KR 451-713 ', 'IEEE+Wireshark', 'LG Electronics', 'current', NULL, NULL),
-  ('50:57:16', 'Mellanox Technologies', 'MA-L', 'MellanoxTech', 'Switch', '2026-11-16', '350 Oakmead Parkway, Suite 100   Sunnyvale CA US 94085 ', 'IEEE+Wireshark', 'Mellanox Technologies, Inc.', 'current', NULL, NULL),
   ('4C:48:D4', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2026-11-13', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
   ('80:25:D2', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2026-11-13', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
   ('98:C0:63', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2026-11-13', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
+  ('D4:D9:6A', 'Xiaomi', 'MA-L', 'XiaomiCommun', 'Phone', '2026-11-06', '#019, 9th Floor, Building 6, 33 Xi''erqi Middle Road Beijing Haidian District CN 100085 ', 'IEEE+Wireshark', 'Xiaomi Communications Co Ltd', 'current', NULL, NULL),
+  ('50:EE:F8', 'Xiaomi', 'MA-L', 'XiaomiCommun', 'Phone', '2026-11-06', '#019, 9th Floor, Building 6, 33 Xi''erqi Middle Road Beijing Haidian District CN 100085 ', 'IEEE+Wireshark', 'Xiaomi Communications Co Ltd', 'current', NULL, NULL),
   ('4C:A6:37', 'Hisense Home Appliances Group Co.,Ltd.Qingdao Branch', 'MA-L', 'HisenseHomeA', 'TV', '2026-11-11', 'Hisense R&D center, #399 Songling Road, Qingdao, Shandong, 266000, China Qingdao Shandong CN 266000 ', 'IEEE+Wireshark', 'Hisense Home Appliances Group Co.,Ltd.Qingdao Branch', 'current', NULL, NULL),
   ('D8:E6:AB', 'eero', 'MA-L', 'eero', 'Router', '2026-11-12', '660 3rd Street  San Francisco CA US 94107', 'IEEE+Wireshark', 'eero inc.', 'current', NULL, NULL),
-  ('00:08:AE', 'Waystream AB', 'MA-L', 'Waystream', NULL, '2001-12-14', 'Farogatan 33 Kista  SE 164 51', 'IEEE+Wireshark+Nmap', 'Waystream AB', 'current', NULL, 'Packetfront | PacketFront Sweden AB | PacketFront International AB | PacketFront Network Products AB | Waystream AB'),
   ('48:35:B6', 'Silicon Labs', 'MA-L', 'SiliconLabor', NULL, '2026-11-24', '400 West Cesar Chavez Austin TX US 78701', 'IEEE+Wireshark', 'Silicon Laboratories', 'current', NULL, NULL),
-  ('58:A5:05', 'MeLE Technologies(Shenzhen)Co.,Ltd.', 'MA-L', 'MeLETechnolo', NULL, '2026-11-24', '3FW, Mele Building,No.28 Cuijing Road, Pingshan District, Shenzhen Guangdong CN 518118 ', 'IEEE+Wireshark', 'MeLE Technologies(Shenzhen)Co.,Ltd.', 'current', NULL, NULL),
-  ('3C:EF:11', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2026-11-24', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
-  ('10:AC:64', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2026-11-24', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
+  ('50:57:16', 'Mellanox Technologies', 'MA-L', 'MellanoxTech', 'Switch', '2026-11-16', '350 Oakmead Parkway, Suite 100   Sunnyvale CA US 94085 ', 'IEEE+Wireshark', 'Mellanox Technologies, Inc.', 'current', NULL, NULL),
   ('30:E8:B9', 'Espressif', 'MA-L', 'EspressifPte', 'IoT', '2026-11-20', '1 FUSIONOPOLIS VIEW#07-02ECLIPSE Singapore  SG 138577', 'IEEE+Wireshark', 'Espressif Systems (Singapore) Pte. Ltd', 'current', NULL, NULL),
   ('C4:9A:90', 'Espressif', 'MA-L', 'EspressifPte', 'IoT', '2026-11-20', '1 FUSIONOPOLIS VIEW#07-02ECLIPSE Singapore  SG 138577', 'IEEE+Wireshark', 'Espressif Systems (Singapore) Pte. Ltd', 'current', NULL, NULL),
-  ('AC:8B:32', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2026-11-24', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
+  ('00:08:AE', 'Waystream AB', 'MA-L', 'Waystream', NULL, '2001-12-14', 'Farogatan 33 Kista  SE 164 51', 'IEEE+Wireshark+Nmap', 'Waystream AB', 'current', NULL, 'Packetfront | PacketFront Sweden AB | PacketFront International AB | PacketFront Network Products AB | Waystream AB'),
   ('1C:F3:A3', 'TP-Link', 'MA-L', 'TPLink', 'Router', '2026-12-01', '10 Mauchly  Irvine CA US 92618', 'IEEE+Wireshark', 'TP-Link Systems Inc.', 'current', NULL, NULL),
   ('54:EB:06', 'TP-Link', 'MA-L', 'TPLink', 'Router', '2026-12-01', '10 Mauchly  Irvine CA US 92618', 'IEEE+Wireshark', 'TP-Link Systems Inc.', 'current', NULL, NULL),
   ('E4:62:9B', 'HUMAX', 'MA-L', 'HumaxNetwork', 'Router', '2026-12-01', 'HUMAX VILLAGE, 216 Hwangsaeul-ro, Bundang gu Seongnam-si Gyeonggi-do KR 13595 ', 'IEEE+Wireshark', 'HUMAX NETWORKS', 'current', NULL, NULL),
@@ -8257,37 +8250,49 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('B4:47:35', 'Espressif', 'MA-L', 'Espressif', 'IoT', '2026-12-01', 'Vistra Corporate Services Centre, Wickhams Cay II Road Town Tortola VG VG1110 ', 'IEEE+Wireshark', 'Espressif Inc.', 'current', NULL, NULL),
   ('AC:0E:AB', 'Espressif', 'MA-L', 'Espressif', 'IoT', '2026-12-01', 'Vistra Corporate Services Centre, Wickhams Cay II Road Town Tortola VG VG1110 ', 'IEEE+Wireshark', 'Espressif Inc.', 'current', NULL, NULL),
   ('68:77:46', 'HANSHOW TECHNOLOGY CO.,LTD.', 'MA-L', 'HanshowTechn', 'IoT', '2026-12-01', 'The 1st Floor Podium and Floor 4 of Building 1, Floor 7 of Building 5, Jiaxing Photovoltaic Technology Innovation Park, No.1288, Kanghe Road, Xiuzhou District, Jiaxing City, Zhejiang Prov,P.R.China JIAXING  CN 314000 ', 'IEEE+Wireshark', 'HANSHOW TECHNOLOGY CO.,LTD.', 'current', NULL, NULL),
-  ('84:54:FD', 'Accton Technology Corporation USA', 'MA-L', 'AcctonTechno', NULL, '2026-12-04', '20 Mason Irvine CA US 92618', 'IEEE+Wireshark', 'Accton Technology Corporation USA', 'current', NULL, NULL),
+  ('58:A5:05', 'MeLE Technologies(Shenzhen)Co.,Ltd.', 'MA-L', 'MeLETechnolo', NULL, '2026-11-24', '3FW, Mele Building,No.28 Cuijing Road, Pingshan District, Shenzhen Guangdong CN 518118 ', 'IEEE+Wireshark', 'MeLE Technologies(Shenzhen)Co.,Ltd.', 'current', NULL, NULL),
+  ('3C:EF:11', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2026-11-24', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
+  ('10:AC:64', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2026-11-24', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
+  ('AC:8B:32', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2026-11-24', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
+  ('B0:4C:26', 'Annapurna labs', 'MA-L', 'Annapurnalab', NULL, '2026-12-05', 'Matam Scientific Industries Center,   Building 8.2 Mail box 15123 Haifa IL 3508409 ', 'IEEE+Wireshark', 'Annapurna labs', 'current', NULL, NULL),
   ('40:12:33', 'Dahua', 'MA-L', 'ZhejiangDahu', 'Camera', '2026-12-04', '1st Floor, Building 1, No. 1399, Binxing Road, Changhe Street, Binjiang District Hangzhou City Zhejiang Province CN 311200 ', 'IEEE+Wireshark', 'ZHEJIANG DAHUA TECHNOLOGYCO.,LTD', 'current', NULL, NULL),
+  ('84:54:FD', 'Accton Technology Corporation USA', 'MA-L', 'AcctonTechno', NULL, '2026-12-04', '20 Mason Irvine CA US 92618', 'IEEE+Wireshark', 'Accton Technology Corporation USA', 'current', NULL, NULL),
+  ('64:AF:ED', 'StorMagic Ltd', 'MA-L', 'StorMagic', NULL, '2026-12-04', 'The Quadrant, 2430/2440, Aztec West Bristol  GB BS32 4AQ ', 'IEEE+Wireshark', 'StorMagic Ltd', 'current', NULL, NULL),
   ('18:E4:F3', 'Cisco Meraki', 'MA-L', 'CiscoMeraki', 'Access Point', '2026-12-03', '500 Terry A. Francois Blvd San Francisco  US 94158', 'IEEE+Wireshark', 'Cisco Meraki', 'current', NULL, NULL),
   ('24:4B:56', 'BroadLink (Hangzhou) Technology Co., Ltd.', 'MA-L', 'BroadLinkTec', 'Router', '2026-12-08', 'Building C, 57 Jiang''er Road, Binjiang District, Hangzhou Hangzhou ZheJiang CN 310051 ', 'IEEE+Wireshark', 'BroadLink (Hangzhou) Technology Co., Ltd.', 'current', NULL, NULL),
   ('34:0F:66', 'TigerByte Cyber Inc.', 'MA-L', 'TigerByteCyb', NULL, '2019-07-13', 'P.O. Box 692 Hanover NH US 03755', 'IEEE+Wireshark+Nmap', 'TigerByte Cyber Inc.', 'current', NULL, 'MicroArx Corporation | Web Sensing LLC | TigerByte Cyber Inc.'),
-  ('B0:4C:26', 'Annapurna labs', 'MA-L', 'Annapurnalab', NULL, '2026-12-05', 'Matam Scientific Industries Center,   Building 8.2 Mail box 15123 Haifa IL 3508409 ', 'IEEE+Wireshark', 'Annapurna labs', 'current', NULL, NULL),
+  ('A8:03:CC', 'Samsung Electronics', 'MA-L', 'SamsungElect', 'Phone', '2026-12-08', '129, Samsung-ro, Youngtongl-Gu Suwon Gyeonggi-Do KR 16677 ', 'IEEE+Wireshark', 'Samsung Electronics Co.,Ltd', 'current', NULL, NULL),
   ('90:2F:46', 'Zyxel', 'MA-L', 'ZyxelCommuni', 'Router', '2026-12-05', 'No. 6 Innovation Road II, Science Park Hsichu Taiwan TW 300 ', 'IEEE+Wireshark', 'Zyxel Communications Corporation', 'current', NULL, NULL),
   ('54:C7:1E', 'Xiaomi', 'MA-L', 'XiaomiCommun', 'Phone', '2026-12-05', '#019, 9th Floor, Building 6, 33 Xi''erqi Middle Road Beijing Haidian District CN 100085 ', 'IEEE+Wireshark', 'Xiaomi Communications Co Ltd', 'current', NULL, NULL),
-  ('A8:03:CC', 'Samsung Electronics', 'MA-L', 'SamsungElect', 'Phone', '2026-12-08', '129, Samsung-ro, Youngtongl-Gu Suwon Gyeonggi-Do KR 16677 ', 'IEEE+Wireshark', 'Samsung Electronics Co.,Ltd', 'current', NULL, NULL),
+  ('D4:33:C4', 'Earda Technologies', 'MA-L', 'EardaTechnol', NULL, '2026-12-09', 'Block A,Lianfeng Creative Park, #2 Jisheng Rd., Nansha District Guangzhou Guangdong CN 511455 ', 'IEEE+Wireshark', 'Earda Technologies co Ltd', 'current', NULL, NULL),
+  ('44:58:E4', 'Lenovo / Motorola Mobility', 'MA-L', 'MotorolaMobi', 'Phone', '2026-12-08', '222 West Merchandise Mart Plaza Chicago IL US 60654', 'IEEE+Wireshark', 'Motorola Mobility LLC, a Lenovo Company', 'current', NULL, NULL),
   ('98:C4:00', 'Cisco', 'MA-L', 'Cisco', 'Access Point', '2026-12-08', '80 West Tasman Drive San Jose  CA US 94568', 'IEEE+Wireshark', 'Cisco Systems, Inc', 'current', NULL, NULL),
-  ('64:AF:ED', 'StorMagic Ltd', 'MA-L', 'StorMagic', NULL, '2026-12-04', 'The Quadrant, 2430/2440, Aztec West Bristol  GB BS32 4AQ ', 'IEEE+Wireshark', 'StorMagic Ltd', 'current', NULL, NULL),
+  ('C0:CE:A4', 'BLU Products', 'MA-L', 'BLUProducts', 'Phone', '2026-12-15', '8600 NW 36th Street  Suite 200 Miami FL US 33166', 'IEEE+Wireshark', 'BLU Products Inc', 'current', NULL, NULL),
+  ('C8:50:91', 'Performance Drone Works', 'MA-L', 'PerformanceD', NULL, '2026-12-15', '400 Diamond Dr NW HUNTSVILLE AL US 35806', 'IEEE+Wireshark', 'Performance Drone Works', 'current', NULL, NULL),
   ('64:B6:40', 'Bouffalo Lab', 'MA-L', 'BouffaloLab', NULL, '2026-12-11', '5F, Gongxiang Space, No.100 Tuanjie Road, Nanjing, China Nanjing Jiangsu CN 211800 ', 'IEEE+Wireshark', 'Bouffalo Lab (Nanjing) Co., Ltd.', 'current', NULL, NULL),
   ('6C:4A:68', 'SKY UK LIMITED', 'MA-L', 'SkyUk', 'Media Player', '2026-12-11', 'Grant Way Isleworth Middlesex GB TW7 5QD', 'IEEE+Wireshark', 'SKY UK LIMITED', 'current', NULL, NULL),
   ('B0:F3:D3', 'Sichuan Tianyi Comheart Telecom Co.,LTD', 'MA-L', 'SichuanTiany', NULL, '2026-12-11', 'No.198,First Section,Snow Mountain Avenue, Jinyuan Town, Dayi County Chengdu Sichuan CN 611330 ', 'IEEE+Wireshark', 'Sichuan Tianyi Comheart Telecom Co.,LTD', 'current', NULL, NULL),
-  ('D4:33:C4', 'Earda Technologies', 'MA-L', 'EardaTechnol', NULL, '2026-12-09', 'Block A,Lianfeng Creative Park, #2 Jisheng Rd., Nansha District Guangzhou Guangdong CN 511455 ', 'IEEE+Wireshark', 'Earda Technologies co Ltd', 'current', NULL, NULL),
-  ('44:58:E4', 'Lenovo / Motorola Mobility', 'MA-L', 'MotorolaMobi', 'Phone', '2026-12-08', '222 West Merchandise Mart Plaza Chicago IL US 60654', 'IEEE+Wireshark', 'Motorola Mobility LLC, a Lenovo Company', 'current', NULL, NULL),
-  ('C0:CE:A4', 'BLU Products', 'MA-L', NULL, 'Phone', '2026-12-15', '8600 NW 36th Street  Suite 200 Miami FL US 33166', 'IEEE', 'BLU Products Inc', 'current', NULL, NULL),
-  ('C8:50:91', 'Performance Drone Works', 'MA-L', NULL, NULL, '2026-12-15', '400 Diamond Dr NW HUNTSVILLE AL US 35806', 'IEEE', 'Performance Drone Works', 'current', NULL, NULL),
-  ('10:30:A8', 'Zhanglian Technology (Shenzhen) Co., Ltd.', 'MA-L', NULL, NULL, '2026-12-16', '6/F, Building A, Zhonghuifu R&D Industrial Park, No.1 Langjing Road, Longhua District, Shenzhen, Guangdong, China Shenzhen Guangdong CN 518000 ', 'IEEE', 'Zhanglian Technology (Shenzhen) Co., Ltd.', 'current', NULL, NULL),
-  ('8C:7E:7A', 'Mellanox Technologies', 'MA-L', NULL, 'Switch', '2026-12-17', '350 Oakmead Parkway, Suite 100   Sunnyvale CA US 94085 ', 'IEEE', 'Mellanox Technologies, Inc.', 'current', NULL, NULL),
-  ('B0:11:F8', 'Mellanox Technologies', 'MA-L', NULL, 'Switch', '2026-12-17', '350 Oakmead Parkway, Suite 100   Sunnyvale CA US 94085 ', 'IEEE', 'Mellanox Technologies, Inc.', 'current', NULL, NULL),
-  ('90:85:93', 'Cisco', 'MA-L', NULL, 'Access Point', '2026-12-17', '80 West Tasman Drive San Jose  CA US 94568', 'IEEE', 'Cisco Systems, Inc', 'current', NULL, NULL),
-  ('C0:76:B3', 'TP-Link', 'MA-L', NULL, 'Router', '2026-12-15', '10 Mauchly  Irvine CA US 92618', 'IEEE', 'TP-Link Systems Inc.', 'current', NULL, NULL),
-  ('8C:CB:49', 'Juniper Networks', 'MA-L', NULL, 'Router', '2026-12-15', '1133 Innovation Way Sunnyvale CA US 94089', 'IEEE', 'Juniper Networks', 'current', NULL, NULL),
-  ('E8:A8:88', 'Shenzhen Skyworth Digital Technology CO., Ltd', 'MA-L', NULL, 'Media Player', '2026-12-19', '4F,Block A, Skyworth?Building, Shenzhen Guangdong CN 518057 ', 'IEEE', 'Shenzhen Skyworth Digital Technology CO., Ltd', 'current', NULL, NULL),
+  ('C0:76:B3', 'TP-Link', 'MA-L', 'TPLink', 'Router', '2026-12-15', '10 Mauchly  Irvine CA US 92618', 'IEEE+Wireshark', 'TP-Link Systems Inc.', 'current', NULL, NULL),
+  ('8C:CB:49', 'Juniper Networks', 'MA-L', 'JuniperNetwo', 'Router', '2026-12-15', '1133 Innovation Way Sunnyvale CA US 94089', 'IEEE+Wireshark', 'Juniper Networks', 'current', NULL, NULL),
+  ('84:DB:64', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2026-12-19', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
+  ('DC:E7:FC', 'hanshow America Inc.', 'MA-L', 'hanshowAmeri', 'IoT', '2026-12-19', '5801 Headquarters Dr, Suite 950 plano TX US 75024 ', 'IEEE+Wireshark', 'hanshow America Inc.', 'current', NULL, NULL),
+  ('10:30:A8', 'Zhanglian Technology (Shenzhen) Co., Ltd.', 'MA-L', 'ZhanglianTec', NULL, '2026-12-16', '6/F, Building A, Zhonghuifu R&D Industrial Park, No.1 Langjing Road, Longhua District, Shenzhen, Guangdong, China Shenzhen Guangdong CN 518000 ', 'IEEE+Wireshark', 'Zhanglian Technology (Shenzhen) Co., Ltd.', 'current', NULL, NULL),
+  ('8C:7E:7A', 'Mellanox Technologies', 'MA-L', 'MellanoxTech', 'Switch', '2026-12-17', '350 Oakmead Parkway, Suite 100   Sunnyvale CA US 94085 ', 'IEEE+Wireshark', 'Mellanox Technologies, Inc.', 'current', NULL, NULL),
+  ('B0:11:F8', 'Mellanox Technologies', 'MA-L', 'MellanoxTech', 'Switch', '2026-12-17', '350 Oakmead Parkway, Suite 100   Sunnyvale CA US 94085 ', 'IEEE+Wireshark', 'Mellanox Technologies, Inc.', 'current', NULL, NULL),
+  ('E8:A8:88', 'Shenzhen Skyworth Digital Technology CO., Ltd', 'MA-L', 'SkyworthDigi', 'Media Player', '2026-12-19', '4F,Block A, Skyworth?Building, Shenzhen Guangdong CN 518057 ', 'IEEE+Wireshark', 'Shenzhen Skyworth Digital Technology CO., Ltd', 'current', NULL, NULL),
+  ('78:33:51', 'Changhong', 'MA-L', 'SichuanChang', NULL, '2026-12-19', '35,East Mianxing Road,high-tech park Mianyang SICHUAN CN 621000 ', 'IEEE+Wireshark', 'SICHUAN CHANGHONG ELECTRIC CO LTD', 'current', NULL, NULL),
+  ('90:85:93', 'Cisco', 'MA-L', 'Cisco', 'Access Point', '2026-12-17', '80 West Tasman Drive San Jose  CA US 94568', 'IEEE+Wireshark', 'Cisco Systems, Inc', 'current', NULL, NULL),
   ('DC:39:18', 'IEEE Registration Authority', 'MA-L', NULL, NULL, '2026-12-19', '445 Hoes Lane Piscataway NJ US 08554', 'IEEE', 'IEEE Registration Authority', 'current', NULL, NULL),
-  ('78:33:51', 'Changhong', 'MA-L', NULL, NULL, '2026-12-19', '35,East Mianxing Road,high-tech park Mianyang SICHUAN CN 621000 ', 'IEEE', 'SICHUAN CHANGHONG ELECTRIC CO LTD', 'current', NULL, NULL),
-  ('84:DB:64', 'Huawei', 'MA-L', NULL, 'Phone', '2026-12-19', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
-  ('DC:E7:FC', 'hanshow America Inc.', 'MA-L', NULL, 'IoT', '2026-12-19', '5801 Headquarters Dr, Suite 950 plano TX US 75024 ', 'IEEE', 'hanshow America Inc.', 'current', NULL, NULL),
-  ('B8:2C:33', 'SLLINK', 'MA-L', NULL, NULL, '2026-12-19', '12F,No287,Sec2,Kwang-Fu Rd Hsin-Chu   TW 300 ', 'IEEE', 'SLLINK', 'current', NULL, NULL),
-  ('B8:CC:CC', 'Shanghai Xinjingwei Intelligent Technology Co., Ltd.', 'MA-L', NULL, NULL, '2026-12-21', 'Building C, No. 888, Huanhu West 2nd Road, Lingang New Area, China (Shanghai) Free Trade Zone Shanghai  CN 201306 ', 'IEEE', 'Shanghai Xinjingwei Intelligent Technology Co., Ltd.', 'current', NULL, NULL),
+  ('B8:2C:33', 'SLLINK', 'MA-L', 'Sllink', NULL, '2026-12-19', '12F,No287,Sec2,Kwang-Fu Rd Hsin-Chu   TW 300 ', 'IEEE+Wireshark', 'SLLINK', 'current', NULL, NULL),
+  ('58:6B:45', 'Silicon Labs', 'MA-L', 'SiliconLabor', NULL, '2026-12-22', '400 West Cesar Chavez Austin TX US 78701', 'IEEE+Wireshark', 'Silicon Laboratories', 'current', NULL, NULL),
+  ('C4:38:84', 'Nokia', 'MA-L', 'Nokia', 'Router', '2026-12-22', '600 March Road Kanata Ontario CA K2K 2E6', 'IEEE+Wireshark', 'Nokia', 'current', NULL, NULL),
+  ('28:1E:6F', 'EM Microelectronic', 'MA-L', 'EMMicroelect', NULL, '2026-12-22', 'Rue des Sors 3 Marin-Epagnier Neuchatel CH 2074', 'IEEE+Wireshark', 'EM Microelectronic', 'current', NULL, NULL),
+  ('B8:CC:CC', 'Shanghai Xinjingwei Intelligent Technology Co., Ltd.', 'MA-L', 'XinjingweiIn', NULL, '2026-12-21', 'Building C, No. 888, Huanhu West 2nd Road, Lingang New Area, China (Shanghai) Free Trade Zone Shanghai  CN 201306 ', 'IEEE+Wireshark', 'Shanghai Xinjingwei Intelligent Technology Co., Ltd.', 'current', NULL, NULL),
+  ('10:AC:A5', 'Jiangxi Risound Electronics Co.,LTD', 'MA-L', 'JiangxiRisou', NULL, '2026-12-22', 'No 271,innovation Avenue, Jinggangshan economic and Technological Development Zone Ji''an Jiangxi CN 343100 ', 'IEEE+Wireshark', 'Jiangxi Risound Electronics Co.,LTD', 'current', NULL, NULL),
+  ('CC:89:6C', 'GN A/S', 'MA-L', 'Gn', 'Smart Home', '2021-04-25', 'Lautrupbjerg 7 Ballerup  DK 2750', 'IEEE+Wireshark+Nmap', 'GN A/S', 'current', NULL, 'GN Hearing A/S | GN A/S'),
+  ('A8:A9:13', 'GN A/S', 'MA-L', 'Gn', 'Smart Home', '2024-04-26', 'Lautrupbjerg 7 Ballerup  DK 2750', 'IEEE+Wireshark+Nmap', 'GN A/S', 'current', NULL, 'GN Hearing A/S | GN A/S'),
+  ('98:42:AB', 'GN A/S', 'MA-L', 'Gn', 'Smart Home', '2025-10-16', 'Lautrupbjerg 7 Ballerup  DK 2750', 'IEEE+Wireshark+Nmap', 'GN A/S', 'current', NULL, 'GN Hearing A/S | GN A/S'),
+  ('F8:8D:A7', 'Silicon Labs', 'MA-L', NULL, NULL, '2026-12-29', '400 West Cesar Chavez Austin TX US 78701', 'IEEE', 'Silicon Laboratories', 'current', NULL, NULL),
   ('00:74:9C', 'Ruijie Networks', 'MA-L', 'RuijieNetwor', NULL, '2016-05-26', '19# Building,Star-net Science Plaza,Juyuanzhou, 618 Jinshan Road Fuzhou Fujian CN 350002 ', 'IEEE+Wireshark+Nmap', 'Ruijie Networks Co.,LTD', 'current', NULL, 'RUIJIE NETWORKS CO., LTD. | Ruijie Networks Co.,LTD'),
   ('00:0F:EA', 'GIGA-BYTE TECHNOLOGY CO.,LTD.', 'MA-L', 'GigaByteTech', 'Computer', '2004-04-03', 'No.215,Nan-Ping Road,Ping-Jen City, Ping-Jen Taoyuan TW 324 ', 'IEEE+Wireshark+Nmap', 'GIGA-BYTE TECHNOLOGY CO.,LTD.', 'current', NULL, NULL),
   ('38:AD:2B', 'Hitron Technologies', 'MA-L', 'HitronTechno', 'Modem', '2023-07-07', 'No. 1-8, Lising 1st Rd. Hsinchu Science Park, Hsinchu, 300, Taiwan, R.O.C Hsin-chu Taiwan TW 300 ', 'IEEE+Wireshark+Nmap', 'Hitron Technologies. Inc', 'current', NULL, NULL),
@@ -8566,15 +8571,15 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('00:10:DB', 'Juniper Networks', 'MA-L', 'JuniperNetwo', 'Router', '1998-04-22', '1133 Innovation Way Sunnyvale CA US 94089', 'IEEE+Wireshark+Nmap', 'Juniper Networks', 'current', NULL, 'NETSCREEN TECHNOLOGIES, INC. | NetScreen Technologies, Inc. | PRIVATE | Juniper Networks, Inc. | Juniper networks | Juniper Networks'),
   ('00:22:83', 'Juniper Networks', 'MA-L', 'JuniperNetwo', 'Router', '2008-06-18', '1133 Innovation Way Sunnyvale CA US 94089', 'IEEE+Wireshark+Nmap', 'Juniper Networks', 'current', NULL, 'Juniper Networks | juniper networks | Juniper networks | Juniper Networks'),
   ('10:0E:7E', 'Juniper Networks', 'MA-L', 'JuniperNetwo', 'Router', '2013-09-25', '1133 Innovation Way Sunnyvale CA US 94089', 'IEEE+Wireshark+Nmap', 'Juniper Networks', 'current', NULL, 'Juniper networks | Juniper Networks'),
-  ('44:F4:77', 'Juniper Networks', 'MA-L', 'JuniperNetwo', 'Router', '2014-10-10', '1133 Innovation Way Sunnyvale CA US 94089', 'IEEE+Wireshark+Nmap', 'Juniper Networks', 'current', NULL, 'Juniper Networks | Juniper networks | Juniper Networks'),
+  ('44:F4:77', 'Juniper Networks', 'MA-L', 'JuniperNetwo', 'Router', '2014-10-10', '1133 Innovation Way Sunnyvale CA US 94089', 'IEEE+Wireshark+Nmap', 'Juniper Networks', 'current', NULL, 'Juniper Networks | Juniper networks | Juniper Networks');
+
+-- Batch 18 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('5C:6A:EC', 'IEEE Registration Authority', 'MA-L', NULL, NULL, '2022-12-08', '445 Hoes Lane Piscataway NJ US 08554', 'IEEE+Nmap', 'IEEE Registration Authority', 'current', NULL, NULL),
   ('CC:9F:7A', 'Foxconn (Hon Hai)', 'MA-L', 'ChiunMaiComm', NULL, '2016-09-27', 'No.4, Minsheng St., Tucheng District New Taipei City  TW 23678 ', 'IEEE+Wireshark+Nmap', 'Chiun Mai Communication System, Inc', 'current', NULL, 'Chiun Mai Communication Systems, Inc | Chiun Mai Communication System, Inc'),
   ('54:14:A7', 'Nanjing Qinheng Microelectronics Co., Ltd.', 'MA-L', 'NanjingQinhe', NULL, '2022-12-08', 'No.18, Ningshuang Road  Nanjing Jiangsu CN 210012 ', 'IEEE+Wireshark+Nmap', 'Nanjing Qinheng Microelectronics Co., Ltd.', 'current', NULL, NULL),
   ('4C:E7:05', 'Siemens Industrial Automation Products Ltd., Chengdu', 'MA-L', 'SiemensIndus', 'Industrial', '2022-12-09', 'Tianyuan Road No.99, High Tech Zone West Chengdu Sichuan Province CN 611731  ', 'IEEE+Wireshark+Nmap', 'Siemens Industrial Automation Products Ltd., Chengdu', 'current', NULL, NULL),
-  ('80:DB:17', 'Juniper Networks', 'MA-L', 'JuniperNetwo', 'Router', '2022-07-01', '1133 Innovation Way Sunnyvale CA US 94089', 'IEEE+Wireshark+Nmap', 'Juniper Networks', 'current', NULL, NULL);
-
--- Batch 18 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('80:DB:17', 'Juniper Networks', 'MA-L', 'JuniperNetwo', 'Router', '2022-07-01', '1133 Innovation Way Sunnyvale CA US 94089', 'IEEE+Wireshark+Nmap', 'Juniper Networks', 'current', NULL, NULL),
   ('B8:F0:15', 'Juniper Networks', 'MA-L', 'JuniperNetwo', 'Router', '2022-09-17', '1133 Innovation Way Sunnyvale CA US 94089', 'IEEE+Wireshark+Nmap', 'Juniper Networks', 'current', NULL, NULL),
   ('E4:23:3C', 'Juniper Networks', 'MA-L', 'JuniperNetwo', 'Router', '2022-09-30', '1133 Innovation Way Sunnyvale CA US 94089', 'IEEE+Wireshark+Nmap', 'Juniper Networks', 'current', NULL, NULL),
   ('98:86:8B', 'Juniper Networks', 'MA-L', 'JuniperNetwo', 'Router', '2022-11-11', '1133 Innovation Way Sunnyvale CA US 94089', 'IEEE+Wireshark+Nmap', 'Juniper Networks', 'current', NULL, NULL),
@@ -9069,15 +9074,15 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('A8:D4:E0', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2021-07-22', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark+Nmap', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
   ('A0:40:6F', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2021-07-22', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark+Nmap', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
   ('00:4F:1A', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2021-07-22', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark+Nmap', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
-  ('74:33:A6', 'Shenzhen SuperElectron Technology Co.,Ltd.', 'MA-L', 'SuperElectro', NULL, '2021-07-22', '1213-1214, haosheng business center, dongbin road, nanshan street, nanshan district, shenzhen city Shenzhen Guangdong CN 518000 ', 'IEEE+Wireshark+Nmap', 'Shenzhen SuperElectron Technology Co.,Ltd.', 'current', NULL, NULL),
+  ('74:33:A6', 'Shenzhen SuperElectron Technology Co.,Ltd.', 'MA-L', 'SuperElectro', NULL, '2021-07-22', '1213-1214, haosheng business center, dongbin road, nanshan street, nanshan district, shenzhen city Shenzhen Guangdong CN 518000 ', 'IEEE+Wireshark+Nmap', 'Shenzhen SuperElectron Technology Co.,Ltd.', 'current', NULL, NULL);
+
+-- Batch 19 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('2C:0D:A7', 'Intel', 'MA-L', 'Intel', 'Laptop', '2021-07-22', 'Lot 8, Jalan Hi-Tech 2/3   Kulim Kedah MY 09000 ', 'IEEE+Wireshark+Nmap', 'Intel Corporate', 'current', NULL, NULL),
   ('D4:63:DE', 'vivo', 'MA-L', 'vivoMobileCo', 'Phone', '2021-07-29', 'No.1, vivo Road, Chang''an Dongguan Guangdong CN 523860 ', 'IEEE+Wireshark+Nmap', 'vivo Mobile Communication Co., Ltd.', 'current', NULL, NULL),
   ('D4:B7:D0', 'Ciena Corporation', 'MA-L', 'Ciena', NULL, '2021-08-05', '7035 Ridge Road Hanover MD US 21076', 'IEEE+Wireshark+Nmap', 'Ciena Corporation', 'current', NULL, NULL),
   ('14:00:E9', 'Mitel', 'MA-L', 'MitelNetwork', 'VoIP', '2021-08-04', '4000 Innovation Drive Kanata Ontario CA K2K3K1', 'IEEE+Wireshark+Nmap', 'Mitel Networks Corporation', 'current', NULL, NULL),
-  ('0C:90:43', 'realme', 'MA-L', 'RealmeChongq', 'Phone', '2021-07-28', 'No.178 Yulong Avenue, Yufengshan, Yubei District, Chongqing. Chongqing  China CN 401120 ', 'IEEE+Wireshark+Nmap', 'Realme Chongqing Mobile Telecommunications Corp.,Ltd.', 'current', NULL, NULL);
-
--- Batch 19 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('0C:90:43', 'realme', 'MA-L', 'RealmeChongq', 'Phone', '2021-07-28', 'No.178 Yulong Avenue, Yufengshan, Yubei District, Chongqing. Chongqing  China CN 401120 ', 'IEEE+Wireshark+Nmap', 'Realme Chongqing Mobile Telecommunications Corp.,Ltd.', 'current', NULL, NULL),
   ('54:1F:8D', 'ZTE', 'MA-L', 'zte', 'Phone', '2021-07-25', '12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China shenzhen  guangdong CN 518057 ', 'IEEE+Wireshark+Nmap', 'zte corporation', 'current', NULL, NULL),
   ('2C:F1:BB', 'ZTE', 'MA-L', 'zte', 'Phone', '2021-07-25', '12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China shenzhen  guangdong CN 518057 ', 'IEEE+Wireshark+Nmap', 'zte corporation', 'current', NULL, NULL),
   ('BC:2C:E6', 'Cisco', 'MA-L', 'Cisco', 'Access Point', '2021-07-24', '80 West Tasman Drive San Jose CA US 94568', 'IEEE+Wireshark+Nmap', 'Cisco Systems, Inc', 'current', NULL, NULL),
@@ -9572,15 +9577,15 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('50:F9:58', 'Huawei', 'MA-L', 'HuaweiDevice', 'Phone', '2020-05-02', 'No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 ', 'IEEE+Wireshark+Nmap', 'Huawei Device Co., Ltd.', 'current', NULL, NULL),
   ('C0:A3:6E', 'SKY UK LIMITED', 'MA-L', 'SkyUk', 'Media Player', '2020-05-02', '130 Kings Road Brentwood Essex GB 08854', 'IEEE+Wireshark+Nmap', 'SKY UK LIMITED', 'current', NULL, 'BSkyB Ltd | SKY UK LIMITED'),
   ('34:C9:3D', 'Intel', 'MA-L', 'Intel', 'Laptop', '2020-10-24', 'Lot 8, Jalan Hi-Tech 2/3  Kulim Kedah MY 09000 ', 'IEEE+Wireshark+Nmap', 'Intel Corporate', 'current', NULL, NULL),
-  ('1C:01:2D', 'Ficer Technology', 'MA-L', 'FicerTechnol', NULL, '2020-05-08', '2F, No.138, Daye Rd., Beitou Dist., Taipei City  TW 11268 ', 'IEEE+Wireshark+Nmap', 'Ficer Technology', 'current', NULL, NULL),
+  ('1C:01:2D', 'Ficer Technology', 'MA-L', 'FicerTechnol', NULL, '2020-05-08', '2F, No.138, Daye Rd., Beitou Dist., Taipei City  TW 11268 ', 'IEEE+Wireshark+Nmap', 'Ficer Technology', 'current', NULL, NULL);
+
+-- Batch 20 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('00:05:C9', 'LG Innotek', 'MA-L', 'LGInnotek', NULL, '2001-06-04', 'LG Component R&D Center Ansan-si Gyeonggi-do KR 426-791', 'IEEE+Wireshark+Nmap', 'LG Innotek', 'current', NULL, 'LG Innotek | LG Innotek Co., Ltd. | LG Innotek'),
   ('AC:F1:08', 'LG Innotek', 'MA-L', 'LGInnotek', NULL, '2020-05-01', '26, Hanamsandan 5beon-ro Gwangju Gwangsan-gu KR 506-731 ', 'IEEE+Wireshark+Nmap', 'LG Innotek', 'current', NULL, NULL),
   ('E4:1F:7B', 'Cisco', 'MA-L', 'Cisco', 'Access Point', '2020-05-05', '80 West Tasman Drive San Jose CA US 94568', 'IEEE+Wireshark+Nmap', 'Cisco Systems, Inc', 'current', NULL, NULL),
   ('7C:FD:6B', 'Xiaomi', 'MA-L', 'XiaomiCommun', 'Phone', '2020-05-02', '#019, 9th Floor, Building 6, 33 Xi''erqi Middle Road Beijing Haidian District CN 100085 ', 'IEEE+Wireshark+Nmap', 'Xiaomi Communications Co Ltd', 'current', NULL, NULL),
-  ('7C:C7:7E', 'Fiberhome Telecommunication Technologies Co.,LTD', 'MA-L', 'FiberhomeTel', 'Modem', '2020-05-02', 'No.5 DongXin Road Wuhan Hubei CN 430074', 'IEEE+Wireshark+Nmap', 'Fiberhome Telecommunication Technologies Co.,LTD', 'current', NULL, NULL);
-
--- Batch 20 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('7C:C7:7E', 'Fiberhome Telecommunication Technologies Co.,LTD', 'MA-L', 'FiberhomeTel', 'Modem', '2020-05-02', 'No.5 DongXin Road Wuhan Hubei CN 430074', 'IEEE+Wireshark+Nmap', 'Fiberhome Telecommunication Technologies Co.,LTD', 'current', NULL, NULL),
   ('34:58:40', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2020-05-15', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark+Nmap', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
   ('5C:64:7A', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2020-05-15', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark+Nmap', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
   ('DC:EF:80', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2020-05-15', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark+Nmap', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
@@ -10075,15 +10080,15 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('38:C0:96', 'Alps Alpine', 'MA-L', 'Alpsalpine', 'Automotive', '2012-11-17', '6-1 KAKUDA-CITY MIYAGI-PREF JP 981-1595', 'IEEE+Wireshark+Nmap', 'ALPSALPINE CO,.LTD', 'current', NULL, 'ALPS ELECTRIC CO.,LTD. | ALPS ELECTRIC CO., LTD. | ALPSALPINE CO,.LTD'),
   ('C4:34:6B', 'HP Inc.', 'MA-L', 'HewlettPacka', 'Printer', '2014-02-12', '11445 Compaq Center Drive Houston  US 77070', 'IEEE+Wireshark+Nmap', 'Hewlett Packard', 'current', NULL, NULL),
   ('48:F1:7F', 'Intel', 'MA-L', 'Intel', 'Laptop', '2018-10-09', 'Lot 8, Jalan Hi-Tech 2/3  Kulim Kedah MY 09000 ', 'IEEE+Wireshark+Nmap', 'Intel Corporate', 'current', NULL, NULL),
-  ('00:26:43', 'Alps Alpine', 'MA-L', 'Alpsalpine', 'Automotive', '2009-05-31', '1-2-1, Okinouchi, Soma-city, Fukushima-pref., JP 976-8501 ', 'IEEE+Wireshark+Nmap', 'ALPSALPINE CO,.LTD', 'current', NULL, 'Alps Electric Co., Ltd | ALPS ELECTRIC CO.,LTD. | ALPS ELECTRIC CO., LTD. | ALPSALPINE CO,.LTD'),
+  ('00:26:43', 'Alps Alpine', 'MA-L', 'Alpsalpine', 'Automotive', '2009-05-31', '1-2-1, Okinouchi, Soma-city, Fukushima-pref., JP 976-8501 ', 'IEEE+Wireshark+Nmap', 'ALPSALPINE CO,.LTD', 'current', NULL, 'Alps Electric Co., Ltd | ALPS ELECTRIC CO.,LTD. | ALPS ELECTRIC CO., LTD. | ALPSALPINE CO,.LTD');
+
+-- Batch 21 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('1C:34:77', 'Innovation Wireless', 'MA-L', 'InnovationWi', NULL, '2012-05-04', '11869 Teale Street Culver City CA US 90230', 'IEEE+Wireshark+Nmap', 'Innovation Wireless', 'current', NULL, NULL),
   ('4C:C7:D6', 'Flex (Flextronics)', 'MA-L', 'FlextronicsM', 'Smart Home', '2018-09-23', 'Xin Qing Science & Technology Industrial Park,Jin An Town,Doumen ,Zhuhai,Guangdong,PRC Zhuhai Guangdong CN 519180 ', 'IEEE+Wireshark+Nmap', 'FLEXTRONICS MANUFACTURING(ZHUHAI)CO.,LTD.', 'current', NULL, NULL),
   ('C8:08:73', 'Ruckus Networks', 'MA-L', 'RuckusWirele', 'Access Point', '2018-09-23', '350 West Java Drive Sunnyvale CA US 94089', 'IEEE+Wireshark+Nmap', 'Ruckus Wireless', 'current', NULL, NULL),
   ('00:16:97', 'NEC Corporation', 'MA-L', 'NEC', 'TV', '2005-11-24', '7-1, Shiba 5-chome Minato-ku, tokyo Tokyo JP 108-8001 ', 'IEEE+Wireshark+Nmap', 'NEC Corporation', 'current', NULL, NULL),
-  ('00:30:13', 'NEC Corporation', 'MA-L', 'NEC', 'TV', '2000-09-08', '1-10 Nisshincho, Fuchu Tokyo 183-8501  JP 0000 ', 'IEEE+Wireshark+Nmap', 'NEC Corporation', 'current', NULL, NULL);
-
--- Batch 21 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('00:30:13', 'NEC Corporation', 'MA-L', 'NEC', 'TV', '2000-09-08', '1-10 Nisshincho, Fuchu Tokyo 183-8501  JP 0000 ', 'IEEE+Wireshark+Nmap', 'NEC Corporation', 'current', NULL, NULL),
   ('BC:3E:07', 'Hitron Technologies', 'MA-L', 'HitronTechno', 'Modem', '2018-09-23', 'No. 1-8, Lising 1st Rd. Hsinchu Science Park, Hsinchu, 300, Taiwan, R.O.C Hsin-chu Taiwan TW 300 ', 'IEEE+Wireshark+Nmap', 'Hitron Technologies. Inc', 'current', NULL, NULL),
   ('48:FD:A3', 'Xiaomi', 'MA-L', 'XiaomiCommun', 'Phone', '2018-09-23', 'The Rainbow City of China Resources NO.68, Qinghe Middle Street Haidian District, Beijing CN 100085 ', 'IEEE+Wireshark+Nmap', 'Xiaomi Communications Co Ltd', 'current', NULL, NULL),
   ('90:86:9B', 'ZTE', 'MA-L', 'zte', 'Phone', '2018-09-07', '12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China shenzhen guangdong CN 518057 ', 'IEEE+Wireshark+Nmap', 'zte corporation', 'current', NULL, NULL),
@@ -10578,15 +10583,15 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('28:B4:48', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2016-12-22', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark+Nmap', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
   ('70:DB:98', 'Cisco', 'MA-L', 'Cisco', 'Access Point', '2017-01-06', '80 West Tasman Drive San Jose CA US 94568', 'IEEE+Wireshark+Nmap', 'Cisco Systems, Inc', 'current', NULL, NULL),
   ('30:D3:86', 'ZTE', 'MA-L', 'zte', 'Phone', '2017-01-05', '12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China shenzhen guangdong CN 518057 ', 'IEEE+Wireshark+Nmap', 'zte corporation', 'current', NULL, NULL),
-  ('24:79:2A', 'Ruckus Networks', 'MA-L', 'RuckusWirele', 'Access Point', '2017-01-17', '350 West Java Drive Sunnyvale CA US 94089', 'IEEE+Wireshark+Nmap', 'Ruckus Wireless', 'current', NULL, NULL),
+  ('24:79:2A', 'Ruckus Networks', 'MA-L', 'RuckusWirele', 'Access Point', '2017-01-17', '350 West Java Drive Sunnyvale CA US 94089', 'IEEE+Wireshark+Nmap', 'Ruckus Wireless', 'current', NULL, NULL);
+
+-- Batch 22 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('A4:9B:F5', 'Hybridserver Tec GmbH', 'MA-L', 'Hybridserver', NULL, '2016-12-07', 'Gutenbergring 26a Norderstedt Schleswig-Holstein DE 22848', 'IEEE+Wireshark+Nmap', 'Hybridserver Tec GmbH', 'current', NULL, NULL),
   ('F4:70:AB', 'vivo', 'MA-L', 'vivoMobileCo', 'Phone', '2016-12-06', '#283,BBK Road Wusha,Chang''An DongGuan City,Guangdong, CN 523860 ', 'IEEE+Wireshark+Nmap', 'vivo Mobile Communication Co., Ltd.', 'current', NULL, NULL),
   ('2C:5A:0F', 'Cisco', 'MA-L', 'Cisco', 'Access Point', '2016-12-08', '80 West Tasman Drive San Jose CA US 94568', 'IEEE+Wireshark+Nmap', 'Cisco Systems, Inc', 'current', NULL, NULL),
   ('2C:31:24', 'Cisco', 'MA-L', 'Cisco', 'Access Point', '2016-12-08', '80 West Tasman Drive San Jose CA US 94568', 'IEEE+Wireshark+Nmap', 'Cisco Systems, Inc', 'current', NULL, NULL),
-  ('9C:C8:AE', 'Becton, Dickinson and Company', 'MA-L', 'BectonDickin', 'Medical', '2016-12-21', '1 Becton Drive Franklin Lakes MA US  07417-1880', 'IEEE+Wireshark+Nmap', 'Becton, Dickinson and Company', 'current', NULL, NULL);
-
--- Batch 22 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('9C:C8:AE', 'Becton, Dickinson and Company', 'MA-L', 'BectonDickin', 'Medical', '2016-12-21', '1 Becton Drive Franklin Lakes MA US  07417-1880', 'IEEE+Wireshark+Nmap', 'Becton, Dickinson and Company', 'current', NULL, NULL),
   ('B0:35:9F', 'Intel', 'MA-L', 'Intel', 'Laptop', '2016-12-21', 'Lot 8, Jalan Hi-Tech 2/3 Kulim Kedah MY 09000 ', 'IEEE+Wireshark+Nmap', 'Intel Corporate', 'current', NULL, NULL),
   ('C0:D9:62', 'ASKEY Computer', 'MA-L', 'AskeyCompute', 'Router', '2011-11-05', '10F,NO.119,JIANKANG RD.,ZHONGHE DIST XINBEI CITY taipei TAIPEI TW 23585 ', 'IEEE+Wireshark+Nmap', 'ASKEY COMPUTER CORP', 'current', NULL, 'Askey Computer Corp. | ASKEY COMPUTER CORP'),
   ('F8:0B:CB', 'Cisco', 'MA-L', 'Cisco', 'Access Point', '2016-12-20', '80 West Tasman Drive San Jose CA US 94568', 'IEEE+Wireshark+Nmap', 'Cisco Systems, Inc', 'current', NULL, NULL),
@@ -11081,15 +11086,15 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('D0:54:2D', 'Cambridge Industries(Group) Co.,Ltd.', 'MA-L', 'CambridgeInd', NULL, '2011-07-26', '22 Floor,Qilai Tower;889 Yishan Road Shanghai  CN 200233 ', 'IEEE+Wireshark+Nmap', 'Cambridge Industries(Group) Co.,Ltd.', 'current', NULL, NULL),
   ('74:4A:A4', 'ZTE', 'MA-L', 'zte', 'Phone', '2015-11-04', '12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China shenzhen guangdong CN 518057 ', 'IEEE+Wireshark+Nmap', 'zte corporation', 'current', NULL, NULL),
   ('28:CC:01', 'Samsung Electronics', 'MA-L', 'SamsungElect', 'Phone', '2012-12-09', '#94-1,Imsoo-Dong Gumi Gyeongbuk KR 730-350 ', 'IEEE+Wireshark+Nmap', 'Samsung Electronics Co.,Ltd', 'current', NULL, NULL),
-  ('6C:F3:73', 'Samsung Electronics', 'MA-L', 'SamsungElect', 'Phone', '2012-12-09', '#94-1,Imsoo-Dong Gumi Gyeongbuk KR 730-350 ', 'IEEE+Wireshark+Nmap', 'Samsung Electronics Co.,Ltd', 'current', NULL, NULL),
+  ('6C:F3:73', 'Samsung Electronics', 'MA-L', 'SamsungElect', 'Phone', '2012-12-09', '#94-1,Imsoo-Dong Gumi Gyeongbuk KR 730-350 ', 'IEEE+Wireshark+Nmap', 'Samsung Electronics Co.,Ltd', 'current', NULL, NULL);
+
+-- Batch 23 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('9C:3A:AF', 'Samsung Electronics', 'MA-L', 'SamsungElect', 'Phone', '2013-01-20', '#94-1,Imsoo-Dong Gumi Gyeongbuk KR 730-350 ', 'IEEE+Wireshark+Nmap', 'Samsung Electronics Co.,Ltd', 'current', NULL, NULL),
   ('78:1F:DB', 'Samsung Electronics', 'MA-L', 'SamsungElect', 'Phone', '2013-01-20', '#94-1,Imsoo-Dong Gumi Gyeongbuk KR 730-350 ', 'IEEE+Wireshark+Nmap', 'Samsung Electronics Co.,Ltd', 'current', NULL, NULL),
   ('18:3F:47', 'Samsung Electronics', 'MA-L', 'SamsungElect', 'Phone', '2012-03-23', '#94-1,Imsoo-Dong Gumi Gyeongbuk KR 730-350 ', 'IEEE+Wireshark+Nmap', 'Samsung Electronics Co.,Ltd', 'current', NULL, NULL),
   ('00:00:1D', 'Cabletron Systems, Inc.', 'MA-L', 'Cabletron', 'Switch', '1998-09-25', '35 INDUSTRIAL WAY ROCHESTER NH US 03867', 'IEEE+Wireshark+Nmap', 'Cabletron Systems, Inc.', 'current', NULL, 'CABLETRON SYSTEMS, INC. | Cabletron Systems, Inc.'),
-  ('4C:A5:6D', 'Samsung Electronics', 'MA-L', 'SamsungElect', 'Phone', '2013-12-20', '#94-1, Imsoo-Dong Gumi Gyeongbuk KR 730-350 ', 'IEEE+Wireshark+Nmap', 'Samsung Electronics Co.,Ltd', 'current', NULL, NULL);
-
--- Batch 23 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('4C:A5:6D', 'Samsung Electronics', 'MA-L', 'SamsungElect', 'Phone', '2013-12-20', '#94-1, Imsoo-Dong Gumi Gyeongbuk KR 730-350 ', 'IEEE+Wireshark+Nmap', 'Samsung Electronics Co.,Ltd', 'current', NULL, NULL),
   ('B8:6C:E8', 'Samsung Electronics', 'MA-L', 'SamsungElect', 'Phone', '2013-12-20', '#94-1, Imsoo-Dong Gumi Gyeongbuk KR 730-350 ', 'IEEE+Wireshark+Nmap', 'Samsung Electronics Co.,Ltd', 'current', NULL, NULL),
   ('0C:B3:19', 'Samsung Electronics', 'MA-L', 'SamsungElect', 'Phone', '2014-08-06', '#94-1, Imsoo-Dong Gumi Gyeongbuk KR 730-350 ', 'IEEE+Wireshark+Nmap', 'Samsung Electronics Co.,Ltd', 'current', NULL, 'Samsung Elec Co.,Ltd | Samsung Electronics Co.,Ltd'),
   ('50:A4:C8', 'Samsung Electronics', 'MA-L', 'SamsungElect', 'Phone', '2012-11-17', '#94-1,Imsoo-Dong Gumi Gyeongbuk KR 730-350 ', 'IEEE+Wireshark+Nmap', 'Samsung Electronics Co.,Ltd', 'current', NULL, NULL),
@@ -11584,15 +11589,15 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('50:31:AD', 'ABB Global Industries and Services Private Limited', 'MA-L', 'ABBGlobalInd', 'Industrial', '2015-05-08', '21st floor, World Trade Center Bangalore Karnataka IN 560055 ', 'IEEE+Wireshark+Nmap', 'ABB Global Industries and Services Private Limited', 'current', NULL, NULL),
   ('A4:C1:38', 'Telink Semiconductor', 'MA-L', 'TelinkSemico', NULL, '2015-05-06', 'Room 1050. 10F. Buld. H, No. 3-2 YuanQu St., Taipei Taipei TW 11503 ', 'IEEE+Wireshark+Nmap', 'Telink Semiconductor (Taipei) Co. Ltd.', 'current', NULL, NULL),
   ('20:F5:10', 'Codex Digital Limited', 'MA-L', 'CodexDigital', NULL, '2015-04-22', '60 Poland Street London Greater London GB W1F 7NT', 'IEEE+Wireshark+Nmap', 'Codex Digital Limited', 'current', NULL, NULL),
-  ('44:4C:A8', 'Arista Networks', 'MA-L', 'AristaNetwor', 'Switch', '2015-05-12', '5453 Great America Parkway Santa Clara CA US 95054', 'IEEE+Wireshark+Nmap', 'Arista Networks', 'current', NULL, NULL),
+  ('44:4C:A8', 'Arista Networks', 'MA-L', 'AristaNetwor', 'Switch', '2015-05-12', '5453 Great America Parkway Santa Clara CA US 95054', 'IEEE+Wireshark+Nmap', 'Arista Networks', 'current', NULL, NULL);
+
+-- Batch 24 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('A4:8D:3B', 'Vizio', 'MA-L', 'Vizio', 'TV', '2015-04-16', '39 Tesla Irvine CA US 92618', 'IEEE+Wireshark+Nmap', 'Vizio, Inc', 'current', NULL, NULL),
   ('1C:56:FE', 'Lenovo / Motorola Mobility', 'MA-L', 'MotorolaMobi', 'Phone', '2015-04-15', '222 West Merchandise Mart Plaza Chicago IL US 60654', 'IEEE+Wireshark+Nmap', 'Motorola Mobility LLC, a Lenovo Company', 'current', NULL, NULL),
   ('04:61:69', 'MEDIA GLOBAL LINKS CO., LTD.', 'MA-L', 'MediaGlobalL', NULL, '2015-03-25', '580-16, Horikawa-cho Kawasaki Kanagawa JP 212-0013 ', 'IEEE+Wireshark+Nmap', 'MEDIA GLOBAL LINKS CO., LTD.', 'current', NULL, NULL),
   ('BC:EB:5F', 'Fujian Beifeng Telecom Technology Co., Ltd.', 'MA-L', 'FujianBeifen', 'IoT', '2015-03-25', 'A-15, Huaqiao Economic Development Zone, Shuangyang, Luojiang, quanzhou fujian CN 362000 ', 'IEEE+Wireshark+Nmap', 'Fujian Beifeng Telecom Technology Co., Ltd.', 'current', NULL, NULL),
-  ('F0:9A:51', 'Shanghai Viroyal Electronic Technology Company Limited', 'MA-L', 'ViroyalElect', NULL, '2015-04-10', 'LevelB,Building#3,401 Caobao Road,Shanghai,China Shanghai Shanghai CN 200233 ', 'IEEE+Wireshark+Nmap', 'Shanghai Viroyal Electronic Technology Company Limited', 'current', NULL, NULL);
-
--- Batch 24 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('F0:9A:51', 'Shanghai Viroyal Electronic Technology Company Limited', 'MA-L', 'ViroyalElect', NULL, '2015-04-10', 'LevelB,Building#3,401 Caobao Road,Shanghai,China Shanghai Shanghai CN 200233 ', 'IEEE+Wireshark+Nmap', 'Shanghai Viroyal Electronic Technology Company Limited', 'current', NULL, NULL),
   ('7C:A2:3E', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2015-04-10', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark+Nmap', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
   ('E0:03:70', 'ShenZhen Continental Wireless Technology Co., Ltd.', 'MA-L', 'ContinentalW', NULL, '2015-03-13', 'North 23F, Dongfang Technology Building, Shenzhen Guangdong CN 518057 ', 'IEEE+Wireshark+Nmap', 'ShenZhen Continental Wireless Technology Co., Ltd.', 'current', NULL, NULL),
   ('B8:69:C2', 'JBL speaker ODMs (Jingxun, Sunitec, Honesty, Fihonest)', 'MA-L', 'SunitecEnter', NULL, '2015-04-01', '1F., No.35, Dayong St., Zhonghe Dist., New Taipei City Taiwan TW 235 ', 'IEEE+Wireshark+Nmap', 'Sunitec Enterprise Co., Ltd.', 'current', NULL, NULL),
@@ -12087,15 +12092,15 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('B4:21:8A', 'dog hunter AG', 'MA-L', 'DogHunter', NULL, '2012-04-19', '8 Faneuil Hall SQ Boston MA US 02109', 'IEEE+Wireshark+Nmap', 'Dog Hunter LLC', 'current', NULL, NULL),
   ('F0:D3:E7', 'Sensometrix SA', 'MA-L', 'Sensometrix', 'Smart Home', '2012-05-31', 'Rue Albert Richard 2 Geneva GE CH 1201', 'IEEE+Wireshark+Nmap', 'Sensometrix SA', 'current', NULL, NULL),
   ('B0:12:66', 'Futaba-Kikaku', 'MA-L', 'FutabaKikaku', NULL, '2012-05-30', '2-17-20-302 Yanaka Taito-ku Tokyo JP 110-0001', 'IEEE+Wireshark+Nmap', 'Futaba-Kikaku', 'current', NULL, NULL),
-  ('7C:C8:D0', 'TIANJIN YAAN TECHNOLOGY CO., LTD.', 'MA-L', 'TianjinYaanT', 'Camera', '2012-05-30', 'No.8 Ziyuan Road,Huayuan Industrial Zone  Tianjin CN 300384 ', 'IEEE+Wireshark+Nmap', 'TIANJIN YAAN TECHNOLOGY CO., LTD.', 'current', NULL, NULL),
+  ('7C:C8:D0', 'TIANJIN YAAN TECHNOLOGY CO., LTD.', 'MA-L', 'TianjinYaanT', 'Camera', '2012-05-30', 'No.8 Ziyuan Road,Huayuan Industrial Zone  Tianjin CN 300384 ', 'IEEE+Wireshark+Nmap', 'TIANJIN YAAN TECHNOLOGY CO., LTD.', 'current', NULL, NULL);
+
+-- Batch 25 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('88:E9:17', 'Tamaggo', 'MA-L', 'Tamaggo', 'Camera', '2012-05-26', '2001 McGill College Montreal Quebec CA H3A 3L3', 'IEEE+Wireshark+Nmap', 'Tamaggo', 'current', NULL, NULL),
   ('90:9D:E0', 'Newland Design + Assoc. Inc.', 'MA-L', 'NewlandDesig', NULL, '2012-05-26', '3186-G Airway Ave. Costa Mesa CA US 92626', 'IEEE+Wireshark+Nmap', 'Newland Design + Assoc. Inc.', 'current', NULL, NULL),
   ('98:5E:1B', 'ConversDigital Co., Ltd.', 'MA-L', 'ConversDigit', NULL, '2012-05-12', '5308 5th Bldg., Dong Seoul Univ. Seongnam Gyeonggi KR 461714 ', 'IEEE+Wireshark+Nmap', 'ConversDigital Co., Ltd.', 'current', NULL, NULL),
   ('60:D1:AA', 'Vishal Telecommunications Pvt Ltd', 'MA-L', 'VishalTeleco', NULL, '2012-05-12', '25 Sitaram Building Dr D N Road Mumbai Maharastra IN 400001', 'IEEE+Wireshark+Nmap', 'Vishal Telecommunications Pvt Ltd', 'current', NULL, NULL),
-  ('70:9B:A5', 'Shenzhen Y&D Electronics Co.,LTD.', 'MA-L', 'Y&DElectroni', NULL, '2012-05-10', 'D zone3F,Shenzhen Academy of Aerospace Technology,Hi-Tech Park,south 10th Road,Nanshan Shenzhen Guangdong CN 518057 ', 'IEEE+Wireshark+Nmap', 'Shenzhen Y&D Electronics Co.,LTD.', 'current', NULL, NULL);
-
--- Batch 25 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('70:9B:A5', 'Shenzhen Y&D Electronics Co.,LTD.', 'MA-L', 'Y&DElectroni', NULL, '2012-05-10', 'D zone3F,Shenzhen Academy of Aerospace Technology,Hi-Tech Park,south 10th Road,Nanshan Shenzhen Guangdong CN 518057 ', 'IEEE+Wireshark+Nmap', 'Shenzhen Y&D Electronics Co.,LTD.', 'current', NULL, NULL),
   ('B4:89:10', 'Coster T.E. S.P.A.', 'MA-L', 'CosterTE', 'Industrial', '2012-05-09', 'Via San Giovanni Battista De La Salle 4/a Milano MI IT 20132', 'IEEE+Wireshark+Nmap', 'Coster T.E. S.P.A.', 'current', NULL, NULL),
   ('B0:C8:3F', 'Jiangsu Cynray IOT Co., Ltd.', 'MA-L', 'JiangsuCynra', NULL, '2012-04-27', 'Building D1, 1 Zidong road, Qixia district Nanjing Jiangsu CN 210000 ', 'IEEE+Wireshark+Nmap', 'Jiangsu Cynray IOT Co., Ltd.', 'current', NULL, NULL),
   ('3C:F3:92', 'Virtualtek. Co. Ltd', 'MA-L', 'Virtualtek', NULL, '2012-04-26', '12F, ShinhanDm Bldg.,   Seoul KR 121-708 ', 'IEEE+Wireshark+Nmap', 'Virtualtek. Co. Ltd', 'current', NULL, NULL),
@@ -12590,15 +12595,15 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('CC:CC:4E', 'Sun Fountainhead USA. Corp', 'MA-L', 'SunFountainh', NULL, '2009-08-25', '801 S. Garfiled AVE # 236  Los Angeles  California  US 91801', 'IEEE+Wireshark+Nmap', 'Sun Fountainhead USA. Corp', 'current', NULL, NULL),
   ('68:85:40', 'IGI Mobile, Inc.', 'MA-L', 'IGIMobile', NULL, '2009-08-25', '4F Kyongnam Bldg., Seoul  KR 135-080 ', 'IEEE+Wireshark+Nmap', 'IGI Mobile, Inc.', 'current', NULL, NULL),
   ('A0:9A:5A', 'Time Domain', 'MA-L', 'TimeDomain', NULL, '2009-08-22', '330 Wynn Drive Huntsville AL US 35805', 'IEEE+Wireshark+Nmap', 'Time Domain', 'current', NULL, NULL),
-  ('64:A8:37', 'Juni Korea Co., Ltd', 'MA-L', 'JuniKorea', NULL, '2009-08-21', 'E603 Bundang Techno-Park 151 Seongnam Gyeonggi KR 463-760', 'IEEE+Wireshark+Nmap', 'Juni Korea Co., Ltd', 'current', NULL, NULL),
+  ('64:A8:37', 'Juni Korea Co., Ltd', 'MA-L', 'JuniKorea', NULL, '2009-08-21', 'E603 Bundang Techno-Park 151 Seongnam Gyeonggi KR 463-760', 'IEEE+Wireshark+Nmap', 'Juni Korea Co., Ltd', 'current', NULL, NULL);
+
+-- Batch 26 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('60:F1:3D', 'JABLOCOM s.r.o.', 'MA-L', 'JABLOCOMsro', 'VoIP', '2009-09-09', 'V Nivach 12 Jablonec nad Nisou  CZ 466 01', 'IEEE+Wireshark+Nmap', 'JABLOCOM s.r.o.', 'current', NULL, NULL),
   ('B8:94:D2', 'Retail Innovation HTT AB', 'MA-L', 'RetailInnova', NULL, '2009-09-05', 'Sjöängsvägen 2 Sollentuna  SE S-192 72', 'IEEE+Wireshark+Nmap', 'Retail Innovation HTT AB', 'current', NULL, NULL),
   ('F0:C2:4C', 'Zhejiang FeiYue Digital Technology Co., Ltd', 'MA-L', 'ZhejiangFeiY', NULL, '2009-09-19', 'Baoting Industrial Park, 531 Jiaogong Road  Hangzhou City Zhejiang Province CN 310012 ', 'IEEE+Wireshark+Nmap', 'Zhejiang FeiYue Digital Technology Co., Ltd', 'current', NULL, NULL),
   ('40:A6:A4', 'PassivSystems Ltd', 'MA-L', 'PassivSystem', 'Smart Home', '2009-09-11', 'Medway House Newbury Berks GB RG14 2PZ', 'IEEE+Wireshark+Nmap', 'PassivSystems Ltd', 'current', NULL, NULL),
-  ('94:BA:31', 'Visiontec da Amazônia Ltda.', 'MA-L', 'VisiontecdaA', NULL, '2009-09-11', 'Rod. Geraldo Scavone, 2300 - Galpao 27 Jacareí SP BR 12305-490 ', 'IEEE+Wireshark+Nmap', 'Visiontec da Amazônia Ltda.', 'current', NULL, 'Visiontec da Amazônia Ltda. | Visiontec da AmazÃ´nia Ltda. | Visiontec da Amazônia Ltda. | Visiontec da AmazÃÂ´nia Ltda. | Visiontec da Amazônia Ltda. | Visiontec da AmazÃÂ´nia Ltda. | Visiontec da AmazÃ´nia Ltda. | Visiontec da AmazÃÂÃÂÃÂÃÂ´nia Ltda. | Visiontec da AmazÃ´nia Ltda. | Visiontec da Amazônia Ltda.');
-
--- Batch 26 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('94:BA:31', 'Visiontec da Amazônia Ltda.', 'MA-L', 'VisiontecdaA', NULL, '2009-09-11', 'Rod. Geraldo Scavone, 2300 - Galpao 27 Jacareí SP BR 12305-490 ', 'IEEE+Wireshark+Nmap', 'Visiontec da Amazônia Ltda.', 'current', NULL, 'Visiontec da Amazônia Ltda. | Visiontec da AmazÃ´nia Ltda. | Visiontec da Amazônia Ltda. | Visiontec da AmazÃÂ´nia Ltda. | Visiontec da Amazônia Ltda. | Visiontec da AmazÃÂ´nia Ltda. | Visiontec da AmazÃ´nia Ltda. | Visiontec da AmazÃÂÃÂÃÂÃÂ´nia Ltda. | Visiontec da AmazÃ´nia Ltda. | Visiontec da Amazônia Ltda.'),
   ('9C:5B:96', 'NMR Corporation', 'MA-L', 'NMR', NULL, '2009-09-10', '3F Esprit Build.,1-3-6 Nishi-Nippori Arakawa-Ku Tokyo JP 116-0013 ', 'IEEE+Wireshark+Nmap', 'NMR Corporation', 'current', NULL, NULL),
   ('78:B8:1A', 'INTER SALES A/S', 'MA-L', 'InterSales', NULL, '2009-09-25', 'Stavneagervej 22 Egaa  DK 8250', 'IEEE+Wireshark+Nmap', 'INTER SALES A/S', 'current', NULL, NULL),
   ('B0:E9:7E', 'Advanced Micro Peripherals', 'MA-L', 'AdvancedMicr', 'Computer', '2009-09-22', 'Unit 1 Harrier House Witchford Cambridgeshire GB CB6 2HY', 'IEEE+Wireshark+Nmap', 'Advanced Micro Peripherals', 'current', NULL, NULL),
@@ -13093,15 +13098,15 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('00:1A:37', 'LEAR', 'MA-L', 'Lear', NULL, '2006-11-29', 'Industriestrasse 48 Kronach Bayern DE 96317', 'IEEE+Wireshark+Nmap', 'Lear Corporation', 'current', NULL, NULL),
   ('00:1A:5A', 'Korea Electric Power Data Network (KDN) Co., Ltd', 'MA-L', 'KoreaElectri', NULL, '2006-11-29', '665 NAESON-DONG, GYEONGGI-DO UIWANG-SI, NAESON-DONG KR 437-082 ', 'IEEE+Wireshark+Nmap', 'Korea Electric Power Data Network (KDN) Co., Ltd', 'current', NULL, NULL),
   ('00:1A:5F', 'KitWorks.fi Ltd.', 'MA-L', 'KitWorksfi', NULL, '2006-11-29', 'Snowpolis Vuokatti Kainuu FI 88610', 'IEEE+Wireshark+Nmap', 'KitWorks.fi Ltd.', 'current', NULL, NULL),
-  ('00:1A:72', 'MosArt Semiconductor Corp.', 'MA-L', 'MosartSemico', NULL, '2006-11-29', '23F., No.33, Sec.1, Taipei  TW 220 ', 'IEEE+Wireshark+Nmap', 'Mosart Semiconductor Corp.', 'current', NULL, NULL),
+  ('00:1A:72', 'MosArt Semiconductor Corp.', 'MA-L', 'MosartSemico', NULL, '2006-11-29', '23F., No.33, Sec.1, Taipei  TW 220 ', 'IEEE+Wireshark+Nmap', 'Mosart Semiconductor Corp.', 'current', NULL, NULL);
+
+-- Batch 27 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('00:1A:68', 'Weltec Enterprise Co., Ltd.', 'MA-L', 'WeltecEnterp', NULL, '2006-11-29', '2F, No. 351 Yung Ho Rd. Chung Ho  TW 235 ', 'IEEE+Wireshark+Nmap', 'Weltec Enterprise Co., Ltd.', 'current', NULL, NULL),
   ('00:1A:48', 'Takacom Corporation', 'MA-L', 'Takacom', NULL, '2006-11-29', '304-709 Aza-Nishiyanma Toki-shi Gifu-ken JP 509-5202', 'IEEE+Wireshark+Nmap', 'Takacom Corporation', 'current', NULL, NULL),
   ('00:1A:21', 'Brookhuis Applied Technologies BV', 'MA-L', 'BrookhuisApp', NULL, '2006-11-02', 'PO Box 79 Enschede  NL NL-7500', 'IEEE+Wireshark+Nmap', 'Brookhuis Applied Technologies BV', 'current', NULL, 'Indac B.V. | Brookhuis Applied Technologies BV'),
   ('00:1A:0B', 'BONA TECHNOLOGY INC.', 'MA-L', 'BonaTechnolo', NULL, '2006-10-16', '4F, E-Place Bldg., 719-24 Seoul  KR 135-080 ', 'IEEE+Wireshark+Nmap', 'BONA TECHNOLOGY INC.', 'current', NULL, NULL),
-  ('00:1A:06', 'OpVista', 'MA-L', 'OpVista', NULL, '2006-10-16', '870 North McCarthy Blvd. Milpitas California US 95035', 'IEEE+Wireshark+Nmap', 'OpVista, Inc.', 'current', NULL, NULL);
-
--- Batch 27 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('00:1A:06', 'OpVista', 'MA-L', 'OpVista', NULL, '2006-10-16', '870 North McCarthy Blvd. Milpitas California US 95035', 'IEEE+Wireshark+Nmap', 'OpVista, Inc.', 'current', NULL, NULL),
   ('00:1A:5D', 'Mobinnova Corp.', 'MA-L', 'Mobinnova', NULL, '2006-11-29', '11F, 845, CHUNG SHAN RD TAOYUAN  TW 33059 ', 'IEEE+Wireshark+Nmap', 'Mobinnova Corp.', 'current', NULL, NULL),
   ('00:19:93', 'Changshu Switchgear MFG. Co.,Ltd. (Former Changshu Switchgea', 'MA-L', 'ChangshuSwit', 'Industrial', '2006-09-25', 'No. 8 Jianye Road Changshu Jiangsu CN 215500', 'IEEE+Wireshark+Nmap', 'Changshu Switchgear MFG. Co.,Ltd. (Former Changshu Switchgea', 'current', NULL, NULL),
   ('00:19:9B', 'Diversified Technical Systems, Inc.', 'MA-L', 'DiversifiedT', 'Industrial', '2006-09-25', '909 Electric Avenue Seal Beach California US 90740', 'IEEE+Wireshark+Nmap', 'Diversified Technical Systems, Inc.', 'current', NULL, NULL),
@@ -13596,15 +13601,15 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('00:0E:01', 'ASIP Technologies Inc.', 'MA-L', 'ASIPTechnolo', NULL, '2003-09-08', '10F-2, NO.322, Sec.1, Guangfu Rd., Hsinchu  TW 300 ', 'IEEE+Wireshark+Nmap', 'ASIP Technologies Inc.', 'current', NULL, NULL),
   ('00:0E:04', 'CMA/Microdialysis AB', 'MA-L', 'CMAMicrodial', 'Medical', '2003-09-08', 'Dalvägen  10 / Box 2 Solna  SE 171 18', 'IEEE+Wireshark+Nmap', 'CMA/Microdialysis AB', 'current', NULL, 'PRIVATE | CMA/Microdialysis AB'),
   ('00:0D:29', 'Cisco', 'MA-L', 'Cisco', 'Access Point', '2003-04-25', '80 West Tasman Drive San Jose CA US 94568', 'IEEE+Wireshark+Nmap', 'Cisco Systems, Inc', 'current', NULL, 'Cisco | CISCO SYSTEMS, INC. | Cisco | CISCO SYSTEMS, INC. | Cisco Systems, Inc'),
-  ('00:0D:26', 'Primagraphics Limited', 'MA-L', 'Primagraphic', NULL, '2003-04-25', 'Cambridge House, No.2 Focus Four Letchworth Garden City Hertfordshire GB SG6 2TU ', 'IEEE+Wireshark+Nmap', 'Primagraphics Limited', 'current', NULL, NULL),
+  ('00:0D:26', 'Primagraphics Limited', 'MA-L', 'Primagraphic', NULL, '2003-04-25', 'Cambridge House, No.2 Focus Four Letchworth Garden City Hertfordshire GB SG6 2TU ', 'IEEE+Wireshark+Nmap', 'Primagraphics Limited', 'current', NULL, NULL);
+
+-- Batch 28 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('00:0D:19', 'ROBE Show lighting', 'MA-L', 'ROBEShowligh', NULL, '2003-04-25', 'Hazovice 2090 Roznov pod Radhostem  US 756 61', 'IEEE+Wireshark+Nmap', 'ROBE Show lighting', 'current', NULL, NULL),
   ('00:0D:1C', 'Amesys Defense', 'MA-L', 'AmesysDefens', NULL, '2003-04-25', '1030 Av de la LAUZIERE AIX en PROVENCE Cedex 03 FR 13794', 'IEEE+Wireshark+Nmap', 'Amesys Defense', 'current', NULL, 'I2E TELECOM | Amesys Defense'),
   ('00:0D:62', 'Funkwerk Dabendorf GmbH', 'MA-L', 'FunkwerkDabe', 'Automotive', '2003-06-01', 'Maerkische Strasse Dabendorf Brandenburg DE 15806', 'IEEE+Wireshark+Nmap', 'Funkwerk Dabendorf GmbH', 'current', NULL, NULL),
   ('00:0D:65', 'Cisco', 'MA-L', 'Cisco', 'Access Point', '2003-06-01', '80 West Tasman Drive San Jose CA US 94568', 'IEEE+Wireshark+Nmap', 'Cisco Systems, Inc', 'current', NULL, 'Cisco Systems | CISCO SYSTEMS, INC. | Cisco Systems | CISCO SYSTEMS, INC. | Cisco Systems, Inc'),
-  ('00:0D:55', 'SANYCOM Technology Co.,Ltd', 'MA-L', 'SANYCOMTechn', NULL, '2003-06-01', '6F,Beijing Capital Times Square,88# Xich Beijing  CN 100031 ', 'IEEE+Wireshark+Nmap', 'SANYCOM Technology Co.,Ltd', 'current', NULL, NULL);
-
--- Batch 28 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('00:0D:55', 'SANYCOM Technology Co.,Ltd', 'MA-L', 'SANYCOMTechn', NULL, '2003-06-01', '6F,Beijing Capital Times Square,88# Xich Beijing  CN 100031 ', 'IEEE+Wireshark+Nmap', 'SANYCOM Technology Co.,Ltd', 'current', NULL, NULL),
   ('00:0D:57', 'Fujitsu I-Network Systems Limited.', 'MA-L', 'FujitsuINetw', NULL, '2003-06-01', '1-403 kosugi-cho nakahara-ku kawasaki kanagawa JP 211-0063', 'IEEE+Wireshark+Nmap', 'Fujitsu I-Network Systems Limited.', 'current', NULL, NULL),
   ('00:0D:58', 'Private (undisclosed IEEE registrant)', 'MA-L', 'Private', NULL, '2003-06-01', '', 'IEEE+Wireshark+Nmap', 'Private', 'current', NULL, NULL),
   ('00:0C:F9', 'Xylem Water Solutions', 'MA-L', 'XylemWaterSo', 'Appliance', '2003-04-08', 'Gesallvagen   SE', 'IEEE+Wireshark+Nmap', 'Xylem Water Solutions', 'current', NULL, 'ITT Flygt AB | Xylem Water Solutions'),
@@ -14099,15 +14104,15 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('00:03:06', 'Fusion In Tech Co., Ltd.', 'MA-L', 'FusionInTech', NULL, '2000-09-08', '6Fl, Daeyoon Bldg. 1688-5, Seocho-dong Seoul,  KR  ', 'IEEE+Wireshark+Nmap', 'Fusion In Tech Co., Ltd.', 'current', NULL, NULL),
   ('00:02:FC', 'Cisco', 'MA-L', 'Cisco', 'Access Point', '2000-09-08', '80 West Tasman Drive San Jose CA US 94568', 'IEEE+Wireshark+Nmap', 'Cisco Systems, Inc', 'current', NULL, 'Cisco Systems, Inc. | CISCO SYSTEMS, INC. | Cisco Systems, Inc. | CISCO SYSTEMS, INC. | Cisco Systems, Inc'),
   ('00:02:9E', 'Information Equipment Co., Ltd.', 'MA-L', 'InformationE', NULL, '2000-09-08', '740-1 Eaho Bldg., Yeok Sam-Dong Seoul Korea KR #135-080 ', 'IEEE+Wireshark+Nmap', 'Information Equipment Co., Ltd.', 'current', NULL, NULL),
-  ('00:02:9B', 'Kreatel Communications AB', 'MA-L', 'KreatelCommu', 'Media Player', '2000-09-08', 'Teknikringen 4C   SE', 'IEEE+Wireshark+Nmap', 'Kreatel Communications AB', 'current', NULL, NULL),
+  ('00:02:9B', 'Kreatel Communications AB', 'MA-L', 'KreatelCommu', 'Media Player', '2000-09-08', 'Teknikringen 4C   SE', 'IEEE+Wireshark+Nmap', 'Kreatel Communications AB', 'current', NULL, NULL);
+
+-- Batch 29 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('00:02:93', 'Solid Data Systems', 'MA-L', 'SolidData', 'Storage', '2000-09-08', '2945 Oakmead Village Court Santa Clara CA US 95051', 'IEEE+Wireshark+Nmap', 'Solid Data Systems', 'current', NULL, NULL),
   ('00:03:2A', 'UniData Communication Systems, Inc.', 'MA-L', 'UniDataCommu', NULL, '2000-09-08', '2F, OhSung-Bldg, 82-15,   KR  ', 'IEEE+Wireshark+Nmap', 'UniData Communication Systems, Inc.', 'current', NULL, NULL),
   ('00:03:25', 'Arima Computer Corp.', 'MA-L', 'ArimaCompute', 'Laptop', '2000-09-08', '6th Fl., No. 327,   TW  ', 'IEEE+Wireshark+Nmap', 'Arima Computer Corp.', 'current', NULL, NULL),
   ('00:02:FA', 'DX ANTENNA CO.,LTD.', 'MA-L', 'DXAntenna', NULL, '2000-09-08', '2-15 Hamazaki-Dori,   JP  ', 'IEEE+Wireshark+Nmap', 'DX Antenna Co., Ltd.', 'current', NULL, NULL),
-  ('00:02:FB', 'Baumuller Aulugen-Systemtechnik GmbH', 'MA-L', 'BaumullerAul', 'Industrial', '2000-09-08', 'Ostendsts. 84   DE', 'IEEE+Wireshark+Nmap', 'Baumuller Aulugen-Systemtechnik GmbH', 'current', NULL, NULL);
-
--- Batch 29 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('00:02:FB', 'Baumuller Aulugen-Systemtechnik GmbH', 'MA-L', 'BaumullerAul', 'Industrial', '2000-09-08', 'Ostendsts. 84   DE', 'IEEE+Wireshark+Nmap', 'Baumuller Aulugen-Systemtechnik GmbH', 'current', NULL, NULL),
   ('00:02:F6', 'Equipe Communications', 'MA-L', 'EquipeCommun', NULL, '2000-09-08', '100 Nagog Park Acton MA US 01720', 'IEEE+Wireshark+Nmap', 'Equipe Communications', 'current', NULL, NULL),
   ('00:02:23', 'ClickTV', 'MA-L', 'ClickTV', NULL, '2000-09-08', 'Kemong Bldg., 4th Fl., Seoul Korea KR 135-010 ', 'IEEE+Wireshark+Nmap', 'ClickTV', 'current', NULL, NULL),
   ('00:02:CB', 'TriState Ltd.', 'MA-L', 'TriState', NULL, '2000-09-08', 'Shinonaga Blg. 4-11-19 Hokko-cho 053-0852 053-0852 JP', 'IEEE+Wireshark+Nmap', 'TriState Ltd.', 'current', NULL, NULL),
@@ -14602,15 +14607,15 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('00:40:87', 'UBITREX CORPORATION', 'MA-L', 'Ubitrex', NULL, '1998-04-22', '19TH FLOOR, 155 CARLTON STREET CANADA R3C CA 3H8 ', 'IEEE+Wireshark+Nmap', 'UBITREX CORPORATION', 'current', NULL, NULL),
   ('00:40:07', 'TELMAT INFORMATIQUE', 'MA-L', 'TelmatInform', 'Computer', '2000-09-08', '6 RUE DE L''INDUSTRIE   FR', 'IEEE+Wireshark+Nmap', 'TELMAT INFORMATIQUE', 'current', NULL, NULL),
   ('00:40:7B', 'Cisco SPVTG (Scientific Atlanta)', 'MA-L', 'ScientificAt', NULL, '2000-09-08', 'Information Technology Norcross GA US 30091-6850', 'IEEE+Wireshark+Nmap', 'SCIENTIFIC ATLANTA', 'current', NULL, NULL),
-  ('00:40:2C', 'ISIS DISTRIBUTED SYSTEMS, INC.', 'MA-L', 'IsisDistribu', NULL, '2000-09-08', '111 SOUTH CAYUGA STREET ITHACA NY US 14850', 'IEEE+Wireshark+Nmap', 'ISIS DISTRIBUTED SYSTEMS, INC.', 'current', NULL, NULL),
+  ('00:40:2C', 'ISIS DISTRIBUTED SYSTEMS, INC.', 'MA-L', 'IsisDistribu', NULL, '2000-09-08', '111 SOUTH CAYUGA STREET ITHACA NY US 14850', 'IEEE+Wireshark+Nmap', 'ISIS DISTRIBUTED SYSTEMS, INC.', 'current', NULL, NULL);
+
+-- Batch 30 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('00:40:CC', 'SILCOM MANUF''G TECHNOLOGY INC.', 'MA-L', 'SilcomManufG', NULL, '1998-04-22', '5620 TIMBERLEA BOULEVARD CANADA L4W CA 4M6', 'IEEE+Wireshark+Nmap', 'SILCOM MANUF''G TECHNOLOGY INC.', 'current', NULL, NULL),
   ('00:C0:54', 'Network Peripherals Inc', 'MA-L', 'NetworkPerip', 'Switch', '2000-09-08', '4TH FLOOR, 17 BOWATER RD.   GB ENGLAND ', 'IEEE+Wireshark+Nmap', 'NETWORK PERIPHERALS, LTD.', 'current', NULL, NULL),
   ('00:C0:22', 'LASERMASTER TECHNOLOGIES, INC.', 'MA-L', 'LasermasterT', 'Printer', '2000-09-08', '7156 SHADY OAK ROAD EDEN PRAIRIE MN US 55344', 'IEEE+Wireshark+Nmap', 'LASERMASTER TECHNOLOGIES, INC.', 'current', NULL, NULL),
   ('00:C0:25', 'DATAPRODUCTS CORPORATION', 'MA-L', 'Dataproducts', 'Printer', '1998-04-22', '6219 DESOTO AVENUE WOODLAND HILLS CA US 91365-0746', 'IEEE+Wireshark+Nmap', 'DATAPRODUCTS CORPORATION', 'current', NULL, NULL),
-  ('00:C0:DF', 'KYE Systems Corp. (Mouse Systems)', 'MA-L', 'KYE', 'Computer', '1998-04-22', 'No. 492 Sec 5, Chung Hsin Road Taipei Hsien TW 241 ', 'IEEE+Wireshark+Nmap', 'KYE Systems Corp.', 'current', NULL, 'KYE SYSTEMS CORP. | KYE Systems Corp.');
-
--- Batch 30 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('00:C0:DF', 'KYE Systems Corp. (Mouse Systems)', 'MA-L', 'KYE', 'Computer', '1998-04-22', 'No. 492 Sec 5, Chung Hsin Road Taipei Hsien TW 241 ', 'IEEE+Wireshark+Nmap', 'KYE Systems Corp.', 'current', NULL, 'KYE SYSTEMS CORP. | KYE Systems Corp.'),
   ('00:C0:F5', 'METACOMP, INC.', 'MA-L', 'Metacomp', NULL, '1998-04-22', '10989 VIA FRONTERA SAN DIEGO CA US 92127', 'IEEE+Wireshark+Nmap', 'METACOMP, INC.', 'current', NULL, NULL),
   ('00:C0:91', 'Jabil', 'MA-L', 'JabilCircuit', NULL, '1998-04-22', '32275 MALLY ROAD MADISON HEIGHTS MI US 48071', 'IEEE+Wireshark+Nmap', 'JABIL CIRCUIT, INC.', 'current', NULL, NULL),
   ('00:C0:49', 'U.S. Robotics', 'MA-L', 'USRobotics', 'Modem', '2000-09-08', '8100 NORTH MCCORMICK BLVD. SKOKIE IL US 60076-2999', 'IEEE+Wireshark+Nmap', 'U.S. ROBOTICS, INC.', 'current', NULL, NULL),
@@ -15105,15 +15110,15 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('38:2C:E5', 'Tuya', 'MA-L', 'TuyaSmart', 'Smart Home', '2024-05-08', 'FLAT/RM 806 BLK ? 8/F CHEUNG SHA WAN PLAZA 833 CHEUNG SHA WAN ROAD KL hongkong Hong Kong CN 999077', 'IEEE+Wireshark+Nmap', 'Tuya Smart Inc.', 'current', NULL, NULL),
   ('84:78:48', 'Ubiquiti', 'MA-L', 'Ubiquiti', 'Access Point', '2024-05-08', '685 Third Avenue, 27th Floor New York NY US New York NY 10017 ', 'IEEE+Wireshark+Nmap', 'Ubiquiti Inc', 'current', NULL, NULL),
   ('C4:18:FC', 'Cisco', 'MA-L', 'Cisco', 'Access Point', '2024-05-08', '80 West Tasman Drive San Jose CA US 94568', 'IEEE+Wireshark+Nmap', 'Cisco Systems, Inc', 'current', NULL, NULL),
-  ('EC:5B:CD', 'IEEE Registration Authority', 'MA-L', NULL, NULL, '2024-05-03', '445 Hoes Lane Piscataway NJ US 08554', 'IEEE+Nmap', 'IEEE Registration Authority', 'current', NULL, NULL),
+  ('EC:5B:CD', 'IEEE Registration Authority', 'MA-L', NULL, NULL, '2024-05-03', '445 Hoes Lane Piscataway NJ US 08554', 'IEEE+Nmap', 'IEEE Registration Authority', 'current', NULL, NULL);
+
+-- Batch 31 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('6C:1D:2C', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2024-05-15', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark+Nmap', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
   ('20:C2:B0', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2024-05-15', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark+Nmap', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
   ('B0:C2:C7', 'Lenovo / Motorola Mobility', 'MA-L', 'MotorolaMobi', 'Phone', '2024-05-16', '222 West Merchandise Mart Plaza Chicago IL US 60654', 'IEEE+Wireshark+Nmap', 'Motorola Mobility LLC, a Lenovo Company', 'current', NULL, NULL),
   ('64:8B:9B', 'ALWAYS ON TECH PTE.LTD.', 'MA-L', 'AlwaysOnTech', NULL, '2024-05-09', '1 KIM SENG PROMENADE #17-04 GREAT WORLD CITY SINGAPORE SINGAPORE SINGAPORE SG  237994', 'IEEE+Wireshark+Nmap', 'ALWAYS ON TECH PTE.LTD.', 'current', NULL, NULL),
-  ('38:28:35', 'ZTE', 'MA-L', 'zte', 'Phone', '2024-05-15', '12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China shenzhen  guangdong CN 518057 ', 'IEEE+Wireshark+Nmap', 'zte corporation', 'current', NULL, NULL);
-
--- Batch 31 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('38:28:35', 'ZTE', 'MA-L', 'zte', 'Phone', '2024-05-15', '12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China shenzhen  guangdong CN 518057 ', 'IEEE+Wireshark+Nmap', 'zte corporation', 'current', NULL, NULL),
   ('C0:52:34', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2024-05-15', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark+Nmap', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
   ('68:BF:6C', 'Arista Networks', 'MA-L', 'AristaNetwor', 'Switch', '2024-05-10', '5453 Great America Parkway Santa Clara CA US 95054', 'IEEE+Wireshark+Nmap', 'Arista Networks', 'current', NULL, NULL),
   ('34:3D:7F', 'Klipsch Group, Inc.', 'MA-L', 'KlipschGroup', 'Audio', '2024-05-21', '3502 Woodview Trce Ste 200 Indianapolis IN US 46268', 'IEEE+Wireshark+Nmap', 'Klipsch Group, Inc.', 'current', NULL, NULL),
@@ -15608,15 +15613,15 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('B8:9C:13', 'Alps Alpine', 'MA-L', 'AlpsAlpine', 'Automotive', '2025-06-20', '20-1, Yoshima Industrial Park Iwaki Fukushima JP 970-1192 ', 'IEEE+Wireshark+Nmap', 'Alps Alpine', 'current', NULL, NULL),
   ('BC:76:F9', 'Ubiquoss Inc', 'MA-L', 'Ubiquoss', NULL, '2025-06-20', '8F Ubiquoss B/D, 68, Pangyo-ro 255beon-gil, Bundang-gu Seongnam-si Gyeonggi-do KR 463-400 ', 'IEEE+Wireshark+Nmap', 'Ubiquoss Inc', 'current', NULL, NULL),
   ('24:D1:A1', 'Shenzhen Cultraview Digital Technology Co., Ltd', 'MA-L', 'CultraviewDi', NULL, '2025-06-21', 'F6,M6,Maqueling, High-tech park, Nanshan district Shenzhen Guangdong CN 518057 ', 'IEEE+Wireshark+Nmap', 'Shenzhen Cultraview Digital Technology Co., Ltd', 'current', NULL, NULL),
-  ('44:9F:DA', 'Silicon Labs', 'MA-L', 'SiliconLabor', NULL, '2025-06-18', '400 West Cesar Chavez Austin TX US 78701', 'IEEE+Wireshark+Nmap', 'Silicon Laboratories', 'current', NULL, NULL),
+  ('44:9F:DA', 'Silicon Labs', 'MA-L', 'SiliconLabor', NULL, '2025-06-18', '400 West Cesar Chavez Austin TX US 78701', 'IEEE+Wireshark+Nmap', 'Silicon Laboratories', 'current', NULL, NULL);
+
+-- Batch 32 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('A8:1F:79', 'Yingling Innovations Pte. Ltd.', 'MA-L', 'YinglingInno', NULL, '2025-06-19', '24 Sin Ming Lane #06-97 Midview  SG 573970', 'IEEE+Wireshark+Nmap', 'Yingling Innovations Pte. Ltd.', 'current', NULL, NULL),
   ('FC:B2:14', 'Apple', 'MA-L', 'Apple', 'Phone', '2025-06-14', '1 Infinite Loop Cupertino CA US 95014', 'IEEE+Wireshark+Nmap', 'Apple, Inc.', 'current', NULL, NULL),
   ('2C:95:20', 'Apple', 'MA-L', 'Apple', 'Phone', '2025-06-14', '1 Infinite Loop Cupertino CA US 95014', 'IEEE+Wireshark+Nmap', 'Apple, Inc.', 'current', NULL, NULL),
   ('80:23:95', 'AVM Audiovisuelles Marketing und Computersysteme GmbH', 'MA-L', 'AVMAudiovisu', 'Router', '2025-06-25', 'Alt-Moabit 95  Berlin Berlin DE 10559', 'IEEE+Wireshark+Nmap', 'AVM Audiovisuelles Marketing und Computersysteme GmbH', 'current', NULL, NULL),
-  ('98:32:68', 'Silicon Labs', 'MA-L', 'SiliconLabor', NULL, '2025-06-21', '400 West Cesar Chavez Austin TX US 78701', 'IEEE+Wireshark+Nmap', 'Silicon Laboratories', 'current', NULL, NULL);
-
--- Batch 32 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('98:32:68', 'Silicon Labs', 'MA-L', 'SiliconLabor', NULL, '2025-06-21', '400 West Cesar Chavez Austin TX US 78701', 'IEEE+Wireshark+Nmap', 'Silicon Laboratories', 'current', NULL, NULL),
   ('DC:B4:D9', 'Espressif', 'MA-L', 'Espressif', 'IoT', '2025-06-21', 'Room 204, Building 2, 690 Bibo Rd, Pudong New Area Shanghai Shanghai CN 201203 ', 'IEEE+Wireshark+Nmap', 'Espressif Inc.', 'current', NULL, NULL),
   ('EC:7C:BA', 'HPE Aruba Networking', 'MA-L', 'HewlettPacka', 'Access Point', '2025-06-26', '1701 E Mossy Oaks Rd Spring TX US 77389', 'IEEE+Wireshark+Nmap', 'Hewlett Packard Enterprise', 'current', NULL, NULL),
   ('04:8F:00', 'Rong-Paisa Electronics Co., Ltd.', 'MA-L', 'RongPaisaEle', NULL, '2025-07-01', 'Carrera 43f #14A-112 Medellin Antioquia CO 050021', 'IEEE+Wireshark+Nmap', 'Rong-Paisa Electronics Co., Ltd.', 'current', NULL, NULL),
@@ -15809,7 +15814,6 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('1C:8E:E6', 'VTech Telecommunications Ltd.', 'MA-L', 'VtechTelecom', 'Smart Home', '2025-11-19', 'BLOCK 01 23-24/F TAT PING INDUSTRIAL CENTRE 57 TING KOK ROAD TAI PONT DONG GUAN GUANG ZHOU CN 52300', 'IEEE+Wireshark+Nmap', 'VTECH TELECOMMUNICATIONS LIMITED', 'current', NULL, NULL),
   ('E0:96:E8', 'Fiberhome Telecommunication Technologies Co.,LTD', 'MA-L', 'FiberhomeTel', 'Modem', '2025-11-21', 'No.5 DongXin Road Wuhan Hubei CN 430074', 'IEEE+Wireshark+Nmap', 'Fiberhome Telecommunication Technologies Co.,LTD', 'current', NULL, NULL),
   ('84:5B:0C', 'eFAB P.S.A.', 'MA-L', 'eFABP', NULL, '2025-11-19', 'al. Solidarości 129/131/197 VATID: PL5272968735 Warsaw Mazowieckie PL 00-898', 'IEEE+Wireshark+Nmap', 'eFAB P.S.A.', 'current', NULL, NULL),
-  ('90:AF:59', 'Choice IT Global LLC', 'MA-L', 'ChoiceITGlob', NULL, '2025-11-20', '14900 James Rd #200 Rogers MN US 55374', 'IEEE+Wireshark+Nmap', 'Choice IT Global LLC', 'current', NULL, NULL),
   ('F0:C8:8B', 'Wyze', 'MA-L', 'WyzeLabs', 'Camera', '2025-11-18', '22522 29TH DR SE L101 BOTHELL WA US 98021', 'IEEE+Wireshark+Nmap', 'Wyze Labs Inc', 'current', NULL, NULL),
   ('34:02:9C', 'D-Link', 'MA-L', 'DLink', 'Router', '2025-11-26', 'No.289, Sinhu 3rd Rd., Neihu District,  Taipei City   TW 114 ', 'IEEE+Wireshark+Nmap', 'D-Link Corporation', 'current', NULL, NULL),
   ('B4:64:15', 'Guangzhou V-Solution Telecommunication Technology Co.,Ltd.', 'MA-L', 'GuangzhouVSo', 'Modem', '2024-12-24', '13/F, Building 1, No.13 Bohua 4th Road,  Huangpu District Guangzhou Guangdong CN 510663 ', 'IEEE+Wireshark+Nmap', 'Guangzhou V-Solution Telecommunication Technology Co.,Ltd.', 'current', NULL, NULL),
@@ -16112,14 +16116,14 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('40:22:D8', 'Espressif', 'MA-L', 'Espressif', 'IoT', '2022-04-22', 'Vistra Corporate Services Centre, Wickhams Cay II Road Town Tortola VG VG1110 ', 'IEEE+Wireshark+Nmap', 'Espressif Inc.', 'current', NULL, NULL),
   ('08:3A:8D', 'Espressif', 'MA-L', 'Espressif', 'IoT', '2022-07-27', 'Vistra Corporate Services Centre, Wickhams Cay II Road Town Tortola VG VG1110 ', 'IEEE+Wireshark+Nmap', 'Espressif Inc.', 'current', NULL, NULL),
   ('BC:14:69', 'Phyplus Technology (Shanghai) Co., Ltd', 'MA-L', 'PhyplusTechn', NULL, '2026-06-06', '3th Floor, Building 23, 676 Wuxing Road, Pudong New District, Shanghai Shanghai Shanghai CN 201204 ', 'IEEE+Wireshark', 'Phyplus Technology (Shanghai) Co., Ltd', 'current', NULL, NULL),
-  ('9C:9E:6E', 'Espressif', 'MA-L', 'Espressif', 'IoT', '2024-03-13', 'Vistra Corporate Services Centre, Wickhams Cay II Road Town Tortola VG VG1110 ', 'IEEE+Wireshark+Nmap', 'Espressif Inc.', 'current', NULL, NULL),
-  ('78:EE:4C', 'Espressif', 'MA-L', 'Espressif', 'IoT', '2024-04-30', 'Vistra Corporate Services Centre, Wickhams Cay II Road Town Tortola VG VG1110 ', 'IEEE+Wireshark+Nmap', 'Espressif Inc.', 'current', NULL, NULL),
-  ('4C:C3:82', 'Espressif', 'MA-L', 'Espressif', 'IoT', '2025-04-24', 'Vistra Corporate Services Centre, Wickhams Cay II Road Town Tortola VG VG1110 ', 'IEEE+Wireshark+Nmap', 'Espressif Inc.', 'current', NULL, NULL),
-  ('10:B4:1D', 'Espressif', 'MA-L', 'Espressif', 'IoT', '2025-04-24', 'Vistra Corporate Services Centre, Wickhams Cay II Road Town Tortola VG VG1110 ', 'IEEE+Wireshark+Nmap', 'Espressif Inc.', 'current', NULL, NULL),
-  ('D8:13:2A', 'Espressif', 'MA-L', 'Espressif', 'IoT', '2023-08-24', 'Vistra Corporate Services Centre, Wickhams Cay II Road Town Tortola VG VG1110 ', 'IEEE+Wireshark+Nmap', 'Espressif Inc.', 'current', NULL, NULL);
+  ('9C:9E:6E', 'Espressif', 'MA-L', 'Espressif', 'IoT', '2024-03-13', 'Vistra Corporate Services Centre, Wickhams Cay II Road Town Tortola VG VG1110 ', 'IEEE+Wireshark+Nmap', 'Espressif Inc.', 'current', NULL, NULL);
 
 -- Batch 33 (500 entries)
 INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('78:EE:4C', 'Espressif', 'MA-L', 'Espressif', 'IoT', '2024-04-30', 'Vistra Corporate Services Centre, Wickhams Cay II Road Town Tortola VG VG1110 ', 'IEEE+Wireshark+Nmap', 'Espressif Inc.', 'current', NULL, NULL),
+  ('4C:C3:82', 'Espressif', 'MA-L', 'Espressif', 'IoT', '2025-04-24', 'Vistra Corporate Services Centre, Wickhams Cay II Road Town Tortola VG VG1110 ', 'IEEE+Wireshark+Nmap', 'Espressif Inc.', 'current', NULL, NULL),
+  ('10:B4:1D', 'Espressif', 'MA-L', 'Espressif', 'IoT', '2025-04-24', 'Vistra Corporate Services Centre, Wickhams Cay II Road Town Tortola VG VG1110 ', 'IEEE+Wireshark+Nmap', 'Espressif Inc.', 'current', NULL, NULL),
+  ('D8:13:2A', 'Espressif', 'MA-L', 'Espressif', 'IoT', '2023-08-24', 'Vistra Corporate Services Centre, Wickhams Cay II Road Town Tortola VG VG1110 ', 'IEEE+Wireshark+Nmap', 'Espressif Inc.', 'current', NULL, NULL),
   ('58:6D:0C', 'HPE Aruba Networking', 'MA-L', 'HewlettPacka', 'Access Point', '2026-06-11', '6280 America Center Dr San Jose CA US 95002', 'IEEE+Wireshark', 'Hewlett Packard Enterprise', 'current', NULL, NULL),
   ('B4:FB:E3', 'AltoBeam', 'MA-L', 'AltoBeam', NULL, '2020-07-26', 'B808, Tsinghua Tongfang Hi-Tech Plaza, Haidian Beijing Beijing CN 100083 ', 'IEEE+Wireshark+Nmap', 'AltoBeam Inc.', 'current', NULL, 'AltoBeam (China) Inc. | AltoBeam Inc.'),
   ('88:28:7D', 'AltoBeam', 'MA-L', 'AltoBeam', NULL, '2022-06-11', 'B808, Tsinghua Tongfang Hi-Tech Plaza, Haidian Beijing Beijing CN 100083 ', 'IEEE+Wireshark+Nmap', 'AltoBeam Inc.', 'current', NULL, 'AltoBeam (China) Inc. | AltoBeam Inc.'),
@@ -16206,208 +16210,225 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('7C:6A:D7', 'New H3C Technologies Co., Ltd', 'MA-L', 'NewH3CTechno', 'Access Point', '2026-07-18', '466 Changhe Road, Binjiang District Hangzhou Zhejiang CN 310052 ', 'IEEE+Wireshark', 'New H3C Technologies Co., Ltd', 'current', NULL, NULL),
   ('C4:9E:7E', 'Espressif', 'MA-L', 'Espressif', 'IoT', '2026-07-14', 'Vistra Corporate Services Centre, Wickhams Cay II Road Town Tortola VG VG1110 ', 'IEEE+Wireshark', 'Espressif Inc.', 'current', NULL, NULL),
   ('DC:D9:A8', 'Guang zhou Xradio Technology Co., Ltd', 'MA-L', 'GuangzhouXra', NULL, '2026-07-24', 'Room 405 ,BuildingB, No. 18 Science Avenue, Guangzhou Science City, Huangpu District Guangzhou Guangdong CN 510700 ', 'IEEE+Wireshark', 'Guang zhou Xradio Technology Co., Ltd', 'current', NULL, NULL),
-  ('F0:EA:E1', 'Nanjing RISC-V Institute Co., Ltd.', 'MA-L', 'NanjingRISCV', NULL, '2026-07-24', 'Room 303, Building C, 18 Ningshuang Road  Nanjing Jiangsu CN 210000 ', 'IEEE+Wireshark', 'Nanjing RISC-V Institute Co., Ltd.', 'current', NULL, NULL),
-  ('90:F5:10', 'Technologie Optic.ca Inc.', 'MA-L', 'TechnologieO', NULL, '2026-07-22', '1-2871 Star Saint-Hubert Quebec CA J3Y3W5', 'IEEE+Wireshark', 'Technologie Optic.ca Inc.', 'current', NULL, NULL),
   ('EC:A8:54', 'EFOCE Technology Co., Ltd.', 'MA-L', 'EFOCETechnol', NULL, '2026-07-23', 'Room 1116, Building 2, R&D Building, Yanxiang Zhigu, No. 1801 Jufeng Road, Guangming District Shenzhen Guangdong CN 518107 ', 'IEEE+Wireshark', 'EFOCE Technology Co., Ltd.', 'current', NULL, NULL),
+  ('90:F5:10', 'Technologie Optic.ca Inc.', 'MA-L', 'TechnologieO', NULL, '2026-07-22', '1-2871 Star Saint-Hubert Quebec CA J3Y3W5', 'IEEE+Wireshark', 'Technologie Optic.ca Inc.', 'current', NULL, NULL),
   ('44:D7:B7', 'eero', 'MA-L', 'eero', 'Router', '2026-07-20', '660 3rd Street  San Francisco CA US 94107', 'IEEE+Wireshark', 'eero inc.', 'current', NULL, NULL),
   ('B8:BB:11', 'Espressif', 'MA-L', 'EspressifPte', 'IoT', '2026-07-27', '1 FUSIONOPOLIS VIEW #07-02 ECLIPSE Singapore  SG 138577', 'IEEE+Wireshark', 'Espressif Systems (Singapore) Pte. Ltd', 'current', NULL, NULL),
   ('98:06:A3', 'GSD VIET NAM TECHNOLOGY COMPANY LIMITED', 'MA-L', 'GsdVietNamTe', NULL, '2026-07-27', 'PART OF FACTORY 2, LOT C2.10, D1 STREET, DONG AN 2 INDUSTRIAL PARK, BINHDUONG WARD HO CHI MINH CITY HO CHI MINH VN 820000 ', 'IEEE+Wireshark', 'GSD VIET NAM TECHNOLOGY COMPANY LIMITED', 'current', NULL, NULL),
-  ('CC:7E:1F', 'Espressif', 'MA-L', 'Espressif', 'IoT', '2026-07-27', 'Vistra Corporate Services Centre, Wickhams Cay II Road Town Tortola VG VG1110 ', 'IEEE+Wireshark', 'Espressif Inc.', 'current', NULL, NULL),
-  ('38:C9:B1', 'ZTE', 'MA-L', 'zte', 'Phone', '2026-07-24', '12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China shenzhen  guangdong CN 518057 ', 'IEEE+Wireshark', 'zte corporation', 'current', NULL, NULL),
   ('44:DB:BE', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2026-07-24', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
   ('78:2F:02', 'Honor', 'MA-L', 'HonorDevice', 'Phone', '2026-07-24', 'Suite 3401, Unit A, Building 6, Shum Yip Sky Park, No. 8089, Hongli West Road, Xiangmihu Street, Futian District  Shenzhen  Guangdong CN 518040 ', 'IEEE+Wireshark', 'Honor Device Co., Ltd.', 'current', NULL, NULL),
-  ('CC:98:EF', 'OPPO', 'MA-L', 'OppoMobileTe', 'Phone', '2026-07-28', 'NO.18 HAIBIN ROAD, DONG GUAN GUANG DONG CN 523860 ', 'IEEE+Wireshark', 'GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD', 'current', NULL, NULL),
-  ('60:F9:1C', 'China Dragon Technology', 'MA-L', 'ChinaDragonT', NULL, '2026-07-28', 'B4 Building,No.3 First industrial Zone,Nanpu Road,Lao Community,Xinqian Street,Baoan District,Shenzhen,City ShenZhen  CN 518100 ', 'IEEE+Wireshark', 'CHINA DRAGON TECHNOLOGY LIMITED', 'current', NULL, NULL),
+  ('F0:EA:E1', 'Nanjing RISC-V Institute Co., Ltd.', 'MA-L', 'NanjingRISCV', NULL, '2026-07-24', 'Room 303, Building C, 18 Ningshuang Road  Nanjing Jiangsu CN 210000 ', 'IEEE+Wireshark', 'Nanjing RISC-V Institute Co., Ltd.', 'current', NULL, NULL),
+  ('38:C9:B1', 'ZTE', 'MA-L', 'zte', 'Phone', '2026-07-24', '12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China shenzhen  guangdong CN 518057 ', 'IEEE+Wireshark', 'zte corporation', 'current', NULL, NULL),
   ('84:7D:7E', 'Cisco', 'MA-L', 'Cisco', 'Access Point', '2026-07-20', '500 Terry A. Francois Blvd San Francisco  US 94158', 'IEEE+Wireshark', 'Cisco Systems, Inc', 'current', NULL, 'Cisco Meraki | Cisco Systems, Inc'),
   ('9C:4D:C2', 'Cisco', 'MA-L', 'Cisco', 'Access Point', '2026-07-20', '500 Terry A. Francois Blvd San Francisco  US 94158', 'IEEE+Wireshark', 'Cisco Systems, Inc', 'current', NULL, 'Cisco Meraki | Cisco Systems, Inc'),
+  ('CC:7E:1F', 'Espressif', 'MA-L', 'Espressif', 'IoT', '2026-07-27', 'Vistra Corporate Services Centre, Wickhams Cay II Road Town Tortola VG VG1110 ', 'IEEE+Wireshark', 'Espressif Inc.', 'current', NULL, NULL),
+  ('60:F9:1C', 'China Dragon Technology', 'MA-L', 'ChinaDragonT', NULL, '2026-07-28', 'B4 Building,No.3 First industrial Zone,Nanpu Road,Lao Community,Xinqian Street,Baoan District,Shenzhen,City ShenZhen  CN 518100 ', 'IEEE+Wireshark', 'CHINA DRAGON TECHNOLOGY LIMITED', 'current', NULL, NULL),
+  ('CC:98:EF', 'OPPO', 'MA-L', 'OppoMobileTe', 'Phone', '2026-07-28', 'NO.18 HAIBIN ROAD, DONG GUAN GUANG DONG CN 523860 ', 'IEEE+Wireshark', 'GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD', 'current', NULL, NULL),
+  ('B4:DF:43', 'IEEE Registration Authority', 'MA-L', NULL, NULL, '2026-07-29', '445 Hoes Lane Piscataway NJ US 08554', 'IEEE', 'IEEE Registration Authority', 'current', NULL, NULL),
   ('F4:66:39', 'Midea', 'MA-L', 'GDMideaAirCo', 'Appliance', '2026-07-30', 'Midea Global Innovation Center,Beijiao Town,Shunde Foshan Guangdong CN 528311 ', 'IEEE+Wireshark', 'GD Midea Air-Conditioning Equipment Co.,Ltd.', 'current', NULL, NULL),
   ('44:55:2B', 'Samsung Electronics', 'MA-L', 'SamsungElect', 'Phone', '2026-07-29', '#94-1, Imsoo-Dong Gumi Gyeongbuk KR 730-350 ', 'IEEE+Wireshark', 'Samsung Electronics Co.,Ltd', 'current', NULL, NULL),
   ('4C:7A:88', 'Cisco', 'MA-L', 'Cisco', 'Access Point', '2026-07-29', '80 West Tasman Drive San Jose CA US 94568', 'IEEE+Wireshark', 'Cisco Systems, Inc', 'current', NULL, NULL),
-  ('B4:DF:43', 'IEEE Registration Authority', 'MA-L', NULL, NULL, '2026-07-29', '445 Hoes Lane Piscataway NJ US 08554', 'IEEE', 'IEEE Registration Authority', 'current', NULL, NULL),
   ('D0:79:2F', 'New H3C Intelligence Terminal Co., Ltd.', 'MA-L', 'NewH3CIntell', NULL, '2026-08-06', 'Room 406-100, 1 Yichuang Street, China-Singapore Guangzhou Knowledge City, Huangpu District, Guangzhou. Guangzhou  Guangdong CN 510030 ', 'IEEE+Wireshark', 'New H3C Intelligence Terminal Co., Ltd.', 'current', NULL, NULL),
   ('B0:FF:0D', 'Hikvision', 'MA-L', 'HikvisionDig', 'Camera', '2026-08-01', 'No.555 Qianmo Road  Hangzhou Zhejiang CN 310052', 'IEEE+Wireshark', 'Hangzhou Hikvision Digital Technology Co.,Ltd.', 'current', NULL, NULL),
   ('C0:61:94', 'Huawei', 'MA-L', 'HuaweiDevice', 'Phone', '2026-07-31', 'No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 ', 'IEEE+Wireshark', 'Huawei Device Co., Ltd.', 'current', NULL, NULL),
-  ('98:B1:77', 'EYKON Solutions S.A.', 'MA-L', 'EYKONSolutio', NULL, '2021-04-23', '78th km Old National Road Athens-Corinth  Corinth   GR 20100', 'IEEE+Wireshark+Nmap', 'EYKON Solutions S.A.', 'current', NULL, 'LANDIS + GYR | Landis+Gyr S.A. | EYKON Solutions S.A.'),
-  ('30:EB:5A', 'EYKON Solutions S.A.', 'MA-L', 'EYKONSolutio', NULL, '2018-09-07', '78th km Old National Road Athens-Corinth  Corinth   GR 20100', 'IEEE+Wireshark+Nmap', 'EYKON Solutions S.A.', 'current', NULL, 'LANDIS + GYR | Landis+Gyr S.A. | EYKON Solutions S.A.'),
   ('40:53:8C', 'LG Electronics', 'MA-L', 'LGElectronic', 'TV', '2026-08-11', '222 LG-ro, JINWI-MYEON Pyeongtaek-si Gyeonggi-do KR 451-713 ', 'IEEE+Wireshark', 'LG Electronics', 'current', NULL, NULL),
   ('CC:AA:00', 'Microsoft', 'MA-L', 'Microsoft', 'Laptop', '2026-08-03', 'One Microsoft Way REDMOND WA US 98052', 'IEEE+Wireshark', 'Microsoft Corporation', 'current', NULL, NULL),
   ('00:61:68', 'Nokia', 'MA-L', 'Nokia', 'Router', '2026-07-31', '600 March Road Kanata Ontario CA K2K 2E6', 'IEEE+Wireshark', 'Nokia', 'current', NULL, NULL),
   ('60:D1:5F', 'Futurepath Technology(Shenzhen)Co.,Ltd.', 'MA-L', 'FuturepathTe', NULL, '2026-08-18', 'Building E, Zhongke Valley, Zhonghuan Avenue Shanxia Community, Pinghu Street, Longgang District Shenzhen Guangdong CN 518111 ', 'IEEE+Wireshark', 'Futurepath Technology(Shenzhen)Co.,Ltd.', 'current', NULL, NULL),
   ('90:1D:FF', 'ZOWEE TECHNOLOGY(HEYUAN)Co.,Ltd', 'MA-L', 'ZOWEETECHNOL', NULL, '2026-08-15', 'Runye Precision Manufacturing Industrial Park, among the north of Xiangjing Road, the west of Xinpi Road and the south of Yangzi Road, located in the High-tech Zone, Heyuan City, Guangdong Province  Heyuan City Guangdong Province CN 518100 ', 'IEEE+Wireshark', 'ZOWEE TECHNOLOGY(HEYUAN)Co.,Ltd', 'current', NULL, NULL),
-  ('BC:6C:96', 'SHEN ZHEN TENDA TECHNOLOGY CO.,LTD', 'MA-L', 'ShenZhenTend', 'Router', '2026-08-19', '6-8 Floor, Tower E3, No. 1001, Zhongshanyuan Road, Nanshan District, Shenzhen,China Shenzhen  CN 518052 ', 'IEEE+Wireshark', 'SHEN ZHEN TENDA TECHNOLOGY CO.,LTD', 'current', NULL, NULL),
+  ('98:B1:77', 'EYKON Solutions S.A.', 'MA-L', 'EYKONSolutio', NULL, '2021-04-23', '78th km Old National Road Athens-Corinth  Corinth   GR 20100', 'IEEE+Wireshark+Nmap', 'EYKON Solutions S.A.', 'current', NULL, 'LANDIS + GYR | Landis+Gyr S.A. | EYKON Solutions S.A.'),
+  ('30:EB:5A', 'EYKON Solutions S.A.', 'MA-L', 'EYKONSolutio', NULL, '2018-09-07', '78th km Old National Road Athens-Corinth  Corinth   GR 20100', 'IEEE+Wireshark+Nmap', 'EYKON Solutions S.A.', 'current', NULL, 'LANDIS + GYR | Landis+Gyr S.A. | EYKON Solutions S.A.'),
   ('CC:A8:23', 'Silicon Labs', 'MA-L', 'SiliconLabor', NULL, '2026-08-18', '400 West Cesar Chavez Austin TX US 78701', 'IEEE+Wireshark', 'Silicon Laboratories', 'current', NULL, NULL),
   ('44:BE:23', 'PEGATRON', 'MA-L', 'Pegatron', 'Router', '2026-08-18', 'No. 76, Ligong St., Beitou, Taipei ,Taiwan  Taipei  TW 112 ', 'IEEE+Wireshark', 'PEGATRON CORPORATION', 'current', NULL, NULL),
   ('00:72:30', 'Nordic Semiconductor', 'MA-L', 'NordicSemico', 'IoT', '2026-08-15', 'Otto Nielsens veg 12 Trondheim  NO NO-7052', 'IEEE+Wireshark', 'Nordic Semiconductor ASA', 'current', NULL, NULL),
   ('AC:04:16', 'ZTE', 'MA-L', 'zte', 'Phone', '2026-08-23', '12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China shenzhen  guangdong CN 518057 ', 'IEEE+Wireshark', 'zte corporation', 'current', NULL, NULL),
-  ('78:AD:DA', 'Sennheiser', 'MA-L', 'SonovaConsum', 'Audio', '2026-08-24', 'Im Heidkampe 9 Hannover DE 30659', 'IEEE+Wireshark', 'Sonova Consumer Hearing GmbH', 'current', NULL, NULL),
-  ('74:5E:A5', 'shenzhen trolink', 'MA-L', 'trolinkTechn', NULL, '2026-08-25', 'F/5 Building -E ,Fenda Hight Technology Park,Sanwei Hangcheng Street,Bao''an ,Shenzhen  shenzhen gangdong CN 518101 ', 'IEEE+Wireshark', 'shenzhen trolink Technology Co.,Ltd', 'current', NULL, NULL),
-  ('94:2A:D6', 'Texas Instruments', 'MA-L', 'TexasInstrum', 'IoT', '2026-08-20', '12500 TI Blvd Dallas TX US 75243', 'IEEE+Wireshark', 'Texas Instruments', 'current', NULL, NULL),
-  ('E0:95:B3', 'Texas Instruments', 'MA-L', 'TexasInstrum', 'IoT', '2026-08-20', '12500 TI Blvd Dallas TX US 75243', 'IEEE+Wireshark', 'Texas Instruments', 'current', NULL, NULL),
+  ('BC:6C:96', 'SHEN ZHEN TENDA TECHNOLOGY CO.,LTD', 'MA-L', 'ShenZhenTend', 'Router', '2026-08-19', '6-8 Floor, Tower E3, No. 1001, Zhongshanyuan Road, Nanshan District, Shenzhen,China Shenzhen  CN 518052 ', 'IEEE+Wireshark', 'SHEN ZHEN TENDA TECHNOLOGY CO.,LTD', 'current', NULL, NULL),
   ('1C:8B:84', 'Espressif', 'MA-L', 'EspressifPte', 'IoT', '2026-08-24', '1 FUSIONOPOLIS VIEW#07-02ECLIPSE Singapore  SG 138577', 'IEEE+Wireshark', 'Espressif Systems (Singapore) Pte. Ltd', 'current', NULL, NULL),
   ('7C:79:D4', 'Network Optix, Inc.', 'MA-L', 'NetworkOptix', NULL, '2026-08-21', '975 Ygnacio Valley Rd Walnut Creek CA US 94596', 'IEEE+Wireshark', 'Network Optix, Inc.', 'current', NULL, NULL),
+  ('E0:95:B3', 'Texas Instruments', 'MA-L', 'TexasInstrum', 'IoT', '2026-08-20', '12500 TI Blvd Dallas TX US 75243', 'IEEE+Wireshark', 'Texas Instruments', 'current', NULL, NULL),
+  ('94:2A:D6', 'Texas Instruments', 'MA-L', 'TexasInstrum', 'IoT', '2026-08-20', '12500 TI Blvd Dallas TX US 75243', 'IEEE+Wireshark', 'Texas Instruments', 'current', NULL, NULL),
   ('BC:12:2F', 'LCFC(Hefei) Electronics Technology co., ltd', 'MA-L', 'LCFCElectron', 'Laptop', '2026-08-31', 'No. 3188-1 Yungu Road (Comprehensive Bonded Zone), Hefei Economic & Technological Development Area，Anhui HEFEI ANHUI CN 230601 ', 'IEEE+Wireshark', 'LCFC(Hefei) Electronics Technology co., ltd', 'current', NULL, NULL),
   ('1C:E4:CB', 'Espressif', 'MA-L', 'EspressifPte', 'IoT', '2026-08-31', '1 FUSIONOPOLIS VIEW#07-02ECLIPSE Singapore  SG 138577', 'IEEE+Wireshark', 'Espressif Systems (Singapore) Pte. Ltd', 'current', NULL, NULL),
-  ('FC:C1:7D', 'Xiaomi', 'MA-L', 'XiaomiCommun', 'Phone', '2026-09-02', '#019, 9th Floor, Building 6, 33 Xi''erqi Middle Road Beijing Haidian District CN 100085 ', 'IEEE+Wireshark', 'Xiaomi Communications Co Ltd', 'current', NULL, NULL),
+  ('78:AD:DA', 'Sennheiser', 'MA-L', 'SonovaConsum', 'Audio', '2026-08-24', 'Im Heidkampe 9 Hannover DE 30659', 'IEEE+Wireshark', 'Sonova Consumer Hearing GmbH', 'current', NULL, NULL),
+  ('74:5E:A5', 'shenzhen trolink', 'MA-L', 'trolinkTechn', NULL, '2026-08-25', 'F/5 Building -E ,Fenda Hight Technology Park,Sanwei Hangcheng Street,Bao''an ,Shenzhen  shenzhen gangdong CN 518101 ', 'IEEE+Wireshark', 'shenzhen trolink Technology Co.,Ltd', 'current', NULL, NULL),
   ('14:BA:88', 'Uniview', 'MA-L', 'ZhejiangUniv', 'Camera', '2026-08-27', 'No.88,Jiangling Road Hangzhou Zhejiang,P.R.China CN 310051 ', 'IEEE+Wireshark', 'Zhejiang Uniview Technologies Co.,Ltd.', 'current', NULL, NULL),
-  ('9C:A1:18', 'Huawei', 'MA-L', 'HuaweiDevice', 'Phone', '2026-09-01', 'No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 ', 'IEEE+Wireshark', 'Huawei Device Co., Ltd.', 'current', NULL, NULL),
   ('24:EA:9B', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2026-08-25', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
   ('E4:FE:D4', 'Microsoft', 'MA-L', 'Microsoft', 'Laptop', '2026-08-27', 'One Microsoft Way REDMOND WA US 98052', 'IEEE+Wireshark', 'Microsoft Corporation', 'current', NULL, NULL),
   ('EC:BA:34', 'IEEE Registration Authority', 'MA-L', NULL, NULL, '2026-08-26', '445 Hoes Lane Piscataway NJ US 08554', 'IEEE', 'IEEE Registration Authority', 'current', NULL, NULL),
   ('28:03:E6', 'Nokia', 'MA-L', 'Nokia', 'Router', '2026-08-29', '600 March Road Kanata Ontario CA K2K 2E6', 'IEEE+Wireshark', 'Nokia', 'current', NULL, NULL),
   ('90:DF:46', 'Shanghai Tosun Technology Ltd', 'MA-L', 'TosunTechnol', 'Automotive', '2026-09-03', 'Room 207-1, No. 4801 Cao''an Road, Anting Town, Jiading District Shanghai Shanghai  CN 201800 ', 'IEEE+Wireshark', 'Shanghai Tosun Technology Ltd', 'current', NULL, NULL),
   ('74:5C:2E', 'Honor', 'MA-L', 'HonorDevice', 'Phone', '2026-09-03', 'Suite 3401, Unit A, Building 6, Shum Yip Sky Park, No. 8089, Hongli West Road, Xiangmihu Street, Futian District  Shenzhen  Guangdong CN 518040 ', 'IEEE+Wireshark', 'Honor Device Co., Ltd.', 'current', NULL, NULL),
-  ('90:69:89', 'Samsung Electronics', 'MA-L', 'SamsungElect', 'Phone', '2026-09-09', '#94-1, Imsoo-Dong Gumi Gyeongbuk KR 730-350 ', 'IEEE+Wireshark', 'Samsung Electronics Co.,Ltd', 'current', NULL, NULL),
   ('04:89:6D', 'New H3C Technologies Co., Ltd', 'MA-L', 'NewH3CTechno', 'Access Point', '2026-09-05', '466 Changhe Road, Binjiang District Hangzhou Zhejiang CN 310052 ', 'IEEE+Wireshark', 'New H3C Technologies Co., Ltd', 'current', NULL, NULL),
   ('7C:17:95', 'New H3C Technologies Co., Ltd', 'MA-L', 'NewH3CTechno', 'Access Point', '2026-09-05', '466 Changhe Road, Binjiang District Hangzhou Zhejiang CN 310052 ', 'IEEE+Wireshark', 'New H3C Technologies Co., Ltd', 'current', NULL, NULL),
+  ('FC:C1:7D', 'Xiaomi', 'MA-L', 'XiaomiCommun', 'Phone', '2026-09-02', '#019, 9th Floor, Building 6, 33 Xi''erqi Middle Road Beijing Haidian District CN 100085 ', 'IEEE+Wireshark', 'Xiaomi Communications Co Ltd', 'current', NULL, NULL),
+  ('9C:A1:18', 'Huawei', 'MA-L', 'HuaweiDevice', 'Phone', '2026-09-01', 'No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 ', 'IEEE+Wireshark', 'Huawei Device Co., Ltd.', 'current', NULL, NULL),
   ('30:40:FA', 'EM Microelectronic', 'MA-L', 'EMMicroelect', NULL, '2026-09-04', 'Rue des Sors 3 Marin-Epagnier Neuchatel CH 2074', 'IEEE+Wireshark', 'EM Microelectronic', 'current', NULL, NULL),
+  ('90:69:89', 'Samsung Electronics', 'MA-L', 'SamsungElect', 'Phone', '2026-09-09', '#94-1, Imsoo-Dong Gumi Gyeongbuk KR 730-350 ', 'IEEE+Wireshark', 'Samsung Electronics Co.,Ltd', 'current', NULL, NULL),
   ('A8:FD:07', 'Espressif', 'MA-L', 'Espressif', 'IoT', '2026-09-09', 'Vistra Corporate Services Centre, Wickhams Cay II Road Town Tortola VG VG1110 ', 'IEEE+Wireshark', 'Espressif Inc.', 'current', NULL, NULL),
   ('F8:43:EE', 'Espressif', 'MA-L', 'Espressif', 'IoT', '2026-09-09', 'Vistra Corporate Services Centre, Wickhams Cay II Road Town Tortola VG VG1110 ', 'IEEE+Wireshark', 'Espressif Inc.', 'current', NULL, NULL),
   ('00:FB:4A', 'Espressif', 'MA-L', 'Espressif', 'IoT', '2026-09-09', 'Vistra Corporate Services Centre, Wickhams Cay II Road Town Tortola VG VG1110 ', 'IEEE+Wireshark', 'Espressif Inc.', 'current', NULL, NULL),
   ('54:59:A8', 'WUHAN JINGCHEN INTELLIGENT IDENTIFICATION TECHNOLOGY CO.,LTD', 'MA-L', 'JingchenInte', 'Printer', '2026-09-09', 'No. 5, Creative Workshop, Creative World, Yezhihu West Road, HongshanDistrict WUHAN HUBEI CN 530070 ', 'IEEE+Wireshark', 'WUHAN JINGCHEN INTELLIGENT IDENTIFICATION TECHNOLOGY CO.,LTD', 'current', NULL, NULL),
   ('10:A7:1A', 'Nanjing Qinheng Microelectronics Co., Ltd.', 'MA-L', 'NanjingQinhe', NULL, '2026-09-12', 'No.18, Ningshuang Road  Nanjing Jiangsu CN 210012 ', 'IEEE+Wireshark', 'Nanjing Qinheng Microelectronics Co., Ltd.', 'current', NULL, NULL),
-  ('68:73:1E', 'Mega Multimedia AI Inc', 'MA-L', 'MegaMultimed', NULL, '2026-09-13', '6565 W Sunset Blvd Ofc 402 Los Angeles CA US 90028-7206', 'IEEE+Wireshark', 'Mega Multimedia AI Inc', 'current', NULL, NULL),
   ('5C:D1:9C', 'Anker Innovations', 'MA-L', 'FantasiaTrad', NULL, '2026-09-09', '5350 Ontario Mills Pkwy, Suite 100 Ontario CA US 91764 ', 'IEEE+Wireshark', 'Fantasia Trading LLC', 'current', NULL, NULL),
   ('CC:82:7B', 'IEEE Registration Authority', 'MA-L', NULL, NULL, '2026-09-09', '445 Hoes Lane Piscataway NJ US 08554', 'IEEE', 'IEEE Registration Authority', 'current', NULL, NULL),
-  ('30:6A:4F', 'Roku', 'MA-L', 'Roku', 'Media Player', '2026-09-15', '1173 Coleman Ave San Jose CA US 95110', 'IEEE+Wireshark', 'Roku, Inc', 'current', NULL, NULL),
   ('E8:56:7A', 'ZTE', 'MA-L', 'zte', 'Phone', '2026-09-15', '12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China shenzhen  guangdong CN 518057 ', 'IEEE+Wireshark', 'zte corporation', 'current', NULL, NULL),
-  ('7C:25:A3', 'Fortinet', 'MA-L', 'Fortinet', 'Router', '2026-09-18', '899 Kifer Road Sunnyvale  US 94086', 'IEEE+Wireshark', 'Fortinet, Inc.', 'current', NULL, NULL),
   ('A0:7D:42', 'Compal', 'MA-L', 'CompalInform', NULL, '2026-09-19', 'NO. 25, THE 3RD Street KUNSHAN EXPORT PROCESSING ZONE  KUNSHAN SUZHOU CN 215300 ', 'IEEE+Wireshark', 'COMPAL INFORMATION (KUNSHAN) CO., LTD.', 'current', NULL, NULL),
   ('30:C6:95', 'Overview Limited', 'MA-L', 'Overview', 'Camera', '2026-09-19', '1700 Montgomery St San Francisco CA US 94111', 'IEEE+Wireshark', 'Overview Corporation', 'current', NULL, NULL),
-  ('70:6A:25', 'Ningbo Sanxing Smart Electric Co.，Ltd', 'MA-L', 'NingboSanxin', NULL, '2026-09-20', 'No.16 Fengwan Road,Cicheng Town,Jiangbei District,Ningbo City, Zhejiang Province,315034,China Ningbo Zhejiang Province CN 315031 ', 'IEEE+Wireshark', 'Ningbo Sanxing Smart Electric Co.，Ltd', 'current', NULL, NULL),
-  ('64:C5:F9', 'SHENZHEN TECNO TECHNOLOGY', 'MA-L', 'TecnoTechnol', 'Phone', '2026-09-19', '101,Building 24,Waijing Industrial Park,Fumin Community,Fucheng Street,Longhua District,Shenzhen City,P.R.China Shenzhen guangdong CN 518000 ', 'IEEE+Wireshark', 'SHENZHEN TECNO TECHNOLOGY', 'current', NULL, NULL),
+  ('68:73:1E', 'Mega Multimedia AI Inc', 'MA-L', 'MegaMultimed', NULL, '2026-09-13', '6565 W Sunset Blvd Ofc 402 Los Angeles CA US 90028-7206', 'IEEE+Wireshark', 'Mega Multimedia AI Inc', 'current', NULL, NULL),
   ('F0:5D:88', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2026-09-17', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
   ('4C:63:1B', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2026-09-17', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
   ('AC:A2:6A', 'Espressif', 'MA-L', 'EspressifPte', 'IoT', '2026-09-18', '1 FUSIONOPOLIS VIEW#07-02ECLIPSE Singapore  SG 138577', 'IEEE+Wireshark', 'Espressif Systems (Singapore) Pte. Ltd', 'current', NULL, NULL),
-  ('3C:23:19', 'final Inc.', 'MA-L', 'final', 'Audio', '2026-09-19', '4-44-1, Nakasaiwai-cho, Saiwai-Ku Kawasaki Kanagawa JP 212-0012 ', 'IEEE+Wireshark', 'final Inc.', 'current', NULL, NULL),
-  ('00:80:C2', 'IEEE 802.1 Working Group', 'MA-L', 'IEEE8021Work', NULL, '1998-04-22', ' IEEE 802.1 Chair, c/o RAC Administrator, IEEE Piscataway NJ US 08554 ', 'IEEE+Wireshark+Nmap', 'IEEE 802.1 Working Group', 'current', NULL, 'IEEE 802 COMMITTEE | IEEE 802.1 COMMITTEE | IEEE 802.1 | IEEE 802.1 Working Group | IEEE 802.1 Chair | IEEE 802.1 Working Group'),
+  ('30:6A:4F', 'Roku', 'MA-L', 'Roku', 'Media Player', '2026-09-15', '1173 Coleman Ave San Jose CA US 95110', 'IEEE+Wireshark', 'Roku, Inc', 'current', NULL, NULL),
+  ('7C:25:A3', 'Fortinet', 'MA-L', 'Fortinet', 'Router', '2026-09-18', '899 Kifer Road Sunnyvale  US 94086', 'IEEE+Wireshark', 'Fortinet, Inc.', 'current', NULL, NULL),
   ('00:1E:83', 'IEEE 802.1 Working Group', 'MA-L', 'IEEE8021Work', NULL, '2007-10-22', 'IEEE 802.1 Chair, c/o RAC Administrator, IEEE Piscataway NJ US 08854  ', 'IEEE+Wireshark+Nmap', 'IEEE 802.1 Working Group', 'current', NULL, 'LAN/MAN Standards Association (LMSC) | IEEE 802.1 Working Group'),
-  ('40:2B:D6', 'Espressif', 'MA-L', 'Espressif', 'IoT', '2026-09-22', 'Vistra Corporate Services Centre, Wickhams Cay II Road Town Tortola VG VG1110 ', 'IEEE+Wireshark', 'Espressif Inc.', 'current', NULL, NULL),
-  ('E4:AD:CA', 'Murata', 'MA-L', 'MurataManufa', 'Smart Home', '2026-09-23', '1-10-1, Higashikotari Nagaokakyo-shi Kyoto JP 617-8555 ', 'IEEE+Wireshark', 'Murata Manufacturing Co., Ltd.', 'current', NULL, NULL),
-  ('68:86:E0', 'NXP Semiconductors', 'MA-L', 'NXPSemicondu', 'IoT', '2026-09-23', 'No. 10, Jing 5th Rd., Nanzi Dist., Kaohsiung City 811643, Taiwan Nanzi Dist. Kaohsiung TW 811643 ', 'IEEE+Wireshark', 'NXP Semiconductors Taiwan Ltd.', 'current', NULL, NULL),
+  ('00:80:C2', 'IEEE 802.1 Working Group', 'MA-L', 'IEEE8021Work', NULL, '1998-04-22', ' IEEE 802.1 Chair, c/o RAC Administrator, IEEE Piscataway NJ US 08554 ', 'IEEE+Wireshark+Nmap', 'IEEE 802.1 Working Group', 'current', NULL, 'IEEE 802 COMMITTEE | IEEE 802.1 COMMITTEE | IEEE 802.1 | IEEE 802.1 Working Group | IEEE 802.1 Chair | IEEE 802.1 Working Group'),
+  ('70:6A:25', 'Ningbo Sanxing Smart Electric Co.，Ltd', 'MA-L', 'NingboSanxin', NULL, '2026-09-20', 'No.16 Fengwan Road,Cicheng Town,Jiangbei District,Ningbo City, Zhejiang Province,315034,China Ningbo Zhejiang Province CN 315031 ', 'IEEE+Wireshark', 'Ningbo Sanxing Smart Electric Co.，Ltd', 'current', NULL, NULL),
+  ('64:C5:F9', 'SHENZHEN TECNO TECHNOLOGY', 'MA-L', 'TecnoTechnol', 'Phone', '2026-09-19', '101,Building 24,Waijing Industrial Park,Fumin Community,Fucheng Street,Longhua District,Shenzhen City,P.R.China Shenzhen guangdong CN 518000 ', 'IEEE+Wireshark', 'SHENZHEN TECNO TECHNOLOGY', 'current', NULL, NULL),
   ('50:81:14', 'Apple', 'MA-L', 'Apple', 'Phone', '2026-09-21', '1 Infinite Loop Cupertino CA US 95014', 'IEEE+Wireshark', 'Apple, Inc.', 'current', NULL, NULL),
   ('3C:2C:CD', 'Apple', 'MA-L', 'Apple', 'Phone', '2026-09-21', '1 Infinite Loop Cupertino CA US 95014', 'IEEE+Wireshark', 'Apple, Inc.', 'current', NULL, NULL),
   ('5C:89:BC', 'Apple', 'MA-L', 'Apple', 'Phone', '2026-09-21', '1 Infinite Loop Cupertino CA US 95014', 'IEEE+Wireshark', 'Apple, Inc.', 'current', NULL, NULL),
+  ('3C:23:19', 'final Inc.', 'MA-L', 'final', 'Audio', '2026-09-19', '4-44-1, Nakasaiwai-cho, Saiwai-Ku Kawasaki Kanagawa JP 212-0012 ', 'IEEE+Wireshark', 'final Inc.', 'current', NULL, NULL),
   ('60:CA:3A', 'Apple', 'MA-L', 'Apple', 'Phone', '2026-09-21', '1 Infinite Loop Cupertino CA US 95014', 'IEEE+Wireshark', 'Apple, Inc.', 'current', NULL, NULL),
+  ('40:2B:D6', 'Espressif', 'MA-L', 'Espressif', 'IoT', '2026-09-22', 'Vistra Corporate Services Centre, Wickhams Cay II Road Town Tortola VG VG1110 ', 'IEEE+Wireshark', 'Espressif Inc.', 'current', NULL, NULL),
+  ('E4:AD:CA', 'Murata', 'MA-L', 'MurataManufa', 'Smart Home', '2026-09-23', '1-10-1, Higashikotari Nagaokakyo-shi Kyoto JP 617-8555 ', 'IEEE+Wireshark', 'Murata Manufacturing Co., Ltd.', 'current', NULL, NULL),
+  ('68:86:E0', 'NXP Semiconductors', 'MA-L', 'NXPSemicondu', 'IoT', '2026-09-23', 'No. 10, Jing 5th Rd., Nanzi Dist., Kaohsiung City 811643, Taiwan Nanzi Dist. Kaohsiung TW 811643 ', 'IEEE+Wireshark', 'NXP Semiconductors Taiwan Ltd.', 'current', NULL, NULL),
   ('A8:FB:45', 'Google', 'MA-L', 'Google', 'Router', '2026-09-21', '1600 Amphitheatre Parkway Mountain View CA US 94043', 'IEEE+Wireshark', 'Google, Inc.', 'current', NULL, NULL),
   ('F4:7D:8F', 'Google', 'MA-L', 'Google', 'Router', '2026-09-21', '1600 Amphitheatre Parkway Mountain View CA US 94043', 'IEEE+Wireshark', 'Google, Inc.', 'current', NULL, NULL),
+  ('C8:A1:62', 'DJI BAIWANG TECHNOLOGY CO LTD', 'MA-L', 'DjiBaiwangTe', NULL, '2026-10-02', 'Room 101, Building 12, Baiwangxin Industrial Park, 1002 Songbai Road, Sunshine Community, Xili Street Shenzhen Guangdong CN 518057 ', 'IEEE+Wireshark', 'DJI BAIWANG TECHNOLOGY CO LTD', 'current', NULL, NULL),
+  ('34:39:32', 'Xiaomi', 'MA-L', 'XiaomiCommun', 'Phone', '2026-10-02', '#019, 9th Floor, Building 6, 33 Xi''erqi Middle Road Beijing Haidian District CN 100085 ', 'IEEE+Wireshark', 'Xiaomi Communications Co Ltd', 'current', NULL, NULL),
   ('E8:A7:B6', 'Bouffalo Lab', 'MA-L', 'BouffaloLab', NULL, '2026-09-25', '5F, Gongxiang Space, No.100 Tuanjie Road, Nanjing, China Nanjing Jiangsu CN 211800 ', 'IEEE+Wireshark', 'Bouffalo Lab (Nanjing) Co., Ltd.', 'current', NULL, NULL),
   ('A4:CC:37', 'Silicon Labs', 'MA-L', 'SiliconLabor', NULL, '2026-09-26', '400 West Cesar Chavez Austin TX US 78701', 'IEEE+Wireshark', 'Silicon Laboratories', 'current', NULL, NULL),
   ('0C:16:6E', 'Eagle Wireless Engineering Centre SDN BHD', 'MA-L', 'EagleWireles', 'Smart Home', '2026-06-21', 'SummerSkye Square, NO. 1-2-13 & 1-2, 13A, Jalan Sungai Tiram 8, 11900 Bayan Lepas Penang  MY 11900 ', 'IEEE+Wireshark', 'Eagle Wireless Engineering Centre SDN BHD', 'current', NULL, 'WirelessMobility Engineering Centre SDN. BHD | Eagle Wireless Engineering Centre SDN BHD'),
+  ('B8:DB:3D', 'SIMCom Wireless Solutions Limited', 'MA-L', 'SIMComWirele', NULL, '2026-09-29', 'SIMCom Headquarters Building, Building 3, No. 289 Linhong Road, Changning District, Shanghai P.R. China Shanghai  CN 200335 ', 'IEEE+Wireshark', 'SIMCom Wireless Solutions Limited', 'current', NULL, NULL),
   ('D0:0A:AB', 'DTS INSIGHT Corporation', 'MA-L', 'DTSINSIGHT', 'Industrial', '2014-04-30', '4-30-3 Yoyogi, Yoyogi Shibuya-ku, Tokyo JP 151-0053 ', 'IEEE+Wireshark+Nmap', 'DTS INSIGHT Corporation', 'current', NULL, 'Yokogawa Digital Computer Corporation | DTS INSIGHT Corporation'),
   ('00:00:64', 'DTS INSIGHT Corporation', 'MA-L', 'DTSINSIGHT', 'Industrial', '1998-04-22', '4-30-3 Yoyogi, Yoyogi Shibuya-ku, Tokyo JP 151-0053 ', 'IEEE+Wireshark+Nmap', 'DTS INSIGHT Corporation', 'current', NULL, 'YOKOGAWA DIGITAL COMPUTER CORP | Yokogawa Electric Corporation | Yokogawa Digital Computer Corporation | DTS INSIGHT Corporation'),
   ('8C:45:98', 'Espressif', 'MA-L', 'Espressif', 'IoT', '2026-09-26', 'Vistra Corporate Services Centre, Wickhams Cay II Road Town Tortola VG VG1110 ', 'IEEE+Wireshark', 'Espressif Inc.', 'current', NULL, NULL),
   ('04:9E:28', 'EM Microelectronic', 'MA-L', 'EMMicroelect', NULL, '2026-09-29', 'Rue des Sors 3 Marin-Epagnier Neuchatel CH 2074', 'IEEE+Wireshark', 'EM Microelectronic', 'current', NULL, NULL),
-  ('C8:A1:62', 'DJI BAIWANG TECHNOLOGY CO LTD', 'MA-L', 'DjiBaiwangTe', NULL, '2026-10-02', 'Room 101, Building 12, Baiwangxin Industrial Park, 1002 Songbai Road, Sunshine Community, Xili Street Shenzhen Guangdong CN 518057 ', 'IEEE+Wireshark', 'DJI BAIWANG TECHNOLOGY CO LTD', 'current', NULL, NULL),
-  ('34:39:32', 'Xiaomi', 'MA-L', 'XiaomiCommun', 'Phone', '2026-10-02', '#019, 9th Floor, Building 6, 33 Xi''erqi Middle Road Beijing Haidian District CN 100085 ', 'IEEE+Wireshark', 'Xiaomi Communications Co Ltd', 'current', NULL, NULL),
-  ('58:DF:A5', 'RUIYI(HK)TELECOMMUNICATION TECHNOLOGIES LIMITED', 'MA-L', 'RuiyiTelecom', NULL, '2026-10-03', 'Room 2008,20F,Landmark North,39 Lung Sum Avenue Sheung Shui Hongkong  HK 223900 ', 'IEEE+Wireshark', 'RUIYI(HK)TELECOMMUNICATION TECHNOLOGIES LIMITED', 'current', NULL, NULL),
-  ('2C:D7:48', 'Itron', 'MA-L', 'Itron', 'Smart Home', '2026-10-03', '2111 N Molter Rd Liberty Lake WA US 99019', 'IEEE+Wireshark', 'Itron Inc', 'current', NULL, NULL),
-  ('B8:DB:3D', 'SIMCom Wireless Solutions Limited', 'MA-L', 'SIMComWirele', NULL, '2026-09-29', 'SIMCom Headquarters Building, Building 3, No. 289 Linhong Road, Changning District, Shanghai P.R. China Shanghai  CN 200335 ', 'IEEE+Wireshark', 'SIMCom Wireless Solutions Limited', 'current', NULL, NULL),
-  ('C0:AB:19', 'Mellanox Technologies', 'MA-L', 'MellanoxTech', 'Switch', '2026-10-05', '350 Oakmead Parkway, Suite 100   Sunnyvale CA US 94085 ', 'IEEE+Wireshark', 'Mellanox Technologies, Inc.', 'current', NULL, NULL),
   ('0C:72:FB', 'Cisco', 'MA-L', 'Cisco', 'Access Point', '2026-10-01', '80 West Tasman Drive San Jose  CA US 94568', 'IEEE+Wireshark', 'Cisco Systems, Inc', 'current', NULL, NULL),
   ('4C:81:BE', 'IEEE Registration Authority', 'MA-L', NULL, NULL, '2026-10-01', '445 Hoes Lane Piscataway NJ US 08554', 'IEEE', 'IEEE Registration Authority', 'current', NULL, NULL),
+  ('58:DF:A5', 'RUIYI(HK)TELECOMMUNICATION TECHNOLOGIES LIMITED', 'MA-L', 'RuiyiTelecom', NULL, '2026-10-03', 'Room 2008,20F,Landmark North,39 Lung Sum Avenue Sheung Shui Hongkong  HK 223900 ', 'IEEE+Wireshark', 'RUIYI(HK)TELECOMMUNICATION TECHNOLOGIES LIMITED', 'current', NULL, NULL),
+  ('2C:D7:48', 'Itron', 'MA-L', 'Itron', 'Smart Home', '2026-10-03', '2111 N Molter Rd Liberty Lake WA US 99019', 'IEEE+Wireshark', 'Itron Inc', 'current', NULL, NULL),
   ('00:8A:8F', 'Siemens Power Automation Ltd.', 'MA-L', 'SiemensPower', NULL, '2026-10-08', 'Building E1, Jiyin Industrial Park,  2999 Jiyin Avenue, Jiangning District NANJING CN 211100  ', 'IEEE+Wireshark', 'Siemens Power Automation Ltd.', 'current', NULL, NULL),
-  ('00:35:A9', 'Juniper Networks', 'MA-L', 'JuniperNetwo', 'Router', '2026-10-13', '1133 Innovation Way Sunnyvale CA US 94089', 'IEEE+Wireshark', 'Juniper Networks', 'current', NULL, NULL),
-  ('8C:D1:21', 'Juniper Networks', 'MA-L', 'JuniperNetwo', 'Router', '2026-10-13', '1133 Innovation Way Sunnyvale CA US 94089', 'IEEE+Wireshark', 'Juniper Networks', 'current', NULL, NULL),
-  ('78:71:BA', 'Silicon Labs', 'MA-L', 'SiliconLabor', NULL, '2026-10-13', '400 West Cesar Chavez Austin TX US 78701', 'IEEE+Wireshark', 'Silicon Laboratories', 'current', NULL, NULL),
+  ('C0:AB:19', 'Mellanox Technologies', 'MA-L', 'MellanoxTech', 'Switch', '2026-10-05', '350 Oakmead Parkway, Suite 100   Sunnyvale CA US 94085 ', 'IEEE+Wireshark', 'Mellanox Technologies, Inc.', 'current', NULL, NULL),
   ('1C:8F:0C', 'Microsoft', 'MA-L', 'Microsoft', 'Laptop', '2026-10-08', 'One Microsoft Way REDMOND WA US 98052', 'IEEE+Wireshark', 'Microsoft Corporation', 'current', NULL, NULL),
   ('CC:F7:22', 'IEEE Registration Authority', 'MA-L', NULL, NULL, '2026-10-08', '445 Hoes Lane Piscataway NJ US 08554', 'IEEE', 'IEEE Registration Authority', 'current', NULL, NULL),
+  ('20:E5:A4', 'Espressif', 'MA-L', 'EspressifPte', 'IoT', '2026-10-15', '1 FUSIONOPOLIS VIEW#07-02ECLIPSE Singapore  SG 138577', 'IEEE+Wireshark', 'Espressif Systems (Singapore) Pte. Ltd', 'current', NULL, NULL),
+  ('68:52:0E', 'Sichuan Tianyi Comheart Telecom Co.,LTD', 'MA-L', 'SichuanTiany', NULL, '2026-10-15', 'No.198,First Section,Snow Mountain Avenue, Jinyuan Town, Dayi County Chengdu Sichuan CN 611330 ', 'IEEE+Wireshark', 'Sichuan Tianyi Comheart Telecom Co.,LTD', 'current', NULL, NULL),
+  ('34:AD:61', 'Celestica Platform and Cloud Solution Malaysia Sdn Bhd', 'MA-L', 'CelesticaPla', NULL, '2022-01-28', 'Plot 1, No 13, Jalan Hi-Tech 9/1 Zon Industri Fasa 3A, Kulim Hi-Tech Park Kulim Kulim  MY 09090 ', 'IEEE+Wireshark+Nmap', 'Celestica Platform and Cloud Solution Malaysia Sdn Bhd', 'current', NULL, 'CELESTICA INC. | Celestica Platform and Cloud Solution Malaysia Sdn Bhd'),
+  ('DC:DA:4D', 'Celestica Platform and Cloud Solution Malaysia Sdn Bhd', 'MA-L', 'CelesticaPla', NULL, '2023-12-14', 'Plot 1, No 13, Jalan Hi-Tech 9/1 Zon Industri Fasa 3A, Kulim Hi-Tech Park Kulim Kulim  MY 09090 ', 'IEEE+Wireshark+Nmap', 'Celestica Platform and Cloud Solution Malaysia Sdn Bhd', 'current', NULL, 'CELESTICA INC. | Celestica Platform and Cloud Solution Malaysia Sdn Bhd'),
+  ('E8:ED:BD', 'Espressif', 'MA-L', 'Espressif', 'IoT', '2026-10-15', 'Vistra Corporate Services Centre, Wickhams Cay II Road Town Tortola VG VG1110 ', 'IEEE+Wireshark', 'Espressif Inc.', 'current', NULL, NULL),
+  ('1C:64:65', 'Espressif', 'MA-L', 'Espressif', 'IoT', '2026-10-15', 'Vistra Corporate Services Centre, Wickhams Cay II Road Town Tortola VG VG1110 ', 'IEEE+Wireshark', 'Espressif Inc.', 'current', NULL, NULL),
+  ('A4:E9:72', 'Espressif', 'MA-L', 'Espressif', 'IoT', '2026-10-15', 'Vistra Corporate Services Centre, Wickhams Cay II Road Town Tortola VG VG1110 ', 'IEEE+Wireshark', 'Espressif Inc.', 'current', NULL, NULL),
+  ('78:71:BA', 'Silicon Labs', 'MA-L', 'SiliconLabor', NULL, '2026-10-13', '400 West Cesar Chavez Austin TX US 78701', 'IEEE+Wireshark', 'Silicon Laboratories', 'current', NULL, NULL),
+  ('8C:D1:21', 'Juniper Networks', 'MA-L', 'JuniperNetwo', 'Router', '2026-10-13', '1133 Innovation Way Sunnyvale CA US 94089', 'IEEE+Wireshark', 'Juniper Networks', 'current', NULL, NULL),
+  ('00:35:A9', 'Juniper Networks', 'MA-L', 'JuniperNetwo', 'Router', '2026-10-13', '1133 Innovation Way Sunnyvale CA US 94089', 'IEEE+Wireshark', 'Juniper Networks', 'current', NULL, NULL),
   ('88:5A:23', 'Celestica Platform and Cloud Solution Malaysia Sdn Bhd', 'MA-L', 'CelesticaPla', NULL, '2025-04-10', 'Plot 1, No 13, Jalan Hi-Tech 9/1 Zon Industri Fasa 3A, Kulim Hi-Tech Park Kulim Kulim  MY 09090 ', 'IEEE+Wireshark+Nmap', 'Celestica Platform and Cloud Solution Malaysia Sdn Bhd', 'current', NULL, 'CELESTICA INC. | Celestica Platform and Cloud Solution Malaysia Sdn Bhd'),
   ('94:64:42', 'Celestica Platform and Cloud Solution Malaysia Sdn Bhd', 'MA-L', 'CelesticaPla', NULL, '2026-04-28', 'Plot 1, No 13, Jalan Hi-Tech 9/1 Zon Industri Fasa 3A, Kulim Hi-Tech Park Kulim Kulim  MY 09090 ', 'IEEE+Wireshark', 'Celestica Platform and Cloud Solution Malaysia Sdn Bhd', 'current', NULL, 'CELESTICA INC. | Celestica Platform and Cloud Solution Malaysia Sdn Bhd'),
   ('48:13:18', 'ZTE', 'MA-L', 'zte', 'Phone', '2026-10-17', '12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China shenzhen  guangdong CN 518057 ', 'IEEE+Wireshark', 'zte corporation', 'current', NULL, NULL),
   ('40:53:B3', 'SUNITEC TECHNOLOGY CO.,LIMITED', 'MA-L', 'SunitecTechn', NULL, '2026-10-17', 'Floor 1-4, building C, Weixlangtal industrial park, no, 725, Dasan Village、Xingfu community, Fucheng Street, Longhua district Shenzhen  CN 518110 ', 'IEEE+Wireshark', 'SUNITEC TECHNOLOGY CO.,LIMITED', 'current', NULL, NULL),
   ('1C:CC:CD', 'TECNO MOBILE LIMITED', 'MA-L', 'TecnoMobile', 'Phone', '2026-10-17', 'ROOMS 05-15, 13A/F., SOUTH TOWER, WORLD FINANCE CENTRE, HARBOUR CITY, 17 CANTON ROAD, TSIM SHA TSUI, KOWLOON, HONG KONG Hong Kong Hong Kong HK 999077 ', 'IEEE+Wireshark', 'TECNO MOBILE LIMITED', 'current', NULL, NULL),
-  ('20:E5:A4', 'Espressif', 'MA-L', 'EspressifPte', 'IoT', '2026-10-15', '1 FUSIONOPOLIS VIEW#07-02ECLIPSE Singapore  SG 138577', 'IEEE+Wireshark', 'Espressif Systems (Singapore) Pte. Ltd', 'current', NULL, NULL),
-  ('68:52:0E', 'Sichuan Tianyi Comheart Telecom Co.,LTD', 'MA-L', 'SichuanTiany', NULL, '2026-10-15', 'No.198,First Section,Snow Mountain Avenue, Jinyuan Town, Dayi County Chengdu Sichuan CN 611330 ', 'IEEE+Wireshark', 'Sichuan Tianyi Comheart Telecom Co.,LTD', 'current', NULL, NULL),
-  ('E8:ED:BD', 'Espressif', 'MA-L', 'Espressif', 'IoT', '2026-10-15', 'Vistra Corporate Services Centre, Wickhams Cay II Road Town Tortola VG VG1110 ', 'IEEE+Wireshark', 'Espressif Inc.', 'current', NULL, NULL),
-  ('1C:64:65', 'Espressif', 'MA-L', 'Espressif', 'IoT', '2026-10-15', 'Vistra Corporate Services Centre, Wickhams Cay II Road Town Tortola VG VG1110 ', 'IEEE+Wireshark', 'Espressif Inc.', 'current', NULL, NULL),
-  ('A4:E9:72', 'Espressif', 'MA-L', 'Espressif', 'IoT', '2026-10-15', 'Vistra Corporate Services Centre, Wickhams Cay II Road Town Tortola VG VG1110 ', 'IEEE+Wireshark', 'Espressif Inc.', 'current', NULL, NULL),
   ('14:16:8C', 'IoTronix Technologies Sdn. Bhd.', 'MA-L', 'IoTronixTech', NULL, '2026-10-21', 'No. 85A, Lintang Bayan Lepas 11, Bayan Lepas Industri Park, Phase IV. Bayan Lepas Penang MY 11900 ', 'IEEE+Wireshark', 'IoTronix Technologies Sdn. Bhd.', 'current', NULL, NULL),
   ('B4:FE:B5', 'Espressif', 'MA-L', 'EspressifPte', 'IoT', '2026-10-21', '1 FUSIONOPOLIS VIEW#07-02ECLIPSE Singapore  SG 138577', 'IEEE+Wireshark', 'Espressif Systems (Singapore) Pte. Ltd', 'current', NULL, NULL),
-  ('34:AD:61', 'Celestica Platform and Cloud Solution Malaysia Sdn Bhd', 'MA-L', 'CelesticaPla', NULL, '2022-01-28', 'Plot 1, No 13, Jalan Hi-Tech 9/1 Zon Industri Fasa 3A, Kulim Hi-Tech Park Kulim Kulim  MY 09090 ', 'IEEE+Wireshark+Nmap', 'Celestica Platform and Cloud Solution Malaysia Sdn Bhd', 'current', NULL, 'CELESTICA INC. | Celestica Platform and Cloud Solution Malaysia Sdn Bhd'),
-  ('DC:DA:4D', 'Celestica Platform and Cloud Solution Malaysia Sdn Bhd', 'MA-L', 'CelesticaPla', NULL, '2023-12-14', 'Plot 1, No 13, Jalan Hi-Tech 9/1 Zon Industri Fasa 3A, Kulim Hi-Tech Park Kulim Kulim  MY 09090 ', 'IEEE+Wireshark+Nmap', 'Celestica Platform and Cloud Solution Malaysia Sdn Bhd', 'current', NULL, 'CELESTICA INC. | Celestica Platform and Cloud Solution Malaysia Sdn Bhd'),
   ('34:C9:34', 'Espressif', 'MA-L', 'Espressif', 'IoT', '2026-10-21', 'Vistra Corporate Services Centre, Wickhams Cay II Road Town Tortola VG VG1110 ', 'IEEE+Wireshark', 'Espressif Inc.', 'current', NULL, NULL),
-  ('BC:14:09', 'Arista Networks', 'MA-L', 'AristaNetwor', 'Switch', '2026-10-19', '5453 Great America Parkway Santa Clara CA US 95054', 'IEEE+Wireshark', 'Arista Networks', 'current', NULL, NULL),
-  ('3C:6F:75', 'Juniper Networks', 'MA-L', 'JuniperNetwo', 'Router', '2026-10-20', '1133 Innovation Way Sunnyvale CA US 94089', 'IEEE+Wireshark', 'Juniper Networks', 'current', NULL, NULL),
-  ('84:9A:10', 'Kingtype Technologies corp.,Ltd.', 'MA-L', 'KingtypeTech', NULL, '2026-10-28', 'No.9, 3rd Wuke Road, Wuhou District Chengdu Sichuan CN 610045 ', 'IEEE+Wireshark', 'Kingtype Technologies corp.,Ltd.', 'current', NULL, NULL),
-  ('10:01:8C', 'Xiaomi', 'MA-L', 'XiaomiMobile', 'Phone', '2026-10-28', 'The Rainbow City Office Building, 68 Qinghe Middle Street Haidian District Beijing Beijing CN 100085 ', 'IEEE+Wireshark', 'Beijing Xiaomi Mobile Software Co., Ltd', 'current', NULL, NULL),
   ('4C:09:1B', 'Apple', 'MA-L', 'Apple', 'Phone', '2026-10-23', '1 Infinite Loop Cupertino CA US 95014', 'IEEE+Wireshark', 'Apple, Inc.', 'current', NULL, NULL),
   ('40:2F:53', 'Apple', 'MA-L', 'Apple', 'Phone', '2026-10-23', '1 Infinite Loop Cupertino CA US 95014', 'IEEE+Wireshark', 'Apple, Inc.', 'current', NULL, NULL),
   ('5C:A1:2E', 'Apple', 'MA-L', 'Apple', 'Phone', '2026-10-23', '1 Infinite Loop Cupertino CA US 95014', 'IEEE+Wireshark', 'Apple, Inc.', 'current', NULL, NULL),
   ('D4:C9:D7', 'Apple', 'MA-L', 'Apple', 'Phone', '2026-10-23', '1 Infinite Loop Cupertino CA US 95014', 'IEEE+Wireshark', 'Apple, Inc.', 'current', NULL, NULL),
-  ('58:50:16', 'Juniper Networks', 'MA-L', 'JuniperNetwo', 'Router', '2026-10-24', '1133 Innovation Way Sunnyvale CA US 94089', 'IEEE+Wireshark', 'Juniper Networks', 'current', NULL, NULL),
-  ('40:23:64', 'Serage', 'MA-L', 'Serage', NULL, '2026-10-27', '35-37 Whitton Dene Road Hounslow London GB TW32JN', 'IEEE+Wireshark', 'Serage', 'current', NULL, NULL),
   ('BC:2A:51', 'Apple', 'MA-L', 'Apple', 'Phone', '2026-10-23', '1 Infinite Loop Cupertino CA US 95014', 'IEEE+Wireshark', 'Apple, Inc.', 'current', NULL, NULL),
+  ('BC:14:09', 'Arista Networks', 'MA-L', 'AristaNetwor', 'Switch', '2026-10-19', '5453 Great America Parkway Santa Clara CA US 95054', 'IEEE+Wireshark', 'Arista Networks', 'current', NULL, NULL),
+  ('3C:6F:75', 'Juniper Networks', 'MA-L', 'JuniperNetwo', 'Router', '2026-10-20', '1133 Innovation Way Sunnyvale CA US 94089', 'IEEE+Wireshark', 'Juniper Networks', 'current', NULL, NULL),
+  ('58:50:16', 'Juniper Networks', 'MA-L', 'JuniperNetwo', 'Router', '2026-10-24', '1133 Innovation Way Sunnyvale CA US 94089', 'IEEE+Wireshark', 'Juniper Networks', 'current', NULL, NULL),
+  ('84:9A:10', 'Kingtype Technologies corp.,Ltd.', 'MA-L', 'KingtypeTech', NULL, '2026-10-28', 'No.9, 3rd Wuke Road, Wuhou District Chengdu Sichuan CN 610045 ', 'IEEE+Wireshark', 'Kingtype Technologies corp.,Ltd.', 'current', NULL, NULL),
+  ('10:01:8C', 'Xiaomi', 'MA-L', 'XiaomiMobile', 'Phone', '2026-10-28', 'The Rainbow City Office Building, 68 Qinghe Middle Street Haidian District Beijing Beijing CN 100085 ', 'IEEE+Wireshark', 'Beijing Xiaomi Mobile Software Co., Ltd', 'current', NULL, NULL),
+  ('40:23:64', 'Serage', 'MA-L', 'Serage', NULL, '2026-10-27', '35-37 Whitton Dene Road Hounslow London GB TW32JN', 'IEEE+Wireshark', 'Serage', 'current', NULL, NULL),
   ('84:C3:00', 'SDMC Technology', 'MA-L', 'SDMCTechnolo', NULL, '2026-11-03', '19/F, Changhong Science &Technology Mansion,No.18, Keji South 12th Road High-tech IndustrialPark Nanshan District,Shenzhen,China Shenzhen China CN 518000 ', 'IEEE+Wireshark', 'Shenzhen SDMC Technology CP,.LTD', 'current', NULL, NULL),
-  ('90:1C:23', 'Huawei', 'MA-L', 'HuaweiDevice', 'Phone', '2026-11-03', 'No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 ', 'IEEE+Wireshark', 'Huawei Device Co., Ltd.', 'current', NULL, NULL),
-  ('30:05:C8', 'Huawei', 'MA-L', 'HuaweiDevice', 'Phone', '2026-11-03', 'No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 ', 'IEEE+Wireshark', 'Huawei Device Co., Ltd.', 'current', NULL, NULL),
   ('80:70:39', 'Huawei', 'MA-L', 'HuaweiDevice', 'Phone', '2026-11-03', 'No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 ', 'IEEE+Wireshark', 'Huawei Device Co., Ltd.', 'current', NULL, NULL),
+  ('90:1C:23', 'Huawei', 'MA-L', 'HuaweiDevice', 'Phone', '2026-11-03', 'No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 ', 'IEEE+Wireshark', 'Huawei Device Co., Ltd.', 'current', NULL, NULL),
+  ('60:8D:28', 'Lenovo / Motorola Mobility', 'MA-L', 'MotorolaMobi', 'Phone', '2026-11-05', '222 West Merchandise Mart Plaza Chicago IL US 60654', 'IEEE+Wireshark', 'Motorola Mobility LLC, a Lenovo Company', 'current', NULL, NULL),
+  ('30:05:C8', 'Huawei', 'MA-L', 'HuaweiDevice', 'Phone', '2026-11-03', 'No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 ', 'IEEE+Wireshark', 'Huawei Device Co., Ltd.', 'current', NULL, NULL),
+  ('D8:23:32', 'Espressif', 'MA-L', 'EspressifPte', 'IoT', '2026-11-06', '1 FUSIONOPOLIS VIEW#07-02ECLIPSE Singapore  SG 138577', 'IEEE+Wireshark', 'Espressif Systems (Singapore) Pte. Ltd', 'current', NULL, NULL),
   ('18:2F:58', 'Veritech LLC', 'MA-L', 'Veritech', NULL, '2026-11-03', '1070 Hardees Drive Aberdeen MD US 21001', 'IEEE+Wireshark', 'Veritech LLC', 'current', NULL, NULL),
   ('1C:07:DD', 'FRITZ! Technology GmbH', 'MA-L', 'FRITZ!Techno', 'Router', '2026-11-07', 'Alt-Moabit 95 Berlin Berlin DE 10559', 'IEEE+Wireshark', 'FRITZ! Technology GmbH', 'current', NULL, NULL),
   ('A4:05:3E', 'BSH Electrodomésticos España, S.A.', 'MA-L', 'BSHElectrodo', NULL, '2026-11-10', 'Ronda del Canal Imperial de Aragón, 18-20 Zaragoza Zaragoza ES 50197 ', 'IEEE+Wireshark', 'BSH Electrodomésticos España, S.A.', 'current', NULL, NULL),
-  ('60:8D:28', 'Lenovo / Motorola Mobility', 'MA-L', 'MotorolaMobi', 'Phone', '2026-11-05', '222 West Merchandise Mart Plaza Chicago IL US 60654', 'IEEE+Wireshark', 'Motorola Mobility LLC, a Lenovo Company', 'current', NULL, NULL),
   ('84:41:3C', 'New H3C Technologies Co., Ltd', 'MA-L', 'NewH3CTechno', 'Access Point', '2026-11-11', '466 Changhe Road, Binjiang District Hangzhou Zhejiang CN 310052 ', 'IEEE+Wireshark', 'New H3C Technologies Co., Ltd', 'current', NULL, NULL),
-  ('D8:23:32', 'Espressif', 'MA-L', 'EspressifPte', 'IoT', '2026-11-06', '1 FUSIONOPOLIS VIEW#07-02ECLIPSE Singapore  SG 138577', 'IEEE+Wireshark', 'Espressif Systems (Singapore) Pte. Ltd', 'current', NULL, NULL),
+  ('84:6E:2F', 'OHSUNG', 'MA-L', 'Ohsung', NULL, '2026-11-11', '335-4,SANHODAERO,GUMI,GYEONG BUK,KOREA GUMI GYEONG BUK KR 730-030 ', 'IEEE+Wireshark', 'OHSUNG', 'current', NULL, NULL),
   ('0C:A2:F4', 'Verve Energy Technology', 'MA-L', 'VerveEnergyT', NULL, '2011-11-29', ' Suite 1 Second Floor 17-19 Cheltenham Parade, Harrogate GB HG1 1DD ', 'IEEE+Wireshark+Nmap', 'Verve Energy Technology', 'current', NULL, 'Chameleon Technology (UK) Limited | Verve Energy Technology'),
   ('94:B2:EC', 'NVIDIA', 'MA-L', 'NVIDIA', 'Computer', '2026-11-06', '2701 San Tomas Expressway Santa Clara  US 95050', 'IEEE+Wireshark', 'NVIDIA Corporation', 'current', NULL, NULL),
+  ('44:B2:08', 'Mellanox Technologies', 'MA-L', 'MellanoxTech', 'Switch', '2026-11-16', '350 Oakmead Parkway, Suite 100   Sunnyvale CA US 94085 ', 'IEEE+Wireshark', 'Mellanox Technologies, Inc.', 'current', NULL, NULL),
+  ('74:3E:EA', 'ZTE', 'MA-L', 'zte', 'Phone', '2026-11-16', '12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China shenzhen  guangdong CN 518057 ', 'IEEE+Wireshark', 'zte corporation', 'current', NULL, NULL),
+  ('D8:60:E6', 'ZTE', 'MA-L', 'zte', 'Phone', '2026-11-16', '12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China shenzhen  guangdong CN 518057 ', 'IEEE+Wireshark', 'zte corporation', 'current', NULL, NULL),
+  ('64:2F:4F', 'Microsoft', 'MA-L', 'Microsoft', 'Laptop', '2026-11-16', 'One Microsoft Way REDMOND WA US 98052', 'IEEE+Wireshark', 'Microsoft Corporation', 'current', NULL, NULL),
   ('78:9F:5B', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2026-11-13', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
   ('D8:1E:A8', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2026-11-13', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
+  ('DC:EA:D8', 'Cisco', 'MA-L', 'Cisco', 'Access Point', '2026-11-18', '80 West Tasman Drive San Jose  CA US 94568', 'IEEE+Wireshark', 'Cisco Systems, Inc', 'current', NULL, NULL),
+  ('DC:AB:39', 'Cisco', 'MA-L', 'Cisco', 'Access Point', '2026-11-18', '80 West Tasman Drive San Jose  CA US 94568', 'IEEE+Wireshark', 'Cisco Systems, Inc', 'current', NULL, NULL),
   ('18:89:47', 'HISENSE VISUAL TECHNOLOGY CO.,LTD', 'MA-L', 'HisenseVisua', 'TV', '2026-11-13', 'Qianwangang Road 218 Qingdao Shandong CN 266510', 'IEEE+Wireshark', 'HISENSE VISUAL TECHNOLOGY CO.,LTD', 'current', NULL, NULL),
   ('AC:66:B3', 'BUFFALO', 'MA-L', 'Buffalo', 'Router', '2026-11-12', 'AKAMONDORI Bld.,30-20,Ohsu 3-chome,Naka-ku Nagoya Aichi Pref. JP 460-8315 ', 'IEEE+Wireshark', 'BUFFALO.INC', 'current', NULL, NULL),
   ('B8:31:84', 'HPE Aruba Networking', 'MA-L', 'HewlettPacka', 'Access Point', '2026-11-13', '6280 America Center Dr San Jose CA US 95002', 'IEEE+Wireshark', 'Hewlett Packard Enterprise', 'current', NULL, NULL),
-  ('84:6E:2F', 'OHSUNG', 'MA-L', 'Ohsung', NULL, '2026-11-11', '335-4,SANHODAERO,GUMI,GYEONG BUK,KOREA GUMI GYEONG BUK KR 730-030 ', 'IEEE+Wireshark', 'OHSUNG', 'current', NULL, NULL),
-  ('74:3E:EA', 'ZTE', 'MA-L', 'zte', 'Phone', '2026-11-16', '12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China shenzhen  guangdong CN 518057 ', 'IEEE+Wireshark', 'zte corporation', 'current', NULL, NULL),
-  ('D8:60:E6', 'ZTE', 'MA-L', 'zte', 'Phone', '2026-11-16', '12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China shenzhen  guangdong CN 518057 ', 'IEEE+Wireshark', 'zte corporation', 'current', NULL, NULL),
-  ('0C:9A:AC', 'Cisco Meraki', 'MA-L', 'CiscoMeraki', 'Access Point', '2026-11-20', '500 Terry A. Francois Blvd San Francisco  US 94158', 'IEEE+Wireshark', 'Cisco Meraki', 'current', NULL, NULL),
-  ('2C:E8:47', 'eero', 'MA-L', 'eero', 'Router', '2026-11-20', '660 3rd Street  San Francisco CA US 94107', 'IEEE+Wireshark', 'eero inc.', 'current', NULL, NULL),
-  ('DC:EA:D8', 'Cisco', 'MA-L', 'Cisco', 'Access Point', '2026-11-18', '80 West Tasman Drive San Jose  CA US 94568', 'IEEE+Wireshark', 'Cisco Systems, Inc', 'current', NULL, NULL),
-  ('DC:AB:39', 'Cisco', 'MA-L', 'Cisco', 'Access Point', '2026-11-18', '80 West Tasman Drive San Jose  CA US 94568', 'IEEE+Wireshark', 'Cisco Systems, Inc', 'current', NULL, NULL),
   ('48:60:CB', 'Nanjing RISC-V Institute Co., Ltd.', 'MA-L', 'NanjingRISCV', NULL, '2026-11-19', 'Room 303, Building C, 18 Ningshuang Road  Nanjing Jiangsu CN 210000 ', 'IEEE+Wireshark', 'Nanjing RISC-V Institute Co., Ltd.', 'current', NULL, NULL),
-  ('44:B2:08', 'Mellanox Technologies', 'MA-L', 'MellanoxTech', 'Switch', '2026-11-16', '350 Oakmead Parkway, Suite 100   Sunnyvale CA US 94085 ', 'IEEE+Wireshark', 'Mellanox Technologies, Inc.', 'current', NULL, NULL),
-  ('64:2F:4F', 'Microsoft', 'MA-L', 'Microsoft', 'Laptop', '2026-11-16', 'One Microsoft Way REDMOND WA US 98052', 'IEEE+Wireshark', 'Microsoft Corporation', 'current', NULL, NULL),
+  ('30:39:EB', 'hanshow America Inc.', 'MA-L', 'hanshowAmeri', 'IoT', '2026-11-20', '5801 Headquarters Dr, Suite 950 plano TX US 75024 ', 'IEEE+Wireshark', 'hanshow America Inc.', 'current', NULL, NULL),
+  ('5C:DD:CB', 'Silicon Labs', 'MA-L', 'SiliconLabor', NULL, '2026-11-20', '400 West Cesar Chavez Austin TX US 78701', 'IEEE+Wireshark', 'Silicon Laboratories', 'current', NULL, NULL),
   ('A4:E0:41', 'Ruckus Networks', 'MA-L', 'RuckusWirele', 'Access Point', '2026-11-19', '350 West Java Drive Sunnyvale CA US 94089', 'IEEE+Wireshark', 'Ruckus Wireless', 'current', NULL, NULL),
+  ('2C:E8:47', 'eero', 'MA-L', 'eero', 'Router', '2026-11-20', '660 3rd Street  San Francisco CA US 94107', 'IEEE+Wireshark', 'eero inc.', 'current', NULL, NULL),
+  ('0C:9A:AC', 'Cisco Meraki', 'MA-L', 'CiscoMeraki', 'Access Point', '2026-11-20', '500 Terry A. Francois Blvd San Francisco  US 94158', 'IEEE+Wireshark', 'Cisco Meraki', 'current', NULL, NULL),
+  ('78:6C:77', 'Arista Networks', 'MA-L', 'AristaNetwor', 'Switch', '2026-11-30', '5453 Great America Parkway Santa Clara CA US 95054', 'IEEE+Wireshark', 'Arista Networks', 'current', NULL, NULL),
   ('84:BE:80', 'UNIONMAN TECHNOLOGY CO.,LTD', 'MA-L', 'UnionmanTech', NULL, '2026-11-24', 'No.5,Huitai Road,Huinan High-Tech Park,Huiao Highway Huizhou Guangdong CN 516025 ', 'IEEE+Wireshark', 'UNIONMAN TECHNOLOGY CO.,LTD', 'current', NULL, NULL),
   ('A0:7C:E4', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2026-11-24', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
   ('4C:AF:8E', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2026-11-24', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
-  ('30:39:EB', 'hanshow America Inc.', 'MA-L', 'hanshowAmeri', 'IoT', '2026-11-20', '5801 Headquarters Dr, Suite 950 plano TX US 75024 ', 'IEEE+Wireshark', 'hanshow America Inc.', 'current', NULL, NULL),
-  ('5C:DD:CB', 'Silicon Labs', 'MA-L', 'SiliconLabor', NULL, '2026-11-20', '400 West Cesar Chavez Austin TX US 78701', 'IEEE+Wireshark', 'Silicon Laboratories', 'current', NULL, NULL),
-  ('10:06:28', 'SPECTRA LOGIC', 'MA-L', 'SpectraLogic', 'Storage', '2026-11-24', '6285 Lookout RD  Boulder CO US 80301', 'IEEE+Wireshark', 'SPECTRA LOGIC', 'current', NULL, NULL),
-  ('CC:DF:02', 'Ruijie Networks', 'MA-L', 'RuijieNetwor', NULL, '2026-12-01', 'Building 19,Juyuanzhou Industrial Park, No.618 Jinshan Avenue, Cangshan District Fuzhou  CN 35000 ', 'IEEE+Wireshark', 'Ruijie Networks Co.,LTD', 'current', NULL, NULL),
   ('A0:C6:8F', 'Extreme Networks', 'MA-L', 'ExtremeNetwo', 'Access Point', '2026-11-25', '2121 RDU Center Drive  Morrisville NC US 27560', 'IEEE+Wireshark', 'Extreme Networks, Inc.', 'current', NULL, NULL),
-  ('78:6C:77', 'Arista Networks', 'MA-L', 'AristaNetwor', 'Switch', '2026-11-30', '5453 Great America Parkway Santa Clara CA US 95054', 'IEEE+Wireshark', 'Arista Networks', 'current', NULL, NULL),
   ('B0:D4:E6', 'TP-Link', 'MA-L', 'TPLink', 'Router', '2026-12-01', '10 Mauchly  Irvine CA US 92618', 'IEEE+Wireshark', 'TP-Link Systems Inc.', 'current', NULL, NULL),
+  ('10:06:28', 'SPECTRA LOGIC', 'MA-L', 'SpectraLogic', 'Storage', '2026-11-24', '6285 Lookout RD  Boulder CO US 80301', 'IEEE+Wireshark', 'SPECTRA LOGIC', 'current', NULL, NULL),
+  ('00:90:16', 'ZAC', 'MA-L', 'Zac', NULL, '2000-09-08', 'Stralsunder Str. 21 Hildesheim   DE D-31141', 'IEEE+Wireshark+Nmap', 'ZAC', 'current', NULL, NULL),
+  ('58:38:79', 'Ricoh Co Ltd', 'MA-L', 'Ricoh', 'Printer', '2017-06-28', 'Ricoh Technology Center 2-7-1 Izumi Ebina-shi Kanagawa JP 243-0460', 'IEEE+Wireshark+Nmap', 'RICOH COMPANY, LTD.', 'current', NULL, NULL),
+  ('CC:DF:02', 'Ruijie Networks', 'MA-L', 'RuijieNetwor', NULL, '2026-12-01', 'Building 19,Juyuanzhou Industrial Park, No.618 Jinshan Avenue, Cangshan District Fuzhou  CN 35000 ', 'IEEE+Wireshark', 'Ruijie Networks Co.,LTD', 'current', NULL, NULL),
+  ('2C:53:9D', 'Amazon', 'MA-L', 'AmazonTechno', 'Smart Home', '2026-12-04', 'P.O Box 8102  Reno NV US 89507', 'IEEE+Wireshark', 'Amazon Technologies Inc.', 'current', NULL, NULL),
   ('B0:C5:93', 'IEEE Registration Authority', 'MA-L', NULL, NULL, '2026-12-05', '445 Hoes Lane Piscataway NJ US 08554', 'IEEE', 'IEEE Registration Authority', 'current', NULL, NULL),
   ('DC:32:97', 'Xiaomi', 'MA-L', 'XiaomiCommun', 'Phone', '2026-12-05', '#019, 9th Floor, Building 6, 33 Xi''erqi Middle Road Beijing Haidian District CN 100085 ', 'IEEE+Wireshark', 'Xiaomi Communications Co Ltd', 'current', NULL, NULL),
   ('80:87:8F', 'Xiaomi', 'MA-L', 'XiaomiCommun', 'Phone', '2026-12-05', '#019, 9th Floor, Building 6, 33 Xi''erqi Middle Road Beijing Haidian District CN 100085 ', 'IEEE+Wireshark', 'Xiaomi Communications Co Ltd', 'current', NULL, NULL),
   ('DC:CD:83', 'CJ intelligent technology LTD.', 'MA-L', 'CJintelligen', NULL, '2026-12-05', '4F, No. 16, Zhongxin St., Shulin Dist. New Taipei City  TW 238035 ', 'IEEE+Wireshark', 'CJ intelligent technology LTD.', 'current', NULL, NULL),
+  ('F8:42:4A', 'Espressif', 'MA-L', 'EspressifPte', 'IoT', '2026-12-08', '1 FUSIONOPOLIS VIEW#07-02ECLIPSE Singapore  SG 138577', 'IEEE+Wireshark', 'Espressif Systems (Singapore) Pte. Ltd', 'current', NULL, NULL),
+  ('08:53:B1', 'EZVIZ', 'MA-L', 'EzvizSoftwar', 'Camera', '2026-12-08', '17th Floor, Building D, No.188 Qizhi East Stree, Xixing Subdistrict, Binjiang District Hangzhou Zhejiang CN 310051 ', 'IEEE+Wireshark', 'Hangzhou Ezviz Software Co.,Ltd.', 'current', NULL, NULL),
   ('70:59:F3', 'AM Telecom co., Ltd.', 'MA-L', 'AMTelecom', NULL, '2026-12-05', '20, Gwacheon-daero 7ga-gil  Gwacheon-si  Gyeonggi-do KR 13840 ', 'IEEE+Wireshark', 'AM Telecom co., Ltd.', 'current', NULL, NULL),
   ('80:77:D0', 'Shenzhen YOUHUA Technology Co., Ltd', 'MA-L', 'YOUHUATechno', NULL, '2026-12-05', 'Room 407 Shenzhen University-town Business Park,Lishan Road,Taoyuan Street,Nanshan District Shenzhen Guangdong CN 518055 ', 'IEEE+Wireshark', 'Shenzhen YOUHUA Technology Co., Ltd', 'current', NULL, NULL),
-  ('00:90:16', 'ZAC', 'MA-L', 'Zac', NULL, '2000-09-08', 'Stralsunder Str. 21 Hildesheim   DE D-31141', 'IEEE+Wireshark+Nmap', 'ZAC', 'current', NULL, NULL),
-  ('58:38:79', 'Ricoh Co Ltd', 'MA-L', 'Ricoh', 'Printer', '2017-06-28', 'Ricoh Technology Center 2-7-1 Izumi Ebina-shi Kanagawa JP 243-0460', 'IEEE+Wireshark+Nmap', 'RICOH COMPANY, LTD.', 'current', NULL, NULL),
-  ('2C:53:9D', 'Amazon', 'MA-L', 'AmazonTechno', 'Smart Home', '2026-12-04', 'P.O Box 8102  Reno NV US 89507', 'IEEE+Wireshark', 'Amazon Technologies Inc.', 'current', NULL, NULL),
   ('48:7E:6A', 'Chipsea Technologies (Shenzhen) Corp.', 'MA-L', 'ChipseaTechn', NULL, '2026-12-09', '3 / F, Block A, Building 2, Shenzhen Bay Innovation Technology Center, No.3156 keyuan South Road, Yuehai Street, Nanshan District, Shenzhen Shenzhen Guangdong CN 518000 ', 'IEEE+Wireshark', 'Chipsea Technologies (Shenzhen) Corp.', 'current', NULL, NULL),
-  ('08:53:B1', 'EZVIZ', 'MA-L', 'EzvizSoftwar', 'Camera', '2026-12-08', '17th Floor, Building D, No.188 Qizhi East Stree, Xixing Subdistrict, Binjiang District Hangzhou Zhejiang CN 310051 ', 'IEEE+Wireshark', 'Hangzhou Ezviz Software Co.,Ltd.', 'current', NULL, NULL),
   ('F8:07:AF', 'Nanjing Qinheng Microelectronics Co., Ltd.', 'MA-L', 'NanjingQinhe', NULL, '2026-12-08', 'No.18, Ningshuang Road  Nanjing Jiangsu CN 210012 ', 'IEEE+Wireshark', 'Nanjing Qinheng Microelectronics Co., Ltd.', 'current', NULL, NULL),
-  ('F8:42:4A', 'Espressif', 'MA-L', 'EspressifPte', 'IoT', '2026-12-08', '1 FUSIONOPOLIS VIEW#07-02ECLIPSE Singapore  SG 138577', 'IEEE+Wireshark', 'Espressif Systems (Singapore) Pte. Ltd', 'current', NULL, NULL),
   ('90:97:2E', 'Cisco', 'MA-L', 'Cisco', 'Access Point', '2026-12-08', '80 West Tasman Drive San Jose  CA US 94568', 'IEEE+Wireshark', 'Cisco Systems, Inc', 'current', NULL, NULL),
-  ('64:BB:8F', 'NUU, Inc.', 'MA-L', 'NUU', NULL, '2026-12-11', '8101 Ridgepoint Dr., Suite 107 Irving TX US 75063 ', 'IEEE+Wireshark', 'NUU, Inc.', 'current', NULL, NULL),
-  ('28:23:E2', 'Feitian Technologies, Inc.', 'MA-L', NULL, NULL, '2026-12-15', 'Floor 17, Tower B, Huizhi Mansion, No.9 Xueqing Rd, Haidian District Beijing  CN 100085 ', 'IEEE', 'Feitian Technologies Co., Ltd', 'current', NULL, NULL),
-  ('B4:18:68', 'Murata', 'MA-L', NULL, 'Smart Home', '2026-12-15', '1-10-1, Higashikotari Nagaokakyo-shi Kyoto JP 617-8555 ', 'IEEE', 'Murata Manufacturing Co., Ltd.', 'current', NULL, NULL),
-  ('88:8D:9B', 'Celestica Platform and Cloud Solution Malaysia Sdn Bhd', 'MA-L', NULL, NULL, '2026-12-15', 'Plot 1, No 13, Jalan Hi-Tech 9/1 Zon Industri Fasa 3A, Kulim Hi-Tech Park Kulim Kulim  MY 09090 ', 'IEEE', 'Celestica Platform and Cloud Solution Malaysia Sdn Bhd', 'current', NULL, NULL),
-  ('AC:61:1E', 'DJI Osmo Technology Co., Ltd.', 'MA-L', NULL, 'Camera', '2026-12-16', 'Tower 1, DJI Sky City, No. 55 Xianyuan Road, Xili Community, Xili Subdistrict, Nanshan District shenzhen  CN 518057 ', 'IEEE', 'DJI Osmo Technology Co., Ltd.', 'current', NULL, NULL),
-  ('F0:77:B3', 'Shenzhen Geekbuy E-commerce Co., Ltd.', 'MA-L', NULL, NULL, '2026-12-16', 'Warehouse 101H, No.49 South WuHe Avenue, Wuhe Community, BanTian Street, LongGang District, Shenzhen Guangdong CN 518000 ', 'IEEE', 'Shenzhen Geekbuy E-commerce Co., Ltd.', 'current', NULL, NULL),
+  ('28:23:E2', 'Feitian Technologies, Inc.', 'MA-L', 'FeitianTechn', NULL, '2026-12-15', 'Floor 17, Tower B, Huizhi Mansion, No.9 Xueqing Rd, Haidian District Beijing  CN 100085 ', 'IEEE+Wireshark', 'Feitian Technologies Co., Ltd', 'current', NULL, NULL),
+  ('B4:18:68', 'Murata', 'MA-L', 'MurataManufa', 'Smart Home', '2026-12-15', '1-10-1, Higashikotari Nagaokakyo-shi Kyoto JP 617-8555 ', 'IEEE+Wireshark', 'Murata Manufacturing Co., Ltd.', 'current', NULL, NULL),
+  ('88:8D:9B', 'Celestica Platform and Cloud Solution Malaysia Sdn Bhd', 'MA-L', 'CelesticaPla', NULL, '2026-12-15', 'Plot 1, No 13, Jalan Hi-Tech 9/1 Zon Industri Fasa 3A, Kulim Hi-Tech Park Kulim Kulim  MY 09090 ', 'IEEE+Wireshark', 'Celestica Platform and Cloud Solution Malaysia Sdn Bhd', 'current', NULL, NULL),
   ('FC:A2:3A', 'UNIONMAN TECHNOLOGY CO.,LTD', 'MA-L', 'UnionmanTech', NULL, '2026-12-12', 'No.5,Huitai Road,Huinan High-Tech Park,Huiao Highway Huizhou Guangdong CN 516025 ', 'IEEE+Wireshark', 'UNIONMAN TECHNOLOGY CO.,LTD', 'current', NULL, NULL),
-  ('94:8A:9F', 'Zabidou Pty Ltd', 'MA-L', NULL, NULL, '2026-12-15', 'Level 3, 173 Pacific Highway North Sydney NSW AU 2060 ', 'IEEE', 'Zabidou Pty Ltd', 'current', NULL, NULL),
-  ('6C:DD:07', 'Sichuan AI-Link (Changhong)', 'MA-L', NULL, NULL, '2026-12-16', 'Anzhou, Industrial Park Mianyang Sichuan CN 622650 ', 'IEEE', 'Sichuan AI-Link Technology Co., Ltd.', 'current', NULL, NULL),
-  ('4C:86:CB', 'AzureWave', 'MA-L', NULL, NULL, '2026-12-16', '8F., No. 94, Baozhong Rd. New Taipei City Taiwan TW 231 ', 'IEEE', 'AzureWave Technology Inc.', 'current', NULL, NULL),
-  ('44:FD:C8', 'Armstrong International, Inc.', 'MA-L', NULL, 'Industrial', '2026-12-18', '816 Maple Street Three Rivers MI US 49093', 'IEEE', 'Armstrong International, Inc.', 'current', NULL, NULL),
-  ('64:1C:8D', 'ZTE', 'MA-L', NULL, 'Phone', '2026-12-19', '12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China shenzhen  guangdong CN 518057 ', 'IEEE', 'zte corporation', 'current', NULL, NULL),
-  ('44:2C:AE', 'Mellanox Technologies', 'MA-L', NULL, 'Switch', '2026-12-17', '350 Oakmead Parkway, Suite 100   Sunnyvale CA US 94085 ', 'IEEE', 'Mellanox Technologies, Inc.', 'current', NULL, NULL),
-  ('4C:0B:F5', 'Anker Innovations', 'MA-L', NULL, NULL, '2026-12-18', '5350 Ontario Mills Pkwy, Suite 100 Ontario CA US 91764 ', 'IEEE', 'Fantasia Trading LLC', 'current', NULL, NULL),
-  ('5C:63:6C', 'Cisco', 'MA-L', NULL, 'Access Point', '2026-12-17', '80 West Tasman Drive San Jose  CA US 94568', 'IEEE', 'Cisco Systems, Inc', 'current', NULL, NULL),
-  ('98:B0:1F', 'Shenzhen Jielong Storage Technology Co., Ltd', 'MA-L', NULL, NULL, '2026-12-19', 'Room 601, Building 3, Yufengda Industrial Park, No. 1008 Guangqiao Avenue, Yulü Community, Yutang Subdistrict, Guangming District Shenzhen Guangdong CN 518000 ', 'IEEE', 'Shenzhen Jielong Storage Technology Co., Ltd', 'current', NULL, NULL),
-  ('2C:FB:D2', 'Huawei', 'MA-L', NULL, 'Phone', '2026-12-19', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
-  ('50:14:BD', 'Huawei', 'MA-L', NULL, 'Phone', '2026-12-19', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
-  ('E8:32:69', 'Foxconn (Hon Hai)', 'MA-L', NULL, NULL, '2026-12-19', 'B22 Building,NO.51 Tongle Road, Shajing Town, Jiangnan District, Nanning, Guangxi Province, China Nanning Guangxi CN 530007 ', 'IEEE', 'CLOUD NETWORK TECHNOLOGY SINGAPORE PTE. LTD.', 'current', NULL, NULL),
+  ('94:8A:9F', 'Zabidou Pty Ltd', 'MA-L', 'Zabidou', NULL, '2026-12-15', 'Level 3, 173 Pacific Highway North Sydney NSW AU 2060 ', 'IEEE+Wireshark', 'Zabidou Pty Ltd', 'current', NULL, NULL),
+  ('64:BB:8F', 'NUU, Inc.', 'MA-L', 'NUU', NULL, '2026-12-11', '8101 Ridgepoint Dr., Suite 107 Irving TX US 75063 ', 'IEEE+Wireshark', 'NUU, Inc.', 'current', NULL, NULL),
+  ('AC:61:1E', 'DJI Osmo Technology Co., Ltd.', 'MA-L', 'DJIOsmoTechn', 'Camera', '2026-12-16', 'Tower 1, DJI Sky City, No. 55 Xianyuan Road, Xili Community, Xili Subdistrict, Nanshan District shenzhen  CN 518057 ', 'IEEE+Wireshark', 'DJI Osmo Technology Co., Ltd.', 'current', NULL, NULL),
+  ('6C:DD:07', 'Sichuan AI-Link (Changhong)', 'MA-L', 'SichuanAILin', NULL, '2026-12-16', 'Anzhou, Industrial Park Mianyang Sichuan CN 622650 ', 'IEEE+Wireshark', 'Sichuan AI-Link Technology Co., Ltd.', 'current', NULL, NULL),
+  ('4C:86:CB', 'AzureWave', 'MA-L', 'AzureWaveTec', NULL, '2026-12-16', '8F., No. 94, Baozhong Rd. New Taipei City Taiwan TW 231 ', 'IEEE+Wireshark', 'AzureWave Technology Inc.', 'current', NULL, NULL),
+  ('44:FD:C8', 'Armstrong International, Inc.', 'MA-L', 'ArmstrongInt', 'Industrial', '2026-12-18', '816 Maple Street Three Rivers MI US 49093', 'IEEE+Wireshark', 'Armstrong International, Inc.', 'current', NULL, NULL),
+  ('F0:77:B3', 'Shenzhen Geekbuy E-commerce Co., Ltd.', 'MA-L', 'GeekbuyEcomm', NULL, '2026-12-16', 'Warehouse 101H, No.49 South WuHe Avenue, Wuhe Community, BanTian Street, LongGang District, Shenzhen Guangdong CN 518000 ', 'IEEE+Wireshark', 'Shenzhen Geekbuy E-commerce Co., Ltd.', 'current', NULL, NULL),
+  ('44:2C:AE', 'Mellanox Technologies', 'MA-L', 'MellanoxTech', 'Switch', '2026-12-17', '350 Oakmead Parkway, Suite 100   Sunnyvale CA US 94085 ', 'IEEE+Wireshark', 'Mellanox Technologies, Inc.', 'current', NULL, NULL),
+  ('4C:0B:F5', 'Anker Innovations', 'MA-L', 'FantasiaTrad', NULL, '2026-12-18', '5350 Ontario Mills Pkwy, Suite 100 Ontario CA US 91764 ', 'IEEE+Wireshark', 'Fantasia Trading LLC', 'current', NULL, NULL),
+  ('5C:63:6C', 'Cisco', 'MA-L', 'Cisco', 'Access Point', '2026-12-17', '80 West Tasman Drive San Jose  CA US 94568', 'IEEE+Wireshark', 'Cisco Systems, Inc', 'current', NULL, NULL),
+  ('78:73:6B', 'NXP Semiconductors', 'MA-L', 'NXPSemicondu', 'IoT', '2026-12-22', 'No. 10, Jing 5th Rd., Nanzi Dist., Kaohsiung City 811643, Taiwan Nanzi Dist. Kaohsiung TW 811643 ', 'IEEE+Wireshark', 'NXP Semiconductors Taiwan Ltd.', 'current', NULL, NULL),
+  ('0C:77:18', 'AltoBeam', 'MA-L', 'AltoBeam', NULL, '2026-12-22', 'B808, Tsinghua Tongfang Hi-Tech Plaza, Haidian Beijing Beijing CN 100083 ', 'IEEE+Wireshark', 'AltoBeam Inc.', 'current', NULL, NULL),
+  ('00:37:CC', 'AltoBeam', 'MA-L', 'AltoBeam', NULL, '2026-12-22', 'B808, Tsinghua Tongfang Hi-Tech Plaza, Haidian Beijing Beijing CN 100083 ', 'IEEE+Wireshark', 'AltoBeam Inc.', 'current', NULL, NULL),
+  ('DC:47:C8', 'Fiberhome Telecommunication Technologies Co.,LTD', 'MA-L', 'FiberhomeTel', 'Modem', '2026-12-22', 'No.5 DongXin Road Wuhan Hubei CN 430074', 'IEEE+Wireshark', 'Fiberhome Telecommunication Technologies Co.,LTD', 'current', NULL, NULL),
+  ('98:B0:1F', 'Shenzhen Jielong Storage Technology Co., Ltd', 'MA-L', 'JielongStora', NULL, '2026-12-19', 'Room 601, Building 3, Yufengda Industrial Park, No. 1008 Guangqiao Avenue, Yulü Community, Yutang Subdistrict, Guangming District Shenzhen Guangdong CN 518000 ', 'IEEE+Wireshark', 'Shenzhen Jielong Storage Technology Co., Ltd', 'current', NULL, NULL),
+  ('2C:FB:D2', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2026-12-19', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
+  ('50:14:BD', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2026-12-19', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
+  ('E8:32:69', 'Foxconn (Hon Hai)', 'MA-L', 'CloudNetwork', NULL, '2026-12-19', 'B22 Building,NO.51 Tongle Road, Shajing Town, Jiangnan District, Nanning, Guangxi Province, China Nanning Guangxi CN 530007 ', 'IEEE+Wireshark', 'CLOUD NETWORK TECHNOLOGY SINGAPORE PTE. LTD.', 'current', NULL, NULL),
+  ('64:1C:8D', 'ZTE', 'MA-L', 'zte', 'Phone', '2026-12-19', '12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China shenzhen  guangdong CN 518057 ', 'IEEE+Wireshark', 'zte corporation', 'current', NULL, NULL),
+  ('DC:E5:80', 'Juniper Networks', 'MA-L', 'JuniperNetwo', 'Router', '2026-12-22', '1133 Innovation Way Sunnyvale CA US 94089', 'IEEE+Wireshark', 'Juniper Networks', 'current', NULL, NULL),
+  ('70:EE:86', 'eero', 'MA-L', 'eero', 'Router', '2026-12-22', '660 3rd Street  San Francisco CA US 94107', 'IEEE+Wireshark', 'eero inc.', 'current', NULL, NULL),
+  ('4C:B4:2F', 'Espressif', 'MA-L', NULL, 'IoT', '2026-12-29', '1 FUSIONOPOLIS VIEW#07-02ECLIPSE Singapore  SG 138577', 'IEEE', 'Espressif Systems (Singapore) Pte. Ltd', 'current', NULL, NULL),
+  ('24:D6:1B', 'SKG Health Technologies Co., Ltd.', 'MA-L', NULL, 'Appliance', '2026-12-29', '23A Floor,Building 3,Zhongke R&D Park,No.009,Gaoxin South 1st Road, High-tech Zone Community,Yuehai street, Nanshan District,Shenzhen City,Guangdong Province,P.R.China Shenzhen  CN 518000 ', 'IEEE', 'SKG Health Technologies Co., Ltd.', 'current', NULL, NULL),
+  ('28:23:99', 'Zyxel', 'MA-L', 'ZyxelCommuni', 'Router', '2026-12-25', 'No. 6 Innovation Road II, Science Park Hsichu Taiwan TW 300 ', 'IEEE+Wireshark', 'Zyxel Communications Corporation', 'current', NULL, NULL),
+  ('58:9B:74', 'Bouffalo Lab', 'MA-L', NULL, NULL, '2026-12-30', '5F, Block A, Shared Space, 9 Yunzheng Street, Research and Innovation Park, Jiangbei New District Nanjing Jiangsu CN 211800 ', 'IEEE', 'Bouffalo Lab AIoT (Nanjing) Co.,Ltd.', 'current', NULL, NULL),
+  ('D0:DC:38', 'Nintendo', 'MA-L', 'Nintendo', 'Gaming', '2026-12-24', '11-1 HOKOTATE-CHO KAMITOBA,MINAMI-KU KYOTO KYOTO JP 601-8501 ', 'IEEE+Wireshark', 'Nintendo Co.,Ltd', 'current', NULL, NULL),
+  ('90:AF:59', 'DataLight Optics', 'MA-L', 'DataLightOpt', NULL, '2025-11-20', '14900 James Rd #200 Rogers MN US 55374', 'IEEE+Wireshark+Nmap', 'DataLight Optics', 'current', NULL, 'Choice IT Global LLC | DataLight Optics'),
+  ('1C:4C:E9', 'Meshflow', 'MA-L', NULL, NULL, '2026-12-31', 'Begijnenstraat 193 Sint-Niklaas  BE 9100', 'IEEE', 'Meshflow', 'current', NULL, NULL),
+  ('70:AE:7A', 'Sichuan ZeroneStor Storage Technology Co.,Ltd.', 'MA-L', NULL, 'Smart Home', '2026-12-31', 'No.103-508,1st Floor, Unit 2, Building 1, No. 539,Jincheng Avenue, High-techZone,Chengdu, China (Sichuan) Pilot Free TradeZone (Self-numbered) Chengdu Sichuan CN 610041 ', 'IEEE', 'Sichuan ZeroneStor Storage Technology Co.,Ltd.', 'current', NULL, NULL),
+  ('B0:2B:A5', 'Energy Quotient', 'MA-L', NULL, NULL, '2026-12-31', '266 Lunalilo Home Rd, Suite B Honolulu HI US 96825 ', 'IEEE', 'Energy Quotient', 'current', NULL, NULL),
+  ('94:1B:62', 'Qingdao Haier Technology Co.,Ltd', 'MA-L', NULL, 'Appliance', '2027-01-01', 'Building C01,Haier Information Park,No.1 Haier Road Qingdao  CN 266101 ', 'IEEE', 'Qingdao Haier Technology Co.Ltd', 'current', NULL, NULL),
+  ('D4:92:B3', 'Aqara (Lumi United)', 'MA-L', NULL, 'Smart Home', '2027-01-01', '', 'IEEE', 'Lumi United Technology Co., Ltd', 'current', NULL, NULL),
   ('6C:87:20', 'New H3C Technologies Co., Ltd', 'MA-L', 'NewH3CTechno', 'Access Point', '2023-07-15', '466 Changhe Road, Binjiang District Hangzhou Zhejiang CN 310052 ', 'IEEE+Wireshark+Nmap', 'New H3C Technologies Co., Ltd', 'current', NULL, NULL),
   ('0C:8D:7A', 'RADiflow', 'MA-L', 'RADiflow', 'Router', '2023-07-14', 'HaBarzel St 38 Tel-Aviv  IL 6971054', 'IEEE+Wireshark+Nmap', 'RADiflow', 'current', NULL, NULL),
   ('FC:A9:F5', 'Xiaomi', 'MA-L', 'XiaomiCommun', 'Phone', '2023-07-14', '#019, 9th Floor, Building 6, 33 Xi''erqi Middle Road Beijing Haidian District CN 100085 ', 'IEEE+Wireshark+Nmap', 'Xiaomi Communications Co Ltd', 'current', NULL, NULL),
@@ -16598,7 +16619,10 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('00:1D:09', 'Dell', 'MA-L', 'Dell', 'Laptop', '2007-06-25', 'One Dell Way,  MS RR5-45 Round Rock  US 78682 ', 'IEEE+Wireshark+Nmap', 'Dell Inc.', 'current', NULL, 'Dell Inc | Dell Inc.'),
   ('00:23:AE', 'Dell', 'MA-L', 'Dell', 'Laptop', '2008-10-08', 'One Dell Way, MS RR5-45 Round Rock  US 78682 ', 'IEEE+Wireshark+Nmap', 'Dell Inc.', 'current', NULL, NULL),
   ('14:C3:5E', 'FibRSol Global Network Limited', 'MA-L', 'FibRSolGloba', NULL, '2023-01-15', '17, Deep Vihar, Vikas Nagar, Near Durga Mata Mandir, Uttam Nagar New Delhi New Delhi New Delhi IN 110059 ', 'IEEE+Wireshark+Nmap', 'FibRSol Global Network Limited', 'current', NULL, NULL),
-  ('88:08:94', 'Skullcandy', 'MA-L', 'Skullcandy', 'Audio', '2023-01-15', '1441 Ute blvd. Park City  US 84098', 'IEEE+Wireshark+Nmap', 'Skullcandy', 'current', NULL, NULL),
+  ('88:08:94', 'Skullcandy', 'MA-L', 'Skullcandy', 'Audio', '2023-01-15', '1441 Ute blvd. Park City  US 84098', 'IEEE+Wireshark+Nmap', 'Skullcandy', 'current', NULL, NULL);
+
+-- Batch 34 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('90:2A:EE', 'Xiaomi', 'MA-L', 'XiaomiCommun', 'Phone', '2023-01-14', '#019, 9th Floor, Building 6, 33 Xi''erqi Middle Road Beijing Haidian District CN 100085 ', 'IEEE+Wireshark+Nmap', 'Xiaomi Communications Co Ltd', 'current', NULL, NULL),
   ('40:FA:FE', 'Lenovo / Motorola Mobility', 'MA-L', 'MotorolaMobi', 'Phone', '2023-01-19', '222 West Merchandise Mart Plaza Chicago IL US 60654', 'IEEE+Wireshark+Nmap', 'Motorola Mobility LLC, a Lenovo Company', 'current', NULL, NULL),
   ('20:1C:3A', 'Nintendo', 'MA-L', 'Nintendo', 'Gaming', '2023-01-19', '11-1 HOKOTATE-CHO KAMITOBA,MINAMI-KU KYOTO KYOTO JP 601-8501 ', 'IEEE+Wireshark+Nmap', 'Nintendo Co.,Ltd', 'current', NULL, NULL),
@@ -16619,10 +16643,7 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('54:48:10', 'Dell', 'MA-L', 'Dell', 'Laptop', '2018-01-30', 'One Dell Way Round Rock TX US 78682', 'IEEE+Wireshark+Nmap', 'Dell Inc.', 'current', NULL, NULL),
   ('A8:99:69', 'Dell', 'MA-L', 'Dell', 'Laptop', '2018-03-09', 'One Dell Way Round Rock TX US 78682', 'IEEE+Wireshark+Nmap', 'Dell Inc.', 'current', NULL, NULL),
   ('F4:02:70', 'Dell', 'MA-L', 'Dell', 'Laptop', '2019-01-05', 'One Dell Way Round Rock TX US 78682', 'IEEE+Wireshark+Nmap', 'Dell Inc.', 'current', NULL, NULL),
-  ('34:48:ED', 'Dell', 'MA-L', 'Dell', 'Laptop', '2019-11-06', 'One Dell Way Round Rock TX US 78682', 'IEEE+Wireshark+Nmap', 'Dell Inc.', 'current', NULL, NULL);
-
--- Batch 34 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('34:48:ED', 'Dell', 'MA-L', 'Dell', 'Laptop', '2019-11-06', 'One Dell Way Round Rock TX US 78682', 'IEEE+Wireshark+Nmap', 'Dell Inc.', 'current', NULL, NULL),
   ('A8:C5:6F', 'OPPO', 'MA-L', 'OppoMobileTe', 'Phone', '2022-12-31', 'NO.18 HAIBIN ROAD, DONG GUAN GUANG DONG CN 523860 ', 'IEEE+Wireshark+Nmap', 'GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD', 'current', NULL, NULL),
   ('AC:7A:94', 'OPPO', 'MA-L', 'OppoMobileTe', 'Phone', '2022-12-31', 'NO.18 HAIBIN ROAD, DONG GUAN GUANG DONG CN 523860 ', 'IEEE+Wireshark+Nmap', 'GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD', 'current', NULL, NULL),
   ('04:DA:28', 'Chongqing Zhouhai Intelligent Technology Co., Ltd', 'MA-L', 'ChongqingZho', NULL, '2022-12-31', '3rd Floor, Building A, ICC Industrial Park, Kaicheng Second Road, Hangcheng Street, Baoan District, Shenzhen City shenzhen  CN 518110 ', 'IEEE+Wireshark+Nmap', 'Chongqing Zhouhai Intelligent Technology Co., Ltd', 'current', NULL, NULL),
@@ -17101,7 +17122,10 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('04:BD:97', 'Cisco', 'MA-L', 'Cisco', 'Access Point', '2021-10-24', '80 West Tasman Drive San Jose CA US 94568', 'IEEE+Wireshark+Nmap', 'Cisco Systems, Inc', 'current', NULL, NULL),
   ('54:16:51', 'Ruijie Networks', 'MA-L', 'RuijieNetwor', NULL, '2021-10-24', 'No. 2, 7th floor, xingwangruijie, haixi hi-tech industrial park, high-tech zone, fuzhou city Fuzhou Fujian CN 350002 ', 'IEEE+Wireshark+Nmap', 'Ruijie Networks Co.,LTD', 'current', NULL, NULL),
   ('A0:67:20', 'China Dragon Technology', 'MA-L', 'ChinaDragonT', NULL, '2021-10-21', 'B4 Bldg.Haoshan 1st Industry Park, Shenzhen Guangdong CN 518104 ', 'IEEE+Wireshark+Nmap', 'China Dragon Technology Limited', 'current', NULL, NULL),
-  ('94:C9:B7', 'IEEE Registration Authority', 'MA-L', NULL, NULL, '2021-10-21', '445 Hoes Lane Piscataway NJ US 08554', 'IEEE+Nmap', 'IEEE Registration Authority', 'current', NULL, NULL),
+  ('94:C9:B7', 'IEEE Registration Authority', 'MA-L', NULL, NULL, '2021-10-21', '445 Hoes Lane Piscataway NJ US 08554', 'IEEE+Nmap', 'IEEE Registration Authority', 'current', NULL, NULL);
+
+-- Batch 35 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('60:BC:4C', 'EWM Hightec Welding GmbH', 'MA-L', 'EWMHightecWe', 'Industrial', '2012-08-01', 'Dr.Günter-Henle-Str. 8 Mündersbach Rheinland Pfalz DE 56271', 'IEEE+Wireshark+Nmap', 'EWM Hightec Welding GmbH', 'current', NULL, NULL),
   ('0C:23:69', 'Honeywell', 'MA-L', 'HoneywellSPS', 'Industrial', '2017-10-17', '700 Visions Dr. Skaneateles Falls NY US 13153', 'IEEE+Wireshark+Nmap', 'Honeywell SPS', 'current', NULL, NULL),
   ('AC:04:25', 'ball-b GmbH Co KG', 'MA-L', 'ballb', NULL, '2021-10-23', 'Saganer Strasse 14 Nuremberg Bavaria DE 90475', 'IEEE+Wireshark+Nmap', 'ball-b GmbH Co KG', 'current', NULL, NULL),
@@ -17122,10 +17146,7 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('44:DA:30', 'Apple', 'MA-L', 'Apple', 'Phone', '2021-10-27', '1 Infinite Loop Cupertino CA US 95014', 'IEEE+Wireshark+Nmap', 'Apple, Inc.', 'current', NULL, NULL),
   ('A0:2B:B8', 'HP Inc.', 'MA-L', 'HewlettPacka', 'Printer', '2014-01-09', '11445 Compaq Center Drive Houston  US 77070', 'IEEE+Wireshark+Nmap', 'Hewlett Packard', 'current', NULL, NULL),
   ('8C:B0:94', 'Airtech I&C Co., Ltd', 'MA-L', 'AirtechI&C', NULL, '2014-06-03', '33B-9L #613-9, Namchon-dong Namdong-gu Incheon KR 405-846 ', 'IEEE+Wireshark+Nmap', 'Airtech I&C Co., Ltd', 'current', NULL, NULL),
-  ('70:A8:D3', 'Intel', 'MA-L', 'Intel', 'Laptop', '2021-10-07', 'Lot 8, Jalan Hi-Tech 2/3   Kulim Kedah MY 09000 ', 'IEEE+Wireshark+Nmap', 'Intel Corporate', 'current', NULL, NULL);
-
--- Batch 35 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('70:A8:D3', 'Intel', 'MA-L', 'Intel', 'Laptop', '2021-10-07', 'Lot 8, Jalan Hi-Tech 2/3   Kulim Kedah MY 09000 ', 'IEEE+Wireshark+Nmap', 'Intel Corporate', 'current', NULL, NULL),
   ('D8:FB:D6', 'Amazon', 'MA-L', 'AmazonTechno', 'Smart Home', '2021-10-06', 'P.O Box 8102  Reno NV US 89507', 'IEEE+Wireshark+Nmap', 'Amazon Technologies Inc.', 'current', NULL, NULL),
   ('9C:47:F9', 'LJU Automatisierungstechnik GmbH', 'MA-L', 'LJUAutomatis', NULL, '2021-10-06', 'Am Schlahn 1 Potsdam Brandenburg DE D-14476', 'IEEE+Wireshark+Nmap', 'LJU Automatisierungstechnik GmbH', 'current', NULL, NULL),
   ('20:62:96', 'Shenzhen Malio Technology Co.,Ltd', 'MA-L', 'MalioTechnol', NULL, '2021-10-15', 'Building B1, Shenzhen digital technology park, No. 16, Gaoxin South seventh Road, high tech Zone community, Yuehai street,Nanshan District Shenzhen Guangdong CN 518000 ', 'IEEE+Wireshark+Nmap', 'Shenzhen Malio Technology Co.,Ltd', 'current', NULL, NULL),
@@ -17604,7 +17625,10 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('38:8A:BE', 'OPPO', 'MA-L', 'OppoMobileTe', 'Phone', '2020-06-25', 'NO.18 HAIBIN ROAD, DONG GUAN GUANG DONG CN 523860 ', 'IEEE+Wireshark+Nmap', 'GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD', 'current', NULL, NULL),
   ('04:7E:23', 'China Mobile IOT Company Limited', 'MA-L', 'ChinaMobileI', NULL, '2020-06-23', 'NO.8 Yu Ma Road, NanAn Area Chongqing Chongqing CN 401336 ', 'IEEE+Wireshark+Nmap', 'China Mobile IOT Company Limited', 'current', NULL, NULL),
   ('14:CC:B3', 'AO GK NATEKS', 'MA-L', 'AoGkNateks', NULL, '2020-06-23', 'Kamenshiki B. str., 4 Moscow  RU 115172 ', 'IEEE+Wireshark+Nmap', 'AO "GK NATEKS"', 'current', NULL, NULL),
-  ('00:1C:7B', 'Castlenet Technology Inc.', 'MA-L', 'CastlenetTec', 'Modem', '2007-05-13', '5F., No. 10, Daye Rd., Beitou Dist. Taipei City  TW 112030 ', 'IEEE+Wireshark+Nmap', 'Castlenet Technology Inc.', 'current', NULL, NULL),
+  ('00:1C:7B', 'Castlenet Technology Inc.', 'MA-L', 'CastlenetTec', 'Modem', '2007-05-13', '5F., No. 10, Daye Rd., Beitou Dist. Taipei City  TW 112030 ', 'IEEE+Wireshark+Nmap', 'Castlenet Technology Inc.', 'current', NULL, NULL);
+
+-- Batch 36 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('54:84:DC', 'ZTE', 'MA-L', 'zte', 'Phone', '2020-06-25', '12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China shenzhen guangdong CN 518057 ', 'IEEE+Wireshark+Nmap', 'zte corporation', 'current', NULL, NULL),
   ('38:54:9B', 'ZTE', 'MA-L', 'zte', 'Phone', '2020-06-25', '12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China shenzhen guangdong CN 518057 ', 'IEEE+Wireshark+Nmap', 'zte corporation', 'current', NULL, NULL),
   ('DC:CD:2F', 'Epson', 'MA-L', 'SeikoEpson', 'Printer', '2020-06-24', '2070 Kotobuki Koaka Matsumoto-shi Nagano-ken JP 399-8702', 'IEEE+Wireshark+Nmap', 'Seiko Epson Corporation', 'current', NULL, NULL),
@@ -17625,10 +17649,7 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('60:07:7C', 'Jala Group', 'MA-L', 'JalaGroup', NULL, '2020-06-13', 'Melchor Pérez de Holguín N 2643 Cochabamba Cochabamba BO 0000', 'IEEE+Wireshark+Nmap', 'Jala Group', 'current', NULL, NULL),
   ('60:98:66', 'Texas Instruments', 'MA-L', 'TexasInstrum', 'IoT', '2020-06-17', '12500 TI Blvd Dallas TX US 75243', 'IEEE+Wireshark+Nmap', 'Texas Instruments', 'current', NULL, NULL),
   ('28:D1:27', 'Xiaomi', 'MA-L', 'XiaomiMobile', 'Phone', '2020-05-21', 'The Rainbow City Office Building, 68 Qinghe Middle Street Haidian District Beijing Beijing CN 100085 ', 'IEEE+Wireshark+Nmap', 'Beijing Xiaomi Mobile Software Co., Ltd', 'current', NULL, NULL),
-  ('30:A4:52', 'Arrival Elements BV', 'MA-L', 'ArrivalEleme', 'Automotive', '2020-05-20', 'M. Keynesplein 12-46 Amsterdam  NL 1066 EP', 'IEEE+Wireshark+Nmap', 'Arrival Elements BV', 'current', NULL, NULL);
-
--- Batch 36 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('30:A4:52', 'Arrival Elements BV', 'MA-L', 'ArrivalEleme', 'Automotive', '2020-05-20', 'M. Keynesplein 12-46 Amsterdam  NL 1066 EP', 'IEEE+Wireshark+Nmap', 'Arrival Elements BV', 'current', NULL, NULL),
   ('F4:69:D5', 'IEEE Registration Authority', 'MA-L', NULL, NULL, '2020-05-28', '445 Hoes Lane Piscataway NJ US 08554', 'IEEE+Nmap', 'IEEE Registration Authority', 'current', NULL, NULL),
   ('F8:1B:04', 'Zhong Shan City Richsound Electronic Industrial Ltd', 'MA-L', 'ZhongShanCit', NULL, '2020-05-23', 'Qunle Industrial Area,East ShaGang Road,GangKou ZhongShan,GuangDong,China ZhongShan GuangDong CN 528400 ', 'IEEE+Wireshark+Nmap', 'Zhong Shan City Richsound Electronic Industrial Ltd', 'current', NULL, NULL),
   ('D8:8C:79', 'Google', 'MA-L', 'Google', 'Router', '2020-05-23', '1600 Amphitheatre Parkway Mountain View CA US 94043', 'IEEE+Wireshark+Nmap', 'Google, Inc.', 'current', NULL, NULL),
@@ -17925,7 +17946,7 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('00:00:84', 'SUPERNET', 'MA-L', 'Supernet', NULL, '2000-09-08', '846 DEL REY AVENUE SUNNYVALE CA US 94086', 'IEEE+Wireshark+Nmap', 'SUPERNET', 'current', NULL, NULL),
   ('50:A1:32', 'Shenzhen MiaoMing Intelligent Technology Co.,Ltd', 'MA-L', 'MiaoMingInte', NULL, '2019-06-15', 'Chudong science and technology park, 111 shaxin road, tangxia town, dongguan city guangdong province CN 523710 ', 'IEEE+Wireshark+Nmap', 'Shenzhen MiaoMing Intelligent Technology Co.,Ltd', 'current', NULL, NULL),
   ('80:78:71', 'ASKEY Computer', 'MA-L', 'AskeyCompute', 'Router', '2019-06-15', '10F,No.119,JIANKANG RD,ZHONGHE DIST NEW TAIPEI TAIWAN TW 23585 ', 'IEEE+Wireshark+Nmap', 'ASKEY COMPUTER CORP', 'current', NULL, NULL),
-  ('4C:7A:48', 'NIPPON SEIKI CO., LTD.', 'MA-L', 'NipponSeiki', NULL, '2019-06-12', 'Antareslaan 27 Hoofddorp  NL 2132', 'IEEE+Wireshark+Nmap', 'Nippon Seiki (Europe) B.V.', 'current', NULL, NULL),
+  ('4C:7A:48', 'NIPPON SEIKI CO.,LTD.', 'MA-L', 'NipponSeiki', NULL, '2019-06-12', 'Antareslaan 27 Hoofddorp  NL 2132', 'IEEE+Wireshark+Nmap', 'Nippon Seiki (Europe) B.V.', 'current', NULL, NULL),
   ('5C:0B:CA', 'Tunstall Nordic AB', 'MA-L', 'TunstallNord', 'Medical', '2019-06-20', 'Agnesfridsvagen 113A Malmo  SE 21237', 'IEEE+Wireshark+Nmap', 'Tunstall Nordic AB', 'current', NULL, NULL),
   ('F4:B6:88', 'Polycom (Poly)', 'MA-L', 'Plantronics', 'Audio', '2019-06-04', '345 ENCINAL STREET SANTA CRUZ CA US 95060', 'IEEE+Wireshark+Nmap', 'PLANTRONICS, INC.', 'current', NULL, NULL),
   ('00:0C:86', 'Cisco', 'MA-L', 'Cisco', 'Access Point', '2003-03-02', '80 West Tasman Drive San Jose CA US 94568', 'IEEE+Wireshark+Nmap', 'Cisco Systems, Inc', 'current', NULL, 'Cisco Systems | CISCO SYSTEMS, INC. | Cisco Systems | CISCO SYSTEMS, INC. | Cisco Systems, Inc'),
@@ -18107,7 +18128,10 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('F0:B3:1E', 'Universal Electronics', 'MA-L', 'UniversalEle', NULL, '2018-10-18', '201 E. Sandpointe Ave Santa Ana CA US 92707', 'IEEE+Wireshark+Nmap', 'Universal Electronics, Inc.', 'current', NULL, NULL),
   ('EC:A9:FA', 'GUANGDONG GENIUS TECHNOLOGY CO., LTD.', 'MA-L', 'GeniusTechno', 'Wearable', '2015-04-07', '#126,BBK Road,Wusha,Chang''An Dong Guan Guang Dong CN 523860 ', 'IEEE+Wireshark+Nmap', 'GUANGDONG GENIUS TECHNOLOGY CO., LTD.', 'current', NULL, 'GUANGDONG GENIUS TECHNOLOGY CO.,LTD. | GUANGDONG GENIUS TECHNOLOGY CO., LTD.'),
   ('00:03:A5', 'Medea Corporation', 'MA-L', 'Medea', NULL, '2000-11-09', '5701 Lindero Canyon Rd. Wetlake Village CA US 91362', 'IEEE+Wireshark+Nmap', 'Medea Corporation', 'current', NULL, NULL),
-  ('BC:E6:7C', 'Cambium Networks', 'MA-L', 'CambiumNetwo', 'Access Point', '2019-07-01', 'Unit B2, Linhay Business Park, Ashburton Devon GB TQ13 7UP ', 'IEEE+Wireshark+Nmap', 'Cambium Networks Limited', 'current', NULL, NULL),
+  ('BC:E6:7C', 'Cambium Networks', 'MA-L', 'CambiumNetwo', 'Access Point', '2019-07-01', 'Unit B2, Linhay Business Park, Ashburton Devon GB TQ13 7UP ', 'IEEE+Wireshark+Nmap', 'Cambium Networks Limited', 'current', NULL, NULL);
+
+-- Batch 37 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('7C:1E:06', 'New H3C Technologies Co., Ltd', 'MA-L', 'NewH3CTechno', 'Access Point', '2019-07-01', '466 Changhe Road, Binjiang District Hangzhou Zhejiang CN 310052 ', 'IEEE+Wireshark+Nmap', 'New H3C Technologies Co., Ltd', 'current', NULL, NULL),
   ('18:DF:B4', 'BOSUNG POWERTEC CO.,LTD.', 'MA-L', 'BosungPowert', NULL, '2018-10-24', '70, Daechang-gil, Judeok-eup Chungju-si Chungcheongbuk-do KR 27463 ', 'IEEE+Wireshark+Nmap', 'BOSUNG POWERTEC CO.,LTD.', 'current', NULL, NULL),
   ('F8:91:73', 'AEDLE SAS', 'MA-L', 'AedleSas', 'Audio', '2018-10-23', '11 Rue Campagne Première, Cour Intérieure, Entresol, CODE 13B80 Paris IDF FR 75014 ', 'IEEE+Wireshark+Nmap', 'AEDLE SAS', 'current', NULL, NULL),
@@ -18128,10 +18152,7 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('8C:6D:C4', 'Megapixel VR', 'MA-L', 'MegapixelVR', 'TV', '2018-09-30', '340 S. Lemon Ave Walnut CA US 91789', 'IEEE+Wireshark+Nmap', 'Megapixel VR', 'current', NULL, NULL),
   ('C8:F7:42', 'HangZhou Gubei Electronics Technology Co.,Ltd', 'MA-L', 'GubeiElectro', 'Smart Home', '2018-10-04', 'Room 106, No.611 Jianghong Road, Binjiang District, Hangzhou, Zhejiang, China Hangzhou ZheJiang CN 310052 ', 'IEEE+Wireshark+Nmap', 'HangZhou Gubei Electronics Technology Co.,Ltd', 'current', NULL, NULL),
   ('00:6F:F2', 'Mitsumi Electric', 'MA-L', 'MitsumiElect', 'Appliance', '2018-10-04', '2-11-2, Tsurumaki Tama-shi Tokyo JP 206-8567 ', 'IEEE+Wireshark+Nmap', 'MITSUMI ELECTRIC CO.,LTD.', 'current', NULL, NULL),
-  ('30:DF:8D', 'SHENZHEN GONGJIN ELECTRONICS CO.,LT', 'MA-L', 'GongjinElect', 'Router', '2018-10-04', 'SONGGANG SHENZHEN GUANGDONG CN 518105', 'IEEE+Wireshark+Nmap', 'SHENZHEN GONGJIN ELECTRONICS CO.,LT', 'current', NULL, NULL);
-
--- Batch 37 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('30:DF:8D', 'SHENZHEN GONGJIN ELECTRONICS CO.,LT', 'MA-L', 'GongjinElect', 'Router', '2018-10-04', 'SONGGANG SHENZHEN GUANGDONG CN 518105', 'IEEE+Wireshark+Nmap', 'SHENZHEN GONGJIN ELECTRONICS CO.,LT', 'current', NULL, NULL),
   ('D4:C9:3C', 'Cisco', 'MA-L', 'Cisco', 'Access Point', '2018-10-04', '80 West Tasman Drive San Jose CA US 94568', 'IEEE+Wireshark+Nmap', 'Cisco Systems, Inc', 'current', NULL, NULL),
   ('2C:5D:34', 'OPPO', 'MA-L', 'OppoMobileTe', 'Phone', '2018-09-30', 'NO.18 HAIBIN ROAD, DONG GUAN GUANG DONG CN 523860 ', 'IEEE+Wireshark+Nmap', 'GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD', 'current', NULL, NULL),
   ('9C:14:63', 'Dahua', 'MA-L', 'ZhejiangDahu', 'Camera', '2018-09-30', 'No.1199,Waterfront Road  Hangzhou Zhejiang CN 310053 ', 'IEEE+Wireshark+Nmap', 'Zhejiang Dahua Technology Co., Ltd.', 'current', NULL, NULL),
@@ -18610,7 +18631,10 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('40:01:7A', 'Cisco', 'MA-L', 'Cisco', 'Access Point', '2017-05-04', '80 West Tasman Drive San Jose CA US 94568', 'IEEE+Wireshark+Nmap', 'Cisco Systems, Inc', 'current', NULL, NULL),
   ('38:CD:07', 'Beijing FaceCam Technology Co., Ltd.', 'MA-L', 'FaceCamTechn', 'Camera', '2017-05-05', 'Room C115, DongSheng Building, No 8, East Road, Zhongguan Town, Haidian District Beijing  CN 100083 ', 'IEEE+Wireshark+Nmap', 'Beijing FaceCam Technology Co., Ltd.', 'current', NULL, NULL),
   ('20:EE:28', 'Apple', 'MA-L', 'Apple', 'Phone', '2017-05-10', '1 Infinite Loop Cupertino CA US 95014', 'IEEE+Wireshark+Nmap', 'Apple, Inc.', 'current', NULL, NULL),
-  ('B4:F6:1C', 'Apple', 'MA-L', 'Apple', 'Phone', '2017-05-10', '1 Infinite Loop Cupertino CA US 95014', 'IEEE+Wireshark+Nmap', 'Apple, Inc.', 'current', NULL, NULL),
+  ('B4:F6:1C', 'Apple', 'MA-L', 'Apple', 'Phone', '2017-05-10', '1 Infinite Loop Cupertino CA US 95014', 'IEEE+Wireshark+Nmap', 'Apple, Inc.', 'current', NULL, NULL);
+
+-- Batch 38 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('08:F4:AB', 'Apple', 'MA-L', 'Apple', 'Phone', '2017-05-10', '1 Infinite Loop Cupertino CA US 95014', 'IEEE+Wireshark+Nmap', 'Apple, Inc.', 'current', NULL, NULL),
   ('8C:85:90', 'Apple', 'MA-L', 'Apple', 'Phone', '2017-05-10', '1 Infinite Loop Cupertino CA US 95014', 'IEEE+Wireshark+Nmap', 'Apple, Inc.', 'current', NULL, NULL),
   ('BC:88:C3', 'Ningbo Dooya Mechanic & Electronic Technology Co., Ltd', 'MA-L', 'NingboDooyaM', 'Smart Home', '2017-05-09', 'No.168 Shengguang road Luotuo street Zhenhai district Ningbo Zhejiang CN 315202', 'IEEE+Wireshark+Nmap', 'Ningbo Dooya Mechanic & Electronic Technology Co., Ltd', 'current', NULL, NULL),
@@ -18631,10 +18655,7 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('78:36:90', 'Yulong Computer Telecommunication Scientific (Shenzhen) Co.,Ltd', 'MA-L', 'YulongComput', 'Phone', '2017-04-21', 'Road NO2, West of Industrial Park,North of Science & Technology Park Dongguan Guangdong CN 518057 ', 'IEEE+Wireshark+Nmap', 'Yulong Computer Telecommunication Scientific (Shenzhen) Co.,Ltd', 'current', NULL, NULL),
   ('50:8F:4C', 'Xiaomi', 'MA-L', 'XiaomiCommun', 'Phone', '2017-04-26', 'The Rainbow City of China Resources NO.68, Qinghe Middle Street Haidian District, Beijing CN 100085 ', 'IEEE+Wireshark+Nmap', 'Xiaomi Communications Co Ltd', 'current', NULL, NULL),
   ('A4:77:58', 'Ningbo FreeWings Technologies Co.,Ltd', 'MA-L', 'NingboFreewi', NULL, '2017-04-26', 'No.502 Wenshui Road, Shounan Street, Yinzhou District Ningbo Zhejiang CN 315192 ', 'IEEE+Wireshark+Nmap', 'Ningbo Freewings Technologies Co.,Ltd', 'current', NULL, NULL),
-  ('60:F6:77', 'Intel', 'MA-L', 'Intel', 'Laptop', '2017-04-22', 'Lot 8, Jalan Hi-Tech 2/3  Kulim Kedah MY 09000 ', 'IEEE+Wireshark+Nmap', 'Intel Corporate', 'current', NULL, NULL);
-
--- Batch 38 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('60:F6:77', 'Intel', 'MA-L', 'Intel', 'Laptop', '2017-04-22', 'Lot 8, Jalan Hi-Tech 2/3  Kulim Kedah MY 09000 ', 'IEEE+Wireshark+Nmap', 'Intel Corporate', 'current', NULL, NULL),
   ('E8:E1:E2', 'Energotest', 'MA-L', 'Energotest', 'Industrial', '2009-12-01', 'Chorzowska 44B Gliwice Slask PL 44-100', 'IEEE+Wireshark+Nmap', 'Energotest', 'current', NULL, NULL),
   ('78:11:DC', 'Xiaomi', 'MA-L', 'XIAOMIElectr', 'Phone', '2017-03-31', 'Xiaomi Building, No.68 Qinghe Middle Street Haidian District Beijing CN 100085 ', 'IEEE+Wireshark+Nmap', 'XIAOMI Electronics,CO.,LTD', 'current', NULL, NULL),
   ('D4:63:C6', 'Lenovo / Motorola Mobility', 'MA-L', 'MotorolaMobi', 'Phone', '2017-03-30', '222 West Merchandise Mart Plaza Chicago IL US 60654', 'IEEE+Wireshark+Nmap', 'Motorola Mobility LLC, a Lenovo Company', 'current', NULL, NULL),
@@ -19113,7 +19134,10 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('84:A1:34', 'Apple', 'MA-L', 'Apple', 'Phone', '2016-02-24', '1 Infinite Loop Cupertino CA US 95014', 'IEEE+Wireshark+Nmap', 'Apple, Inc.', 'current', NULL, NULL),
   ('00:1A:34', 'Konka Group Co., Ltd.', 'MA-L', 'KonkaGroup', 'TV', '2006-11-29', 'Shenzhen Konka R & D Building, 28th floor 15-24 Nanshan District Guangdong CN 00000 ', 'IEEE+Wireshark+Nmap', 'Konka Group Co., Ltd.', 'current', NULL, NULL),
   ('00:11:FC', 'HARTING Electronics GmbH', 'MA-L', 'HARTINGElect', NULL, '2004-08-04', 'Wilhelm Harting Str. 1 Espelkamp Nordrhein Westfalen DE D-32339', 'IEEE+Wireshark+Nmap', 'HARTING Electronics GmbH', 'current', NULL, 'HARTING Electric Gmbh & Co.KG | HARTING Electronics GmbH'),
-  ('00:23:89', 'Hangzhou H3C Technologies Co., Limited', 'MA-L', 'H3CTechnolog', 'Access Point', '2008-10-08', 'Oriental Electronics Bldg., #2, Chuangye RoadÃ‚Â£Ã‚Â¬Shangdi Information Industry Base, Beijing  US 100085 ', 'IEEE+Wireshark+Nmap', 'Hangzhou H3C Technologies Co., Limited', 'current', NULL, 'HANGZHOU H3C Technologies Co., Ltd. | Hangzhou H3C Technologies Co., Limited'),
+  ('00:23:89', 'Hangzhou H3C Technologies Co., Limited', 'MA-L', 'H3CTechnolog', 'Access Point', '2008-10-08', 'Oriental Electronics Bldg., #2, Chuangye RoadÃ‚Â£Ã‚Â¬Shangdi Information Industry Base, Beijing  US 100085 ', 'IEEE+Wireshark+Nmap', 'Hangzhou H3C Technologies Co., Limited', 'current', NULL, 'HANGZHOU H3C Technologies Co., Ltd. | Hangzhou H3C Technologies Co., Limited');
+
+-- Batch 39 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('3C:E5:A6', 'Hangzhou H3C Technologies Co., Limited', 'MA-L', 'H3CTechnolog', 'Access Point', '2010-01-20', 'Oriental Electronic Bld., NO.2,Chuangye Road Beijing  CN 100085 ', 'IEEE+Wireshark+Nmap', 'Hangzhou H3C Technologies Co., Limited', 'current', NULL, 'Hangzhou H3C Technologies Co., Ltd. | Hangzhou H3C Technologies Co., Limited'),
   ('D8:20:9F', 'Cubro Acronet GesmbH', 'MA-L', 'CubroAcronet', NULL, '2016-02-20', 'Geiselberstraße 17 / 6 Floor Vienna Vienna AT 1110', 'IEEE+Wireshark+Nmap', 'Cubro Acronet GesmbH', 'current', NULL, NULL),
   ('8C:77:16', 'LONGCHEER TELECOMMUNICATION LIMITED', 'MA-L', 'LongcheerTel', NULL, '2013-01-13', 'Building 1,No.401,Caobao Rd Shanghai Xuhui District CN 200233 ', 'IEEE+Wireshark+Nmap', 'LONGCHEER TELECOMMUNICATION LIMITED', 'current', NULL, 'LONGCHEER TELECOMMUNICATION LIMITED | Longcheer Technology (Shanghai) Co.,Ltd. | LONGCHEER TELECOMMUNICATION LIMITED'),
@@ -19134,10 +19158,7 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('00:1E:25', 'INTEK DIGITAL', 'MA-L', 'IntekDigital', NULL, '2007-09-25', '1101, 11th Fl., Anyang K-center building, 1591-9 Anyang Gyeonggi-do KR 431-815 ', 'IEEE+Wireshark+Nmap', 'INTEK DIGITAL', 'current', NULL, 'Intek Digital Inc | INTEK DIGITAL'),
   ('00:E0:CF', 'INTEGRATED DEVICE', 'MA-L', 'IntegratedDe', NULL, '1998-04-22', '6024 Silver Creek Valley Road San Jose CA US 95138', 'IEEE+Wireshark+Nmap', 'INTEGRATED DEVICE', 'current', NULL, 'INTEGRATED DEVICE | INTEGRATED DEVICE TECHNOLOGY, INC. | INTEGRATED DEVICE'),
   ('00:60:B1', 'Input/Output, Inc.', 'MA-L', 'InputOutput', 'Industrial', '1998-04-22', '12300 PARC CREST DRIVE STAFFORD TX US 77477-2416', 'IEEE+Wireshark+Nmap', 'Input/Output, Inc.', 'current', NULL, 'INPUT/OUTPUT, INC. | Input/Output, Inc.'),
-  ('54:7F:54', 'Ingenico', 'MA-L', 'Ingenico', 'IoT', '2011-02-02', '9, avenue de la gare - BP 25156 Valence cedex 9  FR 26958 ', 'IEEE+Wireshark+Nmap', 'INGENICO', 'current', NULL, NULL);
-
--- Batch 39 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('54:7F:54', 'Ingenico', 'MA-L', 'Ingenico', 'IoT', '2011-02-02', '9, avenue de la gare - BP 25156 Valence cedex 9  FR 26958 ', 'IEEE+Wireshark+Nmap', 'INGENICO', 'current', NULL, NULL),
   ('90:C7:D8', 'ZTE', 'MA-L', 'zte', 'Phone', '2016-01-30', '12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China shenzhen guangdong CN 518057 ', 'IEEE+Wireshark+Nmap', 'zte corporation', 'current', NULL, NULL),
   ('00:3A:7D', 'Cisco', 'MA-L', 'Cisco', 'Access Point', '2016-01-29', '80 West Tasman Drive San Jose CA US 94568', 'IEEE+Wireshark+Nmap', 'Cisco Systems, Inc', 'current', NULL, NULL),
   ('00:1A:45', 'GN (Jabra, ReSound, BlueParrott)', 'MA-L', 'GNNetcom', 'Audio', '2006-11-29', 'Metalbuen 66 Ballerup Skovlunde DK DK - 2750', 'IEEE+Wireshark+Nmap', 'GN Netcom A/S', 'current', NULL, 'GN Netcom as | GN Netcom A/S'),
@@ -19616,7 +19637,10 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('28:37:37', 'Apple', 'MA-L', 'Apple', 'Phone', '2011-06-18', '1 Infinite Loop Cupertino CA US 95014', 'IEEE+Wireshark+Nmap', 'Apple, Inc.', 'current', NULL, 'Apple, Inc. | Apple | Apple, Inc.'),
   ('50:EA:D6', 'Apple', 'MA-L', 'Apple', 'Phone', '2011-06-18', '1 Infinite Loop Cupertino CA US 95014', 'IEEE+Wireshark+Nmap', 'Apple, Inc.', 'current', NULL, 'Apple, Inc. | Apple | Apple, Inc.'),
   ('B8:17:C2', 'Apple', 'MA-L', 'Apple', 'Phone', '2011-09-13', '1 Infinite Loop Cupertino CA US 95014', 'IEEE+Wireshark+Nmap', 'Apple, Inc.', 'current', NULL, 'Apple, Inc. | Apple | Apple, Inc.'),
-  ('7C:11:BE', 'Apple', 'MA-L', 'Apple', 'Phone', '2011-09-13', '1 Infinite Loop Cupertino CA US 95014', 'IEEE+Wireshark+Nmap', 'Apple, Inc.', 'current', NULL, 'Apple, Inc. | Apple | Apple, Inc.'),
+  ('7C:11:BE', 'Apple', 'MA-L', 'Apple', 'Phone', '2011-09-13', '1 Infinite Loop Cupertino CA US 95014', 'IEEE+Wireshark+Nmap', 'Apple, Inc.', 'current', NULL, 'Apple, Inc. | Apple | Apple, Inc.');
+
+-- Batch 40 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('BC:3B:AF', 'Apple', 'MA-L', 'Apple', 'Phone', '2012-11-02', '1 Infinite Loop Cupertino CA US 95014', 'IEEE+Wireshark+Nmap', 'Apple, Inc.', 'current', NULL, 'Apple | Apple, Inc.'),
   ('3C:E0:72', 'Apple', 'MA-L', 'Apple', 'Phone', '2012-11-17', '1 Infinite Loop Cupertino CA US 95014', 'IEEE+Wireshark+Nmap', 'Apple, Inc.', 'current', NULL, 'Apple | Apple, Inc.'),
   ('38:48:4C', 'Apple', 'MA-L', 'Apple', 'Phone', '2012-11-29', '1 Infinite Loop Cupertino CA US 95014', 'IEEE+Wireshark+Nmap', 'Apple, Inc.', 'current', NULL, 'Apple | Apple, Inc.'),
@@ -19637,10 +19661,7 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('C0:F2:FB', 'Apple', 'MA-L', 'Apple', 'Phone', '2014-04-24', '1 Infinite Loop Cupertino CA US 95014', 'IEEE+Wireshark+Nmap', 'Apple, Inc.', 'current', NULL, 'Apple | Apple, Inc.'),
   ('24:E3:14', 'Apple', 'MA-L', 'Apple', 'Phone', '2014-04-25', '1 Infinite Loop Cupertino CA US 95014', 'IEEE+Wireshark+Nmap', 'Apple, Inc.', 'current', NULL, 'Apple | Apple, Inc.'),
   ('80:E6:50', 'Apple', 'MA-L', 'Apple', 'Phone', '2014-06-10', '1 Infinite Loop Cupertino CA US 95014', 'IEEE+Wireshark+Nmap', 'Apple, Inc.', 'current', NULL, 'Apple | Apple, Inc.'),
-  ('90:FD:61', 'Apple', 'MA-L', 'Apple', 'Phone', '2014-06-10', '1 Infinite Loop Cupertino CA US 95014', 'IEEE+Wireshark+Nmap', 'Apple, Inc.', 'current', NULL, 'Apple | Apple, Inc.');
-
--- Batch 40 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('90:FD:61', 'Apple', 'MA-L', 'Apple', 'Phone', '2014-06-10', '1 Infinite Loop Cupertino CA US 95014', 'IEEE+Wireshark+Nmap', 'Apple, Inc.', 'current', NULL, 'Apple | Apple, Inc.'),
   ('2C:F0:EE', 'Apple', 'MA-L', 'Apple', 'Phone', '2014-07-09', '1 Infinite Loop Cupertino CA US 95014', 'IEEE+Wireshark+Nmap', 'Apple, Inc.', 'current', NULL, 'Apple | Apple, Inc.'),
   ('3C:15:C2', 'Apple', 'MA-L', 'Apple', 'Phone', '2013-12-25', '1 Infinite Loop Cupertino CA US 95014', 'IEEE+Wireshark+Nmap', 'Apple, Inc.', 'current', NULL, 'Apple | Apple, Inc.'),
   ('6C:70:9F', 'Apple', 'MA-L', 'Apple', 'Phone', '2013-12-25', '1 Infinite Loop Cupertino CA US 95014', 'IEEE+Wireshark+Nmap', 'Apple, Inc.', 'current', NULL, 'Apple | Apple, Inc.'),
@@ -20119,7 +20140,10 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('68:3E:EC', 'ERECA', 'MA-L', 'Ereca', NULL, '2013-01-30', '75, Rue d&#39;Orgemont Saint GRATIEN  FR 95210 ', 'IEEE+Wireshark+Nmap', 'ERECA', 'current', NULL, NULL),
   ('0C:2A:E7', 'Beijing General Research Institute of Mining and Metallurgy', 'MA-L', 'GeneralResea', NULL, '2013-02-21', 'Building 23, Zone 18 of ABP, No. 188  Beijing CN 100160 ', 'IEEE+Wireshark+Nmap', 'Beijing General Research Institute of Mining and Metallurgy', 'current', NULL, NULL),
   ('98:30:71', 'DAIKYUNG VASCOM', 'MA-L', 'DaikyungVasc', NULL, '2013-02-20', 'DAIKYUNG Bldg.#1164-15,Gaepo-dong Gangnam-gu Seoul KR 135-960 ', 'IEEE+Wireshark+Nmap', 'DAIKYUNG VASCOM', 'current', NULL, NULL),
-  ('D4:95:24', 'Clover Network', 'MA-L', 'CloverNetwor', 'IoT', '2013-02-20', '415 N Mathilda Ave Sunnyvale CA US 94085', 'IEEE+Wireshark+Nmap', 'Clover Network, Inc.', 'current', NULL, NULL),
+  ('D4:95:24', 'Clover Network', 'MA-L', 'CloverNetwor', 'IoT', '2013-02-20', '415 N Mathilda Ave Sunnyvale CA US 94085', 'IEEE+Wireshark+Nmap', 'Clover Network, Inc.', 'current', NULL, NULL);
+
+-- Batch 41 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('0C:04:00', 'Jantar d.o.o.', 'MA-L', 'Jantardoo', 'Smart Home', '2013-02-15', 'Kranjska cesta 24 Naklo Slovenia SI 4202', 'IEEE+Wireshark+Nmap', 'Jantar d.o.o.', 'current', NULL, NULL),
   ('68:7C:D5', 'Y Soft Corporation, a.s.', 'MA-L', 'YSoft', 'Printer', '2013-02-15', 'Technicka 2948/13 Brno Czech Republic CZ 616 00', 'IEEE+Wireshark+Nmap', 'Y Soft Corporation, a.s.', 'current', NULL, NULL),
   ('C0:4D:F7', 'SERELEC', 'MA-L', 'Serelec', NULL, '2013-02-14', '2, Chemin du Génie VENISSIEUX CEDEX  FR 69633 ', 'IEEE+Wireshark+Nmap', 'SERELEC', 'current', NULL, NULL),
@@ -20140,10 +20164,7 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('C8:EE:A6', 'Shenzhen SHX Technology Co., Ltd', 'MA-L', 'SHXTechnolog', NULL, '2013-01-13', '6F,No.10 buliding,JiuXiangling Industial Zone,Xili, Shenzhen Guangdong CN 518055 ', 'IEEE+Wireshark+Nmap', 'Shenzhen SHX Technology Co., Ltd', 'current', NULL, NULL),
   ('24:81:AA', 'KSH International Co., Ltd.', 'MA-L', 'KSHInternati', NULL, '2013-01-13', '2F, No.17 Minsheng Rd, Xindian Dist., New Taipei City  US 23150 ', 'IEEE+Wireshark+Nmap', 'KSH International Co., Ltd.', 'current', NULL, NULL),
   ('E0:18:77', 'Fujitsu, Ltd', 'MA-L', 'Fujitsu', 'Laptop', '2013-01-13', '403, Kosugi-cho 1-chome, Nakahara-ku Kawasaki Kanagawa JP 211-0063 ', 'IEEE+Wireshark+Nmap', 'FUJITSU LIMITED', 'current', NULL, 'Fujitsu Limited | FUJITSU LIMITED'),
-  ('E4:57:A8', 'Stuart Manufacturing, Inc.', 'MA-L', 'StuartManufa', 'Smart Home', '2013-01-13', '1615 East Wallace Street Fort Wayne Indiana US 46803', 'IEEE+Wireshark+Nmap', 'Stuart Manufacturing, Inc.', 'current', NULL, NULL);
-
--- Batch 41 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('E4:57:A8', 'Stuart Manufacturing, Inc.', 'MA-L', 'StuartManufa', 'Smart Home', '2013-01-13', '1615 East Wallace Street Fort Wayne Indiana US 46803', 'IEEE+Wireshark+Nmap', 'Stuart Manufacturing, Inc.', 'current', NULL, NULL),
   ('78:99:66', 'Musilab Electronics (DongGuan)Co.,Ltd.', 'MA-L', 'MusilabElect', NULL, '2013-01-13', 'A2, LinDong 3 Road, LinCun DongGuan Guangdong CN 523710 ', 'IEEE+Wireshark+Nmap', 'Musilab Electronics (DongGuan)Co.,Ltd.', 'current', NULL, NULL),
   ('84:17:15', 'GP Electronics (HK) Ltd.', 'MA-L', 'GPElectronic', NULL, '2012-12-09', 'Gold Peak Industrial Building, 6F Kwai Chung NT HK  ', 'IEEE+Wireshark+Nmap', 'GP Electronics (HK) Ltd.', 'current', NULL, NULL),
   ('58:EB:14', 'Proteus Digital Health', 'MA-L', 'ProteusDigit', 'Medical', '2012-12-06', '2600 Bridge Parkway, Ste 101 Redwood City California US 94065 ', 'IEEE+Wireshark+Nmap', 'Proteus Digital Health', 'current', NULL, NULL),
@@ -20622,7 +20643,10 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('68:DB:96', 'OPWILL Technologies CO .,LTD', 'MA-L', 'OPWILLTechno', NULL, '2010-06-10', 'Room 415,Digital Media Building,NO.7 Shangdi Information Road,HaiDian District, Beijing  CN 100085 ', 'IEEE+Wireshark+Nmap', 'OPWILL Technologies CO .,LTD', 'current', NULL, NULL),
   ('94:A7:BC', 'BodyMedia, Inc.', 'MA-L', 'BodyMedia', 'Wearable', '2010-06-03', '420 Fort Duquesne Blvd Pittsburgh PA US 15222', 'IEEE+Wireshark+Nmap', 'BodyMedia, Inc.', 'current', NULL, NULL),
   ('C8:A1:B6', 'Shenzhen Longway Technologies Co., Ltd', 'MA-L', 'LongwayTechn', NULL, '2010-06-03', 'Suite 707,Incubation Building, China Academy of Science&Tech Development, South area  Shenzhen Guangdong CN 518057 ', 'IEEE+Wireshark+Nmap', 'Shenzhen Longway Technologies Co., Ltd', 'current', NULL, NULL),
-  ('38:58:0C', 'Panaccess Systems GmbH', 'MA-L', 'Panaccess', NULL, '2010-05-01', 'Gutenbergstr. 8 Ismaning BY DE 85737', 'IEEE+Wireshark+Nmap', 'Panaccess Systems GmbH', 'current', NULL, NULL),
+  ('38:58:0C', 'Panaccess Systems GmbH', 'MA-L', 'Panaccess', NULL, '2010-05-01', 'Gutenbergstr. 8 Ismaning BY DE 85737', 'IEEE+Wireshark+Nmap', 'Panaccess Systems GmbH', 'current', NULL, NULL);
+
+-- Batch 42 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('44:51:DB', 'Raytheon BBN Technologies', 'MA-L', 'RaytheonBBNT', NULL, '2010-05-01', '10 Moulton Street Cambridge MA US 02138', 'IEEE+Wireshark+Nmap', 'Raytheon BBN Technologies', 'current', NULL, NULL),
   ('58:50:76', 'Linear Equipamentos Eletronicos SA', 'MA-L', 'LinearEquipa', NULL, '2010-04-30', 'Praca Linear 100 Santa Rita do Sapucai MG BR 37540000', 'IEEE+Wireshark+Nmap', 'Linear Equipamentos Eletronicos SA', 'current', NULL, NULL),
   ('F0:F9:F7', 'IES GmbH & Co. KG', 'MA-L', 'IES', NULL, '2010-04-30', 'Darmcher Grund 22 Meinerzhagen  DE 58540', 'IEEE+Wireshark+Nmap', 'IES GmbH & Co. KG', 'current', NULL, 'IES GmbH &amp; Co. KG | IES GmbH & Co. KG | IES GmbH &amp; Co. KG | IES GmbH & Co. KG'),
@@ -20643,10 +20667,7 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('F8:C0:91', 'Highgates Technology', 'MA-L', 'HighgatesTec', NULL, '2010-03-28', '1415 Highgates Ave Los Angeles CA US 90042', 'IEEE+Wireshark+Nmap', 'Highgates Technology', 'current', NULL, NULL),
   ('AC:9B:84', 'Smak Tecnologia e Automacao LTDA', 'MA-L', 'SmakTecnolog', 'Computer', '2010-03-28', 'Av. Sto. Antonio, 201 - Bela Vista Osasco São Paulo BR CEP 06086-075 ', 'IEEE+Wireshark+Nmap', 'Smak Tecnologia e Automacao', 'current', NULL, NULL),
   ('90:F2:78', 'Radius Gateway', 'MA-L', 'RadiusGatewa', NULL, '2010-03-26', '520 E. Montford Ave Ada OH US 45810', 'IEEE+Wireshark+Nmap', 'Radius Gateway', 'current', NULL, NULL),
-  ('80:66:29', 'Prescope Technologies CO.,LTD.', 'MA-L', 'PrescopeTech', NULL, '2010-03-26', '12F-1,No.192,Sec 2,Chung Hsin Road Hsin Tien City Taipei County TW 23146 ', 'IEEE+Wireshark+Nmap', 'Prescope Technologies CO.,LTD.', 'current', NULL, NULL);
-
--- Batch 42 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('80:66:29', 'Prescope Technologies CO.,LTD.', 'MA-L', 'PrescopeTech', NULL, '2010-03-26', '12F-1,No.192,Sec 2,Chung Hsin Road Hsin Tien City Taipei County TW 23146 ', 'IEEE+Wireshark+Nmap', 'Prescope Technologies CO.,LTD.', 'current', NULL, NULL),
   ('4C:60:D5', 'airPointe of New Hampshire', 'MA-L', 'airPointeNew', NULL, '2010-03-25', '35E Industrial Way Rochester NH US 03867', 'IEEE+Wireshark+Nmap', 'airPointe of New Hampshire', 'current', NULL, NULL),
   ('84:29:14', 'EMPORIA TELECOM Produktions- und VertriebsgesmbH & Co KG', 'MA-L', 'EMPORIATELEC', 'Phone', '2010-04-07', 'Industriezeile 36,  Linz  AT 4020 ', 'IEEE+Wireshark+Nmap', 'EMPORIA TELECOM Produktions- und VertriebsgesmbH & Co KG', 'current', NULL, NULL),
   ('BC:7D:D1', 'Radio Data Comms', 'MA-L', 'RadioDataCom', NULL, '2010-04-06', '5/20-30 Stubbs Street Silverwater  New South Wales (NSW) AU 2128', 'IEEE+Wireshark+Nmap', 'Radio Data Comms', 'current', NULL, NULL),
@@ -21125,7 +21146,10 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('00:1D:90', 'EMCO Flow Systems', 'MA-L', 'EMCOFlow', 'Industrial', '2007-08-18', '2150 Miller Drive Longmont CO US 80501', 'IEEE+Wireshark+Nmap', 'EMCO Flow Systems', 'current', NULL, NULL),
   ('00:1D:93', 'Modacom Co., Ltd.', 'MA-L', 'Modacom', 'Modem', '2007-08-18', 'Jinsuk Building 1536-7 Seoul  KR 137-073', 'IEEE+Wireshark+Nmap', 'Modacom', 'current', NULL, NULL),
   ('00:1D:94', 'Climax Technology Co., Ltd', 'MA-L', 'ClimaxTechno', 'Medical', '2007-08-18', 'No. 258, Hsin Hu 2nd Road Taipei City Taipei TW 114 ', 'IEEE+Wireshark+Nmap', 'Climax Technology Co., Ltd', 'current', NULL, NULL),
-  ('00:1D:8E', 'ALEREON, INC.', 'MA-L', 'Alereon', NULL, '2007-08-18', '7600 N. Capital of Texas Hwy Austin TX US 78731', 'IEEE+Wireshark+Nmap', 'Alereon, Inc.', 'current', NULL, NULL),
+  ('00:1D:8E', 'ALEREON, INC.', 'MA-L', 'Alereon', NULL, '2007-08-18', '7600 N. Capital of Texas Hwy Austin TX US 78731', 'IEEE+Wireshark+Nmap', 'Alereon, Inc.', 'current', NULL, NULL);
+
+-- Batch 43 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('00:1D:5D', 'Control Dynamics Pty. Ltd.', 'MA-L', 'ControlDynam', NULL, '2007-08-18', 'PO Box 636 MORLEY Western Australia AU 6943', 'IEEE+Wireshark+Nmap', 'Control Dynamics Pty. Ltd.', 'current', NULL, NULL),
   ('00:1D:59', 'Mitra Energy & Infrastructure', 'MA-L', 'MitraEnergyI', NULL, '2007-08-18', 'Boulevard de l''Europe 131 1301 Wavre BE', 'IEEE+Wireshark+Nmap', 'Mitra Energy & Infrastructure', 'current', NULL, 'CHEROKEE INTERNATIONAL | Mitra Energy & Infrastructure'),
   ('00:1D:57', 'CAETEC Messtechnik', 'MA-L', 'CAETECMesste', 'Industrial', '2007-08-18', 'Schlossstraße 95a Olching Bayern DE 82140', 'IEEE+Wireshark+Nmap', 'CAETEC Messtechnik', 'current', NULL, NULL),
@@ -21146,10 +21170,7 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('00:1C:7A', 'Perfectone Netware Company Ltd', 'MA-L', 'PerfectoneNe', NULL, '2007-05-13', 'Unit 815, Sun Fung Centre, Kwai Chung  HK  ', 'IEEE+Wireshark+Nmap', 'Perfectone Netware Company Ltd', 'current', NULL, NULL),
   ('00:1C:75', 'Segnet Ltd.', 'MA-L', 'Segnet', NULL, '2007-05-13', '146 New London Road Chelmsford Essex CM2 OAW  GB', 'IEEE+Wireshark+Nmap', 'Segnet Ltd.', 'current', NULL, 'RF Systems GmbH | Segnet Ltd.'),
   ('00:1C:74', 'Syswan Technologies Inc.', 'MA-L', 'SyswanTechno', 'Router', '2007-05-13', '2050 Beavercreek Road Oregon City Oregon US 97045', 'IEEE+Wireshark+Nmap', 'Syswan Technologies Inc.', 'current', NULL, NULL),
-  ('00:1C:B7', 'USC DigiArk Corporation', 'MA-L', 'USCDigiArk', NULL, '2007-05-29', '6F Tennoz Central Tower 2-2-24 Higashishinagawa Tokyo Shinagawa-ku JP 140-0002', 'IEEE+Wireshark+Nmap', 'USC DigiArk Corporation', 'current', NULL, NULL);
-
--- Batch 43 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('00:1C:B7', 'USC DigiArk Corporation', 'MA-L', 'USCDigiArk', NULL, '2007-05-29', '6F Tennoz Central Tower 2-2-24 Higashishinagawa Tokyo Shinagawa-ku JP 140-0002', 'IEEE+Wireshark+Nmap', 'USC DigiArk Corporation', 'current', NULL, NULL),
   ('00:1C:B1', 'Cisco', 'MA-L', 'Cisco', 'Access Point', '2007-05-29', '80 West Tasman Drive San Jose CA US 94568', 'IEEE+Wireshark+Nmap', 'Cisco Systems, Inc', 'current', NULL, 'Cisco Systems | CISCO SYSTEMS, INC. | Cisco Systems | CISCO SYSTEMS, INC. | Cisco Systems, Inc'),
   ('00:1C:AF', 'Plato Networks Inc.', 'MA-L', 'PlatoNetwork', NULL, '2007-05-29', '2855 Kifer Road Santa Clara CA US 95051', 'IEEE+Wireshark+Nmap', 'Plato Networks Inc.', 'current', NULL, NULL),
   ('00:1C:E9', 'Galaxy Technology Limited', 'MA-L', 'GalaxyTechno', NULL, '2007-06-16', '9/F Win Full Commerical Building, 172-176 Wing Lok Street, Sheung Wan,  HK  ', 'IEEE+Wireshark+Nmap', 'Galaxy Technology Limited', 'current', NULL, NULL),
@@ -21628,7 +21649,10 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('00:11:23', 'Appointech, Inc.', 'MA-L', 'Appointech', NULL, '2004-04-25', '6F-2 No.192 Tung-Kuan Rd. Hsinchu  TW 300', 'IEEE+Wireshark+Nmap', 'Appointech, Inc.', 'current', NULL, NULL),
   ('00:11:0F', 'netplat,Inc.', 'MA-L', 'netplat', NULL, '2004-04-15', '2F Olympia Center, 828-10, Yeoksam-dong, Gangnam-gu SEOUL  KR 135-935 ', 'IEEE+Wireshark+Nmap', 'netplat,Inc.', 'current', NULL, NULL),
   ('00:11:6D', 'American Time and Signal', 'MA-L', 'AmericanTime', 'Industrial', '2004-06-03', '140 Third St. South Dassel MN US 55325', 'IEEE+Wireshark+Nmap', 'American Time and Signal', 'current', NULL, NULL),
-  ('00:11:60', 'ARTDIO Company Co., LTD', 'MA-L', 'ARTDIO', NULL, '2004-06-03', '7th FL.., No.476, Min-Hu RD., Hsin-Chu, Hsinchu  TW 300 ', 'IEEE+Wireshark+Nmap', 'ARTDIO Company Co., LTD', 'current', NULL, NULL),
+  ('00:11:60', 'ARTDIO Company Co., LTD', 'MA-L', 'ARTDIO', NULL, '2004-06-03', '7th FL.., No.476, Min-Hu RD., Hsin-Chu, Hsinchu  TW 300 ', 'IEEE+Wireshark+Nmap', 'ARTDIO Company Co., LTD', 'current', NULL, NULL);
+
+-- Batch 44 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('00:11:15', 'EPIN Technologies, Inc.', 'MA-L', 'EPINTechnolo', NULL, '2004-04-15', 'Acorn Campus Cupertino CA US 95014', 'IEEE+Wireshark+Nmap', 'EPIN Technologies, Inc.', 'current', NULL, NULL),
   ('00:11:0B', 'Franklin Technology Systems', 'MA-L', 'FranklinTech', NULL, '2004-04-15', '20406 Earl St Torrance CA US 90503', 'IEEE+Wireshark+Nmap', 'Franklin Technology Systems', 'current', NULL, NULL),
   ('00:0F:EE', 'XTec, Incorporated', 'MA-L', 'XTec', 'Smart Home', '2004-04-03', '5775 Blue Lagoon Drive Miami Florida US 33126', 'IEEE+Wireshark+Nmap', 'XTec, Incorporated', 'current', NULL, NULL),
@@ -21649,10 +21673,7 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('00:0F:7C', 'ACTi Corporation', 'MA-L', 'ACTi', 'Camera', '2004-02-12', '7F., No. 1, Alley 20, Lane 407, Sec. 2, Tiding Blvd., Taipei  TW 114 ', 'IEEE+Wireshark+Nmap', 'ACTi Corporation', 'current', NULL, NULL),
   ('00:0F:C7', 'Dionica R&D Ltd.', 'MA-L', 'DionicaR&D', NULL, '2004-03-17', 'Bologna Centre, F11 Mosta  MT MST13 ', 'IEEE+Wireshark+Nmap', 'Dionica R&D Ltd.', 'current', NULL, NULL),
   ('00:0F:C8', 'Chantry Networks', 'MA-L', 'ChantryNetwo', 'Access Point', '2004-03-17', '1900 Minnesota Court Mississauga Ontario CA L5N 3C9', 'IEEE+Wireshark+Nmap', 'Chantry Networks', 'current', NULL, NULL),
-  ('00:0F:BB', 'Nokia Siemens Networks GmbH & Co. KG.', 'MA-L', 'NokiaSiemens', 'Router', '2004-03-17', 'Werner-von-Siemens Straße 2-6 Bruchsal Baden-Württemberg DE 76646', 'IEEE+Wireshark+Nmap', 'Nokia Siemens Networks GmbH & Co. KG.', 'current', NULL, 'Siemens AG, ICN M&L TDC EP | Siemens Networks GmbH & Co. KG | Nokia Siemens Networks GmbH & Co. KG | Nokia Siemens Networks GmbH & Co. KG.');
-
--- Batch 44 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('00:0F:BB', 'Nokia Siemens Networks GmbH & Co. KG.', 'MA-L', 'NokiaSiemens', 'Router', '2004-03-17', 'Werner-von-Siemens Straße 2-6 Bruchsal Baden-Württemberg DE 76646', 'IEEE+Wireshark+Nmap', 'Nokia Siemens Networks GmbH & Co. KG.', 'current', NULL, 'Siemens AG, ICN M&L TDC EP | Siemens Networks GmbH & Co. KG | Nokia Siemens Networks GmbH & Co. KG | Nokia Siemens Networks GmbH & Co. KG.'),
   ('00:0F:BC', 'Onkey Technologies, Inc.', 'MA-L', 'OnkeyTechnol', NULL, '2004-03-17', '780 Montague Expressway, Inc. San Jose CA US 95131 ', 'IEEE+Wireshark+Nmap', 'Onkey Technologies, Inc.', 'current', NULL, NULL),
   ('00:0F:DF', 'SOLOMON Technology Corp.', 'MA-L', 'SOLOMONTechn', NULL, '2004-04-03', 'No.42,Sing Zhong Rd.,Nei Hu Dist., Taipei  TW 114 ', 'IEEE+Wireshark+Nmap', 'SOLOMON Technology Corp.', 'current', NULL, NULL),
   ('00:0F:D6', 'Sarotech Co., Ltd', 'MA-L', 'Sarotech', NULL, '2004-04-03', 'HanGang Bldg, 1549-7, Seocho-Dong, Seoul  KR 137-070 ', 'IEEE+Wireshark+Nmap', 'Sarotech Co., Ltd', 'current', NULL, NULL),
@@ -22131,7 +22152,10 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('00:05:32', 'Cisco', 'MA-L', 'Cisco', 'Access Point', '2001-02-02', '80 West Tasman Drive San Jose CA US 94568', 'IEEE+Wireshark+Nmap', 'Cisco Systems, Inc', 'current', NULL, 'Cisco Systems, Inc. | CISCO SYSTEMS, INC. | Cisco Systems, Inc. | CISCO SYSTEMS, INC. | Cisco Systems, Inc'),
   ('00:05:11', 'Complementary Technologies Ltd', 'MA-L', 'Complementar', NULL, '2001-02-02', 'Comtech House, 28 Manchester Road   GB BL5 3QJ ', 'IEEE+Wireshark+Nmap', 'Complementary Technologies Ltd', 'current', NULL, 'Complementaty Technologies Ltd | Complementary Technologies Ltd'),
   ('00:05:06', 'Reddo Networks AB', 'MA-L', 'ReddoNetwork', NULL, '2001-02-02', 'Livdjursgatan 4   SE', 'IEEE+Wireshark+Nmap', 'Reddo Networks AB', 'current', NULL, NULL),
-  ('00:05:0A', 'ICS Spa', 'MA-L', 'ICS', NULL, '2001-02-02', 'Via Romano AL   IT', 'IEEE+Wireshark+Nmap', 'ICS Spa', 'current', NULL, NULL),
+  ('00:05:0A', 'ICS Spa', 'MA-L', 'ICS', NULL, '2001-02-02', 'Via Romano AL   IT', 'IEEE+Wireshark+Nmap', 'ICS Spa', 'current', NULL, NULL);
+
+-- Batch 45 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('00:04:EC', 'Memobox SA', 'MA-L', 'Memobox', NULL, '2001-01-24', '1, Place Dame Suzanne   FR  ', 'IEEE+Wireshark+Nmap', 'Memobox SA', 'current', NULL, 'Memobox | Memobox SA'),
   ('00:04:E4', 'Daeryung Ind., Inc.', 'MA-L', 'DaeryungInd', NULL, '2001-01-24', '#219-6, Kasan Dong, Seoul Seoul KR KOREA ', 'IEEE+Wireshark+Nmap', 'Daeryung Ind., Inc.', 'current', NULL, NULL),
   ('00:05:0C', 'Network Photonics, Inc.', 'MA-L', 'NetworkPhoto', NULL, '2001-02-02', '451 Aviation Boulevard Santa Rosa CA US 95403', 'IEEE+Wireshark+Nmap', 'Network Photonics, Inc.', 'current', NULL, NULL),
@@ -22152,10 +22176,7 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('00:04:5C', 'Mobiwave Pte Ltd', 'MA-L', 'MobiwavePte', NULL, '2000-11-23', 'Blk 16, Kallang Place   SG 339156 ', 'IEEE+Wireshark+Nmap', 'Mobiwave Pte Ltd', 'current', NULL, NULL),
   ('00:04:51', 'Medrad, Inc.', 'MA-L', 'Medrad', 'Medical', '2000-11-23', 'One Medrad Drive Indianola PA US 15051', 'IEEE+Wireshark+Nmap', 'Medrad, Inc.', 'current', NULL, NULL),
   ('00:04:53', 'YottaYotta Inc.', 'MA-L', 'YottaYotta', NULL, '2000-11-23', '6020- 104 Street Edmonton, AB  CA T6H 5S4 ', 'IEEE+Wireshark+Nmap', 'YottaYotta, Inc.', 'current', NULL, 'Yotta Yotta, Inc. | YottaYotta, Inc.'),
-  ('00:04:50', 'DMD Computers SRL', 'MA-L', 'DMDComputers', NULL, '2000-11-23', 'Via Monviso, 14   IT  ', 'IEEE+Wireshark+Nmap', 'DMD Computers SRL', 'current', NULL, NULL);
-
--- Batch 45 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('00:04:50', 'DMD Computers SRL', 'MA-L', 'DMDComputers', NULL, '2000-11-23', 'Via Monviso, 14   IT  ', 'IEEE+Wireshark+Nmap', 'DMD Computers SRL', 'current', NULL, NULL),
   ('00:04:43', 'Agilent Technologies', 'MA-L', 'AgilentTechn', 'Industrial', '2000-11-23', '5301 Stevens Creek Boulevard Santa Clara CA US 95051', 'IEEE+Wireshark+Nmap', 'Agilent Technologies, Inc.', 'current', NULL, NULL),
   ('00:04:49', 'Mapletree Networks', 'MA-L', 'MapletreeNet', NULL, '2000-11-23', '315 Norwood Park South Norwood MA US 02062', 'IEEE+Wireshark+Nmap', 'Mapletree Networks', 'current', NULL, NULL),
   ('00:04:CB', 'Tdsoft Communication, Ltd.', 'MA-L', 'TdsoftCommun', 'VoIP', '2001-01-24', '60 Medinat Hayehudim St.   IL', 'IEEE+Wireshark+Nmap', 'Tdsoft Communication, Ltd.', 'current', NULL, NULL),
@@ -22634,7 +22655,10 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('00:A0:0B', 'Computex Co., Ltd', 'MA-L', 'Computex', 'Computer', '1998-04-22', '432-13 GOJYOBASHI-HIGASHI 4-CHYOME  HIGASHIYAMAKU, KYOTO-CITY 605  JP  ', 'IEEE+Wireshark+Nmap', 'COMPUTEX CO., LTD.', 'current', NULL, NULL),
   ('00:A0:E2', 'Keisokugiken', 'MA-L', 'Keisokugiken', 'Industrial', '1998-04-22', '2021-5 Houshakuji Shioya-gun Tochigi JP 329-1233', 'IEEE+Wireshark+Nmap', 'Keisokugiken Corporation', 'current', NULL, 'KEISOKU GIKEN CORP. | Keisokugiken Corporation'),
   ('00:60:F0', 'JOHNSON & JOHNSON MEDICAL, INC', 'MA-L', 'JohnsonJohns', 'Medical', '1998-04-22', '4110 GEORGE RD. TAMPA FL US 33634', 'IEEE+Wireshark+Nmap', 'JOHNSON & JOHNSON MEDICAL, INC', 'current', NULL, NULL),
-  ('00:60:F5', 'ICON WEST, INC.', 'MA-L', 'IconWest', NULL, '2000-09-08', '3342 SOUTH 300 EAST SALT LAKE CITY UT US 84115', 'IEEE+Wireshark+Nmap', 'ICON WEST, INC.', 'current', NULL, NULL),
+  ('00:60:F5', 'ICON WEST, INC.', 'MA-L', 'IconWest', NULL, '2000-09-08', '3342 SOUTH 300 EAST SALT LAKE CITY UT US 84115', 'IEEE+Wireshark+Nmap', 'ICON WEST, INC.', 'current', NULL, NULL);
+
+-- Batch 46 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('00:60:62', 'TELESYNC, INC.', 'MA-L', 'Telesync', NULL, '1998-04-22', '5555 OAKBROOK PKWY-STE #110 NORCROSS GA US 30093', 'IEEE+Wireshark+Nmap', 'TELESYNC, INC.', 'current', NULL, NULL),
   ('00:60:E4', 'COMPUSERVE, INC.', 'MA-L', 'Compuserve', NULL, '1998-04-22', '5000 ARLINGTON CENTRE BLVD. COLUMBUS OH US 43220', 'IEEE+Wireshark+Nmap', 'COMPUSERVE, INC.', 'current', NULL, NULL),
   ('00:60:BE', 'WEBTRONICS', 'MA-L', 'Webtronics', NULL, '1998-04-22', '3B-1  8-2-12 SHINAGAWA-KU TOKYO 141  JP', 'IEEE+Wireshark+Nmap', 'WEBTRONICS', 'current', NULL, NULL),
@@ -22655,10 +22679,7 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('00:A0:88', 'Essential Communications', 'MA-L', 'EssentialCom', NULL, '1998-04-22', '4374 ALEXANDER BLVD. NE-STE ALBUQUERQUE NM US 87107', 'IEEE+Wireshark+Nmap', 'ESSENTIAL COMMUNICATIONS', 'current', NULL, NULL),
   ('00:A0:C2', 'R.A. SYSTEMS CO., LTD.', 'MA-L', 'RA', NULL, '1998-04-22', '1850-3 HIROOKANOMURA   JP', 'IEEE+Wireshark+Nmap', 'R.A. SYSTEMS CO., LTD.', 'current', NULL, NULL),
   ('00:A0:4B', 'TFL LAN Inc', 'MA-L', 'TflLan', NULL, '1998-04-22', '9F, NO. 499 CHUNG CHENG ROAD TAIWAN TAIWAN TW R.O.C. ', 'IEEE+Wireshark+Nmap', 'TFL LAN INC.', 'current', NULL, NULL),
-  ('00:A0:64', 'KVB/ANALECT', 'MA-L', 'KvbAnalect', 'Industrial', '1998-04-22', '9420 JERONIMO ROAD IRVINE CA US 92718', 'IEEE+Wireshark+Nmap', 'KVB/ANALECT', 'current', NULL, NULL);
-
--- Batch 46 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('00:A0:64', 'KVB/ANALECT', 'MA-L', 'KvbAnalect', 'Industrial', '1998-04-22', '9420 JERONIMO ROAD IRVINE CA US 92718', 'IEEE+Wireshark+Nmap', 'KVB/ANALECT', 'current', NULL, NULL),
   ('00:A0:3E', 'ATM FORUM', 'MA-L', 'AtmForum', NULL, '1998-04-22', 'WORLDWIDE HEADQUARTERS FOSTER CITY CA US 94404-1138', 'IEEE+Wireshark+Nmap', 'ATM FORUM', 'current', NULL, NULL),
   ('00:A0:98', 'NetApp', 'MA-L', 'NetApp', 'Storage', '1998-04-22', '1395 Crossman Ave Sunnyvale, CA US 94089 ', 'IEEE+Wireshark+Nmap', 'NetApp', 'current', NULL, 'NETWORK APPLIANCE CORP. | NetApp'),
   ('00:A0:6C', 'SHINDENGEN ELECTRIC MFG. CO., LTD.', 'MA-L', 'ShindengenEl', 'Industrial', '2000-09-08', '10-13, MINAMI-CHO, HANNOU-CITY SAITAMA 357  JO  ', 'IEEE+Wireshark+Nmap', 'SHINDENGEN ELECTRIC MFG. CO., LTD.', 'current', NULL, 'SHINDENGEN ELECTRIC MFG. | PRIVATE | SHINDENGEN ELECTRIC MFG. CO., LTD.'),
@@ -23137,7 +23158,10 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('E4:D3:AA', 'FCNT LLC', 'MA-L', 'Fcnt', 'Phone', '2018-09-07', 'Sanki Yamato Building, 7-10-1 Chuorinkan Yamato Kanagawa JP 242-8588 ', 'IEEE+Wireshark+Nmap', 'FCNT LLC', 'current', NULL, 'FUJITSU CONNECTED TECHNOLOGIES LIMITED | FCNT LMITED | FCNT LLC'),
   ('B0:D5:76', 'Apple', 'MA-L', 'Apple', 'Phone', '2024-01-18', '1 Infinite Loop Cupertino CA US 95014', 'IEEE+Wireshark+Nmap', 'Apple, Inc.', 'current', NULL, NULL),
   ('14:28:76', 'Apple', 'MA-L', 'Apple', 'Phone', '2024-01-18', '1 Infinite Loop Cupertino CA US 95014', 'IEEE+Wireshark+Nmap', 'Apple, Inc.', 'current', NULL, NULL),
-  ('14:7F:CE', 'Apple', 'MA-L', 'Apple', 'Phone', '2024-01-18', '1 Infinite Loop Cupertino CA US 95014', 'IEEE+Wireshark+Nmap', 'Apple, Inc.', 'current', NULL, NULL),
+  ('14:7F:CE', 'Apple', 'MA-L', 'Apple', 'Phone', '2024-01-18', '1 Infinite Loop Cupertino CA US 95014', 'IEEE+Wireshark+Nmap', 'Apple, Inc.', 'current', NULL, NULL);
+
+-- Batch 47 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('6C:C3:B2', 'Cisco Meraki', 'MA-L', 'CiscoMeraki', 'Access Point', '2024-01-18', '500 Terry A. Francois Blvd San Francisco  US 94158', 'IEEE+Wireshark+Nmap', 'Cisco Meraki', 'current', NULL, NULL),
   ('F8:CE:07', 'Dahua', 'MA-L', 'ZhejiangDahu', 'Camera', '2024-01-24', '1st Floor, Building 1, No. 1399, Binxing Road, Changhe Street, Binjiang District Hangzhou City Zhejiang Province CN 311200 ', 'IEEE+Wireshark+Nmap', 'ZHEJIANG DAHUA TECHNOLOGYCO.,LTD', 'current', NULL, NULL),
   ('20:98:ED', 'AltoBeam', 'MA-L', 'AltoBeam', NULL, '2024-01-24', 'B808, Tsinghua Tongfang Hi-Tech Plaza, Haidian Beijing Beijing CN 100083 ', 'IEEE+Wireshark+Nmap', 'AltoBeam Inc.', 'current', NULL, NULL),
@@ -23158,10 +23182,7 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('E8:A8:48', 'Wacom Co., Ltd', 'MA-L', 'Wacom', 'Computer', '2024-02-13', 'Sumitomo Fudosan Shinjuku Grand Tower 31F,8-17-1 Nishi-shinjuku,Shinjuku-ku Tokyo JP 160-6131 ', 'IEEE+Wireshark+Nmap', 'Wacom Co.,Ltd.', 'current', NULL, NULL),
   ('5C:A3:EB', 'SKODA DIGITAL s.r.o.', 'MA-L', 'SKODADIGITAL', NULL, '2013-04-05', 'Na Rovince 874 Ostrava Hrabova CZ 720 00', 'IEEE+Wireshark+Nmap', 'SKODA DIGITAL s.r.o.', 'current', NULL, 'Lokel s.r.o. | SKODA DIGITAL s.r.o.'),
   ('5C:BE:05', 'ISPEC', 'MA-L', 'Ispec', NULL, '2024-02-22', '8 Palyong-ro, Uichang-gu, Changwon-si Gyeongsangnam-do  KR 51395 ', 'IEEE+Wireshark+Nmap', 'ISPEC', 'current', NULL, NULL),
-  ('08:52:4E', 'Shenzhen Fangcheng Baiyi Technology Co., Ltd.', 'MA-L', 'FangchengBai', NULL, '2024-02-29', '1401, Block B, Rongchao Binhai Building, No. 2021, Haixiu Road, Area N26, Haibin Community, Xin''an Street, Xixiang Shenzhen Guangdong CN 518101 ', 'IEEE+Wireshark+Nmap', 'Shenzhen Fangcheng Baiyi Technology Co., Ltd.', 'current', NULL, NULL);
-
--- Batch 47 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('08:52:4E', 'Shenzhen Fangcheng Baiyi Technology Co., Ltd.', 'MA-L', 'FangchengBai', NULL, '2024-02-29', '1401, Block B, Rongchao Binhai Building, No. 2021, Haixiu Road, Area N26, Haibin Community, Xin''an Street, Xixiang Shenzhen Guangdong CN 518101 ', 'IEEE+Wireshark+Nmap', 'Shenzhen Fangcheng Baiyi Technology Co., Ltd.', 'current', NULL, NULL),
   ('AC:F4:2C', 'Earda Technologies', 'MA-L', 'EardaTechnol', NULL, '2024-02-29', 'Block A,Lianfeng Creative Park, #2 Jisheng Rd., Nansha District Guangzhou Guangdong CN 511455 ', 'IEEE+Wireshark+Nmap', 'Earda Technologies co Ltd', 'current', NULL, NULL),
   ('C0:AB:2B', 'Huawei', 'MA-L', 'HuaweiDevice', 'Phone', '2024-02-29', 'No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 ', 'IEEE+Wireshark+Nmap', 'Huawei Device Co., Ltd.', 'current', NULL, NULL),
   ('50:8A:7F', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2024-02-27', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark+Nmap', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
@@ -23640,7 +23661,10 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('8C:50:1A', 'Private (undisclosed IEEE registrant)', 'MA-L', 'Private', NULL, '2025-03-26', '', 'IEEE+Wireshark+Nmap', 'Private', 'current', NULL, NULL),
   ('14:D8:81', 'Xiaomi', 'MA-L', 'XiaomiMobile', 'Phone', '2025-03-29', 'The Rainbow City Office Building, 68 Qinghe Middle Street Haidian District Beijing Beijing CN 100085 ', 'IEEE+Wireshark+Nmap', 'Beijing Xiaomi Mobile Software Co., Ltd', 'current', NULL, NULL),
   ('AC:91:5D', 'Digital Control Technology Limited', 'MA-L', 'DigitalContr', NULL, '2025-03-29', 'Unit 1805-06, 18/F, Hollywood Plaza, 610 Nathan Road, Mongkok, Kowloon, Hong Kong Hong Kong HK 00000 ', 'IEEE+Wireshark+Nmap', 'Digital Control Technology Limited', 'current', NULL, NULL),
-  ('04:35:9B', 'WuLu Networks Pty Ltd', 'MA-L', 'WuLuNetworks', NULL, '2025-03-28', '135 Coal Point Road Coal Point NSW AU 2283', 'IEEE+Wireshark+Nmap', 'WuLu Networks Pty Ltd', 'current', NULL, NULL),
+  ('04:35:9B', 'WuLu Networks Pty Ltd', 'MA-L', 'WuLuNetworks', NULL, '2025-03-28', '135 Coal Point Road Coal Point NSW AU 2283', 'IEEE+Wireshark+Nmap', 'WuLu Networks Pty Ltd', 'current', NULL, NULL);
+
+-- Batch 48 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('C0:43:27', 'realme', 'MA-L', 'RealmeChongq', 'Phone', '2025-04-02', 'No.178 Yulong Avenue, Yufengshan, Yubei District, Chongqing. Chongqing  China CN 401120 ', 'IEEE+Wireshark+Nmap', 'Realme Chongqing Mobile Telecommunications Corp.,Ltd.', 'current', NULL, NULL),
   ('0C:A9:4A', 'Shenzhen Skyworth Digital Technology CO., Ltd', 'MA-L', 'SkyworthDigi', 'Media Player', '2025-04-01', '4F,Block A, Skyworth?Building, Shenzhen Guangdong CN 518057 ', 'IEEE+Wireshark+Nmap', 'Shenzhen Skyworth Digital Technology CO., Ltd', 'current', NULL, NULL),
   ('BC:AD:AE', 'AltoBeam', 'MA-L', 'AltoBeam', NULL, '2025-04-04', 'B808, Tsinghua Tongfang Hi-Tech Plaza, Haidian Beijing Beijing CN 100083 ', 'IEEE+Wireshark+Nmap', 'AltoBeam Inc.', 'current', NULL, NULL),
@@ -23661,10 +23685,7 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('48:EF:1C', 'Samsung Electronics', 'MA-L', 'SamsungElect', 'Phone', '2025-04-19', '#94-1, Imsoo-Dong Gumi Gyeongbuk KR 730-350 ', 'IEEE+Wireshark+Nmap', 'Samsung Electronics Co.,Ltd', 'current', NULL, NULL),
   ('EC:B5:50', 'Samsung Electronics', 'MA-L', 'SamsungElect', 'Phone', '2025-04-19', '#94-1, Imsoo-Dong Gumi Gyeongbuk KR 730-350 ', 'IEEE+Wireshark+Nmap', 'Samsung Electronics Co.,Ltd', 'current', NULL, NULL),
   ('E4:43:89', 'Apple', 'MA-L', 'Apple', 'Phone', '2025-04-23', '1 Infinite Loop Cupertino CA US 95014', 'IEEE+Wireshark+Nmap', 'Apple, Inc.', 'current', NULL, NULL),
-  ('3C:CD:40', 'Apple', 'MA-L', 'Apple', 'Phone', '2025-04-23', '1 Infinite Loop Cupertino CA US 95014', 'IEEE+Wireshark+Nmap', 'Apple, Inc.', 'current', NULL, NULL);
-
--- Batch 48 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('3C:CD:40', 'Apple', 'MA-L', 'Apple', 'Phone', '2025-04-23', '1 Infinite Loop Cupertino CA US 95014', 'IEEE+Wireshark+Nmap', 'Apple, Inc.', 'current', NULL, NULL),
   ('00:97:F1', 'Apple', 'MA-L', 'Apple', 'Phone', '2025-04-23', '1 Infinite Loop Cupertino CA US 95014', 'IEEE+Wireshark+Nmap', 'Apple, Inc.', 'current', NULL, NULL),
   ('70:21:7F', 'Xiaomi', 'MA-L', 'XiaomiCommun', 'Phone', '2025-04-17', '#019, 9th Floor, Building 6, 33 Xi''erqi Middle Road Beijing Haidian District CN 100085 ', 'IEEE+Wireshark+Nmap', 'Xiaomi Communications Co Ltd', 'current', NULL, NULL),
   ('B8:4F:A7', 'Apple', 'MA-L', 'Apple', 'Phone', '2025-04-23', '1 Infinite Loop Cupertino CA US 95014', 'IEEE+Wireshark+Nmap', 'Apple, Inc.', 'current', NULL, NULL),
@@ -24143,7 +24164,10 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('A0:5D:0E', 'Alps Alpine', 'MA-L', 'Alpsalpine', 'Automotive', '2026-05-02', 'nishida 6-1 Kakuda-City Miyagi-Pref JP 981-1595', 'IEEE+Wireshark', 'ALPSALPINE CO.,LTD.', 'current', NULL, NULL),
   ('60:F7:23', 'Xiaomi', 'MA-L', 'XiaomiMobile', 'Phone', '2026-04-30', 'The Rainbow City Office Building, 68 Qinghe Middle Street Haidian District Beijing Beijing CN 100085 ', 'IEEE+Wireshark', 'Beijing Xiaomi Mobile Software Co., Ltd', 'current', NULL, NULL),
   ('6C:A6:13', 'AltoBeam', 'MA-L', 'AltoBeam', NULL, '2026-05-07', 'B808, Tsinghua Tongfang Hi-Tech Plaza, Haidian Beijing Beijing CN 100083 ', 'IEEE+Wireshark', 'AltoBeam Inc.', 'current', NULL, NULL),
-  ('58:18:B4', 'Chengdu Quanjing Intelligent Technology Co.,Ltd', 'MA-L', 'QuanjingInte', NULL, '2026-05-07', 'Building A2, Chi Yuen Technology Park, 1001 College Avenue, Nanshan District, Shenzhen,P.R.C. Shenzhen Guangdong CN 518000 ', 'IEEE+Wireshark', 'Chengdu Quanjing Intelligent Technology Co.,Ltd', 'current', NULL, NULL),
+  ('58:18:B4', 'Chengdu Quanjing Intelligent Technology Co.,Ltd', 'MA-L', 'QuanjingInte', NULL, '2026-05-07', 'Building A2, Chi Yuen Technology Park, 1001 College Avenue, Nanshan District, Shenzhen,P.R.C. Shenzhen Guangdong CN 518000 ', 'IEEE+Wireshark', 'Chengdu Quanjing Intelligent Technology Co.,Ltd', 'current', NULL, NULL);
+
+-- Batch 49 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('70:23:93', 'Polytech A/S', 'MA-L', 'Polytech', NULL, '2012-05-24', 'Thalkirchner Str. 210, Geb. 6 81371 München  DE    0 ', 'IEEE+Wireshark+Nmap', 'Polytech A/S', 'current', NULL, 'fos4X GmbH | Polytech A/S'),
   ('E4:C0:E2', 'Sagemcom', 'MA-L', 'SagemcomBroa', 'Router', '2021-07-22', '4 Allée des Messageries Bois Colombes FR 92270', 'IEEE+Wireshark+Nmap', 'Sagemcom Broadband SAS', 'current', NULL, NULL),
   ('64:FD:96', 'Sagemcom', 'MA-L', 'SagemcomBroa', 'Router', '2022-02-11', '4 Allée des Messageries Bois Colombes FR 92270', 'IEEE+Wireshark+Nmap', 'Sagemcom Broadband SAS', 'current', NULL, NULL),
@@ -24164,10 +24188,7 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('6C:68:8A', 'Amazon', 'MA-L', 'AmazonTechno', 'Smart Home', '2026-05-14', 'P.O Box 8102  Reno NV US 89507', 'IEEE+Wireshark', 'Amazon Technologies Inc.', 'current', NULL, NULL),
   ('00:05:21', 'Schneider Electric', 'MA-L', 'SchneiderEle', 'Industrial', '2001-02-02', '35 Rue Joseph Monier Rueil-Malmaison  CA 92500', 'IEEE+Wireshark+Nmap', 'Schneider Electric', 'current', NULL, 'Control Microsystems | Schneider Electric'),
   ('C4:42:68', 'Crestron', 'MA-L', 'CrestronElec', 'Audio', '2020-01-25', '88 Ramland Road Orangeburg NJ US 10962', 'IEEE+Wireshark+Nmap', 'CRESTRON ELECTRONICS, INC.', 'current', NULL, NULL),
-  ('FC:B9:48', 'McScience Inc.', 'MA-L', 'McScience', 'Industrial', '2026-05-14', 'B-1102, Digital Empire Bldg. 1556-16 Deogyeong Blvd., Yeongtong Suwon  KR 16690 ', 'IEEE+Wireshark', 'McScience Inc.', 'current', NULL, NULL);
-
--- Batch 49 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('FC:B9:48', 'McScience Inc.', 'MA-L', 'McScience', 'Industrial', '2026-05-14', 'B-1102, Digital Empire Bldg. 1556-16 Deogyeong Blvd., Yeongtong Suwon  KR 16690 ', 'IEEE+Wireshark', 'McScience Inc.', 'current', NULL, NULL),
   ('44:1D:E5', 'XCENA Inc.', 'MA-L', 'XCENA', NULL, '2026-05-14', '8F, 20, Pangyoyeok-ro 241 beon-gil, Bundang-gu Seongnam-si Gyeonggi-do KR 13494 ', 'IEEE+Wireshark', 'XCENA Inc.', 'current', NULL, NULL),
   ('58:F6:58', 'Edifier International', 'MA-L', 'EdifierInter', 'Audio', '2026-05-14', 'Suit 2207, 22nd floor, Tower II, Lippo centre, 89 Queensway Hong Kong  CN 070 ', 'IEEE+Wireshark', 'Edifier International', 'current', NULL, NULL),
   ('E0:D2:39', 'TECHNOLID, LLC', 'MA-L', 'Technolid', NULL, '2026-05-14', 'Nobelya, 7 Moscow  RU 121205 ', 'IEEE+Wireshark', 'TECHNOLID, LLC', 'current', NULL, NULL),
@@ -24351,78 +24372,77 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('74:78:DE', 'vivo', 'MA-L', 'vivoMobileCo', 'Phone', '2026-07-14', 'No.1, vivo Road, Chang''an Dongguan Guangdong CN 523860 ', 'IEEE+Wireshark', 'vivo Mobile Communication Co., Ltd.', 'current', NULL, NULL),
   ('A4:D9:C6', 'Airpro Technology Ltd', 'MA-L', 'AirproTechno', NULL, '2026-07-09', '824 Shepherd Place Milton ON CA L9T6L8', 'IEEE+Wireshark', 'Airpro Technology Ltd', 'current', NULL, NULL),
   ('7C:19:E3', 'Google', 'MA-L', 'Google', 'Router', '2026-07-13', '1600 Amphitheatre Parkway Mountain View CA US 94043', 'IEEE+Wireshark', 'Google, Inc.', 'current', NULL, NULL),
-  ('84:FC:14', 'SHENZHEN BILIAN', 'MA-L', 'BilianElectr', NULL, '2025-10-16', 'Room 501, Building 3, No.32 Dafu Road, Zhangge Community, Fucheng Subdistrict, Longhua District, Shenzhen City Guangdong Province CN 518000 ', 'IEEE+Wireshark+Nmap', 'SHENZHEN BILIAN ELECTRONIC CO.，LTD', 'current', NULL, NULL),
-  ('14:0A:02', 'SHENZHEN BILIAN', 'MA-L', 'BilianElectr', NULL, '2026-02-28', 'Room 501, Building 3, No.32 Dafu Road, Zhangge Community, Fucheng Subdistrict, Longhua District, Shenzhen City Guangdong Province CN 518000 ', 'IEEE+Wireshark', 'SHENZHEN BILIAN ELECTRONIC CO.，LTD', 'current', NULL, NULL),
   ('FC:37:6D', 'SHENZHEN BILIAN', 'MA-L', 'BilianElectr', NULL, '2026-04-22', 'Room 501, Building 3, No.32 Dafu Road, Zhangge Community, Fucheng Subdistrict, Longhua District, Shenzhen City Guangdong Province CN 518000 ', 'IEEE+Wireshark', 'SHENZHEN BILIAN ELECTRONIC CO.，LTD', 'current', NULL, NULL),
   ('44:33:4C', 'SHENZHEN BILIAN', 'MA-L', 'BilianElectr', NULL, '2012-12-04', 'Room 501, Building 3, No.32 Dafu Road, Zhangge Community, Fucheng Subdistrict, Longhua District, Shenzhen City Guangdong Province CN 518000 ', 'IEEE+Wireshark+Nmap', 'SHENZHEN BILIAN ELECTRONIC CO.，LTD', 'current', NULL, 'Shenzhen Bilian electronic CO.,LTD | SHENZHEN BILIAN ELECTRONIC CO.，LTD'),
   ('AC:A2:13', 'SHENZHEN BILIAN', 'MA-L', 'BilianElectr', NULL, '2014-04-17', 'Room 501, Building 3, No.32 Dafu Road, Zhangge Community, Fucheng Subdistrict, Longhua District, Shenzhen City Guangdong Province CN 518000 ', 'IEEE+Wireshark+Nmap', 'SHENZHEN BILIAN ELECTRONIC CO.，LTD', 'current', NULL, 'Shenzhen Bilian electronic CO.,LTD | SHENZHEN BILIAN ELECTRONIC CO.，LTD'),
   ('3C:33:00', 'SHENZHEN BILIAN', 'MA-L', 'BilianElectr', NULL, '2015-10-02', 'Room 501, Building 3, No.32 Dafu Road, Zhangge Community, Fucheng Subdistrict, Longhua District, Shenzhen City Guangdong Province CN 518000 ', 'IEEE+Wireshark+Nmap', 'SHENZHEN BILIAN ELECTRONIC CO.，LTD', 'current', NULL, 'Shenzhen Bilian electronic CO.,LTD | SHENZHEN BILIAN ELECTRONIC CO.，LTD'),
   ('90:1F:94', 'TP-Link', 'MA-L', 'TPLink', 'Router', '2026-07-18', '10 Mauchly  Irvine CA US 92618', 'IEEE+Wireshark', 'TP-Link Systems Inc.', 'current', NULL, NULL),
-  ('14:6B:9C', 'SHENZHEN BILIAN', 'MA-L', 'BilianElectr', NULL, '2017-12-02', 'Room 501, Building 3, No.32 Dafu Road, Zhangge Community, Fucheng Subdistrict, Longhua District, Shenzhen City Guangdong Province CN 518000 ', 'IEEE+Wireshark+Nmap', 'SHENZHEN BILIAN ELECTRONIC CO.，LTD', 'current', NULL, 'SHENZHEN BILIAN ELECTRONIC CO.ï¼LTD | SHENZHEN BILIAN ELECTRONIC CO.，LTD'),
   ('74:EE:2A', 'SHENZHEN BILIAN', 'MA-L', 'BilianElectr', NULL, '2019-03-01', 'Room 501, Building 3, No.32 Dafu Road, Zhangge Community, Fucheng Subdistrict, Longhua District, Shenzhen City Guangdong Province CN 518000 ', 'IEEE+Wireshark+Nmap', 'SHENZHEN BILIAN ELECTRONIC CO.，LTD', 'current', NULL, NULL),
   ('7C:A7:B0', 'SHENZHEN BILIAN', 'MA-L', 'BilianElectr', NULL, '2019-08-21', 'Room 501, Building 3, No.32 Dafu Road, Zhangge Community, Fucheng Subdistrict, Longhua District, Shenzhen City Guangdong Province CN 518000 ', 'IEEE+Wireshark+Nmap', 'SHENZHEN BILIAN ELECTRONIC CO.，LTD', 'current', NULL, NULL),
   ('0C:CF:89', 'SHENZHEN BILIAN', 'MA-L', 'BilianElectr', NULL, '2020-12-09', 'Room 501, Building 3, No.32 Dafu Road, Zhangge Community, Fucheng Subdistrict, Longhua District, Shenzhen City Guangdong Province CN 518000 ', 'IEEE+Wireshark+Nmap', 'SHENZHEN BILIAN ELECTRONIC CO.，LTD', 'current', NULL, NULL),
   ('F0:C8:14', 'SHENZHEN BILIAN', 'MA-L', 'BilianElectr', NULL, '2021-03-30', 'Room 501, Building 3, No.32 Dafu Road, Zhangge Community, Fucheng Subdistrict, Longhua District, Shenzhen City Guangdong Province CN 518000 ', 'IEEE+Wireshark+Nmap', 'SHENZHEN BILIAN ELECTRONIC CO.，LTD', 'current', NULL, NULL),
+  ('C4:3C:B0', 'SHENZHEN BILIAN', 'MA-L', 'BilianElectr', NULL, '2022-04-02', 'Room 501, Building 3, No.32 Dafu Road, Zhangge Community, Fucheng Subdistrict, Longhua District, Shenzhen City Guangdong Province CN 518000 ', 'IEEE+Wireshark+Nmap', 'SHENZHEN BILIAN ELECTRONIC CO.，LTD', 'current', NULL, NULL),
   ('C4:3A:A5', 'AzureWave', 'MA-L', 'AzureWaveTec', NULL, '2026-07-20', '8F., No. 94, Baozhong Rd. New Taipei City Taiwan TW 231 ', 'IEEE+Wireshark', 'AzureWave Technology Inc.', 'current', NULL, NULL),
   ('68:58:92', 'NXP Semiconductors', 'MA-L', 'NXPSemicondu', 'IoT', '2026-07-20', 'No. 10, Jing 5th Rd., Nanzi Dist., Kaohsiung City 811643, Taiwan Nanzi Dist. Kaohsiung TW 811643 ', 'IEEE+Wireshark', 'NXP Semiconductors Taiwan Ltd.', 'current', NULL, NULL),
-  ('C4:3C:B0', 'SHENZHEN BILIAN', 'MA-L', 'BilianElectr', NULL, '2022-04-02', 'Room 501, Building 3, No.32 Dafu Road, Zhangge Community, Fucheng Subdistrict, Longhua District, Shenzhen City Guangdong Province CN 518000 ', 'IEEE+Wireshark+Nmap', 'SHENZHEN BILIAN ELECTRONIC CO.，LTD', 'current', NULL, NULL),
+  ('84:FC:14', 'SHENZHEN BILIAN', 'MA-L', 'BilianElectr', NULL, '2025-10-16', 'Room 501, Building 3, No.32 Dafu Road, Zhangge Community, Fucheng Subdistrict, Longhua District, Shenzhen City Guangdong Province CN 518000 ', 'IEEE+Wireshark+Nmap', 'SHENZHEN BILIAN ELECTRONIC CO.，LTD', 'current', NULL, NULL),
+  ('14:0A:02', 'SHENZHEN BILIAN', 'MA-L', 'BilianElectr', NULL, '2026-02-28', 'Room 501, Building 3, No.32 Dafu Road, Zhangge Community, Fucheng Subdistrict, Longhua District, Shenzhen City Guangdong Province CN 518000 ', 'IEEE+Wireshark', 'SHENZHEN BILIAN ELECTRONIC CO.，LTD', 'current', NULL, NULL),
+  ('14:6B:9C', 'SHENZHEN BILIAN', 'MA-L', 'BilianElectr', NULL, '2017-12-02', 'Room 501, Building 3, No.32 Dafu Road, Zhangge Community, Fucheng Subdistrict, Longhua District, Shenzhen City Guangdong Province CN 518000 ', 'IEEE+Wireshark+Nmap', 'SHENZHEN BILIAN ELECTRONIC CO.，LTD', 'current', NULL, 'SHENZHEN BILIAN ELECTRONIC CO.ï¼LTD | SHENZHEN BILIAN ELECTRONIC CO.，LTD'),
   ('98:08:18', 'AltoBeam', 'MA-L', 'AltoBeam', NULL, '2026-07-18', 'B808, Tsinghua Tongfang Hi-Tech Plaza, Haidian Beijing Beijing CN 100083 ', 'IEEE+Wireshark', 'AltoBeam Inc.', 'current', NULL, NULL),
-  ('F0:DB:30', 'Verge.io', 'MA-L', 'Vergeio', NULL, '2011-04-08', '1750 S. Telegraph Road Bloomfield Twp. MI US 48302', 'IEEE+Wireshark+Nmap', 'Verge.io', 'current', NULL, 'Yottabyte | Verge.io'),
-  ('CC:21:9D', 'Shenzhen Wangliantong Intelligent Technology Co.,Lte', 'MA-L', 'Wangliantong', NULL, '2026-07-23', 'Building B4, Haosan No.1 Industrial Zone, Nanpu Road, Xinqiao Subdistrict, Bao''an District, Shenzhen City ShenZhen GuangDong CN 518000 ', 'IEEE+Wireshark', 'Shenzhen Wangliantong Intelligent Technology Co.,Lte', 'current', NULL, NULL),
   ('50:7C:90', 'Zepp Health (Huami / Amazfit)', 'MA-L', 'HuamiInforma', 'Wearable', '2026-07-24', '401, Building B, Phase II, Science and Technology Building, No. 1057 Nanhai Avenue, Shekou, Yanshan Community, Zhaoshang Street, Nanshan District Shenzhen CN 51867 ', 'IEEE+Wireshark', 'Huami (Shenzhen) Information Technology Co., Ltd', 'current', NULL, NULL),
-  ('AC:F8:96', 'eero', 'MA-L', 'eero', 'Router', '2026-07-27', '660 3rd Street  San Francisco CA US 94107', 'IEEE+Wireshark', 'eero inc.', 'current', NULL, NULL),
+  ('CC:21:9D', 'Shenzhen Wangliantong Intelligent Technology Co.,Lte', 'MA-L', 'Wangliantong', NULL, '2026-07-23', 'Building B4, Haosan No.1 Industrial Zone, Nanpu Road, Xinqiao Subdistrict, Bao''an District, Shenzhen City ShenZhen GuangDong CN 518000 ', 'IEEE+Wireshark', 'Shenzhen Wangliantong Intelligent Technology Co.,Lte', 'current', NULL, NULL),
   ('94:5D:BF', 'Nokia Solutions and Networks India Private Limited', 'MA-L', 'NokiaSolutio', NULL, '2026-07-25', 'Plot 45, Fathima Nagar, Nemilicherry Chennai Tamilnadu IN 600044 ', 'IEEE+Wireshark', 'Nokia Solutions and Networks India Private Limited', 'current', NULL, NULL),
   ('20:2C:05', 'Dahua', 'MA-L', 'ZhejiangDahu', 'Camera', '2026-07-25', 'No.28, Dongqiao Road, Dongzhou Street, Fuyang District, Hangzhou, P.R. China HANGZHOU  CN 311400 ', 'IEEE+Wireshark', 'ZHEJIANG DAHUA ZHILIAN CO.,LTD', 'current', NULL, NULL),
   ('28:C0:39', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2026-07-24', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
-  ('F0:EC:80', 'Zero Boundary Singularity Technology(Shenzhen)', 'MA-L', 'ZeroBoundary', NULL, '2026-07-30', 'Room 1605,Bay Area Industrial Investment Buiding,No.2100 Harxiu Road,Haibin Community,Xin''an Street,Bao''an Distrit,Shenzhen,GuangdongProvince,P.R.China Shenzhen Guangdong CN 518000 ', 'IEEE+Wireshark', 'Zero Boundary Singularity Technology(Shenzhen)', 'current', NULL, NULL),
-  ('18:B4:FE', 'Tozed Kangwei Tech Co., Ltd', 'MA-L', 'TozedKangwei', 'Router', '2026-07-30', 'Room 1301, NO. 37 Jinlong , Nansha Street, Xiangjiang Financial Business Center, Nansha District Guangzhou Guangdong CN 511458 ', 'IEEE+Wireshark', 'Tozed Kangwei Tech Co., Ltd', 'current', NULL, NULL),
+  ('F0:DB:30', 'Verge.io', 'MA-L', 'Vergeio', NULL, '2011-04-08', '1750 S. Telegraph Road Bloomfield Twp. MI US 48302', 'IEEE+Wireshark+Nmap', 'Verge.io', 'current', NULL, 'Yottabyte | Verge.io'),
   ('D4:E1:3C', 'Mellanox Technologies', 'MA-L', 'MellanoxTech', 'Switch', '2026-07-28', '350 Oakmead Parkway, Suite 100   Sunnyvale CA US 94085 ', 'IEEE+Wireshark', 'Mellanox Technologies, Inc.', 'current', NULL, NULL),
+  ('AC:F8:96', 'eero', 'MA-L', 'eero', 'Router', '2026-07-27', '660 3rd Street  San Francisco CA US 94107', 'IEEE+Wireshark', 'eero inc.', 'current', NULL, NULL),
   ('04:CE:D8', 'NXP Semiconductors', 'MA-L', 'NXPSemicondu', 'IoT', '2026-07-29', 'Beiersdorfstraße 12 Hamburg Hamburg DE 22529', 'IEEE+Wireshark', 'NXP Semiconductors Germany GmbH', 'current', NULL, NULL),
   ('48:3F:72', 'Samsung Electronics', 'MA-L', 'SamsungElect', 'Phone', '2026-07-29', '#94-1, Imsoo-Dong Gumi Gyeongbuk KR 730-350 ', 'IEEE+Wireshark', 'Samsung Electronics Co.,Ltd', 'current', NULL, NULL),
   ('F8:C3:62', 'Silicon Labs', 'MA-L', 'SiliconLabor', NULL, '2026-07-29', '400 West Cesar Chavez Austin TX US 78701', 'IEEE+Wireshark', 'Silicon Laboratories', 'current', NULL, NULL),
   ('60:D1:78', 'Cisco', 'MA-L', 'Cisco', 'Access Point', '2026-07-29', '80 West Tasman Drive San Jose CA US 94568', 'IEEE+Wireshark', 'Cisco Systems, Inc', 'current', NULL, NULL),
+  ('40:2A:6C', 'Zhejiang Hyxi Technology Co.,Ltd.', 'MA-L', 'ZhejiangHyxi', 'Smart Home', '2026-07-31', 'Room 216,Area A,Building 1,No.57,Jianger Road,Changhe street,Binjiang District,Hangzhou City HANGZHOU ZHEJIANG CN 310052 ', 'IEEE+Wireshark', 'Zhejiang Hyxi Technology Co.,Ltd.', 'current', NULL, NULL),
+  ('F4:03:93', 'Nanjing Qinheng Microelectronics Co., Ltd.', 'MA-L', 'NanjingQinhe', NULL, '2026-07-31', 'No.18, Ningshuang Road  Nanjing Jiangsu CN 210012 ', 'IEEE+Wireshark', 'Nanjing Qinheng Microelectronics Co., Ltd.', 'current', NULL, NULL),
+  ('F0:EC:80', 'Zero Boundary Singularity Technology(Shenzhen)', 'MA-L', 'ZeroBoundary', NULL, '2026-07-30', 'Room 1605,Bay Area Industrial Investment Buiding,No.2100 Harxiu Road,Haibin Community,Xin''an Street,Bao''an Distrit,Shenzhen,GuangdongProvince,P.R.China Shenzhen Guangdong CN 518000 ', 'IEEE+Wireshark', 'Zero Boundary Singularity Technology(Shenzhen)', 'current', NULL, NULL),
+  ('18:B4:FE', 'Tozed Kangwei Tech Co., Ltd', 'MA-L', 'TozedKangwei', 'Router', '2026-07-30', 'Room 1301, NO. 37 Jinlong , Nansha Street, Xiangjiang Financial Business Center, Nansha District Guangzhou Guangdong CN 511458 ', 'IEEE+Wireshark', 'Tozed Kangwei Tech Co., Ltd', 'current', NULL, NULL),
+  ('E8:15:FE', 'New H3C Technologies Co., Ltd', 'MA-L', 'NewH3CTechno', 'Access Point', '2026-07-31', '466 Changhe Road, Binjiang District Hangzhou Zhejiang CN 310052 ', 'IEEE+Wireshark', 'New H3C Technologies Co., Ltd', 'current', NULL, NULL),
+  ('A8:D6:D9', 'Foxconn (Hon Hai)', 'MA-L', 'CloudNetwork', NULL, '2026-07-31', 'B22 Building,NO.51 Tongle Road, Shajing Town, Jiangnan District, Nanning, Guangxi Province, China Nanning Guangxi CN 530007 ', 'IEEE+Wireshark', 'CLOUD NETWORK TECHNOLOGY SINGAPORE PTE. LTD.', 'current', NULL, NULL),
+  ('7C:4D:4A', 'Zhiyue Xingchen(shanghai) Intelligent Terminal Co.,Ltd.', 'MA-L', 'ZhiyueXingch', NULL, '2026-08-01', 'Room 101 and 102, Building 25, No. 1388 Zhangdong Road, China (Shanghai) Pilot Free Trade Zone shanghai shanghai CN 201210 ', 'IEEE+Wireshark', 'Zhiyue Xingchen(shanghai) Intelligent Terminal Co.,Ltd.', 'current', NULL, NULL),
+  ('E4:63:FE', 'FUJIAN STAR-NET COMMUNICATION CO.,LTD', 'MA-L', 'FujianStarNe', NULL, '2026-08-01', '19-22# Building, Star-net Science Plaza, Juyuanzhou, FUZHOU FUJIAN CN 350002 ', 'IEEE+Wireshark', 'FUJIAN STAR-NET COMMUNICATION CO.,LTD', 'current', NULL, NULL),
+  ('10:C5:FA', 'Zyxel', 'MA-L', 'ZyxelCommuni', 'Router', '2026-07-31', 'No. 6 Innovation Road II, Science Park Hsichu Taiwan TW 300 ', 'IEEE+Wireshark', 'Zyxel Communications Corporation', 'current', NULL, NULL),
+  ('CC:91:5B', 'Huawei', 'MA-L', 'HuaweiDevice', 'Phone', '2026-07-31', 'No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 ', 'IEEE+Wireshark', 'Huawei Device Co., Ltd.', 'current', NULL, NULL),
+  ('B4:6F:78', 'Accton Technology Corp.', 'MA-L', 'AcctonTechno', 'Switch', '2026-08-03', 'No.1, Creation Road 3, Hsinchu Science Park, Hsinchu  TW 30077 ', 'IEEE+Wireshark', 'ACCTON TECHNOLOGY CORPORATION', 'current', NULL, NULL),
   ('64:C7:F1', 'Premier-D LLC', 'MA-L', 'PremierD', NULL, '2026-07-30', 'SHABOLOVKA STREET, 19, ROOM. 1/1 Moscow  RU 119049 ', 'IEEE+Wireshark', 'Premier-D LLC', 'current', NULL, NULL),
   ('74:5E:B4', 'YOKOWO CO., LTD.', 'MA-L', 'Yokowo', NULL, '2026-08-04', '5-11, Takinogawa 7-Chome Kita-ku Tokyo JP 114-8515 ', 'IEEE+Wireshark', 'YOKOWO CO., LTD.', 'current', NULL, NULL),
   ('F4:08:55', 'Qingdao Haier Technology Co.,Ltd', 'MA-L', 'QingdaoHaier', 'Appliance', '2026-08-04', 'Building C01,Haier Information Park,No.1 Haier Road Qingdao  CN 266101 ', 'IEEE+Wireshark', 'Qingdao Haier Technology Co.Ltd', 'current', NULL, NULL),
   ('64:D6:08', 'Shenzhen Ailyworld Technology Co.,Ltd.', 'MA-L', 'AilyworldTec', NULL, '2026-08-04', 'Room 2112, 21/F, South Tower, Tongye Mansion, No.7008 North Ring Boulevard, Meijing Community, Meilin Sub-district, Futian District, Shenzhen, Guangdong, China Shenzhen Guangdong CN 518101 ', 'IEEE+Wireshark', 'Shenzhen Ailyworld Technology Co.,Ltd.', 'current', NULL, NULL),
   ('D0:EB:1A', 'Siemens AG', 'MA-L', 'Siemens', 'Industrial', '2026-08-04', 'Frauenauracher Str.80 Erlangen  DE 91056', 'IEEE+Wireshark', 'Siemens AG', 'current', NULL, NULL),
-  ('40:2A:6C', 'Zhejiang Hyxi Technology Co.,Ltd.', 'MA-L', 'ZhejiangHyxi', 'Smart Home', '2026-07-31', 'Room 216,Area A,Building 1,No.57,Jianger Road,Changhe street,Binjiang District,Hangzhou City HANGZHOU ZHEJIANG CN 310052 ', 'IEEE+Wireshark', 'Zhejiang Hyxi Technology Co.,Ltd.', 'current', NULL, NULL),
-  ('F4:03:93', 'Nanjing Qinheng Microelectronics Co., Ltd.', 'MA-L', 'NanjingQinhe', NULL, '2026-07-31', 'No.18, Ningshuang Road  Nanjing Jiangsu CN 210012 ', 'IEEE+Wireshark', 'Nanjing Qinheng Microelectronics Co., Ltd.', 'current', NULL, NULL),
-  ('7C:4D:4A', 'Zhiyue Xingchen(shanghai) Intelligent Terminal Co.,Ltd.', 'MA-L', 'ZhiyueXingch', NULL, '2026-08-01', 'Room 101 and 102, Building 25, No. 1388 Zhangdong Road, China (Shanghai) Pilot Free Trade Zone shanghai shanghai CN 201210 ', 'IEEE+Wireshark', 'Zhiyue Xingchen(shanghai) Intelligent Terminal Co.,Ltd.', 'current', NULL, NULL),
-  ('A8:D6:D9', 'Foxconn (Hon Hai)', 'MA-L', 'CloudNetwork', NULL, '2026-07-31', 'B22 Building,NO.51 Tongle Road, Shajing Town, Jiangnan District, Nanning, Guangxi Province, China Nanning Guangxi CN 530007 ', 'IEEE+Wireshark', 'CLOUD NETWORK TECHNOLOGY SINGAPORE PTE. LTD.', 'current', NULL, NULL),
-  ('E4:63:FE', 'FUJIAN STAR-NET COMMUNICATION CO.,LTD', 'MA-L', 'FujianStarNe', NULL, '2026-08-01', '19-22# Building, Star-net Science Plaza, Juyuanzhou, FUZHOU FUJIAN CN 350002 ', 'IEEE+Wireshark', 'FUJIAN STAR-NET COMMUNICATION CO.,LTD', 'current', NULL, NULL),
-  ('E8:15:FE', 'New H3C Technologies Co., Ltd', 'MA-L', 'NewH3CTechno', 'Access Point', '2026-07-31', '466 Changhe Road, Binjiang District Hangzhou Zhejiang CN 310052 ', 'IEEE+Wireshark', 'New H3C Technologies Co., Ltd', 'current', NULL, NULL),
-  ('10:C5:FA', 'Zyxel', 'MA-L', 'ZyxelCommuni', 'Router', '2026-07-31', 'No. 6 Innovation Road II, Science Park Hsichu Taiwan TW 300 ', 'IEEE+Wireshark', 'Zyxel Communications Corporation', 'current', NULL, NULL),
-  ('CC:91:5B', 'Huawei', 'MA-L', 'HuaweiDevice', 'Phone', '2026-07-31', 'No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 ', 'IEEE+Wireshark', 'Huawei Device Co., Ltd.', 'current', NULL, NULL),
-  ('B4:6F:78', 'Accton Technology Corp.', 'MA-L', 'AcctonTechno', 'Switch', '2026-08-03', 'No.1, Creation Road 3, Hsinchu Science Park, Hsinchu  TW 30077 ', 'IEEE+Wireshark', 'ACCTON TECHNOLOGY CORPORATION', 'current', NULL, NULL),
   ('20:74:DD', 'eero', 'MA-L', 'eero', 'Router', '2026-08-11', '660 3rd Street  San Francisco CA US 94107', 'IEEE+Wireshark', 'eero inc.', 'current', NULL, NULL),
   ('F0:F9:5D', 'Aditya Infotech Ltd.', 'MA-L', 'AdityaInfote', 'Camera', '2026-08-07', 'Khemka Square, A-12, Sector-4, Noida Uttar Pradesh IN 201301 ', 'IEEE+Wireshark', 'Aditya Infotech Ltd.', 'current', NULL, NULL),
   ('EC:33:CC', 'HPE Aruba Networking', 'MA-L', 'HewlettPacka', 'Access Point', '2026-08-08', '6280 America Center Dr San Jose CA US 95002', 'IEEE+Wireshark', 'Hewlett Packard Enterprise', 'current', NULL, NULL),
   ('44:22:BE', 'rescuetrack GmbH', 'MA-L', 'rescuetrack', NULL, '2026-08-13', 'Gerhard-Kindler-Str. 17 Reutlingen Baden-Wuerttemberg DE 72770', 'IEEE+Wireshark', 'rescuetrack GmbH', 'current', NULL, NULL),
-  ('08:98:EF', 'Shenzhen Taichi Technology Limited', 'MA-L', 'TaichiTechno', NULL, '2026-08-18', 'A1710, Nanshan Cloud Technology Building, Vanke Cloud City, Liuxin Third Street, Xili Community, Xili Street, Nanshan District,  Shenzhen Guangdong Province CN 518000 ', 'IEEE+Wireshark', 'Shenzhen Taichi Technology Limited', 'current', NULL, NULL),
+  ('18:F0:55', 'Nanjing Qinheng Microelectronics Co., Ltd.', 'MA-L', 'NanjingQinhe', NULL, '2026-08-15', 'No.18, Ningshuang Road  Nanjing Jiangsu CN 210012 ', 'IEEE+Wireshark', 'Nanjing Qinheng Microelectronics Co., Ltd.', 'current', NULL, NULL),
   ('38:F2:5D', 'EZVIZ', 'MA-L', 'EzvizSoftwar', 'Camera', '2026-08-15', '17th Floor, Building D, No.188 Qizhi East Stree, Xixing Subdistrict, Binjiang District Hangzhou Zhejiang CN 310051 ', 'IEEE+Wireshark', 'Hangzhou Ezviz Software Co.,Ltd.', 'current', NULL, NULL),
-  ('54:08:F1', 'SHENZHENLINGDECHUANGTECHNOLOGY CO.,LTD', 'MA-L', 'Shenzhenling', NULL, '2026-08-19', '706, Building A, Ruziniu Building Bantian Street, Longgang District Shenzhen,China Shenzhen,China Guangdong CN 518129 ', 'IEEE+Wireshark', 'SHENZHENLINGDECHUANGTECHNOLOGY CO.,LTD', 'current', NULL, NULL),
-  ('50:BA:84', 'Cisco', 'MA-L', 'Cisco', 'Access Point', '2026-08-14', '80 West Tasman Drive San Jose  CA US 94568', 'IEEE+Wireshark', 'Cisco Systems, Inc', 'current', NULL, NULL),
+  ('08:98:EF', 'Shenzhen Taichi Technology Limited', 'MA-L', 'TaichiTechno', NULL, '2026-08-18', 'A1710, Nanshan Cloud Technology Building, Vanke Cloud City, Liuxin Third Street, Xili Community, Xili Street, Nanshan District,  Shenzhen Guangdong Province CN 518000 ', 'IEEE+Wireshark', 'Shenzhen Taichi Technology Limited', 'current', NULL, NULL),
   ('FC:21:20', 'Cisco', 'MA-L', 'Cisco', 'Access Point', '2026-08-14', '80 West Tasman Drive San Jose  CA US 94568', 'IEEE+Wireshark', 'Cisco Systems, Inc', 'current', NULL, NULL),
   ('A4:2D:F1', 'Lenovo / Motorola Mobility', 'MA-L', 'MotorolaMobi', 'Phone', '2026-08-14', '222 West Merchandise Mart Plaza Chicago IL US 60654', 'IEEE+Wireshark', 'Motorola Mobility LLC, a Lenovo Company', 'current', NULL, NULL),
-  ('18:F0:55', 'Nanjing Qinheng Microelectronics Co., Ltd.', 'MA-L', 'NanjingQinhe', NULL, '2026-08-15', 'No.18, Ningshuang Road  Nanjing Jiangsu CN 210012 ', 'IEEE+Wireshark', 'Nanjing Qinheng Microelectronics Co., Ltd.', 'current', NULL, NULL),
+  ('54:08:F1', 'SHENZHENLINGDECHUANGTECHNOLOGY CO.,LTD', 'MA-L', 'Shenzhenling', NULL, '2026-08-19', '706, Building A, Ruziniu Building Bantian Street, Longgang District Shenzhen,China Shenzhen,China Guangdong CN 518129 ', 'IEEE+Wireshark', 'SHENZHENLINGDECHUANGTECHNOLOGY CO.,LTD', 'current', NULL, NULL),
   ('38:85:BB', 'Commodore International Corporation', 'MA-L', 'CommodoreInt', NULL, '2026-08-18', '8 The Green, Ste A Dover DE US 19901 ', 'IEEE+Wireshark', 'Commodore International Corporation', 'current', NULL, NULL),
   ('74:11:A0', 'Nokia', 'MA-L', 'Nokia', 'Router', '2026-08-15', '600 March Road Kanata Ontario CA K2K 2E6', 'IEEE+Wireshark', 'Nokia', 'current', NULL, NULL),
   ('40:E4:C6', 'Nokia', 'MA-L', 'Nokia', 'Router', '2026-08-15', '600 March Road Kanata Ontario CA K2K 2E6', 'IEEE+Wireshark', 'Nokia', 'current', NULL, NULL),
   ('9C:64:A1', 'Silicon Labs', 'MA-L', 'SiliconLabor', NULL, '2026-08-18', '400 West Cesar Chavez Austin TX US 78701', 'IEEE+Wireshark', 'Silicon Laboratories', 'current', NULL, NULL),
-  ('44:7B:30', 'Espressif', 'MA-L', 'Espressif', 'IoT', '2026-08-23', 'Vistra Corporate Services Centre, Wickhams Cay II Road Town Tortola VG VG1110 ', 'IEEE+Wireshark', 'Espressif Inc.', 'current', NULL, NULL),
-  ('74:75:63', 'Duke Manufacturing', 'MA-L', 'DukeManufact', 'Smart Home', '2026-08-23', '601 DUKE DR, Sedalia, MO, 65301 SEDALIA MO US 65301 ', 'IEEE+Wireshark', 'Duke Manufacturing', 'current', NULL, NULL),
+  ('50:BA:84', 'Cisco', 'MA-L', 'Cisco', 'Access Point', '2026-08-14', '80 West Tasman Drive San Jose  CA US 94568', 'IEEE+Wireshark', 'Cisco Systems, Inc', 'current', NULL, NULL),
   ('54:23:E3', 'Ruijie Networks', 'MA-L', 'RuijieNetwor', NULL, '2026-08-23', 'Building 19,Juyuanzhou Industrial Park, No.618 Jinshan Avenue, Cangshan District Fuzhou  CN 35000 ', 'IEEE+Wireshark', 'Ruijie Networks Co.,LTD', 'current', NULL, NULL),
   ('B0:B0:A1', 'Foxconn (Hon Hai)', 'MA-L', 'HonHaiPrecis', NULL, '2026-08-23', '66.Chung Shan RD, TU-CHENG Industrial , district new TAIPEI CITY,23678 , TAIWAN CHINA  TAIPEI 66.Chung Shan RD, TU-CHENG Industrial , district new TAIPEI  CN 33859 ', 'IEEE+Wireshark', 'Hon Hai Precision Industry Co.,LTD', 'current', NULL, NULL),
+  ('44:7B:30', 'Espressif', 'MA-L', 'Espressif', 'IoT', '2026-08-23', 'Vistra Corporate Services Centre, Wickhams Cay II Road Town Tortola VG VG1110 ', 'IEEE+Wireshark', 'Espressif Inc.', 'current', NULL, NULL),
   ('A0:E9:22', 'Optiemus Electronics Limited', 'MA-L', 'OptiemusElec', NULL, '2026-08-21', 'A-7, Sector-65 Noida Gautam Buddha Nagar IN 201309 ', 'IEEE+Wireshark', 'Optiemus Electronics Limited', 'current', NULL, NULL),
   ('B0:D5:87', 'silex technology', 'MA-L', 'silextechnol', NULL, '2026-08-21', '2-3-1 Hikaridai, Seika-cho, Souraku-gun Kyoto  JP 619-0237 ', 'IEEE+Wireshark', 'silex technology, Inc.', 'current', NULL, NULL),
   ('48:21:B8', 'Guangzhou V-Solution Telecommunication Technology Co.,Ltd.', 'MA-L', 'GuangzhouVSo', 'Modem', '2026-08-21', '13/F, Building 1, No.13 Bohua 4th Road,  Huangpu District Guangzhou Guangdong CN 510663 ', 'IEEE+Wireshark', 'Guangzhou V-Solution Telecommunication Technology Co.,Ltd.', 'current', NULL, NULL),
-  ('50:EE:B5', 'Texas Instruments', 'MA-L', 'TexasInstrum', 'IoT', '2026-08-20', '12500 TI Blvd Dallas TX US 75243', 'IEEE+Wireshark', 'Texas Instruments', 'current', NULL, NULL),
   ('D8:F0:2F', 'Texas Instruments', 'MA-L', 'TexasInstrum', 'IoT', '2026-08-20', '12500 TI Blvd Dallas TX US 75243', 'IEEE+Wireshark', 'Texas Instruments', 'current', NULL, NULL),
   ('D8:1B:F4', 'Texas Instruments', 'MA-L', 'TexasInstrum', 'IoT', '2026-08-20', '12500 TI Blvd Dallas TX US 75243', 'IEEE+Wireshark', 'Texas Instruments', 'current', NULL, NULL),
-  ('B0:A5:B3', 'HPE Aruba Networking', 'MA-L', 'HewlettPacka', 'Access Point', '2026-08-20', '6280 America Center Dr San Jose CA US 95002', 'IEEE+Wireshark', 'Hewlett Packard Enterprise', 'current', NULL, NULL),
   ('18:14:F4', 'Texas Instruments', 'MA-L', 'TexasInstrum', 'IoT', '2026-08-20', '12500 TI Blvd Dallas TX US 75243', 'IEEE+Wireshark', 'Texas Instruments', 'current', NULL, NULL),
-  ('A0:C7:73', 'Chipsea Technologies (Shenzhen) Corp.', 'MA-L', 'ChipseaTechn', NULL, '2026-08-29', '3 / F, Block A, Building 2, Shenzhen Bay Innovation Technology Center, No.3156 keyuan South Road, Yuehai Street, Nanshan District, Shenzhen Shenzhen Guangdong CN 518000 ', 'IEEE+Wireshark', 'Chipsea Technologies (Shenzhen) Corp.', 'current', NULL, NULL),
+  ('B0:A5:B3', 'HPE Aruba Networking', 'MA-L', 'HewlettPacka', 'Access Point', '2026-08-20', '6280 America Center Dr San Jose CA US 95002', 'IEEE+Wireshark', 'Hewlett Packard Enterprise', 'current', NULL, NULL),
+  ('74:75:63', 'Duke Manufacturing', 'MA-L', 'DukeManufact', 'Smart Home', '2026-08-23', '601 DUKE DR, Sedalia, MO, 65301 SEDALIA MO US 65301 ', 'IEEE+Wireshark', 'Duke Manufacturing', 'current', NULL, NULL),
+  ('50:EE:B5', 'Texas Instruments', 'MA-L', 'TexasInstrum', 'IoT', '2026-08-20', '12500 TI Blvd Dallas TX US 75243', 'IEEE+Wireshark', 'Texas Instruments', 'current', NULL, NULL),
   ('10:9A:93', 'Telink Semiconductor', 'MA-L', 'TelinkMicro', NULL, '2026-08-25', '2975 Scott Blvd #120 Santa Clara CA US 95054', 'IEEE+Wireshark', 'Telink Micro LLC', 'current', NULL, NULL),
   ('00:D9:8B', 'Hangzhou Huacheng Network Technology Co.,Ltd', 'MA-L', 'HuachengNetw', 'Camera', '2026-08-25', '13th Floor, Building 3, No. 582, Liye Road, Changhe Street, Binjiang District Hangzhou (Zhejiang) Pilot Free Trade Zone CN 311200 ', 'IEEE+Wireshark', 'Hangzhou Huacheng Network Technology Co.,Ltd', 'current', NULL, NULL),
   ('0C:B7:EC', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2026-08-25', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
@@ -24433,26 +24453,27 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('A4:38:28', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2026-08-25', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
   ('28:A9:AE', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2026-08-25', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
   ('A8:1C:36', 'SmartSens Technology (Shanghai) Co., Ltd.', 'MA-L', 'SmartSensTec', NULL, '2026-08-26', 'Building 8, Phase 4, Technology Oasis, No. 889 Tianlin Road, Minhang District Shanghai  CN 201101 ', 'IEEE+Wireshark', 'SmartSens Technology (Shanghai) Co., Ltd.', 'current', NULL, NULL),
+  ('E4:D3:98', 'Xiaomi', 'MA-L', 'XiaomiCommun', 'Phone', '2026-09-02', '#019, 9th Floor, Building 6, 33 Xi''erqi Middle Road Beijing Haidian District CN 100085 ', 'IEEE+Wireshark', 'Xiaomi Communications Co Ltd', 'current', NULL, NULL),
   ('54:BF:55', 'Juniper Networks', 'MA-L', 'JuniperNetwo', 'Router', '2026-08-31', '1133 Innovation Way Sunnyvale CA US 94089', 'IEEE+Wireshark', 'Juniper Networks', 'current', NULL, NULL),
   ('14:27:20', 'Bosch Rexroth AG', 'MA-L', 'BoschRexroth', 'Industrial', '2026-08-31', 'No 17 Longmen Road, Wujin Hi-tech Industrial Zone Changzhou Jiangsu CN 213164 ', 'IEEE+Wireshark', 'Bosch Rexroth (Changzhou) Co. Ltd.', 'current', NULL, NULL),
+  ('A0:C7:73', 'Chipsea Technologies (Shenzhen) Corp.', 'MA-L', 'ChipseaTechn', NULL, '2026-08-29', '3 / F, Block A, Building 2, Shenzhen Bay Innovation Technology Center, No.3156 keyuan South Road, Yuehai Street, Nanshan District, Shenzhen Shenzhen Guangdong CN 518000 ', 'IEEE+Wireshark', 'Chipsea Technologies (Shenzhen) Corp.', 'current', NULL, NULL),
   ('00:3E:C4', 'Huawei', 'MA-L', 'HuaweiDevice', 'Phone', '2026-09-01', 'No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 ', 'IEEE+Wireshark', 'Huawei Device Co., Ltd.', 'current', NULL, NULL),
   ('C4:21:55', 'Huawei', 'MA-L', 'HuaweiDevice', 'Phone', '2026-09-01', 'No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 ', 'IEEE+Wireshark', 'Huawei Device Co., Ltd.', 'current', NULL, NULL),
-  ('E4:D3:98', 'Xiaomi', 'MA-L', 'XiaomiCommun', 'Phone', '2026-09-02', '#019, 9th Floor, Building 6, 33 Xi''erqi Middle Road Beijing Haidian District CN 100085 ', 'IEEE+Wireshark', 'Xiaomi Communications Co Ltd', 'current', NULL, NULL),
   ('94:C9:F3', 'Bouffalo Lab', 'MA-L', 'BouffaloLab', NULL, '2026-09-01', '5F, Gongxiang Space, No.100 Tuanjie Road, Nanjing, China Nanjing Jiangsu CN 211800 ', 'IEEE+Wireshark', 'Bouffalo Lab (Nanjing) Co., Ltd.', 'current', NULL, NULL),
   ('48:22:1D', 'Bose', 'MA-L', 'Bose', 'Audio', '2026-08-31', 'The Mountain Framingham MA US 01701-9168', 'IEEE+Wireshark', 'Bose Corporation', 'current', NULL, NULL),
   ('E0:9E:2D', 'Nokia', 'MA-L', 'Nokia', 'Router', '2026-08-29', '600 March Road Kanata Ontario CA K2K 2E6', 'IEEE+Wireshark', 'Nokia', 'current', NULL, NULL),
   ('14:BA:A2', 'Extreme Networks', 'MA-L', 'ExtremeNetwo', 'Access Point', '2026-09-08', '2121 RDU Center Drive  Morrisville  US 27560', 'IEEE+Wireshark', 'Extreme Networks, Inc.', 'current', NULL, NULL),
   ('00:B5:C7', 'VusionGroup', 'MA-L', 'VusionGroup', 'IoT', '2026-09-08', 'Kalsdorfer Straße 12 Fernitz-Mellach Steiermark AT 8072', 'IEEE+Wireshark', 'VusionGroup', 'current', NULL, NULL),
-  ('14:BB:CC', 'Texas Instruments', 'MA-L', 'TexasInstrum', 'IoT', '2026-09-04', '12500 TI Blvd Dallas TX US 75243', 'IEEE+Wireshark', 'Texas Instruments', 'current', NULL, NULL),
-  ('60:46:D4', 'Texas Instruments', 'MA-L', 'TexasInstrum', 'IoT', '2026-09-04', '12500 TI Blvd Dallas TX US 75243', 'IEEE+Wireshark', 'Texas Instruments', 'current', NULL, NULL),
+  ('E8:B7:F0', 'NocTel', 'MA-L', 'NocTel', NULL, '2026-09-04', 'PO Box 35 Washougal WA US 98671', 'IEEE+Wireshark', 'NocTel', 'current', NULL, NULL),
   ('C0:B5:DD', 'Silicon Labs', 'MA-L', 'SiliconLabor', NULL, '2026-09-04', '400 West Cesar Chavez Austin TX US 78701', 'IEEE+Wireshark', 'Silicon Laboratories', 'current', NULL, NULL),
   ('E8:D8:1C', 'Quectel', 'MA-L', 'QuectelWirel', NULL, '2026-09-04', '7th Floor, Hongye Building, No.1801 Hongmei Road, Xuhui District Shanghai  CN 200233 ', 'IEEE+Wireshark', 'Quectel Wireless Solutions Co.,Ltd.', 'current', NULL, NULL),
-  ('E8:B7:F0', 'NocTel', 'MA-L', 'NocTel', NULL, '2026-09-04', 'PO Box 35 Washougal WA US 98671', 'IEEE+Wireshark', 'NocTel', 'current', NULL, NULL),
   ('D8:9D:13', 'Samsung Electronics', 'MA-L', 'SamsungElect', 'Phone', '2026-09-09', '#94-1, Imsoo-Dong Gumi Gyeongbuk KR 730-350 ', 'IEEE+Wireshark', 'Samsung Electronics Co.,Ltd', 'current', NULL, NULL),
+  ('10:DB:A2', 'Texas Instruments', 'MA-L', 'TexasInstrum', 'IoT', '2026-09-04', '12500 TI Blvd Dallas TX US 75243', 'IEEE+Wireshark', 'Texas Instruments', 'current', NULL, NULL),
+  ('14:BB:CC', 'Texas Instruments', 'MA-L', 'TexasInstrum', 'IoT', '2026-09-04', '12500 TI Blvd Dallas TX US 75243', 'IEEE+Wireshark', 'Texas Instruments', 'current', NULL, NULL),
+  ('60:46:D4', 'Texas Instruments', 'MA-L', 'TexasInstrum', 'IoT', '2026-09-04', '12500 TI Blvd Dallas TX US 75243', 'IEEE+Wireshark', 'Texas Instruments', 'current', NULL, NULL),
   ('C4:0E:B7', 'IoTronix Technologies Sdn. Bhd.', 'MA-L', 'IoTronixTech', NULL, '2026-09-11', 'No. 85A, Lintang Bayan Lepas 11, Bayan Lepas Industri Park, Phase IV. Bayan Lepas Penang MY 11900 ', 'IEEE+Wireshark', 'IoTronix Technologies Sdn. Bhd.', 'current', NULL, NULL),
   ('50:45:D7', 'Arista Networks', 'MA-L', 'AristaNetwor', 'Switch', '2026-09-12', '5453 Great America Parkway Santa Clara CA US 95054', 'IEEE+Wireshark', 'Arista Networks', 'current', NULL, NULL),
   ('B0:52:1F', 'Dyson', 'MA-L', 'Dyson', 'Smart Home', '2026-09-05', 'Tetbury Hill Malmesbury Wiltshire GB SN16 0RP', 'IEEE+Wireshark', 'Dyson Limited', 'current', NULL, NULL),
-  ('10:DB:A2', 'Texas Instruments', 'MA-L', 'TexasInstrum', 'IoT', '2026-09-04', '12500 TI Blvd Dallas TX US 75243', 'IEEE+Wireshark', 'Texas Instruments', 'current', NULL, NULL),
   ('EC:15:FE', 'Hangzhou Hikstorage Technology Co., Ltd.', 'MA-L', 'HikstorageTe', NULL, '2026-09-15', 'No.399 Danfeng Road, Binjiang District, Hangzhou  CN 310051 ', 'IEEE+Wireshark', 'Hangzhou Hikstorage Technology Co.,Ltd.', 'current', NULL, NULL),
   ('84:EC:14', 'Qingdao Goertek Horizons Technology Co.,LTD', 'MA-L', 'QingdaoGoert', NULL, '2026-09-18', 'Building 1 ,2, Qingdao Virtual Reality Industrial Park, No.159 Zhuzhou Road, Laoshan District, Qingdao, Shandong, P.R. China Qingdao  CN 266100 ', 'IEEE+Wireshark', 'Qingdao Goertek Horizons Technology Co.,LTD', 'current', NULL, NULL),
   ('14:92:AA', 'Earda Technologies', 'MA-L', 'EardaTechnol', NULL, '2026-09-17', 'Block A,Lianfeng Creative Park, #2 Jisheng Rd., Nansha District Guangzhou Guangdong CN 511455 ', 'IEEE+Wireshark', 'Earda Technologies co Ltd', 'current', NULL, NULL),
@@ -24461,65 +24482,65 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('38:EA:DD', 'Juniper Networks', 'MA-L', 'JuniperNetwo', 'Router', '2026-09-16', '1133 Innovation Way Sunnyvale CA US 94089', 'IEEE+Wireshark', 'Juniper Networks', 'current', NULL, NULL),
   ('54:05:46', 'Spintly, Inc.', 'MA-L', 'Spintly', 'Smart Home', '2026-09-12', '691 S Milpitas Blvd Suite 217 Milpitas CA US 95035', 'IEEE+Wireshark', 'Spintly Inc', 'current', NULL, NULL),
   ('A0:12:17', 'OPPO', 'MA-L', 'OppoMobileTe', 'Phone', '2026-09-22', 'NO.18 HAIBIN ROAD, DONG GUAN GUANG DONG CN 523860 ', 'IEEE+Wireshark', 'GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD', 'current', NULL, NULL),
-  ('58:2B:D3', 'Espressif', 'MA-L', 'Espressif', 'IoT', '2026-09-22', 'Vistra Corporate Services Centre, Wickhams Cay II Road Town Tortola VG VG1110 ', 'IEEE+Wireshark', 'Espressif Inc.', 'current', NULL, NULL),
   ('98:42:F5', 'Apple', 'MA-L', 'Apple', 'Phone', '2026-09-21', '1 Infinite Loop Cupertino CA US 95014', 'IEEE+Wireshark', 'Apple, Inc.', 'current', NULL, NULL),
   ('C4:EB:81', 'Apple', 'MA-L', 'Apple', 'Phone', '2026-09-21', '1 Infinite Loop Cupertino CA US 95014', 'IEEE+Wireshark', 'Apple, Inc.', 'current', NULL, NULL),
   ('30:A7:F5', 'Apple', 'MA-L', 'Apple', 'Phone', '2026-09-21', '1 Infinite Loop Cupertino CA US 95014', 'IEEE+Wireshark', 'Apple, Inc.', 'current', NULL, NULL),
   ('44:25:F4', 'Apple', 'MA-L', 'Apple', 'Phone', '2026-09-21', '1 Infinite Loop Cupertino CA US 95014', 'IEEE+Wireshark', 'Apple, Inc.', 'current', NULL, NULL),
+  ('58:2B:D3', 'Espressif', 'MA-L', 'Espressif', 'IoT', '2026-09-22', 'Vistra Corporate Services Centre, Wickhams Cay II Road Town Tortola VG VG1110 ', 'IEEE+Wireshark', 'Espressif Inc.', 'current', NULL, NULL),
   ('DC:01:79', 'SKY UK LIMITED', 'MA-L', 'SkyUk', 'Media Player', '2026-09-22', 'Grant Way Isleworth Middlesex GB TW7 5QD', 'IEEE+Wireshark', 'SKY UK LIMITED', 'current', NULL, NULL),
-  ('68:01:25', 'Amazon', 'MA-L', 'AmazonTechno', 'Smart Home', '2026-09-24', 'P.O Box 8102  Reno NV US 89507', 'IEEE+Wireshark', 'Amazon Technologies Inc.', 'current', NULL, NULL),
   ('C8:C9:19', 'Broadcom', 'MA-L', 'Broadcom', NULL, '2026-09-24', '15191 Alton Parkway Irvine CA US 92618', 'IEEE+Wireshark', 'Broadcom Limited', 'current', NULL, NULL),
   ('60:16:F3', 'Huaqin Technology Co.,Ltd', 'MA-L', 'HuaqinTechno', NULL, '2026-09-24', 'No.699, Lvke Road Shanghai Pudong New Area CN 201204 ', 'IEEE+Wireshark', 'Huaqin Technology Co., Ltd.', 'current', NULL, NULL),
   ('E4:3A:85', 'Cisco', 'MA-L', 'Cisco', 'Access Point', '2026-09-25', '80 West Tasman Drive San Jose  CA US 94568', 'IEEE+Wireshark', 'Cisco Systems, Inc', 'current', NULL, NULL),
   ('04:71:79', 'HPE Aruba Networking', 'MA-L', 'HewlettPacka', 'Access Point', '2026-09-25', '6280 America Center Dr San Jose CA US 95002', 'IEEE+Wireshark', 'Hewlett Packard Enterprise', 'current', NULL, NULL),
-  ('E4:15:A0', 'SCHRAML GmbH', 'MA-L', 'SCHRAML', NULL, '2026-09-26', 'Herxheimer Str. 7 Vagen Bavaria DE 83620', 'IEEE+Wireshark', 'SCHRAML GmbH', 'current', NULL, NULL),
   ('C8:EA:71', 'Espressif', 'MA-L', 'Espressif', 'IoT', '2026-09-26', 'Vistra Corporate Services Centre, Wickhams Cay II Road Town Tortola VG VG1110 ', 'IEEE+Wireshark', 'Espressif Inc.', 'current', NULL, NULL),
+  ('B4:56:F3', 'Westermo Network Technologies AB', 'MA-L', 'WestermoNetw', 'Industrial', '2026-09-26', 'Metallverksgatan 6 Vasteras  SE 721 30', 'IEEE+Wireshark', 'Westermo Network Technologies AB', 'current', NULL, NULL),
   ('F0:B7:15', 'Huawei', 'MA-L', 'HuaweiDevice', 'Phone', '2026-09-29', 'No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 ', 'IEEE+Wireshark', 'Huawei Device Co., Ltd.', 'current', NULL, NULL),
   ('2C:F0:6A', 'Huawei', 'MA-L', 'HuaweiDevice', 'Phone', '2026-09-29', 'No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 ', 'IEEE+Wireshark', 'Huawei Device Co., Ltd.', 'current', NULL, NULL),
   ('A8:D6:01', 'Huawei', 'MA-L', 'HuaweiDevice', 'Phone', '2026-09-29', 'No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 ', 'IEEE+Wireshark', 'Huawei Device Co., Ltd.', 'current', NULL, NULL),
-  ('BC:F9:F2', 'CJSC STC TEKO', 'MA-L', 'CjscStcTeko', NULL, '2019-10-05', '73 M. Gafuri Street Kazan Republic of Tatarstan RU 420108', 'IEEE+Wireshark+Nmap', 'CJSC "STC "TEKO"', 'current', NULL, 'TEKO | CJSC "STC "TEKO"'),
   ('00:E1:F8', 'BK Technologies.com', 'MA-L', 'BKTechnologi', 'IoT', '2026-09-26', '7100 Technology Drive  West Melbourne FL US 32904', 'IEEE+Wireshark', 'BK Technologies.com', 'current', NULL, NULL),
-  ('B4:56:F3', 'Westermo Network Technologies AB', 'MA-L', 'WestermoNetw', 'Industrial', '2026-09-26', 'Metallverksgatan 6 Vasteras  SE 721 30', 'IEEE+Wireshark', 'Westermo Network Technologies AB', 'current', NULL, NULL),
+  ('E4:15:A0', 'SCHRAML GmbH', 'MA-L', 'SCHRAML', NULL, '2026-09-26', 'Herxheimer Str. 7 Vagen Bavaria DE 83620', 'IEEE+Wireshark', 'SCHRAML GmbH', 'current', NULL, NULL),
+  ('BC:F9:F2', 'CJSC STC TEKO', 'MA-L', 'CjscStcTeko', NULL, '2019-10-05', '73 M. Gafuri Street Kazan Republic of Tatarstan RU 420108', 'IEEE+Wireshark+Nmap', 'CJSC "STC "TEKO"', 'current', NULL, 'TEKO | CJSC "STC "TEKO"'),
+  ('68:01:25', 'Amazon', 'MA-L', 'AmazonTechno', 'Smart Home', '2026-09-24', 'P.O Box 8102  Reno NV US 89507', 'IEEE+Wireshark', 'Amazon Technologies Inc.', 'current', NULL, NULL),
   ('BC:A9:D2', 'Quectel', 'MA-L', 'QuectelWirel', NULL, '2026-10-02', '7th Floor, Hongye Building, No.1801 Hongmei Road, Xuhui District Shanghai  CN 200233 ', 'IEEE+Wireshark', 'Quectel Wireless Solutions Co.,Ltd.', 'current', NULL, NULL),
   ('D4:9E:EC', 'TOPSUN (VIETNAM) COMPANY LIMITED', 'MA-L', 'Topsun', NULL, '2026-10-01', 'Lô CN 04, khu công nghiệp Đồng Văn IV, Phường Kim Thanh, Tỉnh Ninh Bình, Việt Nam NINH BÌNH PHƯỜNG KIM THANH VN 30100 ', 'IEEE+Wireshark', 'TOPSUN (VIETNAM) COMPANY LIMITED', 'current', NULL, NULL),
   ('48:32:BF', 'RINCOM TECH INDIA PRIVATE LIMITED', 'MA-L', 'RincomTechIn', NULL, '2026-10-01', 'INTEGRATED TEXTILE PARK,ICHHAPORE,BHATPORE HAJIRA ROAD SURAT -394510 Surat Gujarat IN 394510 ', 'IEEE+Wireshark', 'RINCOM TECH INDIA PRIVATE LIMITED', 'current', NULL, NULL),
-  ('B0:0B:E2', 'Xiaomi', 'MA-L', 'XiaomiCommun', 'Phone', '2026-10-02', '#019, 9th Floor, Building 6, 33 Xi''erqi Middle Road Beijing Haidian District CN 100085 ', 'IEEE+Wireshark', 'Xiaomi Communications Co Ltd', 'current', NULL, NULL),
-  ('88:67:70', 'Huizhou Desay SV Automotive Co., Ltd.', 'MA-L', 'HuizhouDesay', 'Automotive', '2026-10-02', 'Hechang 5th Road West, Zhongkai National Hi-tech Industrial Development Zone Huizhou Guangdong CN 516006 ', 'IEEE+Wireshark', 'Huizhou Desay SV Automotive Co.,ltd', 'current', NULL, NULL),
+  ('60:A6:14', 'Mellanox Technologies', 'MA-L', 'MellanoxTech', 'Switch', '2026-10-05', '350 Oakmead Parkway, Suite 100   Sunnyvale CA US 94085 ', 'IEEE+Wireshark', 'Mellanox Technologies, Inc.', 'current', NULL, NULL),
+  ('40:FD:A5', 'Mellanox Technologies', 'MA-L', 'MellanoxTech', 'Switch', '2026-10-05', '350 Oakmead Parkway, Suite 100   Sunnyvale CA US 94085 ', 'IEEE+Wireshark', 'Mellanox Technologies, Inc.', 'current', NULL, NULL),
   ('DC:39:FD', 'Extreme Networks', 'MA-L', 'ExtremeNetwo', 'Access Point', '2026-10-01', '2121 RDU Center Drive  Morrisville NC US 27560', 'IEEE+Wireshark', 'Extreme Networks, Inc.', 'current', NULL, NULL),
   ('64:CB:A0', 'Extreme Networks', 'MA-L', 'ExtremeNetwo', 'Access Point', '2026-10-01', '2121 RDU Center Drive  Morrisville NC US 27560', 'IEEE+Wireshark', 'Extreme Networks, Inc.', 'current', NULL, NULL),
-  ('60:A6:14', 'Mellanox Technologies', 'MA-L', 'MellanoxTech', 'Switch', '2026-10-05', '350 Oakmead Parkway, Suite 100   Sunnyvale CA US 94085 ', 'IEEE+Wireshark', 'Mellanox Technologies, Inc.', 'current', NULL, NULL),
   ('A0:9C:C2', 'Nokia Solutions and Networks India Private Limited', 'MA-L', 'NokiaSolutio', NULL, '2026-10-01', 'Plot 45, Fathima Nagar Nemilicherry,Chrompet Chennai Taminadu IN 600044 ', 'IEEE+Wireshark', 'Nokia Solutions and Networks India Private Limited', 'current', NULL, NULL),
-  ('40:FD:A5', 'Mellanox Technologies', 'MA-L', 'MellanoxTech', 'Switch', '2026-10-05', '350 Oakmead Parkway, Suite 100   Sunnyvale CA US 94085 ', 'IEEE+Wireshark', 'Mellanox Technologies, Inc.', 'current', NULL, NULL),
+  ('88:67:70', 'Huizhou Desay SV Automotive Co., Ltd.', 'MA-L', 'HuizhouDesay', 'Automotive', '2026-10-02', 'Hechang 5th Road West, Zhongkai National Hi-tech Industrial Development Zone Huizhou Guangdong CN 516006 ', 'IEEE+Wireshark', 'Huizhou Desay SV Automotive Co.,ltd', 'current', NULL, NULL),
+  ('B0:0B:E2', 'Xiaomi', 'MA-L', 'XiaomiCommun', 'Phone', '2026-10-02', '#019, 9th Floor, Building 6, 33 Xi''erqi Middle Road Beijing Haidian District CN 100085 ', 'IEEE+Wireshark', 'Xiaomi Communications Co Ltd', 'current', NULL, NULL),
   ('BC:D8:49', 'TP-Link', 'MA-L', 'TPLink', 'Router', '2026-10-01', '10 Mauchly  Irvine CA US 92618', 'IEEE+Wireshark', 'TP-Link Systems Inc.', 'current', NULL, NULL),
   ('58:78:03', 'Unitek A/S', 'MA-L', 'Unitek', NULL, '2026-10-02', 'Vaevervej 5 Viborg  DK 8800', 'IEEE+Wireshark', 'Unitek A/S', 'current', NULL, NULL),
-  ('7C:97:63', 'ZF Friedrichshafen AG', 'MA-L', 'ZFFriedrichs', NULL, '2013-09-17', 'ZF Aftermarket Obere Weiden 12 Schweinfurt DE 97424', 'IEEE+Wireshark+Nmap', 'ZF Friedrichshafen AG', 'current', NULL, 'Openmatics s.r.o. | ZF Friedrichshafen AG'),
-  ('CC:26:8F', 'Oraimo Technology Limited', 'MA-L', 'OraimoTechno', 'Audio', '2026-10-08', 'RMS 05-15，13A/F SOUTH TOWER WORLD FINANCE CTR HARBOUR CITY 17 CANTON RD TST KLN HONG KONG HONG KONG HONG KONG HK 999077', 'IEEE+Wireshark', 'Oraimo Technology Limited', 'current', NULL, NULL),
-  ('08:E4:91', 'JBL speaker ODMs (Jingxun, Sunitec, Honesty, Fihonest)', 'MA-L', 'JingxunTechn', NULL, '2026-10-08', '3/F, A5 Building, Zhiyuan Community, No. 1001, Xueyuan Road, Nanshan District Shenzhen  CN 518071 ', 'IEEE+Wireshark', 'Shenzhen Jingxun Technology Co., Ltd.', 'current', NULL, NULL),
-  ('38:B9:B2', 'Midea', 'MA-L', 'GDMideaAirCo', 'Appliance', '2026-10-13', 'Midea Global Innovation Center,Beijiao Town,Shunde Foshan Guangdong CN 528311 ', 'IEEE+Wireshark', 'GD Midea Air-Conditioning Equipment Co.,Ltd.', 'current', NULL, NULL),
   ('88:9E:9A', 'AltoBeam', 'MA-L', 'AltoBeam', NULL, '2026-10-08', 'B808, Tsinghua Tongfang Hi-Tech Plaza, Haidian Beijing Beijing CN 100083 ', 'IEEE+Wireshark', 'AltoBeam Inc.', 'current', NULL, NULL),
+  ('CC:26:8F', 'Oraimo Technology Limited', 'MA-L', 'OraimoTechno', 'Audio', '2026-10-08', 'RMS 05-15，13A/F SOUTH TOWER WORLD FINANCE CTR HARBOUR CITY 17 CANTON RD TST KLN HONG KONG HONG KONG HONG KONG HK 999077', 'IEEE+Wireshark', 'Oraimo Technology Limited', 'current', NULL, NULL),
+  ('7C:97:63', 'ZF Friedrichshafen AG', 'MA-L', 'ZFFriedrichs', NULL, '2013-09-17', 'ZF Aftermarket Obere Weiden 12 Schweinfurt DE 97424', 'IEEE+Wireshark+Nmap', 'ZF Friedrichshafen AG', 'current', NULL, 'Openmatics s.r.o. | ZF Friedrichshafen AG'),
+  ('38:B9:B2', 'Midea', 'MA-L', 'GDMideaAirCo', 'Appliance', '2026-10-13', 'Midea Global Innovation Center,Beijiao Town,Shunde Foshan Guangdong CN 528311 ', 'IEEE+Wireshark', 'GD Midea Air-Conditioning Equipment Co.,Ltd.', 'current', NULL, NULL),
   ('CC:5E:FF', 'Nokia Solutions and Network India Private Limited', 'MA-L', 'NokiaSolutio', NULL, '2026-10-08', 'Plot 45, Fathima Nagar Nemilicherry,Chrompet Chennai, Taminadu 600044 IN Chennai Tamilnadu IN 600044 ', 'IEEE+Wireshark', 'Nokia Solutions and Network India Private Limited', 'current', NULL, NULL),
+  ('08:E4:91', 'JBL speaker ODMs (Jingxun, Sunitec, Honesty, Fihonest)', 'MA-L', 'JingxunTechn', NULL, '2026-10-08', '3/F, A5 Building, Zhiyuan Community, No. 1001, Xueyuan Road, Nanshan District Shenzhen  CN 518071 ', 'IEEE+Wireshark', 'Shenzhen Jingxun Technology Co., Ltd.', 'current', NULL, NULL),
   ('3C:63:14', 'Gespant', 'MA-L', 'Gespant', NULL, '2026-10-05', 'Cumhuriyet Mahallesi, Ince sokak No25/1 Çayırova/ Kocaeli  Winenerji binası Çayırova Kocaeli TR 41400 ', 'IEEE+Wireshark', 'Gespant', 'current', NULL, NULL),
   ('6C:C4:AF', 'Espressif', 'MA-L', 'EspressifPte', 'IoT', '2026-10-15', '1 FUSIONOPOLIS VIEW#07-02ECLIPSE Singapore  SG 138577', 'IEEE+Wireshark', 'Espressif Systems (Singapore) Pte. Ltd', 'current', NULL, NULL),
   ('40:78:03', 'Guangzhou Shiyuan (CVTE)', 'MA-L', 'GuangzhouShi', NULL, '2026-10-21', 'No.6, 4th Yunpu Road, Yunpu industry District Guangzhou Guangdong CN 510530 ', 'IEEE+Wireshark', 'Guangzhou Shiyuan Electronic Technology Company Limited', 'current', NULL, NULL),
   ('BC:16:56', 'Guangzhou Shiyuan (CVTE)', 'MA-L', 'GuangzhouShi', NULL, '2026-10-21', 'No.6, 4th Yunpu Road, Yunpu industry District Guangzhou Guangdong CN 510530 ', 'IEEE+Wireshark', 'Guangzhou Shiyuan Electronic Technology Company Limited', 'current', NULL, NULL),
-  ('AC:2F:E5', 'Canon', 'MA-L', 'Canon', 'Printer', '2026-10-21', '30-2 Shimomaruko 3-chome, Ohta-ku Tokyo JP 146-8501 ', 'IEEE+Wireshark', 'CANON INC.', 'current', NULL, NULL),
-  ('F8:0C:4E', 'Espressif', 'MA-L', 'Espressif', 'IoT', '2026-10-21', 'Vistra Corporate Services Centre, Wickhams Cay II Road Town Tortola VG VG1110 ', 'IEEE+Wireshark', 'Espressif Inc.', 'current', NULL, NULL),
   ('7C:86:F3', 'ZTE', 'MA-L', 'zte', 'Phone', '2026-10-17', '12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China shenzhen  guangdong CN 518057 ', 'IEEE+Wireshark', 'zte corporation', 'current', NULL, NULL),
   ('98:98:91', 'ZTE', 'MA-L', 'zte', 'Phone', '2026-10-17', '12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China shenzhen  guangdong CN 518057 ', 'IEEE+Wireshark', 'zte corporation', 'current', NULL, NULL),
   ('00:E0:EC', 'Celestica Platform and Cloud Solution Malaysia Sdn Bhd', 'MA-L', 'CelesticaPla', NULL, '1998-04-22', 'Plot 1, No 13, Jalan Hi-Tech 9/1 Zon Industri Fasa 3A, Kulim Hi-Tech Park Kulim Kulim  MY 09090 ', 'IEEE+Wireshark+Nmap', 'Celestica Platform and Cloud Solution Malaysia Sdn Bhd', 'current', NULL, 'CELESTICA INC. | Celestica Platform and Cloud Solution Malaysia Sdn Bhd'),
+  ('AC:2F:E5', 'Canon', 'MA-L', 'Canon', 'Printer', '2026-10-21', '30-2 Shimomaruko 3-chome, Ohta-ku Tokyo JP 146-8501 ', 'IEEE+Wireshark', 'CANON INC.', 'current', NULL, NULL),
   ('68:53:70', 'Chipsea Technologies (Shenzhen) Corp.', 'MA-L', 'ChipseaTechn', NULL, '2026-10-27', '3 / F, Block A, Building 2, Shenzhen Bay Innovation Technology Center, No.3156 keyuan South Road, Yuehai Street, Nanshan District, Shenzhen Shenzhen Guangdong CN 518000 ', 'IEEE+Wireshark', 'Chipsea Technologies (Shenzhen) Corp.', 'current', NULL, NULL),
   ('E8:9D:EA', 'Silicon Labs', 'MA-L', 'SiliconLabor', NULL, '2026-10-27', '400 West Cesar Chavez Austin TX US 78701', 'IEEE+Wireshark', 'Silicon Laboratories', 'current', NULL, NULL),
-  ('20:6D:9A', 'OPPO', 'MA-L', 'OppoMobileTe', 'Phone', '2026-10-28', 'NO.18 HAIBIN ROAD, DONG GUAN GUANG DONG CN 523860 ', 'IEEE+Wireshark', 'GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD', 'current', NULL, NULL),
+  ('A0:60:25', 'Espressif', 'MA-L', 'EspressifPte', 'IoT', '2026-10-28', '1 FUSIONOPOLIS VIEW#07-02ECLIPSE Singapore  SG 138577', 'IEEE+Wireshark', 'Espressif Systems (Singapore) Pte. Ltd', 'current', NULL, NULL),
   ('E4:FD:9D', 'Shenzhen Skyworth Display Technologies Co.,Ltd', 'MA-L', 'SkyworthDisp', 'TV', '2026-10-28', '1st floor, Experimental Factory, Skyworth Technology Industrial Park, Tangtou Community, Shiyan Street, Bao''an District Shenzhen Guangdong CN 518108 ', 'IEEE+Wireshark', 'Shenzhen Skyworth Display Technologies Co.,Ltd', 'current', NULL, NULL),
+  ('F8:0C:4E', 'Espressif', 'MA-L', 'Espressif', 'IoT', '2026-10-21', 'Vistra Corporate Services Centre, Wickhams Cay II Road Town Tortola VG VG1110 ', 'IEEE+Wireshark', 'Espressif Inc.', 'current', NULL, NULL),
+  ('6C:2F:A0', 'Espressif', 'MA-L', 'Espressif', 'IoT', '2026-10-21', 'Vistra Corporate Services Centre, Wickhams Cay II Road Town Tortola VG VG1110 ', 'IEEE+Wireshark', 'Espressif Inc.', 'current', NULL, NULL),
+  ('20:6D:9A', 'OPPO', 'MA-L', 'OppoMobileTe', 'Phone', '2026-10-28', 'NO.18 HAIBIN ROAD, DONG GUAN GUANG DONG CN 523860 ', 'IEEE+Wireshark', 'GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD', 'current', NULL, NULL),
   ('D4:8E:83', 'Apple', 'MA-L', 'Apple', 'Phone', '2026-10-23', '1 Infinite Loop Cupertino CA US 95014', 'IEEE+Wireshark', 'Apple, Inc.', 'current', NULL, NULL),
   ('80:C3:27', 'Apple', 'MA-L', 'Apple', 'Phone', '2026-10-23', '1 Infinite Loop Cupertino CA US 95014', 'IEEE+Wireshark', 'Apple, Inc.', 'current', NULL, NULL),
-  ('6C:2F:A0', 'Espressif', 'MA-L', 'Espressif', 'IoT', '2026-10-21', 'Vistra Corporate Services Centre, Wickhams Cay II Road Town Tortola VG VG1110 ', 'IEEE+Wireshark', 'Espressif Inc.', 'current', NULL, NULL),
-  ('A0:60:25', 'Espressif', 'MA-L', 'EspressifPte', 'IoT', '2026-10-28', '1 FUSIONOPOLIS VIEW#07-02ECLIPSE Singapore  SG 138577', 'IEEE+Wireshark', 'Espressif Systems (Singapore) Pte. Ltd', 'current', NULL, NULL),
   ('EC:43:C4', 'MitraStar Technology Corp.', 'MA-L', 'MitraStarTec', 'Router', '2026-10-24', 'No. 6, Innovation Road II, Hsinchu  TW 300 ', 'IEEE+Wireshark', 'MitraStar Technology Corp.', 'current', NULL, NULL),
   ('28:BC:82', 'AMiT Automation', 'MA-L', 'AMiTAutomati', NULL, '2026-10-27', 'Vídeňská 186/118 Brno  CZ 61900', 'IEEE+Wireshark', 'AMiT Automation', 'current', NULL, NULL),
+  ('9C:AD:E0', 'Intel', 'MA-L', 'Intel', 'Laptop', '2026-10-29', 'Lot 8, Jalan Hi-Tech 2/3   Kulim Kedah MY 09000 ', 'IEEE+Wireshark', 'Intel Corporate', 'current', NULL, NULL),
   ('20:AD:72', 'eero', 'MA-L', 'eero', 'Router', '2026-11-03', '660 3rd Street  San Francisco CA US 94107', 'IEEE+Wireshark', 'eero inc.', 'current', NULL, NULL),
   ('34:23:8E', 'eero', 'MA-L', 'eero', 'Router', '2026-11-03', '660 3rd Street  San Francisco CA US 94107', 'IEEE+Wireshark', 'eero inc.', 'current', NULL, NULL),
-  ('9C:AD:E0', 'Intel', 'MA-L', 'Intel', 'Laptop', '2026-10-29', 'Lot 8, Jalan Hi-Tech 2/3   Kulim Kedah MY 09000 ', 'IEEE+Wireshark', 'Intel Corporate', 'current', NULL, NULL),
   ('94:FC:9A', 'Google', 'MA-L', 'Google', 'Router', '2026-10-30', '1600 Amphitheatre Parkway Mountain View  US 94043', 'IEEE+Wireshark', 'Google, Inc.', 'current', NULL, NULL),
   ('28:1F:81', 'SOXAI Inc.', 'MA-L', 'SOXAI', NULL, '2026-11-10', '1102, Chuo Dai-6 Kannai Building 1-2-1 Furocho, Naka-ku Yokohama Kanagawa JP 231-0032 ', 'IEEE+Wireshark', 'SOXAI Inc.', 'current', NULL, NULL),
   ('B0:7E:F4', 'Hangzhou HikAuto Technology Co., Ltd.', 'MA-L', 'HikAutoTechn', NULL, '2026-11-06', 'No. 399 Danfeng Road, Xixing Subdistrict, Binjiang District, Hangzhou, Zhejiang, China  Hangzhou Zhejiang CN 310052 ', 'IEEE+Wireshark', 'Hangzhou HikAuto Technology Co., Ltd.', 'current', NULL, NULL),
@@ -24527,69 +24548,84 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('88:54:E0', 'Xiaomi', 'MA-L', 'XiaomiCommun', 'Phone', '2026-11-06', '#019, 9th Floor, Building 6, 33 Xi''erqi Middle Road Beijing Haidian District CN 100085 ', 'IEEE+Wireshark', 'Xiaomi Communications Co Ltd', 'current', NULL, NULL),
   ('20:99:EC', '1AN Inc.', 'MA-L', '1AN', NULL, '2026-11-10', '405, Busan Knowledge Industry Center Uam, 2, Sinseon-ro, Nam-gu Busan  KR 48480 ', 'IEEE+Wireshark', '1AN Inc.', 'current', NULL, NULL),
   ('88:B8:F7', 'NVIDIA', 'MA-L', 'NVIDIA', 'Computer', '2026-11-06', '2701 San Tomas Expressway Santa Clara  US 95050', 'IEEE+Wireshark', 'NVIDIA Corporation', 'current', NULL, NULL),
-  ('34:79:DF', 'Dell', 'MA-L', 'Dell', 'Laptop', '2026-11-14', 'One Dell Way Round Rock  TX US 78682', 'IEEE+Wireshark', 'Dell Inc.', 'current', NULL, NULL),
-  ('10:D6:05', 'Fn-Link', 'MA-L', 'FNLINKTECHNO', NULL, '2026-11-14', 'No.8, Litong Road, Liuyang Economic & Technical Development Zone, Changsha, Hunan,China Changsha Hunan CN 410329 ', 'IEEE+Wireshark', 'FN-LINK TECHNOLOGY Ltd.', 'current', NULL, NULL),
   ('74:8B:7F', 'Skullcandy', 'MA-L', 'Skullcandy', 'Audio', '2026-11-13', '1441 Ute blvd. Park City  US 84098', 'IEEE+Wireshark', 'Skullcandy', 'current', NULL, NULL),
   ('58:9D:44', 'Raycon', 'MA-L', 'Raycon', 'Audio', '2026-11-13', '1115 Broadway, Suite 12 New York NY US 10010 ', 'IEEE+Wireshark', 'Raycon', 'current', NULL, NULL),
+  ('34:79:DF', 'Dell', 'MA-L', 'Dell', 'Laptop', '2026-11-14', 'One Dell Way Round Rock  TX US 78682', 'IEEE+Wireshark', 'Dell Inc.', 'current', NULL, NULL),
+  ('10:D6:05', 'Fn-Link', 'MA-L', 'FNLINKTECHNO', NULL, '2026-11-14', 'No.8, Litong Road, Liuyang Economic & Technical Development Zone, Changsha, Hunan,China Changsha Hunan CN 410329 ', 'IEEE+Wireshark', 'FN-LINK TECHNOLOGY Ltd.', 'current', NULL, NULL),
+  ('78:E0:4D', 'Sony Interactive Entertainment', 'MA-L', 'SonyInteract', 'Gaming', '2026-11-12', '1-7-1 Konan Minato-ku Tokyo JP 108-0075', 'IEEE+Wireshark', 'Sony Interactive Entertainment Inc.', 'current', NULL, NULL),
   ('14:A0:7D', 'Microchip Technology', 'MA-L', 'MicrochipTec', 'IoT', '2026-11-12', '2355 W. Chandler Blvd. Chandler AZ US 85224', 'IEEE+Wireshark', 'Microchip Technology Inc.', 'current', NULL, NULL),
   ('B8:CD:2B', 'eero', 'MA-L', 'eero', 'Router', '2026-11-12', '660 3rd Street  San Francisco CA US 94107', 'IEEE+Wireshark', 'eero inc.', 'current', NULL, NULL),
-  ('B8:E3:BF', 'ZTE', 'MA-L', 'zte', 'Phone', '2026-11-16', '12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China shenzhen  guangdong CN 518057 ', 'IEEE+Wireshark', 'zte corporation', 'current', NULL, NULL),
-  ('78:E0:4D', 'Sony Interactive Entertainment', 'MA-L', 'SonyInteract', 'Gaming', '2026-11-12', '1-7-1 Konan Minato-ku Tokyo JP 108-0075', 'IEEE+Wireshark', 'Sony Interactive Entertainment Inc.', 'current', NULL, NULL),
   ('5C:6C:BB', 'IEEE Registration Authority', 'MA-L', NULL, NULL, '2026-11-12', '445 Hoes Lane Piscataway NJ US 08554', 'IEEE', 'IEEE Registration Authority', 'current', NULL, NULL),
   ('00:90:A5', 'SPECTRA LOGIC', 'MA-L', 'SpectraLogic', 'Storage', '2000-09-08', '6285 Lookout RD  Boulder CO US 80301', 'IEEE+Wireshark+Nmap', 'SPECTRA LOGIC', 'current', NULL, NULL),
-  ('F8:35:F5', 'Foxconn (Hon Hai)', 'MA-L', 'CloudNetwork', NULL, '2026-11-17', 'B22 Building,NO.51 Tongle Road, Shajing Town, Jiangnan District, Nanning, Guangxi Province, China Nanning Guangxi CN 530007 ', 'IEEE+Wireshark', 'CLOUD NETWORK TECHNOLOGY SINGAPORE PTE. LTD.', 'current', NULL, NULL),
-  ('F4:DE:4D', 'Nanjing Qinheng Microelectronics Co., Ltd.', 'MA-L', 'NanjingQinhe', NULL, '2026-11-20', 'No.18, Ningshuang Road  Nanjing Jiangsu CN 210012 ', 'IEEE+Wireshark', 'Nanjing Qinheng Microelectronics Co., Ltd.', 'current', NULL, NULL),
   ('A0:75:66', 'Cirrus Logic International Semiconductor Ltd', 'MA-L', 'CirrusLogicI', NULL, '2026-11-20', '7b Nightingale Way Edinburgh  GB EH39EG', 'IEEE+Wireshark', 'Cirrus Logic International Semiconductor Ltd', 'current', NULL, NULL),
   ('6C:D4:41', 'Tech4home, Lda', 'MA-L', 'Tech4homeLda', 'Media Player', '2026-11-20', 'Rua de Fundoes N151 Sao Joao da Madeira Aveiro PT 3700-121', 'IEEE+Wireshark', 'Tech4home, Lda', 'current', NULL, NULL),
+  ('F8:35:F5', 'Foxconn (Hon Hai)', 'MA-L', 'CloudNetwork', NULL, '2026-11-17', 'B22 Building,NO.51 Tongle Road, Shajing Town, Jiangnan District, Nanning, Guangxi Province, China Nanning Guangxi CN 530007 ', 'IEEE+Wireshark', 'CLOUD NETWORK TECHNOLOGY SINGAPORE PTE. LTD.', 'current', NULL, NULL),
+  ('B8:E3:BF', 'ZTE', 'MA-L', 'zte', 'Phone', '2026-11-16', '12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China shenzhen  guangdong CN 518057 ', 'IEEE+Wireshark', 'zte corporation', 'current', NULL, NULL),
   ('5C:57:9B', 'Cisco Meraki', 'MA-L', 'CiscoMeraki', 'Access Point', '2026-11-20', '500 Terry A. Francois Blvd San Francisco  US 94158', 'IEEE+Wireshark', 'Cisco Meraki', 'current', NULL, NULL),
+  ('58:1F:8E', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2026-11-24', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
+  ('D8:EB:A7', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2026-11-24', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
   ('E8:F0:43', 'COOSEA GROUP (HK) COMPANY LIMITED', 'MA-L', 'CooseaGroup', NULL, '2026-11-25', 'Unit 56 16F Multifield Plaza,37A Part Avenue.Tsim Sha Tsui,KL,Hong Kong,SAR CHINA Hong Kong  CN 999077 ', 'IEEE+Wireshark', 'COOSEA GROUP (HK) COMPANY LIMITED', 'current', NULL, NULL),
   ('48:68:C6', 'NXP Semiconductors', 'MA-L', 'NXPSemicondu', 'IoT', '2026-11-25', 'Beiersdorfstraße 12 Hamburg Hamburg DE 22529', 'IEEE+Wireshark', 'NXP Semiconductors Germany GmbH', 'current', NULL, NULL),
   ('C8:04:0C', 'Extreme Networks', 'MA-L', 'ExtremeNetwo', 'Access Point', '2026-11-25', '2121 RDU Center Drive  Morrisville NC US 27560', 'IEEE+Wireshark', 'Extreme Networks, Inc.', 'current', NULL, NULL),
-  ('18:A6:A4', 'Edifier International', 'MA-L', 'EdifierInter', 'Audio', '2026-11-24', 'Suit 2207, 22nd floor, Tower II, Lippo centre, 89 Queensway Hong Kong  CN 070 ', 'IEEE+Wireshark', 'Edifier International', 'current', NULL, NULL),
-  ('34:BC:C3', 'TP-Link', 'MA-L', 'TPLink', 'Router', '2026-12-01', '10 Mauchly  Irvine CA US 92618', 'IEEE+Wireshark', 'TP-Link Systems Inc.', 'current', NULL, NULL),
-  ('54:C2:7D', 'Shenzhen Skyworth Digital Technology CO., Ltd', 'MA-L', 'SkyworthDigi', 'Media Player', '2026-12-01', '4F,Block A, Skyworth?Building, Shenzhen Guangdong CN 518057 ', 'IEEE+Wireshark', 'Shenzhen Skyworth Digital Technology CO., Ltd', 'current', NULL, NULL),
   ('AC:9B:BC', 'Dongguan Edifier Esports Technology Co.,Ltd.', 'MA-L', 'DongguanEdif', NULL, '2026-11-26', 'Room 2001, D1 Building, Everbright We Valley, No.15 Science and Technology 4th Road, Songshan Lake, Dongguan, Guangdong, China Dongguan Guangdong CN 523808 ', 'IEEE+Wireshark', 'Dongguan Edifier Esports Technology Co.,Ltd.', 'current', NULL, NULL),
-  ('D0:AB:DD', 'ProMik GmbH', 'MA-L', 'ProMik', 'Industrial', '2026-11-26', 'Suedwestpark 100 Nuernberg Bayern DE 90449', 'IEEE+Wireshark', 'ProMik GmbH', 'current', NULL, NULL),
-  ('D8:5C:FE', 'HPE Aruba Networking', 'MA-L', 'HewlettPacka', 'Access Point', '2026-11-26', '6280 America Center Dr San Jose CA US 95002', 'IEEE+Wireshark', 'Hewlett Packard Enterprise', 'current', NULL, NULL),
-  ('58:1F:8E', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2026-11-24', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
-  ('D8:EB:A7', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2026-11-24', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
+  ('F4:DE:4D', 'Nanjing Qinheng Microelectronics Co., Ltd.', 'MA-L', 'NanjingQinhe', NULL, '2026-11-20', 'No.18, Ningshuang Road  Nanjing Jiangsu CN 210012 ', 'IEEE+Wireshark', 'Nanjing Qinheng Microelectronics Co., Ltd.', 'current', NULL, NULL),
   ('A4:CB:F6', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2026-11-24', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
   ('D4:E0:71', 'HPE Aruba Networking', 'MA-L', 'HewlettPacka', 'Access Point', '2026-11-24', '6280 America Center Dr San Jose CA US 95002', 'IEEE+Wireshark', 'Hewlett Packard Enterprise', 'current', NULL, NULL),
-  ('38:30:0A', 'Mellanox Technologies', 'MA-L', 'MellanoxTech', 'Switch', '2026-12-04', '350 Oakmead Parkway, Suite 100   Sunnyvale CA US 94085 ', 'IEEE+Wireshark', 'Mellanox Technologies, Inc.', 'current', NULL, NULL),
+  ('18:A6:A4', 'Edifier International', 'MA-L', 'EdifierInter', 'Audio', '2026-11-24', 'Suit 2207, 22nd floor, Tower II, Lippo centre, 89 Queensway Hong Kong  CN 070 ', 'IEEE+Wireshark', 'Edifier International', 'current', NULL, NULL),
   ('B4:41:16', 'Espressif', 'MA-L', 'Espressif', 'IoT', '2026-12-01', 'Vistra Corporate Services Centre, Wickhams Cay II Road Town Tortola VG VG1110 ', 'IEEE+Wireshark', 'Espressif Inc.', 'current', NULL, NULL),
   ('84:F0:3B', 'Espressif', 'MA-L', 'EspressifPte', 'IoT', '2026-12-01', '1 FUSIONOPOLIS VIEW#07-02ECLIPSE Singapore  SG 138577', 'IEEE+Wireshark', 'Espressif Systems (Singapore) Pte. Ltd', 'current', NULL, NULL),
+  ('34:BC:C3', 'TP-Link', 'MA-L', 'TPLink', 'Router', '2026-12-01', '10 Mauchly  Irvine CA US 92618', 'IEEE+Wireshark', 'TP-Link Systems Inc.', 'current', NULL, NULL),
+  ('54:C2:7D', 'Shenzhen Skyworth Digital Technology CO., Ltd', 'MA-L', 'SkyworthDigi', 'Media Player', '2026-12-01', '4F,Block A, Skyworth?Building, Shenzhen Guangdong CN 518057 ', 'IEEE+Wireshark', 'Shenzhen Skyworth Digital Technology CO., Ltd', 'current', NULL, NULL),
+  ('D0:AB:DD', 'ProMik GmbH', 'MA-L', 'ProMik', 'Industrial', '2026-11-26', 'Suedwestpark 100 Nuernberg Bayern DE 90449', 'IEEE+Wireshark', 'ProMik GmbH', 'current', NULL, NULL),
+  ('D8:5C:FE', 'HPE Aruba Networking', 'MA-L', 'HewlettPacka', 'Access Point', '2026-11-26', '6280 America Center Dr San Jose CA US 95002', 'IEEE+Wireshark', 'Hewlett Packard Enterprise', 'current', NULL, NULL),
   ('D0:E7:75', 'Huawei', 'MA-L', 'HuaweiDevice', 'Phone', '2026-12-01', 'No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 ', 'IEEE+Wireshark', 'Huawei Device Co., Ltd.', 'current', NULL, NULL),
   ('A4:FC:E7', 'Huawei', 'MA-L', 'HuaweiDevice', 'Phone', '2026-12-01', 'No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 ', 'IEEE+Wireshark', 'Huawei Device Co., Ltd.', 'current', NULL, NULL),
   ('04:C2:20', 'Chengdu Ashining Technology Co.,Ltd.', 'MA-L', 'AshiningTech', NULL, '2026-12-02', 'Room 208, 2nd Floor, Bulding 1, No. 898 Baicao Road, High-Tech Zone, Chengdu Chengdu Sichuan CN 610097 ', 'IEEE+Wireshark', 'Chengdu Ashining Technology Co.,Ltd.', 'current', NULL, NULL),
-  ('A8:DC:0F', 'Mellanox Technologies', 'MA-L', 'MellanoxTech', 'Switch', '2026-12-04', '350 Oakmead Parkway, Suite 100   Sunnyvale CA US 94085 ', 'IEEE+Wireshark', 'Mellanox Technologies, Inc.', 'current', NULL, NULL),
-  ('40:DA:F5', 'Mellanox Technologies', 'MA-L', 'MellanoxTech', 'Switch', '2026-12-04', '350 Oakmead Parkway, Suite 100   Sunnyvale CA US 94085 ', 'IEEE+Wireshark', 'Mellanox Technologies, Inc.', 'current', NULL, NULL),
   ('58:53:27', 'Edgecore Networks', 'MA-L', 'EdgecoreAmer', NULL, '2026-12-01', '20 Mason Irvine CA US 92618', 'IEEE+Wireshark', 'Edgecore Americas Networking Corporation', 'current', NULL, NULL),
-  ('0C:93:FD', 'Amazon', 'MA-L', 'AmazonTechno', 'Smart Home', '2026-12-04', 'P.O Box 8102  Reno NV US 89507', 'IEEE+Wireshark', 'Amazon Technologies Inc.', 'current', NULL, NULL),
   ('C4:3C:E7', 'Feasycom', 'MA-L', 'Feasycom', NULL, '2026-12-05', 'Box 508, Building A, Phoenix Wisdom Valley, No. 50, Tiezi Road, Xixiang, Bao''an, Shenzhen Shenzhen  CN 518102 ', 'IEEE+Wireshark', 'Shenzhen Feasycom Co., Ltd', 'current', NULL, NULL),
   ('0C:F3:70', 'ITEL MOBILE LIMITED', 'MA-L', 'ItelMobile', 'Phone', '2026-12-08', 'RM B3 & B4 BLOCK B, KO FAI INDUSTRIAL BUILDING  NO.7 KO FAI ROAD, YAU TONG, KLN, H.K Hong Kong KOWLOON HK 999077 ', 'IEEE+Wireshark', 'ITEL MOBILE LIMITED', 'current', NULL, NULL),
   ('58:02:E6', 'Nanjing RISC-V Institute Co., Ltd.', 'MA-L', 'NanjingRISCV', NULL, '2026-12-08', 'Room 303, Building C, 18 Ningshuang Road  Nanjing Jiangsu CN 210000 ', 'IEEE+Wireshark', 'Nanjing RISC-V Institute Co., Ltd.', 'current', NULL, NULL),
-  ('50:A3:D5', 'Microchip Technology', 'MA-L', 'MicrochipTec', 'IoT', '2026-12-10', '2355 W. Chandler Blvd. Chandler AZ US 85224', 'IEEE+Wireshark', 'Microchip Technology Inc.', 'current', NULL, NULL),
+  ('38:30:0A', 'Mellanox Technologies', 'MA-L', 'MellanoxTech', 'Switch', '2026-12-04', '350 Oakmead Parkway, Suite 100   Sunnyvale CA US 94085 ', 'IEEE+Wireshark', 'Mellanox Technologies, Inc.', 'current', NULL, NULL),
+  ('A8:DC:0F', 'Mellanox Technologies', 'MA-L', 'MellanoxTech', 'Switch', '2026-12-04', '350 Oakmead Parkway, Suite 100   Sunnyvale CA US 94085 ', 'IEEE+Wireshark', 'Mellanox Technologies, Inc.', 'current', NULL, NULL),
+  ('40:DA:F5', 'Mellanox Technologies', 'MA-L', 'MellanoxTech', 'Switch', '2026-12-04', '350 Oakmead Parkway, Suite 100   Sunnyvale CA US 94085 ', 'IEEE+Wireshark', 'Mellanox Technologies, Inc.', 'current', NULL, NULL),
   ('E8:E6:5D', 'Accton Technology Corp.', 'MA-L', 'AcctonTechno', 'Switch', '2026-12-05', 'No.1, Creation Road 3, Hsinchu Science Park, Hsinchu  TW 30077 ', 'IEEE+Wireshark', 'ACCTON TECHNOLOGY CORPORATION', 'current', NULL, NULL),
+  ('0C:93:FD', 'Amazon', 'MA-L', 'AmazonTechno', 'Smart Home', '2026-12-04', 'P.O Box 8102  Reno NV US 89507', 'IEEE+Wireshark', 'Amazon Technologies Inc.', 'current', NULL, NULL),
   ('68:F0:17', 'Google', 'MA-L', 'Google', 'Router', '2026-12-08', '1600 Amphitheatre Parkway Mountain View  US 94043', 'IEEE+Wireshark', 'Google, Inc.', 'current', NULL, NULL),
-  ('FC:5A:15', 'WNC (Wistron NeWeb)', 'MA-L', NULL, 'Automotive', '2026-12-15', 'No.20,Park Avenue II,Hsinchu Science Park Hsin-Chu R.O.C. TW 308 ', 'IEEE', 'WNC Corporation', 'current', NULL, NULL),
-  ('08:1A:D7', 'Sichuan Heentai Semiconductor Co.,Ltd.', 'MA-L', NULL, NULL, '2026-12-15', 'Empeter Intelligent Manufacturing Industrial Park, Chuanshan District, Suining City, Sichuan Province,China Suning Sichuan CN 629000 ', 'IEEE', 'Sichuan Heentai Semiconductor Co.,Ltd.', 'current', NULL, NULL),
-  ('A8:ED:69', 'Honor', 'MA-L', NULL, 'Phone', '2026-12-14', 'Suite 3401, Unit A, Building 6, Shum Yip Sky Park, No. 8089, Hongli West Road, Xiangmihu Street, Futian District  Shenzhen  Guangdong CN 518040 ', 'IEEE', 'Honor Device Co., Ltd.', 'current', NULL, NULL),
-  ('48:FA:E8', 'Honor', 'MA-L', NULL, 'Phone', '2026-12-14', 'Suite 3401, Unit A, Building 6, Shum Yip Sky Park, No. 8089, Hongli West Road, Xiangmihu Street, Futian District  Shenzhen  Guangdong CN 518040 ', 'IEEE', 'Honor Device Co., Ltd.', 'current', NULL, NULL),
-  ('30:13:29', 'SHENZHEN BILIAN', 'MA-L', NULL, NULL, '2026-12-16', 'Room 501, Building 3, No.32 Dafu Road, Zhangge Community, Fucheng Subdistrict, Longhua District  Shenzhen City Guangdong Province CN 518000 ', 'IEEE', 'Shenzhen Bilian Electronic Co.,Ltd', 'current', NULL, NULL),
+  ('A8:ED:69', 'Honor', 'MA-L', 'HonorDevice', 'Phone', '2026-12-14', 'Suite 3401, Unit A, Building 6, Shum Yip Sky Park, No. 8089, Hongli West Road, Xiangmihu Street, Futian District  Shenzhen  Guangdong CN 518040 ', 'IEEE+Wireshark', 'Honor Device Co., Ltd.', 'current', NULL, NULL),
+  ('48:FA:E8', 'Honor', 'MA-L', 'HonorDevice', 'Phone', '2026-12-14', 'Suite 3401, Unit A, Building 6, Shum Yip Sky Park, No. 8089, Hongli West Road, Xiangmihu Street, Futian District  Shenzhen  Guangdong CN 518040 ', 'IEEE+Wireshark', 'Honor Device Co., Ltd.', 'current', NULL, NULL),
+  ('FC:5A:15', 'WNC (Wistron NeWeb)', 'MA-L', 'WNC', 'Automotive', '2026-12-15', 'No.20,Park Avenue II,Hsinchu Science Park Hsin-Chu R.O.C. TW 308 ', 'IEEE+Wireshark', 'WNC Corporation', 'current', NULL, NULL),
+  ('08:1A:D7', 'Sichuan Heentai Semiconductor Co.,Ltd.', 'MA-L', 'SichuanHeent', NULL, '2026-12-15', 'Empeter Intelligent Manufacturing Industrial Park, Chuanshan District, Suining City, Sichuan Province,China Suning Sichuan CN 629000 ', 'IEEE+Wireshark', 'Sichuan Heentai Semiconductor Co.,Ltd.', 'current', NULL, NULL),
+  ('50:A3:D5', 'Microchip Technology', 'MA-L', 'MicrochipTec', 'IoT', '2026-12-10', '2355 W. Chandler Blvd. Chandler AZ US 85224', 'IEEE+Wireshark', 'Microchip Technology Inc.', 'current', NULL, NULL),
   ('18:36:90', 'Shanghai Panelmate Electronics Co.,Ltd', 'MA-L', 'PanelmateEle', NULL, '2026-12-11', 'Building 18th, No.177 Fulian 2nd Road, Baoshan District, Shanghai, 201906 Shanghai Shanghai CN 201906 ', 'IEEE+Wireshark', 'Shanghai Panelmate Electronics Co.,Ltd', 'current', NULL, NULL),
-  ('F4:2A:DC', 'TP-Link', 'MA-L', NULL, 'Router', '2026-12-15', '10 Mauchly  Irvine CA US 92618', 'IEEE', 'TP-Link Systems Inc.', 'current', NULL, NULL),
-  ('EC:0B:C9', 'Espressif', 'MA-L', NULL, 'IoT', '2026-12-19', '1 FUSIONOPOLIS VIEW#07-02ECLIPSE Singapore  SG 138577', 'IEEE', 'Espressif Systems (Singapore) Pte. Ltd', 'current', NULL, NULL),
-  ('48:5C:54', 'ZTE', 'MA-L', NULL, 'Phone', '2026-12-19', '12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China shenzhen  guangdong CN 518057 ', 'IEEE', 'zte corporation', 'current', NULL, NULL),
-  ('78:8B:54', 'Telink Semiconductor', 'MA-L', NULL, NULL, '2026-12-19', '2975 Scott Blvd #120 Santa Clara CA US 95054', 'IEEE', 'Telink Micro LLC', 'current', NULL, NULL),
-  ('64:B8:A5', 'Nanjing RISC-V Institute Co., Ltd.', 'MA-L', NULL, NULL, '2026-12-19', 'Room 303, Building C, 18 Ningshuang Road  Nanjing Jiangsu CN 210000 ', 'IEEE', 'Nanjing RISC-V Institute Co., Ltd.', 'current', NULL, NULL),
-  ('54:0A:0F', 'IoTronix Technologies Sdn. Bhd.', 'MA-L', NULL, NULL, '2026-12-19', 'No. 85A, Lintang Bayan Lepas 11, Bayan Lepas Industri Park, Phase IV. Bayan Lepas Penang MY 11900 ', 'IEEE', 'IoTronix Technologies Sdn. Bhd.', 'current', NULL, NULL),
-  ('28:76:F6', 'Neuron Industries', 'MA-L', NULL, NULL, '2026-12-17', '1301 N Broadway STE 61929 Los Angeles CA US 90012', 'IEEE', 'Neuron Industries', 'current', NULL, NULL),
-  ('3C:37:0C', 'Cisco', 'MA-L', NULL, 'Access Point', '2026-12-17', '80 West Tasman Drive San Jose  CA US 94568', 'IEEE', 'Cisco Systems, Inc', 'current', NULL, NULL),
-  ('70:FF:A2', 'LLC RZA ENERGY', 'MA-L', NULL, NULL, '2026-12-19', 'Ukraine, Kyiv, blvd. Vaclav Havela, building 4, building 45, room 601. Kyiv  UA 03124 ', 'IEEE', 'LLC "RZA ENERGY"', 'current', NULL, NULL),
-  ('74:A5:E3', 'Huawei', 'MA-L', NULL, 'Phone', '2026-12-19', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
-  ('A4:36:FE', 'Huawei', 'MA-L', NULL, 'Phone', '2026-12-19', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
-  ('60:91:47', 'Huawei', 'MA-L', NULL, 'Phone', '2026-12-19', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
-  ('2C:D2:6A', 'Rittal North America, LLC', 'MA-L', NULL, NULL, '2026-12-19', '425 N. Martingale Rd. Schaumburg IL US 60193', 'IEEE', 'Rittal North America, LLC', 'current', NULL, NULL),
+  ('F4:2A:DC', 'TP-Link', 'MA-L', 'TPLink', 'Router', '2026-12-15', '10 Mauchly  Irvine CA US 92618', 'IEEE+Wireshark', 'TP-Link Systems Inc.', 'current', NULL, NULL),
+  ('EC:0B:C9', 'Espressif', 'MA-L', 'EspressifPte', 'IoT', '2026-12-19', '1 FUSIONOPOLIS VIEW#07-02ECLIPSE Singapore  SG 138577', 'IEEE+Wireshark', 'Espressif Systems (Singapore) Pte. Ltd', 'current', NULL, NULL),
+  ('48:5C:54', 'ZTE', 'MA-L', 'zte', 'Phone', '2026-12-19', '12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China shenzhen  guangdong CN 518057 ', 'IEEE+Wireshark', 'zte corporation', 'current', NULL, NULL),
+  ('78:8B:54', 'Telink Semiconductor', 'MA-L', 'TelinkMicro', NULL, '2026-12-19', '2975 Scott Blvd #120 Santa Clara CA US 95054', 'IEEE+Wireshark', 'Telink Micro LLC', 'current', NULL, NULL),
+  ('30:13:29', 'SHENZHEN BILIAN', 'MA-L', 'BilianElectr', NULL, '2026-12-16', 'Room 501, Building 3, No.32 Dafu Road, Zhangge Community, Fucheng Subdistrict, Longhua District  Shenzhen City Guangdong Province CN 518000 ', 'IEEE+Wireshark', 'Shenzhen Bilian Electronic Co.,Ltd', 'current', NULL, NULL),
+  ('54:0A:0F', 'IoTronix Technologies Sdn. Bhd.', 'MA-L', 'IoTronixTech', NULL, '2026-12-19', 'No. 85A, Lintang Bayan Lepas 11, Bayan Lepas Industri Park, Phase IV. Bayan Lepas Penang MY 11900 ', 'IEEE+Wireshark', 'IoTronix Technologies Sdn. Bhd.', 'current', NULL, NULL),
+  ('28:76:F6', 'Neuron Industries', 'MA-L', 'NeuronIndust', NULL, '2026-12-17', '1301 N Broadway STE 61929 Los Angeles CA US 90012', 'IEEE+Wireshark', 'Neuron Industries', 'current', NULL, NULL),
+  ('3C:37:0C', 'Cisco', 'MA-L', 'Cisco', 'Access Point', '2026-12-17', '80 West Tasman Drive San Jose  CA US 94568', 'IEEE+Wireshark', 'Cisco Systems, Inc', 'current', NULL, NULL),
+  ('70:FF:A2', 'LLC RZA ENERGY', 'MA-L', 'LlcRzaEnergy', NULL, '2026-12-19', 'Ukraine, Kyiv, blvd. Vaclav Havela, building 4, building 45, room 601. Kyiv  UA 03124 ', 'IEEE+Wireshark', 'LLC "RZA ENERGY"', 'current', NULL, NULL),
+  ('64:B8:A5', 'Nanjing RISC-V Institute Co., Ltd.', 'MA-L', 'NanjingRISCV', NULL, '2026-12-19', 'Room 303, Building C, 18 Ningshuang Road  Nanjing Jiangsu CN 210000 ', 'IEEE+Wireshark', 'Nanjing RISC-V Institute Co., Ltd.', 'current', NULL, NULL),
+  ('64:12:AA', 'Fiberhome Telecommunication Technologies Co.,LTD', 'MA-L', 'FiberhomeTel', 'Modem', '2026-12-22', 'No.5 DongXin Road Wuhan Hubei CN 430074', 'IEEE+Wireshark', 'Fiberhome Telecommunication Technologies Co.,LTD', 'current', NULL, NULL),
+  ('38:B1:B6', 'Shanghai Yuxun Network Technology Co., Ltd.', 'MA-L', 'YuxunNetwork', NULL, '2026-12-22', 'Room 510, 5F, Building 7, No.200 Tianlin Rd, Xuhui District, Shanghai, CHINA Shanghai  CN 200233 ', 'IEEE+Wireshark', 'Shanghai Yuxun Network Technology Co., Ltd.', 'current', NULL, NULL),
+  ('74:A5:E3', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2026-12-19', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
+  ('A4:36:FE', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2026-12-19', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
+  ('60:91:47', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2026-12-19', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
+  ('44:22:AA', 'Nokia', 'MA-L', 'Nokia', 'Router', '2026-12-22', '600 March Road Kanata Ontario CA K2K 2E6', 'IEEE+Wireshark', 'Nokia', 'current', NULL, NULL),
+  ('E0:52:2E', 'EM Microelectronic', 'MA-L', 'EMMicroelect', NULL, '2026-12-22', 'Rue des Sors 3 Marin-Epagnier Neuchatel CH 2074', 'IEEE+Wireshark', 'EM Microelectronic', 'current', NULL, NULL),
+  ('B4:71:7E', 'Hikvision', 'MA-L', 'HikvisionDig', 'Camera', '2026-12-22', 'No.555 Qianmo Road  Hangzhou Zhejiang CN 310052', 'IEEE+Wireshark', 'Hangzhou Hikvision Digital Technology Co.,Ltd.', 'current', NULL, NULL),
+  ('2C:D2:6A', 'Rittal North America, LLC', 'MA-L', 'RittalNorthA', NULL, '2026-12-19', '425 N. Martingale Rd. Schaumburg IL US 60193', 'IEEE+Wireshark', 'Rittal North America, LLC', 'current', NULL, NULL),
+  ('20:3F:11', 'eero', 'MA-L', 'eero', 'Router', '2026-12-22', '660 3rd Street  San Francisco CA US 94107', 'IEEE+Wireshark', 'eero inc.', 'current', NULL, NULL),
+  ('88:B3:2C', 'Panasonic Industrial Devices Slovakia s.r.o', 'MA-L', NULL, NULL, '2026-12-30', 'Oravicka 616 Trstena  SK 02801', 'IEEE', 'Panasonic Industrial Devices Slovakia s.r.o', 'current', NULL, NULL),
+  ('64:BA:C8', 'Southchip Semiconductor Technology (Shanghai) Co., Ltd.', 'MA-L', NULL, NULL, '2026-12-30', 'Room 1601, Building D, Lane 565, Shengxia Road, Pudong New Area, Shanghai, China shanghai  shanghai  CN 201203 ', 'IEEE', 'Southchip Semiconductor Technology (Shanghai) Co., Ltd.', 'current', NULL, NULL),
+  ('C4:5D:8A', 'Espressif', 'MA-L', NULL, 'IoT', '2026-12-29', '1 FUSIONOPOLIS VIEW#07-02ECLIPSE Singapore  SG 138577', 'IEEE', 'Espressif Systems (Singapore) Pte. Ltd', 'current', NULL, NULL),
+  ('34:38:98', 'Silicon Labs', 'MA-L', NULL, NULL, '2026-12-29', '400 West Cesar Chavez Austin TX US 78701', 'IEEE', 'Silicon Laboratories', 'current', NULL, NULL),
+  ('18:63:52', 'Arista Networks', 'MA-L', 'AristaNetwor', 'Switch', '2026-12-25', '5453 Great America Parkway Santa Clara CA US 95054', 'IEEE+Wireshark', 'Arista Networks', 'current', NULL, NULL),
+  ('88:71:70', 'Arista Networks', 'MA-L', 'AristaNetwor', 'Switch', '2026-12-25', '5453 Great America Parkway Santa Clara CA US 95054', 'IEEE+Wireshark', 'Arista Networks', 'current', NULL, NULL),
+  ('74:54:6A', 'IEEE Registration Authority', 'MA-L', NULL, NULL, '2026-12-25', '445 Hoes Lane Piscataway NJ US 08554', 'IEEE', 'IEEE Registration Authority', 'current', NULL, NULL),
+  ('A0:BD:AC', 'Bubbl-Tek LLC', 'MA-L', NULL, NULL, '2027-01-01', '100 Wilburn Rd | Suite 100 Sun Prairie WI US 53590', 'IEEE', 'Bubbl-Tek LLC', 'current', NULL, NULL),
+  ('70:9C:E6', 'Exolambda', 'MA-L', NULL, NULL, '2027-01-01', '850 N Dorothy Dr. Ste 504 Richardson TX US 75081', 'IEEE', 'Exolambda', 'current', NULL, NULL),
   ('B0:0C:9D', 'Quectel', 'MA-L', 'QuectelWirel', NULL, '2023-07-14', '7th Floor, Hongye Building, No.1801 Hongmei Road, Xuhui District Shanghai  CN 200233 ', 'IEEE+Wireshark+Nmap', 'Quectel Wireless Solutions Co.,Ltd.', 'current', NULL, NULL),
   ('F0:AB:1F', 'ZTE', 'MA-L', 'zte', 'Phone', '2023-07-13', '12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China shenzhen  guangdong CN 518057 ', 'IEEE+Wireshark+Nmap', 'zte corporation', 'current', NULL, NULL),
   ('7C:B3:0A', 'ZTE', 'MA-L', 'zte', 'Phone', '2023-07-13', '12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China shenzhen  guangdong CN 518057 ', 'IEEE+Wireshark+Nmap', 'zte corporation', 'current', NULL, NULL),
@@ -24631,7 +24667,10 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('0C:65:9A', 'Panasonic Automotive Systems', 'MA-L', 'PanasonicAut', 'Automotive', '2023-06-03', '776 Highway 74 South Peachtree City  US 30269', 'IEEE+Wireshark+Nmap', 'Panasonic Automotive Systems Company of America', 'current', NULL, NULL),
   ('00:40:9E', 'Concurrent Technologies, Inc.', 'MA-L', 'ConcurrentTe', NULL, '1998-04-22', '4 Gilberd Court,  Newcomen Way Colchester  GB CO4 9WN ', 'IEEE+Wireshark+Nmap', 'Concurrent Technologies Ltd.', 'current', NULL, 'CONCURRENT TECHNOLOGIES LTD. | Concurrent Technologies Ltd.'),
   ('28:8E:B9', 'Wacom Co., Ltd', 'MA-L', 'Wacom', 'Computer', '2023-06-02', 'Sumitomo Fudosan Shinjuku Grand Tower 31F,8-17-1 Nishi-shinjuku,Shinjuku-ku Tokyo JP 160-6131 ', 'IEEE+Wireshark+Nmap', 'Wacom Co.,Ltd.', 'current', NULL, NULL),
-  ('BC:24:11', 'Proxmox Server Solutions GmbH', 'MA-L', 'ProxmoxServe', NULL, '2023-06-16', 'Braeuhausgasse 37 Vienna Vienna AT 1050', 'IEEE+Wireshark+Nmap', 'Proxmox Server Solutions GmbH', 'current', NULL, NULL),
+  ('BC:24:11', 'Proxmox Server Solutions GmbH', 'MA-L', 'ProxmoxServe', NULL, '2023-06-16', 'Braeuhausgasse 37 Vienna Vienna AT 1050', 'IEEE+Wireshark+Nmap', 'Proxmox Server Solutions GmbH', 'current', NULL, NULL);
+
+-- Batch 50 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('DC:68:80', 'ZTE', 'MA-L', 'zte', 'Phone', '2023-06-15', '12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China shenzhen  guangdong CN 518057 ', 'IEEE+Wireshark+Nmap', 'zte corporation', 'current', NULL, NULL),
   ('28:BB:ED', 'Bouffalo Lab', 'MA-L', 'BouffaloLab', NULL, '2023-06-13', '5F,Building A, No. 9 Yunzheng Street, Jiangbei New District, Nanjing, China Nanjing Jiangsu CN 211800 ', 'IEEE+Wireshark+Nmap', 'Bouffalo Lab (Nanjing) Co., Ltd.', 'current', NULL, NULL),
   ('34:4E:2F', 'LEAR', 'MA-L', 'Lear', NULL, '2023-06-13', 'Carrer Fuster 54 Valls Tarragona ES 43800', 'IEEE+Wireshark+Nmap', 'LEAR', 'current', NULL, NULL),
@@ -24667,10 +24706,7 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('78:46:5C', 'Foxconn (Hon Hai)', 'MA-L', 'CloudNetwork', NULL, '2023-05-02', 'B22 Building,NO.51 Tongle Road, Shajing Town, Jiangnan District, Nanning, Guangxi Province, China Nanning Guangxi CN 530007 ', 'IEEE+Wireshark+Nmap', 'CLOUD NETWORK TECHNOLOGY SINGAPORE PTE. LTD.', 'current', NULL, NULL),
   ('D0:DD:7C', 'ZTE', 'MA-L', 'zte', 'Phone', '2023-05-02', '12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China shenzhen  guangdong CN 518057 ', 'IEEE+Wireshark+Nmap', 'zte corporation', 'current', NULL, NULL),
   ('84:3C:99', 'ZTE', 'MA-L', 'zte', 'Phone', '2023-05-02', '12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China shenzhen  guangdong CN 518057 ', 'IEEE+Wireshark+Nmap', 'zte corporation', 'current', NULL, NULL),
-  ('F8:3B:1D', 'Vantiva (Technicolor)', 'MA-L', 'VantivaUSA', 'Router', '2020-08-23', '5030 Sugarloaf Parkway Bldg 6  Lawrenceville  GA US 30044', 'IEEE+Wireshark+Nmap', 'Vantiva USA LLC', 'current', NULL, 'Technicolor CH USA Inc. | Vantiva USA LLC');
-
--- Batch 50 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('F8:3B:1D', 'Vantiva (Technicolor)', 'MA-L', 'VantivaUSA', 'Router', '2020-08-23', '5030 Sugarloaf Parkway Bldg 6  Lawrenceville  GA US 30044', 'IEEE+Wireshark+Nmap', 'Vantiva USA LLC', 'current', NULL, 'Technicolor CH USA Inc. | Vantiva USA LLC'),
   ('E4:BF:FA', 'Vantiva (Technicolor)', 'MA-L', 'VantivaUSA', 'Router', '2020-10-25', '5030 Sugarloaf Parkway Bldg 6  Lawrenceville  GA US 30044', 'IEEE+Wireshark+Nmap', 'Vantiva USA LLC', 'current', NULL, 'Technicolor CH USA Inc. | Vantiva USA LLC'),
   ('1C:9D:72', 'Vantiva (Technicolor)', 'MA-L', 'VantivaUSA', 'Router', '2021-11-17', '4855 Peachtree Industrial Blvd, Suite 20 Norcross GA US 30902 ', 'IEEE+Wireshark+Nmap', 'Vantiva USA LLC', 'current', NULL, 'Technicolor CH USA Inc. | Vantiva USA LLC'),
   ('3C:82:C0', 'Vantiva (Technicolor)', 'MA-L', 'VantivaUSA', 'Router', '2022-01-22', '4855 Peachtree Industrial Blvd, Suite 20 Norcross GA US 30902 ', 'IEEE+Wireshark+Nmap', 'Vantiva USA LLC', 'current', NULL, 'Technicolor CH USA Inc. | Vantiva USA LLC'),
@@ -25134,7 +25170,10 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('D4:9B:74', 'Kinetic Technologies', 'MA-L', 'KineticTechn', NULL, '2022-04-08', '6399 San Ignacio Ave #250 San Jose CA US 95119', 'IEEE+Wireshark+Nmap', 'Kinetic Technologies', 'current', NULL, NULL),
   ('50:F2:61', 'Photon Sail Technologies', 'MA-L', 'PhotonSailTe', NULL, '2022-04-21', '8 Robinson Road, ASO Building Singapore  SG 048544 ', 'IEEE+Wireshark+Nmap', 'Photon Sail Technologies', 'current', NULL, NULL),
   ('94:4E:5B', 'Ubee Interactive', 'MA-L', 'UbeeInteract', NULL, '2022-04-20', 'Flat/RM 1202, 12/F, AT Tower, 180 Electric Road North Point  HK 00000 ', 'IEEE+Wireshark+Nmap', 'Ubee Interactive Co., Limited', 'current', NULL, NULL),
-  ('B4:BA:9D', 'SKY UK LIMITED', 'MA-L', 'SkyUk', 'Media Player', '2022-04-17', '130 Kings Road Brentwood Essex GB 08854', 'IEEE+Wireshark+Nmap', 'SKY UK LIMITED', 'current', NULL, NULL),
+  ('B4:BA:9D', 'SKY UK LIMITED', 'MA-L', 'SkyUk', 'Media Player', '2022-04-17', '130 Kings Road Brentwood Essex GB 08854', 'IEEE+Wireshark+Nmap', 'SKY UK LIMITED', 'current', NULL, NULL);
+
+-- Batch 51 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('40:F8:DF', 'Canon', 'MA-L', 'Canon', 'Printer', '2022-04-14', '30-2 Shimomaruko 3-chome, Ohta-ku Tokyo JP 146-8501 ', 'IEEE+Wireshark+Nmap', 'CANON INC.', 'current', NULL, NULL),
   ('0C:7F:ED', 'IEEE Registration Authority', 'MA-L', NULL, NULL, '2022-04-14', '445 Hoes Lane Piscataway NJ US 08554', 'IEEE+Nmap', 'IEEE Registration Authority', 'current', NULL, NULL),
   ('3C:FE:AC', 'Cisco', 'MA-L', 'Cisco', 'Access Point', '2022-04-07', '80 West Tasman Drive San Jose CA US 94568', 'IEEE+Wireshark+Nmap', 'Cisco Systems, Inc', 'current', NULL, NULL),
@@ -25170,10 +25209,7 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('D8:80:DC', 'Huawei', 'MA-L', 'HuaweiDevice', 'Phone', '2022-03-10', 'No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 ', 'IEEE+Wireshark+Nmap', 'Huawei Device Co., Ltd.', 'current', NULL, NULL),
   ('E8:B3:EF', 'Fiberhome Telecommunication Technologies Co.,LTD', 'MA-L', 'FiberhomeTel', 'Modem', '2022-03-10', 'No.5 DongXin Road Wuhan Hubei CN 430074', 'IEEE+Wireshark+Nmap', 'Fiberhome Telecommunication Technologies Co.,LTD', 'current', NULL, NULL),
   ('5C:FB:3A', 'Foxconn (Hon Hai)', 'MA-L', 'ChongqingFug', NULL, '2020-10-01', 'Building D21,No.1, East Zone 1st Road,Xiyong Town,Shapingba District Chongqing Chongqing CN 401332 ', 'IEEE+Wireshark+Nmap', 'CHONGQING FUGUI ELECTRONICS CO.,LTD.', 'current', NULL, NULL),
-  ('D0:4E:50', 'Mobiwire Mobiles (NingBo) Co., LTD', 'MA-L', 'MobiwireMobi', 'Phone', '2019-04-17', 'No.999 Dacheng East Road, Fenghua District, Ningbo City , Zhejiang Province, PRC Ningbo Zhejiang CN 315500 ', 'IEEE+Wireshark+Nmap', 'Mobiwire Mobiles (NingBo) Co., LTD', 'current', NULL, NULL);
-
--- Batch 51 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('D0:4E:50', 'Mobiwire Mobiles (NingBo) Co., LTD', 'MA-L', 'MobiwireMobi', 'Phone', '2019-04-17', 'No.999 Dacheng East Road, Fenghua District, Ningbo City , Zhejiang Province, PRC Ningbo Zhejiang CN 315500 ', 'IEEE+Wireshark+Nmap', 'Mobiwire Mobiles (NingBo) Co., LTD', 'current', NULL, NULL),
   ('E8:F7:91', 'Xiaomi', 'MA-L', 'XiaomiCommun', 'Phone', '2022-03-19', '#019, 9th Floor, Building 6, 33 Xi''erqi Middle Road Beijing Haidian District CN 100085 ', 'IEEE+Wireshark+Nmap', 'Xiaomi Communications Co Ltd', 'current', NULL, NULL),
   ('84:93:B2', 'ZTE', 'MA-L', 'zte', 'Phone', '2022-03-12', '12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China shenzhen  guangdong CN 518057 ', 'IEEE+Wireshark+Nmap', 'zte corporation', 'current', NULL, NULL),
   ('B4:9F:4D', 'Fiberhome Telecommunication Technologies Co.,LTD', 'MA-L', 'FiberhomeTel', 'Modem', '2022-03-10', 'No.5 DongXin Road Wuhan Hubei CN 430074', 'IEEE+Wireshark+Nmap', 'Fiberhome Telecommunication Technologies Co.,LTD', 'current', NULL, NULL),
@@ -25637,7 +25673,10 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('50:C2:ED', 'GN (Jabra, ReSound, BlueParrott)', 'MA-L', 'GNAudio', 'Audio', '2021-01-21', 'Lautrupbjerg 7 Ballerup  DK DK-2750', 'IEEE+Wireshark+Nmap', 'GN Audio A/S', 'current', NULL, NULL),
   ('90:A8:22', 'Amazon', 'MA-L', 'AmazonTechno', 'Smart Home', '2021-01-21', 'P.O Box 8102  Reno NV US 89507', 'IEEE+Wireshark+Nmap', 'Amazon Technologies Inc.', 'current', NULL, NULL),
   ('0C:5C:B5', 'IEEE Registration Authority', 'MA-L', NULL, NULL, '2021-01-21', '445 Hoes Lane Piscataway NJ US 08554', 'IEEE+Nmap', 'IEEE Registration Authority', 'current', NULL, NULL),
-  ('74:AD:98', 'Cisco', 'MA-L', 'Cisco', 'Access Point', '2021-01-20', '80 West Tasman Drive San Jose CA US 94568', 'IEEE+Wireshark+Nmap', 'Cisco Systems, Inc', 'current', NULL, NULL),
+  ('74:AD:98', 'Cisco', 'MA-L', 'Cisco', 'Access Point', '2021-01-20', '80 West Tasman Drive San Jose CA US 94568', 'IEEE+Wireshark+Nmap', 'Cisco Systems, Inc', 'current', NULL, NULL);
+
+-- Batch 52 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('B4:10:7B', 'Texas Instruments', 'MA-L', 'TexasInstrum', 'IoT', '2021-01-14', '12500 TI Blvd Dallas TX US 75243', 'IEEE+Wireshark+Nmap', 'Texas Instruments', 'current', NULL, NULL),
   ('00:C0:6A', 'Zahner-Elektrik Ingeborg Zahner-Schiller GmbH & Co. KG.', 'MA-L', 'ZahnerElektr', 'Industrial', '1998-04-22', 'Thüringer Str. 12 Kronach - Gundelsdorf Bavaria DE 96317', 'IEEE+Wireshark+Nmap', 'Zahner-Elektrik Ingeborg Zahner-Schiller GmbH & Co. KG.', 'current', NULL, 'ZAHNER-ELEKTRIK GMBH & CO. KG | Zahner-Elektrik Ingeborg Zahner-Schiller GmbH & Co. KG.'),
   ('8C:43:61', 'Hailo Digital Hub GmbH & Co. KG', 'MA-L', 'HailoDigital', NULL, '2020-12-24', 'Lahnstrasse 3a Giessen Hessen DE 35398', 'IEEE+Wireshark+Nmap', 'Hailo Digital Hub GmbH & Co. KG', 'current', NULL, NULL),
@@ -25673,10 +25712,7 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('50:98:39', 'Xiaomi', 'MA-L', 'XiaomiCommun', 'Phone', '2020-12-03', '#019, 9th Floor, Building 6, 33 Xi''erqi Middle Road Beijing Haidian District CN 100085 ', 'IEEE+Wireshark+Nmap', 'Xiaomi Communications Co Ltd', 'current', NULL, NULL),
   ('CC:81:2A', 'vivo', 'MA-L', 'vivoMobileCo', 'Phone', '2020-12-10', 'No.1, vivo Road, Chang''an Dongguan Guangdong CN 523860 ', 'IEEE+Wireshark+Nmap', 'vivo Mobile Communication Co., Ltd.', 'current', NULL, NULL),
   ('7C:1B:93', 'Huawei', 'MA-L', 'HuaweiDevice', 'Phone', '2020-12-10', 'No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 ', 'IEEE+Wireshark+Nmap', 'Huawei Device Co., Ltd.', 'current', NULL, NULL),
-  ('DC:2D:3C', 'Huawei', 'MA-L', 'HuaweiDevice', 'Phone', '2020-12-10', 'No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 ', 'IEEE+Wireshark+Nmap', 'Huawei Device Co., Ltd.', 'current', NULL, NULL);
-
--- Batch 52 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('DC:2D:3C', 'Huawei', 'MA-L', 'HuaweiDevice', 'Phone', '2020-12-10', 'No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 ', 'IEEE+Wireshark+Nmap', 'Huawei Device Co., Ltd.', 'current', NULL, NULL),
   ('E4:55:A8', 'Cisco Meraki', 'MA-L', 'CiscoMeraki', 'Access Point', '2020-12-10', '500 Terry A. Francois Blvd San Francisco  US 94158', 'IEEE+Wireshark+Nmap', 'Cisco Meraki', 'current', NULL, NULL),
   ('30:F9:4B', 'Universal Electronics', 'MA-L', 'UniversalEle', NULL, '2020-12-10', '201 E. Sandpointe Ave Santa Ana CA US 92707', 'IEEE+Wireshark+Nmap', 'Universal Electronics, Inc.', 'current', NULL, NULL),
   ('04:11:19', 'IEEE Registration Authority', 'MA-L', NULL, NULL, '2020-12-13', '445 Hoes Lane Piscataway NJ US 08554', 'IEEE+Nmap', 'IEEE Registration Authority', 'current', NULL, NULL),
@@ -26140,7 +26176,10 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('74:8B:34', 'Shanghai Smart System Technology Co., Ltd', 'MA-L', 'SmartSystemT', NULL, '2019-08-09', 'Room 902C-1, 560 Shengxia Road, Zhangjiang Hi-Tech Park, Shanghai 201203, China Shanghai Shanghai CN 201210 ', 'IEEE+Wireshark+Nmap', 'Shanghai Smart System Technology Co., Ltd', 'current', NULL, NULL),
   ('4C:BC:72', 'Primex Wireless', 'MA-L', 'PrimexWirele', 'Industrial', '2019-08-24', '965 Wells Street Lake Geneva WI US 53147', 'IEEE+Wireshark+Nmap', 'Primex Wireless', 'current', NULL, NULL),
   ('DC:DC:E2', 'Samsung Electronics', 'MA-L', 'SamsungElect', 'Phone', '2019-08-31', '#94-1, Imsoo-Dong Gumi Gyeongbuk KR 730-350 ', 'IEEE+Wireshark+Nmap', 'Samsung Electronics Co.,Ltd', 'current', NULL, NULL),
-  ('A0:AC:69', 'Samsung Electronics', 'MA-L', 'SamsungElect', 'Phone', '2019-08-31', '#94-1, Imsoo-Dong Gumi Gyeongbuk KR 730-350 ', 'IEEE+Wireshark+Nmap', 'Samsung Electronics Co.,Ltd', 'current', NULL, NULL),
+  ('A0:AC:69', 'Samsung Electronics', 'MA-L', 'SamsungElect', 'Phone', '2019-08-31', '#94-1, Imsoo-Dong Gumi Gyeongbuk KR 730-350 ', 'IEEE+Wireshark+Nmap', 'Samsung Electronics Co.,Ltd', 'current', NULL, NULL);
+
+-- Batch 53 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('10:89:FB', 'Samsung Electronics', 'MA-L', 'SamsungElect', 'Phone', '2019-08-31', '#94-1, Imsoo-Dong Gumi Gyeongbuk KR 730-350 ', 'IEEE+Wireshark+Nmap', 'Samsung Electronics Co.,Ltd', 'current', NULL, NULL),
   ('D4:77:2B', 'Nanjing Ztlink Network Technology Co.,Ltd', 'MA-L', 'NanjingZtlin', NULL, '2019-07-24', 'No.0 Mozhou East Road , Jiangning Economic & Technological Development Zone, Jiangning District Nanjing Jiangsu CN 211111 ', 'IEEE+Wireshark+Nmap', 'Nanjing Ztlink Network Technology Co.,Ltd', 'current', NULL, NULL),
   ('64:F9:C0', 'Analog Devices, Inc.', 'MA-L', 'AnalogDevice', NULL, '2019-07-23', '32990 ALVARADO NILES RD UNION CITY CA US 94587', 'IEEE+Wireshark+Nmap', 'ANALOG DEVICES', 'current', NULL, NULL),
@@ -26176,10 +26215,7 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('5C:66:6C', 'OPPO', 'MA-L', 'OppoMobileTe', 'Phone', '2019-06-25', 'NO.18 HAIBIN ROAD, DONG GUAN GUANG DONG CN 523860 ', 'IEEE+Wireshark+Nmap', 'GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD', 'current', NULL, NULL),
   ('4C:4B:F9', 'IEEE Registration Authority', 'MA-L', NULL, NULL, '2019-06-25', '445 Hoes Lane Piscataway NJ US 08554', 'IEEE+Nmap', 'IEEE Registration Authority', 'current', NULL, NULL),
   ('88:D5:A8', 'ITEL MOBILE LIMITED', 'MA-L', 'ItelMobile', 'Phone', '2019-06-19', 'RM B3 & B4 BLOCK B, KO FAI INDUSTRIAL BUILDING  NO.7 KO FAI ROAD, YAU TONG, KLN, H.K Hong Kong KOWLOON HK 999077 ', 'IEEE+Wireshark+Nmap', 'ITEL MOBILE LIMITED', 'current', NULL, NULL),
-  ('B8:1F:5E', 'Apption Labs Limited', 'MA-L', 'ApptionLabs', 'Appliance', '2019-06-22', '7-8 Westbridge Close Leicester  GB LE3 5LW', 'IEEE+Wireshark+Nmap', 'Apption Labs Limited', 'current', NULL, NULL);
-
--- Batch 53 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('B8:1F:5E', 'Apption Labs Limited', 'MA-L', 'ApptionLabs', 'Appliance', '2019-06-22', '7-8 Westbridge Close Leicester  GB LE3 5LW', 'IEEE+Wireshark+Nmap', 'Apption Labs Limited', 'current', NULL, NULL),
   ('D8:12:65', 'Foxconn (Hon Hai)', 'MA-L', 'ChongqingFug', NULL, '2019-06-22', 'Building D21,No.1, East Zone 1st Road,Xiyong Town,Shapingba District Chongqing Chongqing CN 401332 ', 'IEEE+Wireshark+Nmap', 'CHONGQING FUGUI ELECTRONICS CO.,LTD.', 'current', NULL, NULL),
   ('8C:3A:7E', 'Universal Electronics', 'MA-L', 'UniversalEle', NULL, '2019-06-22', '201 E. Sandpointe Ave Santa Ana CA US 92707', 'IEEE+Wireshark+Nmap', 'Universal Electronics, Inc.', 'current', NULL, NULL),
   ('20:85:93', 'IEEE Registration Authority', 'MA-L', NULL, NULL, '2019-06-13', '445 Hoes Lane Piscataway NJ US 08554', 'IEEE+Nmap', 'IEEE Registration Authority', 'current', NULL, NULL),
@@ -26643,7 +26679,10 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('BC:6A:2F', 'Henge Docks LLC', 'MA-L', 'HengeDocks', 'Computer', '2015-02-14', '455 10th St. San Francisco California US 94103', 'IEEE+Wireshark+Nmap', 'Henge Docks LLC', 'current', NULL, NULL),
   ('F4:E1:1E', 'Texas Instruments', 'MA-L', 'TexasInstrum', 'IoT', '2017-12-06', '12500 TI Blvd Dallas TX US 75243', 'IEEE+Wireshark+Nmap', 'Texas Instruments', 'current', NULL, NULL),
   ('C4:2C:4F', 'Qingdao Hisense Mobile Communication Technology Co,Ltd', 'MA-L', 'QingdaoHisen', 'Phone', '2017-11-23', 'No.399, Song Ling Road Qingdao Shandong CN 266100 ', 'IEEE+Wireshark+Nmap', 'Qingdao Hisense Mobile Communication Technology Co,Ltd', 'current', NULL, NULL),
-  ('24:CA:CB', 'Fiberhome Telecommunication Technologies Co.,LTD', 'MA-L', 'FiberhomeTel', 'Modem', '2017-11-23', 'No.5 DongXin Road Wuhan Hubei CN 430074', 'IEEE+Wireshark+Nmap', 'Fiberhome Telecommunication Technologies Co.,LTD', 'current', NULL, NULL),
+  ('24:CA:CB', 'Fiberhome Telecommunication Technologies Co.,LTD', 'MA-L', 'FiberhomeTel', 'Modem', '2017-11-23', 'No.5 DongXin Road Wuhan Hubei CN 430074', 'IEEE+Wireshark+Nmap', 'Fiberhome Telecommunication Technologies Co.,LTD', 'current', NULL, NULL);
+
+-- Batch 54 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('54:3E:64', 'Fiberhome Telecommunication Technologies Co.,LTD', 'MA-L', 'FiberhomeTel', 'Modem', '2017-11-23', 'No.5 DongXin Road Wuhan Hubei CN 430074', 'IEEE+Wireshark+Nmap', 'Fiberhome Telecommunication Technologies Co.,LTD', 'current', NULL, NULL),
   ('0C:08:B4', 'HUMAX', 'MA-L', 'HUMAX', 'Router', '2017-11-30', 'HUMAX Village, 216, Hwangsaeul-ro, Bu Seongnam-si Gyeonggi-do KR 463-875 ', 'IEEE+Wireshark+Nmap', 'HUMAX Co., Ltd.', 'current', NULL, NULL),
   ('DC:02:65', 'Meditech Kft', 'MA-L', 'MeditechKft', 'Medical', '2009-09-10', 'Üllõi út 200. Budapest  HU 1191', 'IEEE+Wireshark+Nmap', 'Meditech Kft', 'current', NULL, NULL),
@@ -26679,10 +26718,7 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('4C:C2:06', 'Somfy', 'MA-L', 'Somfy', 'Smart Home', '2017-10-05', '50 avenue du nouveau monde Cluses  FR 74300', 'IEEE+Wireshark+Nmap', 'Somfy', 'current', NULL, NULL),
   ('34:99:D7', 'Universal Flow Monitors, Inc.', 'MA-L', 'UniversalFlo', 'Industrial', '2011-08-25', '1755 E. Nine Mile Rd. Hazel Park MI US 48030', 'IEEE+Wireshark+Nmap', 'Universal Flow Monitors, Inc.', 'current', NULL, NULL),
   ('0C:8B:D3', 'ITEL MOBILE LIMITED', 'MA-L', 'ItelMobile', 'Phone', '2017-10-14', 'RM B3 & B4 BLOCK B, KO FAI INDUSTRIAL BUILDING  NO.7 KO FAI ROAD, YAU TONG, KLN, H.K Hong Kong KOWLOON HK 999077 ', 'IEEE+Wireshark+Nmap', 'ITEL MOBILE LIMITED', 'current', NULL, NULL),
-  ('E8:AB:F3', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2017-10-26', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark+Nmap', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL);
-
--- Batch 54 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('E8:AB:F3', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2017-10-26', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark+Nmap', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
   ('44:9E:F9', 'vivo', 'MA-L', 'vivoMobileCo', 'Phone', '2017-10-25', '#283,BBK Road Wusha,Chang''An DongGuan City,Guangdong, CN 523860 ', 'IEEE+Wireshark+Nmap', 'vivo Mobile Communication Co., Ltd.', 'current', NULL, NULL),
   ('B4:E9:A3', 'port industrial automation GmbH', 'MA-L', 'portindustri', 'Industrial', '2017-10-21', 'Regensburger Str. 7b Halle (S.)  DE 06132', 'IEEE+Wireshark+Nmap', 'port industrial automation GmbH', 'current', NULL, 'port GmbH | port industrial automation GmbH'),
   ('6C:2A:CB', 'Paxton Access Ltd', 'MA-L', 'PaxtonAccess', 'Smart Home', '2017-09-20', 'Paxton House Brighton East Sussex GB BN1 9HU', 'IEEE+Wireshark+Nmap', 'Paxton Access Ltd', 'current', NULL, NULL),
@@ -27146,7 +27182,10 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('00:1E:CA', 'Nortel Networks', 'MA-L', 'NortelNetwor', NULL, '2007-11-20', '8200 Dixie Rd Brampton Ontario CA 0000', 'IEEE+Wireshark+Nmap', 'Nortel Networks', 'current', NULL, 'Nortel | 2Wire, Inc. | Nortel | Nortel Networks'),
   ('00:13:0A', 'Nortel Networks', 'MA-L', 'NortelNetwor', NULL, '2004-12-11', '8200 Dixie Rd Brampton Ontario CA 0000', 'IEEE+Wireshark+Nmap', 'Nortel Networks', 'current', NULL, 'Nortel | Nortel Networks'),
   ('00:1F:0A', 'Nortel Networks', 'MA-L', 'NortelNetwor', NULL, '2007-12-31', '8200 Dixie Rd Brampton Ontario CA 0000', 'IEEE+Wireshark+Nmap', 'Nortel Networks', 'current', NULL, 'Nortel | Nortel Networks'),
-  ('6C:A8:58', 'Fiberhome Telecommunication Technologies Co.,LTD', 'MA-L', 'FiberhomeTel', 'Modem', '2016-04-20', 'No.5 DongXin Road Wuhan Hubei CN 430074', 'IEEE+Wireshark+Nmap', 'Fiberhome Telecommunication Technologies Co.,LTD', 'current', NULL, NULL),
+  ('6C:A8:58', 'Fiberhome Telecommunication Technologies Co.,LTD', 'MA-L', 'FiberhomeTel', 'Modem', '2016-04-20', 'No.5 DongXin Road Wuhan Hubei CN 430074', 'IEEE+Wireshark+Nmap', 'Fiberhome Telecommunication Technologies Co.,LTD', 'current', NULL, NULL);
+
+-- Batch 55 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('A8:4E:3F', 'Hitron Technologies', 'MA-L', 'HitronTechno', 'Modem', '2016-04-20', 'No. 1-8, Lising 1st Rd. Hsinchu Science Park, Hsinchu, 300, Taiwan, R.O.C Hsin-chu Taiwan TW 300 ', 'IEEE+Wireshark+Nmap', 'Hitron Technologies. Inc', 'current', NULL, NULL),
   ('08:D8:33', 'Shenzhen RF Technology Co., Ltd', 'MA-L', 'RFTechnology', NULL, '2013-12-24', '5/F,Building 4 ,Baokun science and Technology Industrial Park,Dalang Street,Baoan District,Shenzhen,China Shenzhen Guangdong CN 518109 ', 'IEEE+Wireshark+Nmap', 'Shenzhen RF Technology Co., Ltd', 'current', NULL, 'Shenzhen RF Technology Co,.Ltd | Shenzhen RF Technology Co., Ltd'),
   ('A4:60:32', 'MRV Communications (Networks) LTD', 'MA-L', 'MRVCommunica', 'Router', '2014-01-10', 'Hayetzira 6 Yokneam Yokneam IL 20692', 'IEEE+Wireshark+Nmap', 'MRV Communications (Networks) LTD', 'current', NULL, NULL),
@@ -27182,10 +27221,7 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('00:08:F1', 'Voltaire', 'MA-L', 'Voltaire', 'Switch', '2002-01-30', '9 Hamenofim st. Herzelia  IL 46725', 'IEEE+Wireshark+Nmap', 'Voltaire', 'current', NULL, NULL),
   ('00:19:9D', 'Vizio', 'MA-L', 'Vizio', 'TV', '2006-09-25', '39 Tesla Irvine CA US 92618', 'IEEE+Wireshark+Nmap', 'Vizio, Inc', 'current', NULL, 'V, Inc. | VIZIO, Inc. | Vizio, Inc'),
   ('00:19:38', 'UMB Communications Co., Ltd.', 'MA-L', 'UMBCommunica', NULL, '2006-08-14', '1010, 5, ACE Techno Tower, 197-22, Guro-dong, Guro-gu Seoul  KR 151-766 ', 'IEEE+Wireshark+Nmap', 'UMB Communications Co., Ltd.', 'current', NULL, NULL),
-  ('00:B0:64', 'Cisco', 'MA-L', 'Cisco', 'Access Point', '2000-09-08', '80 West Tasman Drive San Jose CA US 94568', 'IEEE+Wireshark+Nmap', 'Cisco Systems, Inc', 'current', NULL, 'Cisco Systems, Inc. | CISCO SYSTEMS, INC. | Cisco Systems, Inc. | CISCO SYSTEMS, INC. | Cisco Systems, Inc');
-
--- Batch 55 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('00:B0:64', 'Cisco', 'MA-L', 'Cisco', 'Access Point', '2000-09-08', '80 West Tasman Drive San Jose CA US 94568', 'IEEE+Wireshark+Nmap', 'Cisco Systems, Inc', 'current', NULL, 'Cisco Systems, Inc. | CISCO SYSTEMS, INC. | Cisco Systems, Inc. | CISCO SYSTEMS, INC. | Cisco Systems, Inc'),
   ('68:A0:F6', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2014-04-29', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark+Nmap', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, 'Huawei Technologies Co., Ltd | HUAWEI TECHNOLOGIES CO.,LTD'),
   ('84:5D:D7', 'Shenzhen Netcom Electronics Co.,Ltd', 'MA-L', 'NetcomElectr', NULL, '2010-11-30', '8/F,1 Building,Finance Base,No.8,Kefa Road,High-Tech Park Shenzhen Guangdong CN 518057 ', 'IEEE+Wireshark+Nmap', 'Shenzhen Netcom Electronics Co.,Ltd', 'current', NULL, NULL),
   ('1C:57:D8', 'Kraftway Corporation PLC', 'MA-L', 'Kraftway', 'Computer', '2016-04-09', '16, 3rd Mytischinskaya st. Moscow  RU 129626 ', 'IEEE+Wireshark+Nmap', 'Kraftway Corporation PLC', 'current', NULL, NULL),
@@ -27649,7 +27685,10 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('64:6A:52', 'Avaya', 'MA-L', 'Avaya', 'VoIP', '2015-01-15', '360 Mt Kemble Ave Morristown NJ US 07960', 'IEEE+Wireshark+Nmap', 'Avaya Inc', 'current', NULL, 'Avaya, Inc | Avaya Inc'),
   ('F8:01:13', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2012-12-16', 'Building 17,Nangang Industrial Park Shenzhen Guangdong CN 518057 ', 'IEEE+Wireshark+Nmap', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, 'Huawei Technologies Co., Ltd | HUAWEI TECHNOLOGIES CO.,LTD'),
   ('A4:99:47', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2012-05-08', 'Building 17,Nangang Industrial Park,  Shenzhen Guangdong CN 518057 ', 'IEEE+Wireshark+Nmap', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, 'Huawei Technologies Co., Ltd | HUAWEI TECHNOLOGIES CO.,LTD'),
-  ('30:87:30', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2010-09-11', 'Building 17,Nangang Industrial Park, Tangtou 3nd Industrial Estate,Shiyan Baoan District, Shenzhen Guangdong CN 518108 ', 'IEEE+Wireshark+Nmap', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, 'Huawei Device Co., Ltd | Shenzhen Huawei Communication Technologies Co., Ltd | HUAWEI TECHNOLOGIES CO.,LTD'),
+  ('30:87:30', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2010-09-11', 'Building 17,Nangang Industrial Park, Tangtou 3nd Industrial Estate,Shiyan Baoan District, Shenzhen Guangdong CN 518108 ', 'IEEE+Wireshark+Nmap', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, 'Huawei Device Co., Ltd | Shenzhen Huawei Communication Technologies Co., Ltd | HUAWEI TECHNOLOGIES CO.,LTD');
+
+-- Batch 56 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('44:32:2A', 'Avaya', 'MA-L', 'Avaya', 'VoIP', '2011-10-12', '360 Mt Kemble Ave Morristown NJ US 07960', 'IEEE+Wireshark+Nmap', 'Avaya Inc', 'current', NULL, 'Avaya Inc | Avaya, Inc | Avaya Inc | Avaya, Inc | Avaya Inc'),
   ('70:38:EE', 'Avaya', 'MA-L', 'Avaya', 'VoIP', '2011-10-20', '360 Mt Kemble Ave Morristown NJ US 07960', 'IEEE+Wireshark+Nmap', 'Avaya Inc', 'current', NULL, 'Avaya Inc | Avaya, Inc | Avaya Inc | Avaya, Inc | Avaya Inc'),
   ('70:30:18', 'Avaya', 'MA-L', 'Avaya', 'VoIP', '2012-03-17', '360 Mt Kemble Ave Morristown NJ US 07960', 'IEEE+Wireshark+Nmap', 'Avaya Inc', 'current', NULL, 'Avaya, Inc | Avaya Inc'),
@@ -27685,10 +27724,7 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('7C:EC:79', 'Texas Instruments', 'MA-L', 'TexasInstrum', 'IoT', '2015-01-29', '12500 TI BLVD Dallas  US 75243', 'IEEE+Wireshark+Nmap', 'Texas Instruments', 'current', NULL, NULL),
   ('68:9E:19', 'Texas Instruments', 'MA-L', 'TexasInstrum', 'IoT', '2015-01-29', '12500 TI BLVD Dallas  US 75243', 'IEEE+Wireshark+Nmap', 'Texas Instruments', 'current', NULL, NULL),
   ('E0:E5:CF', 'Texas Instruments', 'MA-L', 'TexasInstrum', 'IoT', '2015-01-29', '12500 TI BLVD Dallas  US 75243', 'IEEE+Wireshark+Nmap', 'Texas Instruments', 'current', NULL, NULL),
-  ('00:1B:D7', 'Cisco SPVTG (Scientific Atlanta)', 'MA-L', 'CiscoSPVTG', 'Router', '2007-04-08', '5030 Sugarloaf Parkway Lawrenceville GA US 30044', 'IEEE+Wireshark+Nmap', 'Cisco SPVTG', 'current', NULL, 'Scientific Atlanta, A Cisco Company | Cisco SPVTG');
-
--- Batch 56 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('00:1B:D7', 'Cisco SPVTG (Scientific Atlanta)', 'MA-L', 'CiscoSPVTG', 'Router', '2007-04-08', '5030 Sugarloaf Parkway Lawrenceville GA US 30044', 'IEEE+Wireshark+Nmap', 'Cisco SPVTG', 'current', NULL, 'Scientific Atlanta, A Cisco Company | Cisco SPVTG'),
   ('00:24:8C', 'ASUS', 'MA-L', 'ASUSTekCOMPU', 'Router', '2008-12-07', '15,Li-Te Rd.,Peitou,Taipei 112 ,Taiwan Taipei Taiwan TW 112 ', 'IEEE+Wireshark+Nmap', 'ASUSTek COMPUTER INC.', 'current', NULL, NULL),
   ('00:23:54', 'ASUS', 'MA-L', 'ASUSTekCOMPU', 'Router', '2008-10-08', '15,Li-Te Rd.,Peitou,Taipei 112 ,Taiwan Taipei Taiwan TW 112 ', 'IEEE+Wireshark+Nmap', 'ASUSTek COMPUTER INC.', 'current', NULL, NULL),
   ('1C:87:2C', 'ASUS', 'MA-L', 'ASUSTekCOMPU', 'Router', '2015-04-03', '15,Li-Te Rd.., Peitou, Taipei  TW 112 ', 'IEEE+Wireshark+Nmap', 'ASUSTek COMPUTER INC.', 'current', NULL, 'PRIVATE | ASUSTek COMPUTER INC | ASUSTek COMPUTER INC.'),
@@ -28152,7 +28188,10 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('E8:EA:DA', 'Denkovi Assembly Electronics LTD', 'MA-L', 'DenkoviAssem', 'Smart Home', '2013-05-23', 'St. Stambolov str. 21 Byala Rousse BG 7100', 'IEEE+Wireshark+Nmap', 'Denkovi Assembly Electronics LTD', 'current', NULL, 'Denkovi Assembly Electroncs LTD | Denkovi Assembly Electronics LTD'),
   ('F8:5B:C9', 'M-Cube Spa', 'MA-L', 'MCube', NULL, '2013-05-23', 'Corso Cavour 2/2d  Trieste IT 34132', 'IEEE+Wireshark+Nmap', 'M-Cube Spa', 'current', NULL, NULL),
   ('90:7A:0A', 'Gebr. Bode GmbH & Co KG', 'MA-L', 'GebrBode', 'Automotive', '2013-05-21', 'Ochshaeuser Str. 14 Kassel  DE 34266', 'IEEE+Wireshark+Nmap', 'Gebr. Bode GmbH & Co KG', 'current', NULL, NULL),
-  ('A0:C6:EC', 'ShenZhen ANYK Technology Co.,LTD', 'MA-L', 'ANYKTechnolo', NULL, '2013-05-17', '5F,12B,ZhongXing Industrial Zone, Venture Road ShenZhen GuangDong CN 518054 ', 'IEEE+Wireshark+Nmap', 'ShenZhen ANYK Technology Co.,LTD', 'current', NULL, NULL),
+  ('A0:C6:EC', 'ShenZhen ANYK Technology Co.,LTD', 'MA-L', 'ANYKTechnolo', NULL, '2013-05-17', '5F,12B,ZhongXing Industrial Zone, Venture Road ShenZhen GuangDong CN 518054 ', 'IEEE+Wireshark+Nmap', 'ShenZhen ANYK Technology Co.,LTD', 'current', NULL, NULL);
+
+-- Batch 57 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('10:22:79', 'ZeroDesktop, Inc.', 'MA-L', 'ZeroDesktop', NULL, '2013-05-30', '125 University Ave, Suite 150 Palo Alto California US 94301 ', 'IEEE+Wireshark+Nmap', 'ZeroDesktop, Inc.', 'current', NULL, NULL),
   ('7C:1A:FC', 'Dalian Co-Edifice Video Technology Co., Ltd', 'MA-L', 'DalianEdific', NULL, '2013-05-30', '23F , Block A , #32 Huoju Road , Hi-Tech Zone Dalian Liaoning CN 116023 ', 'IEEE+Wireshark+Nmap', 'Dalian Co-Edifice Video Technology Co., Ltd', 'current', NULL, NULL),
   ('28:C6:71', 'Yota Devices', 'MA-L', 'YotaDevices', 'Phone', '2013-05-24', 'Elektronikkatie 13 Oulu  FI 90590', 'IEEE+Wireshark+Nmap', 'Yota Devices OY', 'current', NULL, NULL),
@@ -28188,10 +28227,7 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('78:D5:B5', 'NAVIELEKTRO KY', 'MA-L', 'NavielektroK', NULL, '2013-04-09', 'HALLIMESTARINKATU 11 KAARINA  FI FIN-20780', 'IEEE+Wireshark+Nmap', 'NAVIELEKTRO KY', 'current', NULL, NULL),
   ('EC:D0:40', 'GEA Farm Technologies GmbH', 'MA-L', 'GEAFarmTechn', 'Industrial', '2013-02-14', 'Siemensstrasse 25-27 Boenen Northrhine-Westfalia DE 59199', 'IEEE+Wireshark+Nmap', 'GEA Farm Technologies GmbH', 'current', NULL, NULL),
   ('F8:0D:EA', 'ZyCast Technology Inc.', 'MA-L', 'ZyCastTechno', NULL, '2013-02-14', 'No.33, Lane 181, Chung Hwa Road, Hsin Chu  TW 30060 ', 'IEEE+Wireshark+Nmap', 'ZyCast Technology Inc.', 'current', NULL, NULL),
-  ('B0:88:07', 'Strata Worldwide', 'MA-L', 'StrataWorldw', 'IoT', '2013-02-14', '8995 Roswell Road Sandy Springs GA US 30350', 'IEEE+Wireshark+Nmap', 'Strata Worldwide', 'current', NULL, NULL);
-
--- Batch 57 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('B0:88:07', 'Strata Worldwide', 'MA-L', 'StrataWorldw', 'IoT', '2013-02-14', '8995 Roswell Road Sandy Springs GA US 30350', 'IEEE+Wireshark+Nmap', 'Strata Worldwide', 'current', NULL, NULL),
   ('5C:F3:70', 'CC&C Technologies, Inc', 'MA-L', 'CC&CTechnolo', NULL, '2013-02-14', '8F, 150, Chien I Rd. Chung Ho Taiwan TW 235 ', 'IEEE+Wireshark+Nmap', 'CC&C Technologies, Inc', 'current', NULL, NULL),
   ('CC:BD:35', 'Steinel GmbH', 'MA-L', 'Steinel', 'Smart Home', '2013-03-19', 'Dieselstrasse 80-84 Herzebrock-Clarholz  DE 33442', 'IEEE+Wireshark+Nmap', 'Steinel GmbH', 'current', NULL, NULL),
   ('6C:EC:A1', 'SHENZHEN CLOU ELECTRONICS CO. LTD.', 'MA-L', 'ClouElectron', 'Smart Home', '2013-03-19', '5/F, building. T2, Hi-tech Industrial Park SHENZ GUANGONG CN 518057 ', 'IEEE+Wireshark+Nmap', 'SHENZHEN CLOU ELECTRONICS CO. LTD.', 'current', NULL, NULL),
@@ -28655,7 +28691,10 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('5C:F3:FC', 'IBM', 'MA-L', 'IBM', NULL, '2010-10-07', '3039 E Cornwallis Road Research Triangle Park NC US 27709-2195', 'IEEE+Wireshark+Nmap', 'IBM Corp', 'current', NULL, 'IBM | IBM Corp'),
   ('58:2F:42', 'Universal Electric Corporation', 'MA-L', 'UniversalEle', NULL, '2010-10-06', '168 Georgetown Road Canonsburg PA US 15317', 'IEEE+Wireshark+Nmap', 'Universal Electric Corporation', 'current', NULL, NULL),
   ('20:4A:AA', 'Hanscan Spain S.A.', 'MA-L', 'HanscanSpain', 'Smart Home', '2010-09-30', 'Avda. de la Vega, 1 Alcobendas Madrid ES 28108 ', 'IEEE+Wireshark+Nmap', 'Hanscan Spain S.A.', 'current', NULL, NULL),
-  ('40:1D:59', 'Biometric Associates, LP', 'MA-L', 'BiometricAss', NULL, '2010-09-03', '9475 Deereco Rd. Timonium MD US 21093', 'IEEE+Wireshark+Nmap', 'Biometric Associates, LP', 'current', NULL, NULL),
+  ('40:1D:59', 'Biometric Associates, LP', 'MA-L', 'BiometricAss', NULL, '2010-09-03', '9475 Deereco Rd. Timonium MD US 21093', 'IEEE+Wireshark+Nmap', 'Biometric Associates, LP', 'current', NULL, NULL);
+
+-- Batch 58 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('B8:FF:6F', 'Shanghai Typrotech Technology Co.Ltd', 'MA-L', 'TyprotechTec', NULL, '2010-09-02', 'Design Building 903, NO.63,  Shanghai  CN 200092 ', 'IEEE+Wireshark+Nmap', 'Shanghai Typrotech Technology Co.Ltd', 'current', NULL, NULL),
   ('68:12:2D', 'Special Instrument Development Co., Ltd.', 'MA-L', 'SpecialInstr', NULL, '2010-08-31', '6F-1, No. 123, Lane 235 Hsin Tien Taipei Hsien TW 231 ', 'IEEE+Wireshark+Nmap', 'Special Instrument Development Co., Ltd.', 'current', NULL, NULL),
   ('94:F7:20', 'Tianjin Deviser Electronics Instrument Co., Ltd', 'MA-L', 'TianjinDevis', 'Industrial', '2010-08-31', 'No.40 Yibin Road,Nankai district, Tianjin  CN 300113 ', 'IEEE+Wireshark+Nmap', 'Tianjin Deviser Electronics Instrument Co., Ltd', 'current', NULL, NULL),
@@ -28691,10 +28730,7 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('C8:84:47', 'Beautiful Enterprise Co., Ltd', 'MA-L', 'BeautifulEnt', NULL, '2010-07-24', '26th Floor, Beautiful Group Tower    HK  ', 'IEEE+Wireshark+Nmap', 'Beautiful Enterprise Co., Ltd', 'current', NULL, NULL),
   ('A4:A8:0F', 'Shenzhen Coship Electronics Co., Ltd.', 'MA-L', 'CoshipElectr', 'Media Player', '2010-07-20', 'Rainbow Bldg., North, Hi-Tech Industrial Park, Nanshan District,  Shenzhen Guangdong CN 518057 ', 'IEEE+Wireshark+Nmap', 'Shenzhen Coship Electronics Co., Ltd.', 'current', NULL, NULL),
   ('F8:B5:99', 'Guangzhou CHNAVS Digital Technology Co.,Ltd', 'MA-L', 'GuangzhouCHN', NULL, '2010-07-15', 'Buliding C, industy base of digital home application and demonstration ,zhongyi road Guangzhou higher education mega center Guangzhou Guangdong CN 510006 ', 'IEEE+Wireshark+Nmap', 'Guangzhou CHNAVS Digital Technology Co.,Ltd', 'current', NULL, NULL),
-  ('B8:92:1D', 'BG T&A', 'MA-L', 'BgT&A', NULL, '2010-07-16', '4F, L&C Tower Gunpo-si Gyeonggi-do KR 435-845 ', 'IEEE+Wireshark+Nmap', 'BG T&A', 'current', NULL, 'BG T&amp;A | BG T&A | BG T&amp;A | BG T&A');
-
--- Batch 58 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('B8:92:1D', 'BG T&A', 'MA-L', 'BgT&A', NULL, '2010-07-16', '4F, L&C Tower Gunpo-si Gyeonggi-do KR 435-845 ', 'IEEE+Wireshark+Nmap', 'BG T&A', 'current', NULL, 'BG T&amp;A | BG T&A | BG T&amp;A | BG T&A'),
   ('C8:8B:47', 'Nolangroup S.P.A con Socio Unico', 'MA-L', 'Nolangroupco', 'Automotive', '2010-07-23', 'via Terzi di S.Agata 2 Brembate di Sopra Bergamo IT 24030', 'IEEE+Wireshark+Nmap', 'Nolangroup S.P.A con Socio Unico', 'current', NULL, 'Opticos s.r.l. | Nolangroup S.P.A con Socio Unico'),
   ('C4:CD:45', 'Beijing Boomsense Technology CO.,LTD.', 'MA-L', 'BoomsenseTec', NULL, '2010-07-23', '803 Building 4 INTERWEST Business Center,No.9 South Shouti Road ,HaidianDistrict, Beijing  CN 100048 ', 'IEEE+Wireshark+Nmap', 'Beijing Boomsense Technology CO.,LTD.', 'current', NULL, NULL),
   ('54:FD:BF', 'Scheidt & Bachmann', 'MA-L', 'ScheidtBachm', 'Industrial', '2010-07-22', 'Breite Strasse 132 Moenchengladbach NRW DE 41238', 'IEEE+Wireshark+Nmap', 'Scheidt & Bachmann GmbH', 'current', NULL, NULL),
@@ -29158,7 +29194,10 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('00:1F:76', 'AirLogic Systems Inc.', 'MA-L', 'AirLogic', NULL, '2008-01-07', '3022 Peleke St.Suite 1 Lihu''e HI US 96766', 'IEEE+Wireshark+Nmap', 'AirLogic Systems Inc.', 'current', NULL, 'AirLogic Systems | AirLogic Systems Inc.'),
   ('00:1F:73', 'Teraview Technology Co., Ltd.', 'MA-L', 'TeraviewTech', NULL, '2008-01-07', '23F, No. 29-5, Sec. 2, Jhongjheng E. Road, Taipei County  TW 251 ', 'IEEE+Wireshark+Nmap', 'Teraview Technology Co., Ltd.', 'current', NULL, NULL),
   ('00:1F:62', 'JSC Stilsoft', 'MA-L', 'JSCStilsoft', 'Camera', '2007-12-31', 'Mayakovskogo 15 Stavropol  RU 355000', 'IEEE+Wireshark+Nmap', 'JSC "Stilsoft"', 'current', NULL, NULL),
-  ('00:1F:67', 'Hitachi, Ltd', 'MA-L', 'Hitachi', NULL, '2007-12-31', 'Minamioi 6-27-18, Shinagawa-ku Tokyo Tokyo JP 140-8572 ', 'IEEE+Wireshark+Nmap', 'Hitachi,Ltd.', 'current', NULL, NULL),
+  ('00:1F:67', 'Hitachi, Ltd', 'MA-L', 'Hitachi', NULL, '2007-12-31', 'Minamioi 6-27-18, Shinagawa-ku Tokyo Tokyo JP 140-8572 ', 'IEEE+Wireshark+Nmap', 'Hitachi,Ltd.', 'current', NULL, NULL);
+
+-- Batch 59 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('00:1F:61', 'Talent Communication Networks Inc.', 'MA-L', 'TalentCommun', NULL, '2007-12-31', 'Rm. 910 R&F Plaza, #76, Huangpu Ave. West, Guangzhou (Canton) Guangdong Province CN 510360 ', 'IEEE+Wireshark+Nmap', 'Talent Communication Networks Inc.', 'current', NULL, NULL),
   ('00:1F:56', 'DIGITAL FORECAST', 'MA-L', 'DigitalForec', 'Audio', '2007-12-31', '5th Fl., 507, E&C Venture Dream Tower III, 197-33 Seoul Gyunggi-do KR 152-719 ', 'IEEE+Wireshark+Nmap', 'DIGITAL FORECAST', 'current', NULL, NULL),
   ('00:1F:E0', 'EdgeVelocity Corp', 'MA-L', 'EdgeVelocity', NULL, '2008-02-09', '68 Stiles Road Hudson NH US 03079', 'IEEE+Wireshark+Nmap', 'EdgeVelocity Corp', 'current', NULL, NULL),
@@ -29194,10 +29233,7 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('00:1E:ED', 'Adventiq Ltd.', 'MA-L', 'Adventiq', 'Server', '2007-12-31', 'Technology House Bar Hill Cambs. GB CB3 8SQ', 'IEEE+Wireshark+Nmap', 'Adventiq Ltd.', 'current', NULL, NULL),
   ('00:1F:52', 'UVT Unternehmensberatung fur Verkehr und Technik GmbH', 'MA-L', 'UVTUnternehm', NULL, '2007-12-31', 'Josefsstraße 54-56 Mainz RLP DE 55118', 'IEEE+Wireshark+Nmap', 'UVT Unternehmensberatung fur Verkehr und Technik GmbH', 'current', NULL, 'UVT Unternehmensberatung für Verkehr und Technik GmbH | UVT Unternehmensberatung fÃ¼r Verkehr und Technik GmbH | UVT Unternehmensberatung für Verkehr und Technik GmbH | UVT Unternehmensberatung fÃÂ¼r Verkehr und Technik GmbH | UVT Unternehmensberatung für Verkehr und Technik GmbH | UVT Unternehmensberatung fÃÂ¼r Verkehr und Technik GmbH | UVT Unternehmensberatung fÃ¼r Verkehr und Technik GmbH | UVT Unternehmensberatung fÃÂÃÂÃÂÃÂ¼r Verkehr und Technik GmbH | UVT Unternehmensberatung fur Verkehr und Technik GmbH'),
   ('00:1F:4F', 'Thinkware', 'MA-L', 'Thinkware', 'Camera', '2007-12-31', '15FL, Hanmi Tower, 45, Seoul  KR 138-724 ', 'IEEE+Wireshark+Nmap', 'Thinkware Co. Ltd.', 'current', NULL, NULL),
-  ('00:1F:1C', 'KOBISHI ELECTRIC Co.,Ltd.', 'MA-L', 'KOBISHIELECT', NULL, '2007-12-31', '1805-1 Kounosu-shi Saitama-ken JP 365-0027', 'IEEE+Wireshark+Nmap', 'KOBISHI ELECTRIC Co.,Ltd.', 'current', NULL, NULL);
-
--- Batch 59 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('00:1F:1C', 'KOBISHI ELECTRIC Co.,Ltd.', 'MA-L', 'KOBISHIELECT', NULL, '2007-12-31', '1805-1 Kounosu-shi Saitama-ken JP 365-0027', 'IEEE+Wireshark+Nmap', 'KOBISHI ELECTRIC Co.,Ltd.', 'current', NULL, NULL),
   ('00:1F:19', 'BEN-RI ELECTRONICA S.A.', 'MA-L', 'BenRiElectro', NULL, '2007-12-31', 'POL. IND. VENTORRO DEL CANO ALCORCON MADRID ES 28925', 'IEEE+Wireshark+Nmap', 'BEN-RI ELECTRONICA S.A.', 'current', NULL, NULL),
   ('00:1E:5F', 'KwikByte, LLC', 'MA-L', 'KwikByte', NULL, '2007-10-04', '2430 W. 12th Street Tempe AZ US 85281', 'IEEE+Wireshark+Nmap', 'KwikByte, LLC', 'current', NULL, NULL),
   ('00:1E:5B', 'Unitron nv', 'MA-L', 'Unitron', NULL, '2007-10-04', '10925 Miller Road Dallas TX US 75238', 'IEEE+Wireshark+Nmap', 'Unitron Company, Inc.', 'current', NULL, NULL),
@@ -29661,7 +29697,10 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('00:14:A0', 'Accsense, Inc.', 'MA-L', 'Accsense', 'IoT', '2005-05-12', '460 Ward Drive Santa Barbara California US 93111', 'IEEE+Wireshark+Nmap', 'Accsense, Inc.', 'current', NULL, 'RFID Asset Track, Inc. | Accsense, Inc.'),
   ('00:13:FE', 'GRANDTEC ELECTRONIC CORP.', 'MA-L', 'GrandtecElec', NULL, '2005-03-17', '8F,NO.268,Lian Cheng Rd.,Chung Ho City, Taipei  TW 235 ', 'IEEE+Wireshark+Nmap', 'GRANDTEC ELECTRONIC CORP.', 'current', NULL, NULL),
   ('00:13:F8', 'Dex Security Solutions', 'MA-L', 'DexSecurityS', NULL, '2005-03-10', '10 Junction Road Parktown Johannesburg Guteng ZA 2000', 'IEEE+Wireshark+Nmap', 'Dex Security Solutions', 'current', NULL, NULL),
-  ('00:13:F9', 'Cavera Systems', 'MA-L', 'Cavera', NULL, '2005-03-10', '2355 Oakland Rd, Suite#33 San Jose CA US 95131 ', 'IEEE+Wireshark+Nmap', 'Cavera Systems', 'current', NULL, NULL),
+  ('00:13:F9', 'Cavera Systems', 'MA-L', 'Cavera', NULL, '2005-03-10', '2355 Oakland Rd, Suite#33 San Jose CA US 95131 ', 'IEEE+Wireshark+Nmap', 'Cavera Systems', 'current', NULL, NULL);
+
+-- Batch 60 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('00:13:F2', 'Klas Ltd', 'MA-L', 'Klas', 'Router', '2005-03-06', 'Bracetown Business Park Clonee Co Meath IE', 'IEEE+Wireshark+Nmap', 'Klas Ltd', 'current', NULL, NULL),
   ('00:13:F7', 'SMC Networks, Inc.', 'MA-L', 'SMCNetworks', 'Modem', '2005-03-06', '38 Tesla Irvine CA US 92618', 'IEEE+Wireshark+Nmap', 'SMC Networks, Inc.', 'current', NULL, NULL),
   ('00:14:5F', 'Aditec GmbH', 'MA-L', 'Aditec', NULL, '2005-04-14', '4F Hyowon B/D, 99-5,  Seoul KR 138-805 ', 'IEEE+Wireshark+Nmap', 'ADITEC CO. LTD', 'current', NULL, NULL),
@@ -29697,10 +29736,7 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('00:13:B1', 'Intelligent Control Systems (Asia) Pte Ltd', 'MA-L', 'IntelligentC', NULL, '2005-02-17', '70 Ubi Crescent #01-12   SG 408570', 'IEEE+Wireshark+Nmap', 'Intelligent Control Systems (Asia) Pte Ltd', 'current', NULL, NULL),
   ('00:13:DF', 'Ryvor Corp.', 'MA-L', 'Ryvor', NULL, '2005-03-01', '15145 Red Hill Ave. Tustin CA US 92780', 'IEEE+Wireshark+Nmap', 'Ryvor Corp.', 'current', NULL, NULL),
   ('00:13:D5', 'RuggedCom Inc.', 'MA-L', 'RuggedCom', 'Industrial', '2005-02-25', '300 Applewood Crescent (Unit 1) Concord,  Ontario CA L4K 5C7 ', 'IEEE+Wireshark+Nmap', 'RuggedCom', 'current', NULL, 'WiNetworks LTD | RuggedCom'),
-  ('00:13:D6', 'TII NETWORK TECHNOLOGIES, INC.', 'MA-L', 'TiiNetworkTe', NULL, '2005-02-25', '1385 AKRON STREET COPIAGUE NY US 11726', 'IEEE+Wireshark+Nmap', 'TII NETWORK TECHNOLOGIES, INC.', 'current', NULL, NULL);
-
--- Batch 60 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('00:13:D6', 'TII NETWORK TECHNOLOGIES, INC.', 'MA-L', 'TiiNetworkTe', NULL, '2005-02-25', '1385 AKRON STREET COPIAGUE NY US 11726', 'IEEE+Wireshark+Nmap', 'TII NETWORK TECHNOLOGIES, INC.', 'current', NULL, NULL),
   ('00:13:DB', 'SHOEI Electric Co.,Ltd', 'MA-L', 'SHOEIElectri', 'Industrial', '2005-02-25', '1-29-2,Wakabayashi Setagaya-ku Tokyo JP 154-0023 ', 'IEEE+Wireshark+Nmap', 'SHOEI Electric Co.,Ltd', 'current', NULL, NULL),
   ('00:13:7F', 'Cisco', 'MA-L', 'Cisco', 'Access Point', '2005-02-06', '80 West Tasman Drive San Jose CA US 94568', 'IEEE+Wireshark+Nmap', 'Cisco Systems, Inc', 'current', NULL, 'Cisco Systems | CISCO SYSTEMS, INC. | Cisco Systems | CISCO SYSTEMS, INC. | Cisco Systems, Inc'),
   ('00:13:82', 'Cetacea Networks Corporation', 'MA-L', 'CetaceaNetwo', NULL, '2005-02-06', '3708 West 36th Avenue Vancouver British Columbia CA V6N 2S4', 'IEEE+Wireshark+Nmap', 'Cetacea Networks Corporation', 'current', NULL, NULL),
@@ -30164,7 +30200,10 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('00:08:AD', 'Toyo-Linx Co., Ltd.', 'MA-L', 'ToyoLinx', NULL, '2001-12-14', 'Hirakawa-Cho, Chiyada-ku, Tokyo  JP 102-0093 ', 'IEEE+Wireshark+Nmap', 'Toyo-Linx Co., Ltd.', 'current', NULL, NULL),
   ('00:08:79', 'CEM Ltd', 'MA-L', 'CEM', 'Industrial', '2001-12-14', 'P.O. Box 200 Matthews NC US 28106', 'IEEE+Wireshark+Nmap', 'CEM Corporation', 'current', NULL, NULL),
   ('00:08:7D', 'Cisco', 'MA-L', 'Cisco', 'Access Point', '2001-12-14', '80 West Tasman Drive San Jose CA US 94568', 'IEEE+Wireshark+Nmap', 'Cisco Systems, Inc', 'current', NULL, 'Cisco Systems Inc. | CISCO SYSTEMS, INC. | Cisco Systems Inc. | CISCO SYSTEMS, INC. | Cisco Systems, Inc'),
-  ('00:08:75', 'Acorp Electronics Corp.', 'MA-L', 'AcorpElectro', 'Modem', '2001-12-14', '8F, No.111-6,Shing Teh Rd, San Chung Taipei Hsien TW 241 ', 'IEEE+Wireshark+Nmap', 'Acorp Electronics Corp.', 'current', NULL, NULL),
+  ('00:08:75', 'Acorp Electronics Corp.', 'MA-L', 'AcorpElectro', 'Modem', '2001-12-14', '8F, No.111-6,Shing Teh Rd, San Chung Taipei Hsien TW 241 ', 'IEEE+Wireshark+Nmap', 'Acorp Electronics Corp.', 'current', NULL, NULL);
+
+-- Batch 61 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('00:08:6F', 'Resources Computer Network Ltd.', 'MA-L', 'ResourcesCom', NULL, '2001-12-14', 'Rm 324, Tech Centre, 72 Tat Chee Ave.,   HK  ', 'IEEE+Wireshark+Nmap', 'Resources Computer Network Ltd.', 'current', NULL, NULL),
   ('00:08:67', 'Uptime Devices', 'MA-L', 'UptimeDevice', NULL, '2001-12-14', '11724 Dunfries Lane Austin Texas US 78754', 'IEEE+Wireshark+Nmap', 'Uptime Devices', 'current', NULL, NULL),
   ('00:08:88', 'OULLIM Information Technology Inc,.', 'MA-L', 'OULLIMInform', NULL, '2001-12-14', 'a-10th FL,. IT Venture Tower, Seoul  KR 138-803 ', 'IEEE+Wireshark+Nmap', 'OULLIM Information Technology Inc,.', 'current', NULL, NULL),
@@ -30200,10 +30239,7 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('00:08:11', 'VOIX Corporation', 'MA-L', 'VOIX', NULL, '2001-10-24', '1991-3 4th Floor Top''s Venture Tower Seoul  KR 138-090', 'IEEE+Wireshark+Nmap', 'VOIX Corporation', 'current', NULL, NULL),
   ('00:08:06', 'Raonet Systems, Inc.', 'MA-L', 'Raonet', NULL, '2001-10-24', 'West Wing 14F, IT Venture Tower 78 Seoul  KR 138-803 ', 'IEEE+Wireshark+Nmap', 'Raonet Systems, Inc.', 'current', NULL, NULL),
   ('00:07:F8', 'ITDevices, Inc.', 'MA-L', 'ITDevices', NULL, '2001-10-24', '606 110th Ave. NE Bellevue WA US 98004', 'IEEE+Wireshark+Nmap', 'ITDevices, Inc.', 'current', NULL, NULL),
-  ('00:07:F3', 'Thinkengine Networks', 'MA-L', 'ThinkengineN', NULL, '2001-10-24', '100 Nickerson Road Marlborough MA US 01752', 'IEEE+Wireshark+Nmap', 'Thinkengine Networks', 'current', NULL, 'Think Engine Networks | Thinkengine Networks');
-
--- Batch 61 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('00:07:F3', 'Thinkengine Networks', 'MA-L', 'ThinkengineN', NULL, '2001-10-24', '100 Nickerson Road Marlborough MA US 01752', 'IEEE+Wireshark+Nmap', 'Thinkengine Networks', 'current', NULL, 'Think Engine Networks | Thinkengine Networks'),
   ('00:05:F9', 'TOA Corporation', 'MA-L', 'TOA', 'Audio', '2001-06-04', '2-1 Takamatsu-cho, Hyogo  JP 665-0043 ', 'IEEE+Wireshark+Nmap', 'TOA Corporation', 'current', NULL, 'Diva Systems | TOA Corporation'),
   ('00:07:CA', 'Creatix Polymedia Ges Fur Kommunikaitonssysteme', 'MA-L', 'CreatixPolym', NULL, '2001-10-24', 'Heinrich-Barth-Straße 3   DE', 'IEEE+Wireshark+Nmap', 'Creatix Polymedia Ges Fur Kommunikaitonssysteme', 'current', NULL, NULL),
   ('00:08:26', 'Colorado Med Tech', 'MA-L', 'ColoradoMedT', NULL, '2001-12-14', '6175 Longbow Dr. Boulder CO US 80301', 'IEEE+Wireshark+Nmap', 'Colorado Med Tech', 'current', NULL, NULL),
@@ -30667,7 +30703,10 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('00:90:BC', 'Telemann Co. Ltd', 'MA-L', 'Telemann', NULL, '2000-09-08', '6F DONGSIN BLDG. SEOUL, 135-270  KR  ', 'IEEE+Wireshark+Nmap', 'TELEMANN CO., LTD.', 'current', NULL, NULL),
   ('00:90:0A', 'PROTON ELECTRONIC INDUSTRIAL CO., LTD.', 'MA-L', 'ProtonElectr', NULL, '2000-09-08', ' PANCHIAO, Taipei County  TW  ', 'IEEE+Wireshark+Nmap', 'PROTON ELECTRONIC INDUSTRIAL CO., LTD.', 'current', NULL, 'PROTON ELECTRONIC INDUSTRIAL | PROTON ELECTRONIC INDUSTRIAL CO., LTD.'),
   ('00:90:D5', 'EUPHONIX, INC.', 'MA-L', 'Euphonix', 'Audio', '2000-09-08', '220 PORTAGE AVE. PALO ALTO CA US 94306', 'IEEE+Wireshark+Nmap', 'EUPHONIX, INC.', 'current', NULL, NULL),
-  ('00:90:4A', 'CONCUR SYSTEM TECHNOLOGIES', 'MA-L', 'ConcurSystem', NULL, '2000-09-08', '2525 WALLINGWOOD DR.-STE. #804 AUSTIN TX US 78746', 'IEEE+Wireshark+Nmap', 'CONCUR SYSTEM TECHNOLOGIES', 'current', NULL, NULL),
+  ('00:90:4A', 'CONCUR SYSTEM TECHNOLOGIES', 'MA-L', 'ConcurSystem', NULL, '2000-09-08', '2525 WALLINGWOOD DR.-STE. #804 AUSTIN TX US 78746', 'IEEE+Wireshark+Nmap', 'CONCUR SYSTEM TECHNOLOGIES', 'current', NULL, NULL);
+
+-- Batch 62 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('00:90:EB', 'SENTRY TELECOM SYSTEMS', 'MA-L', 'SentryTeleco', NULL, '1998-04-22', '8664 COMMERCE COURT BURNABY BC V5A 4N7 CA', 'IEEE+Wireshark+Nmap', 'SENTRY TELECOM SYSTEMS', 'current', NULL, NULL),
   ('00:90:FE', 'Elecom Co., Ltd', 'MA-L', 'Elecom', 'Router', '1998-04-22', 'TOKYU BANCHO BLDG. Chiyoda-ku TOKYO JP 102-0081', 'IEEE+Wireshark+Nmap', 'ELECOM CO., LTD. (LANEED DIV.)', 'current', NULL, 'ELECOM CO., LTD. (LONEED DIV) | ELECOM CO., LTD. (LANEED DIV. | ELECOM CO., LTD. (LANEED DIV.)'),
   ('00:90:59', 'TELECOM DEVICE K.K.', 'MA-L', 'TelecomDevic', NULL, '1998-04-22', 'SANMIYANAGA BLDG. 3F, 1-5-12  TOKYO 107 JP  ', 'IEEE+Wireshark+Nmap', 'TELECOM DEVICE K.K.', 'current', NULL, NULL),
@@ -30703,10 +30742,7 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('00:90:D8', 'WHITECROSS SYSTEMS', 'MA-L', 'Whitecross', NULL, '1998-04-22', '3A WATERSIDE PARK, COOKHAM RD BERKSHIRE RG12 1RB  GB  ', 'IEEE+Wireshark+Nmap', 'WHITECROSS SYSTEMS', 'current', NULL, NULL),
   ('00:90:E5', 'TEKNEMA, INC.', 'MA-L', 'Teknema', NULL, '1998-04-22', '2656 E. BAYSHORE ROAD PALO ALTO CA US 94303', 'IEEE+Wireshark+Nmap', 'TEKNEMA, INC.', 'current', NULL, NULL),
   ('00:90:F4', 'LIGHTNING INSTRUMENTATION', 'MA-L', 'LightningIns', 'Industrial', '1998-04-22', 'BOVERESSES 50 1010 LAUSANNE  CH', 'IEEE+Wireshark+Nmap', 'LIGHTNING INSTRUMENTATION', 'current', NULL, NULL),
-  ('00:10:9E', 'AWare, Inc', 'MA-L', 'Aware', NULL, '1998-04-22', 'ONE OAK PARK BEDFORD MA US 01730', 'IEEE+Wireshark+Nmap', 'AWARE, INC.', 'current', NULL, NULL);
-
--- Batch 62 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('00:10:9E', 'AWare, Inc', 'MA-L', 'Aware', NULL, '1998-04-22', 'ONE OAK PARK BEDFORD MA US 01730', 'IEEE+Wireshark+Nmap', 'AWARE, INC.', 'current', NULL, NULL),
   ('00:10:05', 'UEC COMMERCIAL', 'MA-L', 'UecCommercia', 'Media Player', '1998-04-22', 'P.O. BOX 54, 4300 DURBAN  ZA  ', 'IEEE+Wireshark+Nmap', 'UEC COMMERCIAL', 'current', NULL, NULL),
   ('00:10:B8', 'ISHIGAKI COMPUTER SYSTEM CO.', 'MA-L', 'IshigakiComp', NULL, '1998-04-22', '1-1-1, KYOBASHI, Tokyo  JP  ', 'IEEE+Wireshark+Nmap', 'ISHIGAKI COMPUTER SYSTEM CO.', 'current', NULL, NULL),
   ('00:10:8B', 'LASERANIMATION SOLLINGER GMBH', 'MA-L', 'Laseranimati', 'Audio', '1998-04-22', 'CRELLESTR. 19/20 D 10827 BERLIN  DE', 'IEEE+Wireshark+Nmap', 'LASERANIMATION SOLLINGER GMBH', 'current', NULL, 'LASERANIMATION SOLLINGER GMBH | LASERANIMATION SOLLINGER GmbH | LASERANIMATION SOLLINGER GMBH'),
@@ -31170,7 +31206,10 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('A8:05:56', 'vivo', 'MA-L', 'vivoMobileCo', 'Phone', '2023-09-07', 'No.1, vivo Road, Chang''an Dongguan Guangdong CN 523860 ', 'IEEE+Wireshark+Nmap', 'vivo Mobile Communication Co., Ltd.', 'current', NULL, NULL),
   ('F0:07:27', 'INTEREL BUILDING AUTOMATION', 'MA-L', 'InterelBuild', 'Industrial', '2023-09-13', '1508 TIFFANY TOWER CLUSTER W JLT DUBAI AE 124021', 'IEEE+Wireshark+Nmap', 'INTEREL BUILDING AUTOMATION', 'current', NULL, NULL),
   ('B0:52:46', 'NXP Semiconductors', 'MA-L', 'NXPSemicondu', 'IoT', '2023-09-12', 'No.15 Xinghua Avenue, Xiqing Economic Development Area Tianjin  CN 300385 ', 'IEEE+Wireshark+Nmap', 'NXP Semiconductor (Tianjin) LTD.', 'current', NULL, NULL),
-  ('F8:71:A6', 'Apple', 'MA-L', 'Apple', 'Phone', '2023-10-01', '1 Infinite Loop Cupertino CA US 95014', 'IEEE+Wireshark+Nmap', 'Apple, Inc.', 'current', NULL, NULL),
+  ('F8:71:A6', 'Apple', 'MA-L', 'Apple', 'Phone', '2023-10-01', '1 Infinite Loop Cupertino CA US 95014', 'IEEE+Wireshark+Nmap', 'Apple, Inc.', 'current', NULL, NULL);
+
+-- Batch 63 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('78:A7:C7', 'Apple', 'MA-L', 'Apple', 'Phone', '2023-10-01', '1 Infinite Loop Cupertino CA US 95014', 'IEEE+Wireshark+Nmap', 'Apple, Inc.', 'current', NULL, NULL),
   ('98:FE:E1', 'Apple', 'MA-L', 'Apple', 'Phone', '2023-10-01', '1 Infinite Loop Cupertino CA US 95014', 'IEEE+Wireshark+Nmap', 'Apple, Inc.', 'current', NULL, NULL),
   ('34:09:62', 'Hikvision', 'MA-L', 'HikvisionDig', 'Camera', '2023-10-01', 'No.555 Qianmo Road  Hangzhou Zhejiang CN 310052', 'IEEE+Wireshark+Nmap', 'Hangzhou Hikvision Digital Technology Co.,Ltd.', 'current', NULL, NULL),
@@ -31206,10 +31245,7 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('E8:55:40', 'WUXI FUNIDE DIGITAL CO.,LTD', 'MA-L', 'WuxiFunideDi', NULL, '2023-10-26', 'No.55 Youshen Road, Yunlin Street, Xishan District WUXI JIANGSU CN 214101 ', 'IEEE+Wireshark+Nmap', 'WUXI FUNIDE DIGITAL CO.,LTD', 'current', NULL, NULL),
   ('C4:50:9C', 'Vantiva (Technicolor)', 'MA-L', 'VantivaConne', 'Router', '2023-10-20', '4855 Peachtree Industrial Blvd, #200 Norcross GA US 30092 ', 'IEEE+Wireshark+Nmap', 'Vantiva - Connected Home', 'current', NULL, 'Vantiva USA LLC | Vantiva - Connected Home'),
   ('30:8E:CF', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2023-10-26', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark+Nmap', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
-  ('D8:29:F8', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2023-10-26', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark+Nmap', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL);
-
--- Batch 63 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('D8:29:F8', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2023-10-26', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark+Nmap', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
   ('78:39:2D', 'IEEE Registration Authority', 'MA-L', NULL, NULL, '2023-10-27', '445 Hoes Lane Piscataway NJ US 08554', 'IEEE+Nmap', 'IEEE Registration Authority', 'current', NULL, NULL),
   ('D4:00:68', 'Fiberhome Telecommunication Technologies Co.,LTD', 'MA-L', 'FiberhomeTel', 'Modem', '2023-11-01', 'No.5 DongXin Road Wuhan Hubei CN 430074', 'IEEE+Wireshark+Nmap', 'Fiberhome Telecommunication Technologies Co.,LTD', 'current', NULL, NULL),
   ('38:63:7F', 'Fiberhome Telecommunication Technologies Co.,LTD', 'MA-L', 'FiberhomeTel', 'Modem', '2023-11-01', 'No.5 DongXin Road Wuhan Hubei CN 430074', 'IEEE+Wireshark+Nmap', 'Fiberhome Telecommunication Technologies Co.,LTD', 'current', NULL, NULL),
@@ -31673,7 +31709,10 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('00:1B:52', 'CommScope (ARRIS)', 'MA-L', 'Commscope', 'Router', '2007-02-09', '6450 Sequence Drive San Diego CA US 92121', 'IEEE+Wireshark+Nmap', 'Commscope', 'current', NULL, 'Motorola Mobile Devices | Motorola Mobility, Inc. | ARRIS Group, Inc. | Commscope'),
   ('00:23:ED', 'CommScope (ARRIS)', 'MA-L', 'Commscope', 'Router', '2008-10-12', '6450 Sequence Drive San Diego CA US 92121', 'IEEE+Wireshark+Nmap', 'Commscope', 'current', NULL, 'Motorola CHS | ARRIS Group, Inc. | Commscope'),
   ('00:23:A2', 'CommScope (ARRIS)', 'MA-L', 'Commscope', 'Router', '2008-10-08', '6450 Sequence Drive San Diego CA US 92121', 'IEEE+Wireshark+Nmap', 'Commscope', 'current', NULL, 'Motorola CHS | Motorola Mobility, Inc. | ARRIS Group, Inc. | Commscope'),
-  ('5C:E3:0E', 'CommScope (ARRIS)', 'MA-L', 'Commscope', 'Router', '2016-08-04', '6450 Sequence Drive San Diego CA US 92121', 'IEEE+Wireshark+Nmap', 'Commscope', 'current', NULL, 'ARRIS Group, Inc. | Commscope'),
+  ('5C:E3:0E', 'CommScope (ARRIS)', 'MA-L', 'Commscope', 'Router', '2016-08-04', '6450 Sequence Drive San Diego CA US 92121', 'IEEE+Wireshark+Nmap', 'Commscope', 'current', NULL, 'ARRIS Group, Inc. | Commscope');
+
+-- Batch 64 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('48:D3:43', 'CommScope (ARRIS)', 'MA-L', 'Commscope', 'Router', '2016-08-04', '6450 Sequence Drive San Diego CA US 92121', 'IEEE+Wireshark+Nmap', 'Commscope', 'current', NULL, 'ARRIS Group, Inc. | Commscope'),
   ('A4:ED:4E', 'CommScope (ARRIS)', 'MA-L', 'Commscope', 'Router', '2009-11-14', '6450 Sequence Drive San Diego CA US 92121', 'IEEE+Wireshark+Nmap', 'Commscope', 'current', NULL, 'Motorola Mobile Devices | Motorola Mobility, Inc. | ARRIS Group, Inc. | Commscope'),
   ('00:26:41', 'CommScope (ARRIS)', 'MA-L', 'Commscope', 'Router', '2009-05-31', '6450 Sequence Drive San Diego CA US 92121', 'IEEE+Wireshark+Nmap', 'Commscope', 'current', NULL, 'Motorola, Inc | ARRIS Group, Inc. | Commscope'),
@@ -31709,10 +31748,7 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('68:33:EE', 'CommScope (ARRIS)', 'MA-L', 'Commscope', 'Router', '2023-11-09', '6450 Sequence Drive San Diego CA US 92121', 'IEEE+Wireshark+Nmap', 'Commscope', 'current', NULL, 'ARRIS Group, Inc. | Commscope'),
   ('78:58:44', 'Hangzhou Sciener Smart Technology Co., Ltd.', 'MA-L', 'ScienerSmart', 'Smart Home', '2024-10-23', 'Room 701, Building 3, No. 6, Longzhou Road, Cangqian Street, Yuhang District, Hangzhou City, Zhejiang Province Hangzhou Zhejiang Province CN 310000 ', 'IEEE+Wireshark+Nmap', 'Hangzhou Sciener Smart Technology Co., Ltd.', 'current', NULL, NULL),
   ('50:B0:3B', 'Sony Interactive Entertainment', 'MA-L', 'SonyInteract', 'Gaming', '2024-10-24', '1-7-1 Konan Minato-ku Tokyo JP 108-0075', 'IEEE+Wireshark+Nmap', 'Sony Interactive Entertainment Inc.', 'current', NULL, NULL),
-  ('FC:4E:6D', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2024-10-23', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark+Nmap', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL);
-
--- Batch 64 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('FC:4E:6D', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2024-10-23', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark+Nmap', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
   ('F4:24:8B', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2024-10-23', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark+Nmap', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
   ('44:E5:9B', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2024-10-23', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark+Nmap', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
   ('54:DD:4F', 'Samsung Electronics', 'MA-L', 'SamsungElect', 'Phone', '2024-10-24', '#94-1, Imsoo-Dong Gumi Gyeongbuk KR 730-350 ', 'IEEE+Wireshark+Nmap', 'Samsung Electronics Co.,Ltd', 'current', NULL, NULL),
@@ -32176,7 +32212,10 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('80:61:32', 'Cisco', 'MA-L', 'Cisco', 'Access Point', '2025-09-24', '80 West Tasman Drive San Jose CA US 94568', 'IEEE+Wireshark+Nmap', 'Cisco Systems, Inc', 'current', NULL, NULL),
   ('88:18:F1', 'Nokia', 'MA-L', 'Nokia', 'Router', '2025-09-25', '600 March Road Kanata Ontario CA K2K 2E6', 'IEEE+Wireshark+Nmap', 'Nokia', 'current', NULL, NULL),
   ('F0:FB:7F', 'Mellanox Technologies', 'MA-L', 'MellanoxTech', 'Switch', '2025-10-09', '350 Oakmead Parkway, Suite 100   Sunnyvale CA US 94085 ', 'IEEE+Wireshark+Nmap', 'Mellanox Technologies, Inc.', 'current', NULL, NULL),
-  ('84:45:A0', 'Tube investments of India Limited', 'MA-L', 'Tubeinvestme', 'Automotive', '2025-10-09', 'Chola crest, 4th floor, No. C 54-55 & Super B4, Thiru Vi Ka Industrial Area, Guindy, Chennai - 600032 Chennai Other IN 600032 ', 'IEEE+Wireshark+Nmap', 'Tube investments of India Limited', 'current', NULL, NULL),
+  ('84:45:A0', 'Tube investments of India Limited', 'MA-L', 'Tubeinvestme', 'Automotive', '2025-10-09', 'Chola crest, 4th floor, No. C 54-55 & Super B4, Thiru Vi Ka Industrial Area, Guindy, Chennai - 600032 Chennai Other IN 600032 ', 'IEEE+Wireshark+Nmap', 'Tube investments of India Limited', 'current', NULL, NULL);
+
+-- Batch 65 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('30:BC:4F', 'Beijing Jianguo Bite Technology Co., Ltd.', 'MA-L', 'JianguoBiteT', NULL, '2025-10-08', 'RM1321, Building 2, Taihua Longqi Square, 19 Huangping ROAD, Changping district Beijing Beijing CN 100096 ', 'IEEE+Wireshark+Nmap', 'Beijing Jianguo Bite Technology Co., Ltd.', 'current', NULL, NULL),
   ('54:36:31', 'Intel', 'MA-L', 'Intel', 'Laptop', '2025-10-01', 'Lot 8, Jalan Hi-Tech 2/3   Kulim Kedah MY 09000 ', 'IEEE+Wireshark+Nmap', 'Intel Corporate', 'current', NULL, NULL),
   ('84:92:65', 'Intel', 'MA-L', 'Intel', 'Laptop', '2025-10-01', 'Lot 8, Jalan Hi-Tech 2/3   Kulim Kedah MY 09000 ', 'IEEE+Wireshark+Nmap', 'Intel Corporate', 'current', NULL, NULL),
@@ -32212,10 +32251,7 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('80:CC:9C', 'NETGEAR', 'MA-L', 'Netgear', 'Router', '2021-03-24', '3553 N. First Street San Jose CA US 95134', 'IEEE+Wireshark+Nmap', 'NETGEAR', 'current', NULL, NULL),
   ('34:98:B5', 'NETGEAR', 'MA-L', 'Netgear', 'Router', '2021-08-19', '3553 N. First Street San Jose CA US 95134', 'IEEE+Wireshark+Nmap', 'NETGEAR', 'current', NULL, NULL),
   ('60:A9:54', 'Cisco', 'MA-L', 'Cisco', 'Access Point', '2025-10-29', '80 West Tasman Drive San Jose CA US 94568', 'IEEE+Wireshark+Nmap', 'Cisco Systems, Inc', 'current', NULL, NULL),
-  ('44:1A:5C', 'Cisco', 'MA-L', 'Cisco', 'Access Point', '2025-10-29', '80 West Tasman Drive San Jose CA US 94568', 'IEEE+Wireshark+Nmap', 'Cisco Systems, Inc', 'current', NULL, NULL);
-
--- Batch 65 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('44:1A:5C', 'Cisco', 'MA-L', 'Cisco', 'Access Point', '2025-10-29', '80 West Tasman Drive San Jose CA US 94568', 'IEEE+Wireshark+Nmap', 'Cisco Systems, Inc', 'current', NULL, NULL),
   ('30:46:9A', 'NETGEAR', 'MA-L', 'Netgear', 'Router', '2010-01-14', '3553 N. First Street San Jose CA US 95134', 'IEEE+Wireshark+Nmap', 'NETGEAR', 'current', NULL, 'NETGEAR | Netgear | NETGEAR'),
   ('E0:46:9A', 'NETGEAR', 'MA-L', 'Netgear', 'Router', '2010-12-12', '3553 N. First Street San Jose CA US 95134', 'IEEE+Wireshark+Nmap', 'NETGEAR', 'current', NULL, 'NETGEAR | Netgear | NETGEAR'),
   ('A0:04:60', 'NETGEAR', 'MA-L', 'Netgear', 'Router', '2016-05-19', '3553 N. First Street San Jose CA US 95134', 'IEEE+Wireshark+Nmap', 'NETGEAR', 'current', NULL, NULL),
@@ -32634,178 +32670,179 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('20:F4:1B', 'SHENZHEN BILIAN', 'MA-L', 'BilianElectr', NULL, '2015-03-26', 'Room 501, Building 3, No.32 Dafu Road, Zhangge Community, Fucheng Subdistrict, Longhua District, Shenzhen City Guangdong Province CN 518000 ', 'IEEE+Wireshark+Nmap', 'SHENZHEN BILIAN ELECTRONIC CO.，LTD', 'current', NULL, 'Shenzhen Bilian electronic CO.,LTD | SHENZHEN BILIAN ELECTRONIC CO.，LTD'),
   ('14:E1:C9', 'Silicon Labs', 'MA-L', 'SiliconLabor', NULL, '2026-07-18', '400 West Cesar Chavez Austin TX US 78701', 'IEEE+Wireshark', 'Silicon Laboratories', 'current', NULL, NULL),
   ('E4:43:CF', 'TP-Link', 'MA-L', 'TPLink', 'Router', '2026-07-18', '10 Mauchly  Irvine CA US 92618', 'IEEE+Wireshark', 'TP-Link Systems Inc.', 'current', NULL, NULL),
-  ('F4:B4:9E', 'eero', 'MA-L', 'eero', 'Router', '2026-07-20', '660 3rd Street  San Francisco CA US 94107', 'IEEE+Wireshark', 'eero inc.', 'current', NULL, NULL),
   ('2C:C3:E6', 'SHENZHEN BILIAN', 'MA-L', 'BilianElectr', NULL, '2023-04-15', 'Room 501, Building 3, No.32 Dafu Road, Zhangge Community, Fucheng Subdistrict, Longhua District, Shenzhen City Guangdong Province CN 518000 ', 'IEEE+Wireshark+Nmap', 'SHENZHEN BILIAN ELECTRONIC CO.，LTD', 'current', NULL, NULL),
   ('98:03:CF', 'SHENZHEN BILIAN', 'MA-L', 'BilianElectr', NULL, '2023-08-11', 'Room 501, Building 3, No.32 Dafu Road, Zhangge Community, Fucheng Subdistrict, Longhua District, Shenzhen City Guangdong Province CN 518000 ', 'IEEE+Wireshark+Nmap', 'SHENZHEN BILIAN ELECTRONIC CO.，LTD', 'current', NULL, NULL),
   ('C8:FE:0F', 'SHENZHEN BILIAN', 'MA-L', 'BilianElectr', NULL, '2023-10-28', 'Room 501, Building 3, No.32 Dafu Road, Zhangge Community, Fucheng Subdistrict, Longhua District, Shenzhen City Guangdong Province CN 518000 ', 'IEEE+Wireshark+Nmap', 'SHENZHEN BILIAN ELECTRONIC CO.，LTD', 'current', NULL, NULL),
+  ('F4:B4:9E', 'eero', 'MA-L', 'eero', 'Router', '2026-07-20', '660 3rd Street  San Francisco CA US 94107', 'IEEE+Wireshark', 'eero inc.', 'current', NULL, NULL),
   ('44:01:BB', 'SHENZHEN BILIAN', 'MA-L', 'BilianElectr', NULL, '2020-05-01', 'Room 501, Building 3, No.32 Dafu Road, Zhangge Community, Fucheng Subdistrict, Longhua District, Shenzhen City Guangdong Province CN 518000 ', 'IEEE+Wireshark+Nmap', 'SHENZHEN BILIAN ELECTRONIC CO.，LTD', 'current', NULL, NULL),
   ('C8:DA:29', 'Espressif', 'MA-L', 'EspressifPte', 'IoT', '2026-07-17', '1 FUSIONOPOLIS VIEW #07-02 ECLIPSE Singapore  SG 138577', 'IEEE+Wireshark', 'Espressif Systems (Singapore) Pte. Ltd', 'current', NULL, NULL),
   ('C4:CB:33', 'Garmin', 'MA-L', 'GarminIntern', 'Automotive', '2026-07-18', '1200 E. 151st St Olathe KS US 66062', 'IEEE+Wireshark', 'Garmin International', 'current', NULL, NULL),
   ('54:05:83', 'ITEL MOBILE LIMITED', 'MA-L', 'ItelMobile', 'Phone', '2026-07-18', 'RM B3 & B4 BLOCK B, KO FAI INDUSTRIAL BUILDING  NO.7 KO FAI ROAD, YAU TONG, KLN, H.K Hong Kong KOWLOON HK 999077 ', 'IEEE+Wireshark', 'ITEL MOBILE LIMITED', 'current', NULL, NULL),
   ('4C:05:73', 'MOKA GLOBAL LIMITED', 'MA-L', 'MokaGlobal', 'TV', '2026-07-24', '5th Floor Building 22E 22 Science Park East Avenue Hong Kong Science Park Shatin NT Hong Kong  HK 999077', 'IEEE+Wireshark', 'MOKA GLOBAL LIMITED', 'current', NULL, NULL),
-  ('14:76:49', 'HPE Aruba Networking', 'MA-L', 'HewlettPacka', 'Access Point', '2026-07-22', '6280 America Center Dr San Jose CA US 95002', 'IEEE+Wireshark', 'Hewlett Packard Enterprise', 'current', NULL, NULL),
   ('34:A8:A0', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2026-07-24', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
   ('14:03:38', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2026-07-24', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
   ('B4:D1:F6', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2026-07-24', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
   ('B8:0C:68', 'Honor', 'MA-L', 'HonorDevice', 'Phone', '2026-07-24', 'Suite 3401, Unit A, Building 6, Shum Yip Sky Park, No. 8089, Hongli West Road, Xiangmihu Street, Futian District  Shenzhen  Guangdong CN 518040 ', 'IEEE+Wireshark', 'Honor Device Co., Ltd.', 'current', NULL, NULL),
+  ('14:76:49', 'HPE Aruba Networking', 'MA-L', 'HewlettPacka', 'Access Point', '2026-07-22', '6280 America Center Dr San Jose CA US 95002', 'IEEE+Wireshark', 'Hewlett Packard Enterprise', 'current', NULL, NULL),
+  ('D0:06:74', 'Siemens Industrial Automation Products Ltd., Chengdu', 'MA-L', 'SiemensIndus', 'Industrial', '2026-07-24', 'Tianyuan Road No.99, High Tech Zone West Chengdu Sichuan Province CN 611731  ', 'IEEE+Wireshark', 'Siemens Industrial Automation Products Ltd., Chengdu', 'current', NULL, NULL),
   ('94:82:B2', 'GL Intelligence', 'MA-L', 'GLIntelligen', NULL, '2026-07-24', '10400 Eaton PL, Ste 215  Fairfax VA US 22030 ', 'IEEE+Wireshark', 'GL Intelligence', 'current', NULL, NULL),
   ('7C:E4:A1', 'IEEE Registration Authority', 'MA-L', NULL, NULL, '2026-07-22', '445 Hoes Lane Piscataway NJ US 08554', 'IEEE', 'IEEE Registration Authority', 'current', NULL, NULL),
-  ('D0:06:74', 'Siemens Industrial Automation Products Ltd., Chengdu', 'MA-L', 'SiemensIndus', 'Industrial', '2026-07-24', 'Tianyuan Road No.99, High Tech Zone West Chengdu Sichuan Province CN 611731  ', 'IEEE+Wireshark', 'Siemens Industrial Automation Products Ltd., Chengdu', 'current', NULL, NULL),
   ('80:7D:F9', 'Mellanox Technologies', 'MA-L', 'MellanoxTech', 'Switch', '2026-07-28', '350 Oakmead Parkway, Suite 100   Sunnyvale CA US 94085 ', 'IEEE+Wireshark', 'Mellanox Technologies, Inc.', 'current', NULL, NULL),
   ('B0:BE:45', 'Mellanox Technologies', 'MA-L', 'MellanoxTech', 'Switch', '2026-07-28', '350 Oakmead Parkway, Suite 100   Sunnyvale CA US 94085 ', 'IEEE+Wireshark', 'Mellanox Technologies, Inc.', 'current', NULL, NULL),
+  ('5C:0A:11', 'Dongguan Liesheng Electronic Co., Ltd.', 'MA-L', 'DongguanLies', NULL, '2026-07-29', 'F5, Building B, North Block, Gaosheng Tech Park, No. 84 Zhongli Road, Nancheng District, Dongguan Ci dongguan  guangdong CN 523000 ', 'IEEE+Wireshark', 'Dongguan Liesheng Electronic Co., Ltd.', 'current', NULL, NULL),
   ('84:A3:4B', 'Barrot Technology', 'MA-L', 'BarrotTechno', NULL, '2026-07-24', 'A1009,Block A,Jia Hua Building,No.9 Shangdi 3rd Street,Haidian District,Beijing beijing beijing CN 100000 ', 'IEEE+Wireshark', 'Barrot Technology Co.,Ltd.', 'current', NULL, NULL),
   ('34:A2:7D', 'Unisyue Technologies Co;LTD', 'MA-L', 'UnisyueTechn', NULL, '2026-07-28', 'Room 402, No. 2 Building, NO.1 ZhongGuancun East Rd, HaiDian District,Beijing, People’s Republic of ChinaBeijing, Beijing  CN 100190 ', 'IEEE+Wireshark', 'Unisyue Technologies Co;LTD', 'current', NULL, NULL),
   ('9C:80:3D', 'TCL / Alcatel mobile (TCT)', 'MA-L', 'TCTmobile', 'Router', '2026-07-25', 'No.86 hechang 7th road, zhongkai, Hi-Tech District Hui Zhou Guang Dong CN 516006 ', 'IEEE+Wireshark', 'TCT mobile ltd', 'current', NULL, NULL),
+  ('B0:61:EB', 'Silicon Labs', 'MA-L', 'SiliconLabor', NULL, '2026-07-29', '400 West Cesar Chavez Austin TX US 78701', 'IEEE+Wireshark', 'Silicon Laboratories', 'current', NULL, NULL),
   ('68:1C:52', 'Cisco', 'MA-L', 'Cisco', 'Access Point', '2026-07-29', '80 West Tasman Drive San Jose CA US 94568', 'IEEE+Wireshark', 'Cisco Systems, Inc', 'current', NULL, NULL),
-  ('80:4D:CB', 'Huawei', 'MA-L', 'HuaweiDevice', 'Phone', '2026-07-31', 'No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 ', 'IEEE+Wireshark', 'Huawei Device Co., Ltd.', 'current', NULL, NULL),
   ('8C:A2:F5', 'Huawei', 'MA-L', 'HuaweiDevice', 'Phone', '2026-07-31', 'No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 ', 'IEEE+Wireshark', 'Huawei Device Co., Ltd.', 'current', NULL, NULL),
   ('84:81:EA', 'Shanghai Baud Data Communication Co.,Ltd.', 'MA-L', 'BaudDataComm', NULL, '2026-07-31', 'NO.123 JULI RD PUDONG ZHANGJIANG HIGH-TECH PARK SHANGHAI CN 201203', 'IEEE+Wireshark', 'Shanghai Baud Data Communication Co.,Ltd.', 'current', NULL, NULL),
   ('44:E2:13', 'Xiaomi', 'MA-L', 'XiaomiMobile', 'Phone', '2026-07-30', 'The Rainbow City Office Building, 68 Qinghe Middle Street Haidian District Beijing Beijing CN 100085 ', 'IEEE+Wireshark', 'Beijing Xiaomi Mobile Software Co., Ltd', 'current', NULL, NULL),
   ('44:57:9F', 'Xiaomi', 'MA-L', 'XiaomiMobile', 'Phone', '2026-07-30', 'The Rainbow City Office Building, 68 Qinghe Middle Street Haidian District Beijing Beijing CN 100085 ', 'IEEE+Wireshark', 'Beijing Xiaomi Mobile Software Co., Ltd', 'current', NULL, NULL),
-  ('5C:0A:11', 'Dongguan Liesheng Electronic Co., Ltd.', 'MA-L', 'DongguanLies', NULL, '2026-07-29', 'F5, Building B, North Block, Gaosheng Tech Park, No. 84 Zhongli Road, Nancheng District, Dongguan Ci dongguan  guangdong CN 523000 ', 'IEEE+Wireshark', 'Dongguan Liesheng Electronic Co., Ltd.', 'current', NULL, NULL),
+  ('80:4D:CB', 'Huawei', 'MA-L', 'HuaweiDevice', 'Phone', '2026-07-31', 'No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 ', 'IEEE+Wireshark', 'Huawei Device Co., Ltd.', 'current', NULL, NULL),
   ('FC:E5:F0', 'Samsung Electronics', 'MA-L', 'SamsungElect', 'Phone', '2026-07-29', '#94-1, Imsoo-Dong Gumi Gyeongbuk KR 730-350 ', 'IEEE+Wireshark', 'Samsung Electronics Co.,Ltd', 'current', NULL, NULL),
   ('48:9A:58', 'Samsung Electronics', 'MA-L', 'SamsungElect', 'Phone', '2026-07-29', '#94-1, Imsoo-Dong Gumi Gyeongbuk KR 730-350 ', 'IEEE+Wireshark', 'Samsung Electronics Co.,Ltd', 'current', NULL, NULL),
-  ('B0:61:EB', 'Silicon Labs', 'MA-L', 'SiliconLabor', NULL, '2026-07-29', '400 West Cesar Chavez Austin TX US 78701', 'IEEE+Wireshark', 'Silicon Laboratories', 'current', NULL, NULL),
   ('D0:DA:24', 'IEEE Registration Authority', 'MA-L', NULL, NULL, '2026-07-31', '445 Hoes Lane Piscataway NJ US 08554', 'IEEE', 'IEEE Registration Authority', 'current', NULL, NULL),
   ('38:39:DD', 'Nokia', 'MA-L', 'Nokia', 'Router', '2026-07-31', '600 March Road Kanata Ontario CA K2K 2E6', 'IEEE+Wireshark', 'Nokia', 'current', NULL, NULL),
-  ('34:B4:F0', 'Hasselblad (Shenzhen) Trading CompanyLimited', 'MA-L', 'HasselbladTr', 'Camera', '2026-08-05', 'C3-13F-B120 C3-13F-B120,BuildingC, KexingScience Park,No.15 Key yuanRoad，Science andTechnologyPark Community, Yuehai Street,Nanshan District,Shenzhen,Guangdong, China shenzhen guangdong CN 518057 ', 'IEEE+Wireshark', 'Hasselblad (Shenzhen) Trading CompanyLimited', 'current', NULL, NULL),
-  ('B8:82:68', 'SHENZHEN HOPESTAR TECHNOLOGY CO.,LTD.', 'MA-L', 'HopestarTech', NULL, '2026-08-04', 'Room 210-211, Block A, Huafeng Internet Creative Park, No.107 Gonghe Industrial Road, Xixiang Subdistrict Shenzhen Guangdong CN 518102 ', 'IEEE+Wireshark', 'SHENZHEN HOPESTAR TECHNOLOGY CO.,LTD.', 'current', NULL, NULL),
-  ('D0:9A:AF', 'Espressif', 'MA-L', 'EspressifPte', 'IoT', '2026-08-06', '1 FUSIONOPOLIS VIEW #07-02 ECLIPSE Singapore  SG 138577', 'IEEE+Wireshark', 'Espressif Systems (Singapore) Pte. Ltd', 'current', NULL, NULL),
-  ('80:C3:BA', 'Sennheiser', 'MA-L', 'SonovaConsum', 'Audio', '2021-06-26', 'Im Heidkampe 9 Hannover DE 30659', 'IEEE+Wireshark+Nmap', 'Sonova Consumer Hearing GmbH', 'current', NULL, 'Sennheiser electronic GmbH & Co. KG | Sennheiser Consumer Audio GmbH | Sonova Consumer Hearing GmbH'),
-  ('00:1D:66', 'Hyundai HT', 'MA-L', 'HYUNDAIHT', NULL, '2007-08-18', 'Hyundai Telecom Bldg., 4273-12, Shingil-Dong, Youngdungpo-Gu, Seoul  KR 150-859 ', 'IEEE+Wireshark+Nmap', 'HYUNDAI HT Co., Ltd.', 'current', NULL, 'Hyundai Telecom | HYUNDAI HT Co., Ltd.'),
   ('E8:4E:BA', 'Google', 'MA-L', 'Google', 'Router', '2026-08-07', '1600 Amphitheatre Parkway Mountain View CA US 94043', 'IEEE+Wireshark', 'Google, Inc.', 'current', NULL, NULL),
   ('70:32:0C', 'Ruckus Networks', 'MA-L', 'RuckusWirele', 'Access Point', '2026-08-07', '350 West Java Drive Sunnyvale CA US 94089', 'IEEE+Wireshark', 'Ruckus Wireless', 'current', NULL, NULL),
+  ('D0:9A:AF', 'Espressif', 'MA-L', 'EspressifPte', 'IoT', '2026-08-06', '1 FUSIONOPOLIS VIEW #07-02 ECLIPSE Singapore  SG 138577', 'IEEE+Wireshark', 'Espressif Systems (Singapore) Pte. Ltd', 'current', NULL, NULL),
+  ('34:B4:F0', 'Hasselblad (Shenzhen) Trading CompanyLimited', 'MA-L', 'HasselbladTr', 'Camera', '2026-08-05', 'C3-13F-B120 C3-13F-B120,BuildingC, KexingScience Park,No.15 Key yuanRoad，Science andTechnologyPark Community, Yuehai Street,Nanshan District,Shenzhen,Guangdong, China shenzhen guangdong CN 518057 ', 'IEEE+Wireshark', 'Hasselblad (Shenzhen) Trading CompanyLimited', 'current', NULL, NULL),
+  ('B8:82:68', 'SHENZHEN HOPESTAR TECHNOLOGY CO.,LTD.', 'MA-L', 'HopestarTech', NULL, '2026-08-04', 'Room 210-211, Block A, Huafeng Internet Creative Park, No.107 Gonghe Industrial Road, Xixiang Subdistrict Shenzhen Guangdong CN 518102 ', 'IEEE+Wireshark', 'SHENZHEN HOPESTAR TECHNOLOGY CO.,LTD.', 'current', NULL, NULL),
+  ('80:C3:BA', 'Sennheiser', 'MA-L', 'SonovaConsum', 'Audio', '2021-06-26', 'Im Heidkampe 9 Hannover DE 30659', 'IEEE+Wireshark+Nmap', 'Sonova Consumer Hearing GmbH', 'current', NULL, 'Sennheiser electronic GmbH & Co. KG | Sennheiser Consumer Audio GmbH | Sonova Consumer Hearing GmbH'),
+  ('00:1D:66', 'Hyundai HT', 'MA-L', 'HYUNDAIHT', NULL, '2007-08-18', 'Hyundai Telecom Bldg., 4273-12, Shingil-Dong, Youngdungpo-Gu, Seoul  KR 150-859 ', 'IEEE+Wireshark+Nmap', 'HYUNDAI HT Co., Ltd.', 'current', NULL, 'Hyundai Telecom | HYUNDAI HT Co., Ltd.'),
   ('6C:3D:7D', 'Vantiva (Technicolor)', 'MA-L', 'VantivaUSA', 'Router', '2026-08-08', '4855 Peachtree Industrial Blvd, Suite 200 Norcross GA US 30902 ', 'IEEE+Wireshark', 'Vantiva USA LLC', 'current', NULL, NULL),
   ('24:A0:2D', 'shenzhen worldelite electronics co., LTD', 'MA-L', 'worldeliteel', NULL, '2026-08-08', 'Office 5 F, Xiang Yu Industrial Park, Longsheng Road, Longgang Dist Shenzhen guangdong CN 518000 ', 'IEEE+Wireshark', 'shenzhen worldelite electronics co., LTD', 'current', NULL, NULL),
+  ('44:8C:EC', 'Anhui Sunchip semiconductor technology Co;Ltd', 'MA-L', 'AnhuiSunchip', NULL, '2026-08-13', 'No. 77 Jinguang Avenue, Economic and Technological Development Zone, Chizhou City Anhui Province CN 247100 ', 'IEEE+Wireshark', 'Anhui Sunchip semiconductor technology Co;Ltd', 'current', NULL, NULL),
   ('34:7F:63', 'Concept Pro Surveillance', 'MA-L', 'ConceptProSu', NULL, '2026-08-11', '54 Thomas Street, Lees,  Oldham Greater Manchester GB OL4 5BT ', 'IEEE+Wireshark', 'Concept Pro Surveillance', 'current', NULL, NULL),
-  ('88:64:A8', 'TeraNXT Global India Pvt Ltd.', 'MA-L', 'TeraNXTGloba', NULL, '2026-08-10', '7A/61 W.E.A KAROL BAGH DELHI DELHI IN 110005', 'IEEE+Wireshark', 'TeraNXT Global India Pvt Ltd.', 'current', NULL, NULL),
+  ('88:64:A8', 'TeraNXT Global India Pvt Ltd.', 'MA-L', 'TeraNXTGloba', NULL, '2026-08-10', '7A/61 W.E.A KAROL BAGH DELHI DELHI IN 110005', 'IEEE+Wireshark', 'TeraNXT Global India Pvt Ltd.', 'current', NULL, NULL);
+
+-- Batch 66 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('94:B5:AD', 'ERM Electronic Systems LTD', 'MA-L', 'ERMElectroni', NULL, '2026-08-10', '16 Hasar Moshe Shapira Rishon Le-Zion  IL 7570419', 'IEEE+Wireshark', 'ERM Electronic Systems LTD', 'current', NULL, NULL),
   ('28:D5:55', 'vivo', 'MA-L', 'vivoMobileCo', 'Phone', '2026-08-19', 'No.1, vivo Road, Chang''an Dongguan Guangdong CN 523860 ', 'IEEE+Wireshark', 'vivo Mobile Communication Co., Ltd.', 'current', NULL, NULL),
   ('98:A3:3C', 'Shenzhen Cultraview Digital Technology Co., Ltd', 'MA-L', 'CultraviewDi', NULL, '2026-08-19', 'F6,M6,Maqueling, High-tech park, Nanshan district Shenzhen Guangdong CN 518057 ', 'IEEE+Wireshark', 'Shenzhen Cultraview Digital Technology Co., Ltd', 'current', NULL, NULL),
-  ('44:8C:EC', 'Anhui Sunchip semiconductor technology Co;Ltd', 'MA-L', 'AnhuiSunchip', NULL, '2026-08-13', 'No. 77 Jinguang Avenue, Economic and Technological Development Zone, Chizhou City Anhui Province CN 247100 ', 'IEEE+Wireshark', 'Anhui Sunchip semiconductor technology Co;Ltd', 'current', NULL, NULL),
-  ('04:EC:A9', 'IEEE Registration Authority', 'MA-L', NULL, NULL, '2026-08-19', '445 Hoes Lane Piscataway NJ US 08554', 'IEEE', 'IEEE Registration Authority', 'current', NULL, NULL),
-  ('00:90:5B', 'Parameter LLC', 'MA-L', 'Parameter', 'Smart Home', '2000-09-08', '208 COMMERCE DR.,  UNIT #3C FORT COLLINS CO US 80524 ', 'IEEE+Wireshark+Nmap', 'Parameter LLC', 'current', NULL, 'RAYMOND AND LAE ENGINEERING | Parameter LLC'),
   ('54:23:69', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2026-08-25', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
   ('64:87:6C', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2026-08-25', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
   ('78:F1:3B', 'AltoBeam', 'MA-L', 'AltoBeam', NULL, '2026-08-25', 'B808, Tsinghua Tongfang Hi-Tech Plaza, Haidian Beijing Beijing CN 100083 ', 'IEEE+Wireshark', 'AltoBeam Inc.', 'current', NULL, NULL),
-  ('C4:A3:EF', 'UEI Electronics Private Ltd.', 'MA-L', 'UEIElectroni', NULL, '2026-08-28', '#49, 1 st floor, East wing, Khanjabhavan, Racecourse Road. Bengaluru Karnataka IN 560001 ', 'IEEE+Wireshark', 'UEI Electronics Private Ltd.', 'current', NULL, NULL),
   ('3C:13:67', 'CxTEK Innovations India Pvt Ltd', 'MA-L', 'CxTEKInnovat', NULL, '2026-08-24', '5th Floor, Tower-C, The Iconic Corenthum, Sector-62 Noida Uttar Pradesh IN 201301 ', 'IEEE+Wireshark', 'CxTEK Innovations India Pvt Ltd', 'current', NULL, NULL),
   ('9C:96:D5', 'Espressif', 'MA-L', 'EspressifPte', 'IoT', '2026-08-24', '1 FUSIONOPOLIS VIEW#07-02ECLIPSE Singapore  SG 138577', 'IEEE+Wireshark', 'Espressif Systems (Singapore) Pte. Ltd', 'current', NULL, NULL),
+  ('04:EC:A9', 'IEEE Registration Authority', 'MA-L', NULL, NULL, '2026-08-19', '445 Hoes Lane Piscataway NJ US 08554', 'IEEE', 'IEEE Registration Authority', 'current', NULL, NULL),
+  ('00:90:5B', 'Parameter LLC', 'MA-L', 'Parameter', 'Smart Home', '2000-09-08', '208 COMMERCE DR.,  UNIT #3C FORT COLLINS CO US 80524 ', 'IEEE+Wireshark+Nmap', 'Parameter LLC', 'current', NULL, 'RAYMOND AND LAE ENGINEERING | Parameter LLC'),
   ('54:9C:6A', 'SHENZHEN BILIAN', 'MA-L', 'BilianElectr', NULL, '2026-09-01', 'Room 501, Building 3, No.32 Dafu Road, Zhangge Community, Fucheng Subdistrict, Longhua District  Shenzhen City Guangdong Province CN 518000 ', 'IEEE+Wireshark', 'Shenzhen Bilian Electronic Co.,Ltd', 'current', NULL, NULL),
   ('44:C2:77', 'Shenzhen Kingspec Electronics Technology Co., Ltd.', 'MA-L', 'KingspecElec', NULL, '2026-09-01', '20th/F, Block C, Digital Innovation Center, No. 328 Mintang Road, Minzhi Street, Longhua District Shenzhen Guangdong CN 518000 ', 'IEEE+Wireshark', 'Shenzhen Kingspec Electronics Technology Co., Ltd.', 'current', NULL, NULL),
+  ('FC:C7:66', 'Huawei', 'MA-L', 'HuaweiDevice', 'Phone', '2026-09-01', 'No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 ', 'IEEE+Wireshark', 'Huawei Device Co., Ltd.', 'current', NULL, NULL),
+  ('C4:A3:EF', 'UEI Electronics Private Ltd.', 'MA-L', 'UEIElectroni', NULL, '2026-08-28', '#49, 1 st floor, East wing, Khanjabhavan, Racecourse Road. Bengaluru Karnataka IN 560001 ', 'IEEE+Wireshark', 'UEI Electronics Private Ltd.', 'current', NULL, NULL),
+  ('58:AB:FB', 'Huawei', 'MA-L', 'HuaweiDevice', 'Phone', '2026-09-01', 'No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 ', 'IEEE+Wireshark', 'Huawei Device Co., Ltd.', 'current', NULL, NULL),
+  ('3C:0D:0D', 'Espressif', 'MA-L', 'EspressifPte', 'IoT', '2026-08-31', '1 FUSIONOPOLIS VIEW#07-02ECLIPSE Singapore  SG 138577', 'IEEE+Wireshark', 'Espressif Systems (Singapore) Pte. Ltd', 'current', NULL, NULL),
   ('4C:EA:27', 'Shenzhen Skyworth Digital Technology CO., Ltd', 'MA-L', 'SkyworthDigi', 'Media Player', '2026-09-03', '4F,Block A, Skyworth?Building, Shenzhen Guangdong CN 518057 ', 'IEEE+Wireshark', 'Shenzhen Skyworth Digital Technology CO., Ltd', 'current', NULL, NULL),
   ('34:F8:90', 'Nanjing RISC-V Institute Co., Ltd.', 'MA-L', 'NanjingRISCV', NULL, '2026-09-03', 'Room 303, Building C, 18 Ningshuang Road Nanjing Jiangsu CN 210000 ', 'IEEE+Wireshark', 'Nanjing RISC-V Institute Co., Ltd.', 'current', NULL, NULL),
   ('60:86:25', 'Fn-Link', 'MA-L', 'FNLINKTECHNO', NULL, '2026-09-02', 'No.8, Litong Road, Liuyang Economic & Technical Development Zone, Changsha, Hunan,China Changsha Hunan CN 410329 ', 'IEEE+Wireshark', 'FN-LINK TECHNOLOGY Ltd.', 'current', NULL, NULL),
+  ('68:E5:D9', 'Fiberhome Telecommunication Technologies Co.,LTD', 'MA-L', 'FiberhomeTel', 'Modem', '2026-09-04', 'No.5 DongXin Road Wuhan Hubei CN 430074', 'IEEE+Wireshark', 'Fiberhome Telecommunication Technologies Co.,LTD', 'current', NULL, NULL),
   ('E0:AB:C3', 'Mellanox Technologies', 'MA-L', 'MellanoxTech', 'Switch', '2026-09-03', '350 Oakmead Parkway, Suite 100   Sunnyvale CA US 94085 ', 'IEEE+Wireshark', 'Mellanox Technologies, Inc.', 'current', NULL, NULL),
   ('DC:BB:FA', 'Cisco Meraki', 'MA-L', 'CiscoMeraki', 'Access Point', '2026-09-03', '500 Terry A. Francois Blvd San Francisco  US 94158', 'IEEE+Wireshark', 'Cisco Meraki', 'current', NULL, NULL),
   ('48:70:D4', 'Cisco Meraki', 'MA-L', 'CiscoMeraki', 'Access Point', '2026-09-03', '500 Terry A. Francois Blvd San Francisco  US 94158', 'IEEE+Wireshark', 'Cisco Meraki', 'current', NULL, NULL),
-  ('FC:C7:66', 'Huawei', 'MA-L', 'HuaweiDevice', 'Phone', '2026-09-01', 'No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 ', 'IEEE+Wireshark', 'Huawei Device Co., Ltd.', 'current', NULL, NULL),
-  ('58:AB:FB', 'Huawei', 'MA-L', 'HuaweiDevice', 'Phone', '2026-09-01', 'No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 ', 'IEEE+Wireshark', 'Huawei Device Co., Ltd.', 'current', NULL, NULL),
-  ('3C:0D:0D', 'Espressif', 'MA-L', 'EspressifPte', 'IoT', '2026-08-31', '1 FUSIONOPOLIS VIEW#07-02ECLIPSE Singapore  SG 138577', 'IEEE+Wireshark', 'Espressif Systems (Singapore) Pte. Ltd', 'current', NULL, NULL),
+  ('B8:22:27', 'Texas Instruments', 'MA-L', 'TexasInstrum', 'IoT', '2026-09-04', '12500 TI Blvd Dallas TX US 75243', 'IEEE+Wireshark', 'Texas Instruments', 'current', NULL, NULL),
+  ('C4:4E:5D', 'Texas Instruments', 'MA-L', 'TexasInstrum', 'IoT', '2026-09-04', '12500 TI Blvd Dallas TX US 75243', 'IEEE+Wireshark', 'Texas Instruments', 'current', NULL, NULL),
+  ('BC:19:2F', 'Texas Instruments', 'MA-L', 'TexasInstrum', 'IoT', '2026-09-04', '12500 TI Blvd Dallas TX US 75243', 'IEEE+Wireshark', 'Texas Instruments', 'current', NULL, NULL),
+  ('64:9E:F1', 'Texas Instruments', 'MA-L', 'TexasInstrum', 'IoT', '2026-09-04', '12500 TI Blvd Dallas TX US 75243', 'IEEE+Wireshark', 'Texas Instruments', 'current', NULL, NULL),
+  ('24:1F:3A', 'Silicon Labs', 'MA-L', 'SiliconLabor', NULL, '2026-09-04', '400 West Cesar Chavez Austin TX US 78701', 'IEEE+Wireshark', 'Silicon Laboratories', 'current', NULL, NULL),
+  ('44:17:7A', 'IZT Cloud, Inc.', 'MA-L', 'IZTCloud', 'Phone', '2026-09-04', '1111B S Governors Ave STE 7460 Dover  US 19904', 'IEEE+Wireshark', 'IZT Cloud, Inc.', 'current', NULL, NULL),
+  ('6C:06:99', 'Xiaomi', 'MA-L', 'XiaomiMobile', 'Phone', '2026-09-10', 'The Rainbow City Office Building, 68 Qinghe Middle Street Haidian District Beijing Beijing CN 100085 ', 'IEEE+Wireshark', 'Beijing Xiaomi Mobile Software Co., Ltd', 'current', NULL, NULL),
+  ('FC:07:CD', 'realme', 'MA-L', 'RealmeChongq', 'Phone', '2026-09-10', 'No.178 Yulong Avenue, Yufengshan, Yubei District, Chongqing. Chongqing  China CN 401120 ', 'IEEE+Wireshark', 'Realme Chongqing Mobile Telecommunications Corp.,Ltd.', 'current', NULL, NULL),
   ('40:E7:67', 'Extreme Networks', 'MA-L', 'ExtremeNetwo', 'Access Point', '2026-09-08', '2121 RDU Center Drive  Morrisville  US 27560', 'IEEE+Wireshark', 'Extreme Networks, Inc.', 'current', NULL, NULL),
   ('40:98:E1', 'VusionGroup', 'MA-L', 'VusionGroup', 'IoT', '2026-09-08', 'Kalsdorfer Straße 12 Fernitz-Mellach Steiermark AT 8072', 'IEEE+Wireshark', 'VusionGroup', 'current', NULL, NULL),
   ('7C:86:57', 'GTWAVE', 'MA-L', 'Gtwave', NULL, '2026-09-09', '#804-2 Bdong, 723, Pangyo-ro, Bundang-gu, Seongnam-si, Gyeonggi-do Republic of Korea Seongnam  Gyeonggi-do KR 13511 ', 'IEEE+Wireshark', 'GTWAVE', 'current', NULL, NULL),
   ('D8:1F:99', 'Hitron Technologies', 'MA-L', 'HitronTechno', 'Modem', '2026-09-09', 'No. 1-8, Lising 1st Rd. Hsinchu Science Park, Hsinchu, 300, Taiwan, R.O.C Hsin-chu Taiwan TW 300 ', 'IEEE+Wireshark', 'Hitron Technologies. Inc', 'current', NULL, NULL),
-  ('68:E5:D9', 'Fiberhome Telecommunication Technologies Co.,LTD', 'MA-L', 'FiberhomeTel', 'Modem', '2026-09-04', 'No.5 DongXin Road Wuhan Hubei CN 430074', 'IEEE+Wireshark', 'Fiberhome Telecommunication Technologies Co.,LTD', 'current', NULL, NULL),
-  ('BC:19:2F', 'Texas Instruments', 'MA-L', 'TexasInstrum', 'IoT', '2026-09-04', '12500 TI Blvd Dallas TX US 75243', 'IEEE+Wireshark', 'Texas Instruments', 'current', NULL, NULL),
-  ('64:9E:F1', 'Texas Instruments', 'MA-L', 'TexasInstrum', 'IoT', '2026-09-04', '12500 TI Blvd Dallas TX US 75243', 'IEEE+Wireshark', 'Texas Instruments', 'current', NULL, NULL),
-  ('24:1F:3A', 'Silicon Labs', 'MA-L', 'SiliconLabor', NULL, '2026-09-04', '400 West Cesar Chavez Austin TX US 78701', 'IEEE+Wireshark', 'Silicon Laboratories', 'current', NULL, NULL),
-  ('50:DD:AB', 'Samsung Electronics', 'MA-L', 'SamsungElect', 'Phone', '2026-09-09', '#94-1, Imsoo-Dong Gumi Gyeongbuk KR 730-350 ', 'IEEE+Wireshark', 'Samsung Electronics Co.,Ltd', 'current', NULL, NULL),
-  ('30:DE:52', 'Samsung Electronics', 'MA-L', 'SamsungElect', 'Phone', '2026-09-09', '#94-1, Imsoo-Dong Gumi Gyeongbuk KR 730-350 ', 'IEEE+Wireshark', 'Samsung Electronics Co.,Ltd', 'current', NULL, NULL),
-  ('74:0C:2E', 'Cisco', 'MA-L', 'Cisco', 'Access Point', '2026-09-09', '80 West Tasman Drive San Jose  CA US 94568', 'IEEE+Wireshark', 'Cisco Systems, Inc', 'current', NULL, NULL),
-  ('40:67:92', 'Cisco', 'MA-L', 'Cisco', 'Access Point', '2026-09-09', '80 West Tasman Drive San Jose  CA US 94568', 'IEEE+Wireshark', 'Cisco Systems, Inc', 'current', NULL, NULL),
-  ('B8:22:27', 'Texas Instruments', 'MA-L', 'TexasInstrum', 'IoT', '2026-09-04', '12500 TI Blvd Dallas TX US 75243', 'IEEE+Wireshark', 'Texas Instruments', 'current', NULL, NULL),
-  ('C4:4E:5D', 'Texas Instruments', 'MA-L', 'TexasInstrum', 'IoT', '2026-09-04', '12500 TI Blvd Dallas TX US 75243', 'IEEE+Wireshark', 'Texas Instruments', 'current', NULL, NULL);
-
--- Batch 66 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
-  ('DC:5D:89', 'Cisco', 'MA-L', 'Cisco', 'Access Point', '2026-09-09', '80 West Tasman Drive San Jose  CA US 94568', 'IEEE+Wireshark', 'Cisco Systems, Inc', 'current', NULL, NULL),
-  ('44:17:7A', 'IZT Cloud, Inc.', 'MA-L', 'IZTCloud', 'Phone', '2026-09-04', '1111B S Governors Ave STE 7460 Dover  US 19904', 'IEEE+Wireshark', 'IZT Cloud, Inc.', 'current', NULL, NULL),
-  ('4C:90:2D', 'FUJIAN STAR-NET COMMUNICATION CO.,LTD', 'MA-L', 'FujianStarNe', NULL, '2026-09-16', '19-22# Building, Star-net Science Plaza, Juyuanzhou, FUZHOU FUJIAN CN 350002 ', 'IEEE+Wireshark', 'FUJIAN STAR-NET COMMUNICATION CO.,LTD', 'current', NULL, NULL),
-  ('6C:06:99', 'Xiaomi', 'MA-L', 'XiaomiMobile', 'Phone', '2026-09-10', 'The Rainbow City Office Building, 68 Qinghe Middle Street Haidian District Beijing Beijing CN 100085 ', 'IEEE+Wireshark', 'Beijing Xiaomi Mobile Software Co., Ltd', 'current', NULL, NULL),
-  ('FC:07:CD', 'realme', 'MA-L', 'RealmeChongq', 'Phone', '2026-09-10', 'No.178 Yulong Avenue, Yufengshan, Yubei District, Chongqing. Chongqing  China CN 401120 ', 'IEEE+Wireshark', 'Realme Chongqing Mobile Telecommunications Corp.,Ltd.', 'current', NULL, NULL),
-  ('20:FF:0C', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2026-09-17', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
   ('B4:67:3F', 'Shenzhen Shokz Co., Ltd.', 'MA-L', 'Shokz', NULL, '2026-09-09', 'Baoan District Shiyan street Shancheng Industrial zone 26 building Shenzhen Guangdong CN 518108', 'IEEE+Wireshark', 'Shenzhen Shokz Co., Ltd.', 'current', NULL, NULL),
   ('EC:D6:1B', 'Espressif', 'MA-L', 'Espressif', 'IoT', '2026-09-09', 'Vistra Corporate Services Centre, Wickhams Cay II Road Town Tortola VG VG1110 ', 'IEEE+Wireshark', 'Espressif Inc.', 'current', NULL, NULL),
-  ('9C:02:13', 'NXP Semiconductors', 'MA-L', 'NXPSemicondu', 'IoT', '2026-09-17', 'Beiersdorfstraße 12 Hamburg Hamburg DE 22529', 'IEEE+Wireshark', 'NXP Semiconductors Germany GmbH', 'current', NULL, NULL),
-  ('78:C0:5A', 'TP-Link', 'MA-L', 'TPLink', 'Router', '2026-09-17', '10 Mauchly  Irvine CA US 92618', 'IEEE+Wireshark', 'TP-Link Systems Inc.', 'current', NULL, NULL),
+  ('DC:5D:89', 'Cisco', 'MA-L', 'Cisco', 'Access Point', '2026-09-09', '80 West Tasman Drive San Jose  CA US 94568', 'IEEE+Wireshark', 'Cisco Systems, Inc', 'current', NULL, NULL),
+  ('74:0C:2E', 'Cisco', 'MA-L', 'Cisco', 'Access Point', '2026-09-09', '80 West Tasman Drive San Jose  CA US 94568', 'IEEE+Wireshark', 'Cisco Systems, Inc', 'current', NULL, NULL),
+  ('40:67:92', 'Cisco', 'MA-L', 'Cisco', 'Access Point', '2026-09-09', '80 West Tasman Drive San Jose  CA US 94568', 'IEEE+Wireshark', 'Cisco Systems, Inc', 'current', NULL, NULL),
+  ('50:DD:AB', 'Samsung Electronics', 'MA-L', 'SamsungElect', 'Phone', '2026-09-09', '#94-1, Imsoo-Dong Gumi Gyeongbuk KR 730-350 ', 'IEEE+Wireshark', 'Samsung Electronics Co.,Ltd', 'current', NULL, NULL),
+  ('30:DE:52', 'Samsung Electronics', 'MA-L', 'SamsungElect', 'Phone', '2026-09-09', '#94-1, Imsoo-Dong Gumi Gyeongbuk KR 730-350 ', 'IEEE+Wireshark', 'Samsung Electronics Co.,Ltd', 'current', NULL, NULL),
   ('D4:AB:9F', 'Vizio', 'MA-L', 'Vizio', 'TV', '2026-09-12', '39 Tesla Irvine CA US 92618', 'IEEE+Wireshark', 'Vizio, Inc', 'current', NULL, NULL),
   ('14:9D:B0', 'Foxconn (Hon Hai)', 'MA-L', 'CloudNetwork', NULL, '2026-09-18', 'B22 Building,NO.51 Tongle Road, Shajing Town, Jiangnan District, Nanning, Guangxi Province, China Nanning Guangxi CN 530007 ', 'IEEE+Wireshark', 'CLOUD NETWORK TECHNOLOGY SINGAPORE PTE. LTD.', 'current', NULL, NULL),
   ('88:41:5F', 'MitraStar Technology Corp.', 'MA-L', 'MitraStarTec', 'Router', '2026-09-18', 'No. 6, Innovation Road II, Hsinchu  TW 300 ', 'IEEE+Wireshark', 'MitraStar Technology Corp.', 'current', NULL, NULL),
   ('60:BB:EB', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2026-09-17', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
+  ('20:FF:0C', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2026-09-17', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
+  ('4C:90:2D', 'FUJIAN STAR-NET COMMUNICATION CO.,LTD', 'MA-L', 'FujianStarNe', NULL, '2026-09-16', '19-22# Building, Star-net Science Plaza, Juyuanzhou, FUZHOU FUJIAN CN 350002 ', 'IEEE+Wireshark', 'FUJIAN STAR-NET COMMUNICATION CO.,LTD', 'current', NULL, NULL),
+  ('9C:02:13', 'NXP Semiconductors', 'MA-L', 'NXPSemicondu', 'IoT', '2026-09-17', 'Beiersdorfstraße 12 Hamburg Hamburg DE 22529', 'IEEE+Wireshark', 'NXP Semiconductors Germany GmbH', 'current', NULL, NULL),
   ('54:16:A5', 'Espressif', 'MA-L', 'EspressifPte', 'IoT', '2026-09-18', '1 FUSIONOPOLIS VIEW#07-02ECLIPSE Singapore  SG 138577', 'IEEE+Wireshark', 'Espressif Systems (Singapore) Pte. Ltd', 'current', NULL, NULL),
-  ('B0:2F:20', 'VIM technology CO., LTD.', 'MA-L', 'VIMtechnolog', NULL, '2026-09-20', '8F-3, No. 872, Zhongzheng Rd., Zhonghe Dist. New Taipei City  TW 235015 ', 'IEEE+Wireshark', 'VIM technology CO., LTD.', 'current', NULL, NULL),
-  ('00:12:0F', 'IEEE 802.3 Working Group', 'MA-L', 'IEEE8023Work', NULL, '2004-08-12', 'IEEE 802.3 Chair, c/o RAC Administrator, IEEE Piscataway NJ US 08854 ', 'IEEE+Wireshark+Nmap', 'IEEE 802.3 Working Group', 'current', NULL, 'IEEE 802.3 | IEEE 802.3 Working Group'),
+  ('78:C0:5A', 'TP-Link', 'MA-L', 'TPLink', 'Router', '2026-09-17', '10 Mauchly  Irvine CA US 92618', 'IEEE+Wireshark', 'TP-Link Systems Inc.', 'current', NULL, NULL),
+  ('E4:01:3B', 'Apple', 'MA-L', 'Apple', 'Phone', '2026-09-21', '1 Infinite Loop Cupertino CA US 95014', 'IEEE+Wireshark', 'Apple, Inc.', 'current', NULL, NULL),
+  ('58:51:A3', 'Apple', 'MA-L', 'Apple', 'Phone', '2026-09-21', '1 Infinite Loop Cupertino CA US 95014', 'IEEE+Wireshark', 'Apple, Inc.', 'current', NULL, NULL),
   ('88:2C:31', 'Apple', 'MA-L', 'Apple', 'Phone', '2026-09-21', '1 Infinite Loop Cupertino CA US 95014', 'IEEE+Wireshark', 'Apple, Inc.', 'current', NULL, NULL),
   ('20:8C:0A', 'Apple', 'MA-L', 'Apple', 'Phone', '2026-09-21', '1 Infinite Loop Cupertino CA US 95014', 'IEEE+Wireshark', 'Apple, Inc.', 'current', NULL, NULL),
   ('BC:18:27', 'Apple', 'MA-L', 'Apple', 'Phone', '2026-09-21', '1 Infinite Loop Cupertino CA US 95014', 'IEEE+Wireshark', 'Apple, Inc.', 'current', NULL, NULL),
-  ('5C:E6:74', 'NXP Semiconductors', 'MA-L', 'NXPSemicondu', 'IoT', '2026-09-23', 'No. 10, Jing 5th Rd., Nanzi Dist., Kaohsiung City 811643, Taiwan Nanzi Dist. Kaohsiung TW 811643 ', 'IEEE+Wireshark', 'NXP Semiconductors Taiwan Ltd.', 'current', NULL, NULL),
-  ('E4:01:3B', 'Apple', 'MA-L', 'Apple', 'Phone', '2026-09-21', '1 Infinite Loop Cupertino CA US 95014', 'IEEE+Wireshark', 'Apple, Inc.', 'current', NULL, NULL),
-  ('58:51:A3', 'Apple', 'MA-L', 'Apple', 'Phone', '2026-09-21', '1 Infinite Loop Cupertino CA US 95014', 'IEEE+Wireshark', 'Apple, Inc.', 'current', NULL, NULL),
   ('D0:E4:8C', 'WITS Co., Ltd', 'MA-L', 'WITS', NULL, '2026-09-22', '10F, TechTree Yeongtong industry Center, 55, Sinwon-ro, Yeongtong-gu Suwon-si Gyeonggi-do KR 16677 ', 'IEEE+Wireshark', 'WITS Co., Ltd', 'current', NULL, NULL),
+  ('B0:2F:20', 'VIM technology CO., LTD.', 'MA-L', 'VIMtechnolog', NULL, '2026-09-20', '8F-3, No. 872, Zhongzheng Rd., Zhonghe Dist. New Taipei City  TW 235015 ', 'IEEE+Wireshark', 'VIM technology CO., LTD.', 'current', NULL, NULL),
+  ('00:12:0F', 'IEEE 802.3 Working Group', 'MA-L', 'IEEE8023Work', NULL, '2004-08-12', 'IEEE 802.3 Chair, c/o RAC Administrator, IEEE Piscataway NJ US 08854 ', 'IEEE+Wireshark+Nmap', 'IEEE 802.3 Working Group', 'current', NULL, 'IEEE 802.3 | IEEE 802.3 Working Group'),
+  ('5C:E6:74', 'NXP Semiconductors', 'MA-L', 'NXPSemicondu', 'IoT', '2026-09-23', 'No. 10, Jing 5th Rd., Nanzi Dist., Kaohsiung City 811643, Taiwan Nanzi Dist. Kaohsiung TW 811643 ', 'IEEE+Wireshark', 'NXP Semiconductors Taiwan Ltd.', 'current', NULL, NULL),
+  ('F8:55:4B', 'Eagle Wireless Engineering Centre SDN BHD', 'MA-L', 'EagleWireles', 'Smart Home', '2025-07-18', 'SummerSkye Square, NO. 1-2-13 & 1-2, 13A, Jalan Sungai Tiram 8, 11900 Bayan Lepas Penang  MY 11900 ', 'IEEE+Wireshark+Nmap', 'Eagle Wireless Engineering Centre SDN BHD', 'current', NULL, 'WirelessMobility Engineering Centre SDN. BHD | Eagle Wireless Engineering Centre SDN BHD'),
+  ('04:23:36', 'Zyxel', 'MA-L', 'ZyxelCommuni', 'Router', '2026-09-25', 'No. 6 Innovation Road II, Science Park Hsichu Taiwan TW 300 ', 'IEEE+Wireshark', 'Zyxel Communications Corporation', 'current', NULL, NULL),
   ('C8:ED:8B', 'Espressif', 'MA-L', 'Espressif', 'IoT', '2026-09-22', 'Vistra Corporate Services Centre, Wickhams Cay II Road Town Tortola VG VG1110 ', 'IEEE+Wireshark', 'Espressif Inc.', 'current', NULL, NULL),
-  ('00:60:41', 'DTS INSIGHT Corporation', 'MA-L', 'DTSINSIGHT', 'Industrial', '1998-04-22', 'Shinjuku MIDWEST Bldg.4-30-3 Yoyogi Shibuya-ku, Tokyo JP 151-0053 ', 'IEEE+Wireshark+Nmap', 'DTS INSIGHT Corporation', 'current', NULL, '3A INTERNATIONAL, INC. | Yokogawa Electric Corporation | Yokogawa Digital Computer Corporation | DTS INSIGHT Corporation'),
+  ('34:98:7C', 'AltoBeam', 'MA-L', 'AltoBeam', NULL, '2026-09-24', 'B808, Tsinghua Tongfang Hi-Tech Plaza, Haidian Beijing Beijing CN 100083 ', 'IEEE+Wireshark', 'AltoBeam Inc.', 'current', NULL, NULL),
+  ('C0:76:40', 'Trivedi Advanced Technologies LLC', 'MA-L', 'TrivediAdvan', NULL, '2026-10-01', '107 Otis st Northborough MA US 01532', 'IEEE+Wireshark', 'Trivedi Advanced Technologies LLC', 'current', NULL, NULL),
+  ('94:37:6C', 'IoTronix Technologies Sdn. Bhd.', 'MA-L', 'IoTronixTech', NULL, '2026-10-01', 'No. 85A, Lintang Bayan Lepas 11, Bayan Lepas Industri Park, Phase IV. Bayan Lepas Penang MY 11900 ', 'IEEE+Wireshark', 'IoTronix Technologies Sdn. Bhd.', 'current', NULL, NULL),
+  ('E8:5C:C1', 'Hisense (Qingdao Intelligent & Precise Electronics)', 'MA-L', 'QingdaoIntel', NULL, '2026-10-01', 'No.218 Qianwangang Road Qingdao Shangdong CN 266510', 'IEEE+Wireshark', 'Qingdao Intelligent&Precise Electronics Co.,Ltd.', 'current', NULL, NULL),
   ('BC:19:26', 'Espressif', 'MA-L', 'Espressif', 'IoT', '2026-09-26', 'Vistra Corporate Services Centre, Wickhams Cay II Road Town Tortola VG VG1110 ', 'IEEE+Wireshark', 'Espressif Inc.', 'current', NULL, NULL),
   ('10:A8:5B', 'Espressif', 'MA-L', 'EspressifPte', 'IoT', '2026-09-26', '1 FUSIONOPOLIS VIEW#07-02ECLIPSE Singapore  SG 138577', 'IEEE+Wireshark', 'Espressif Systems (Singapore) Pte. Ltd', 'current', NULL, NULL),
   ('B8:C1:B5', 'HANSHOW TECHNOLOGY CO.,LTD.', 'MA-L', 'HanshowTechn', 'IoT', '2026-09-26', 'The 1st Floor Podium and Floor 4 of Building 1, Floor 7 of Building 5, Jiaxing Photovoltaic Technology Innovation Park, No.1288, Kanghe Road, Xiuzhou District, Jiaxing City, Zhejiang Prov,P.R.China JIAXING  CN 314000 ', 'IEEE+Wireshark', 'HANSHOW TECHNOLOGY CO.,LTD.', 'current', NULL, NULL),
   ('84:67:E8', 'Huawei', 'MA-L', 'HuaweiDevice', 'Phone', '2026-09-29', 'No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 ', 'IEEE+Wireshark', 'Huawei Device Co., Ltd.', 'current', NULL, NULL),
   ('F0:21:0E', 'Huawei', 'MA-L', 'HuaweiDevice', 'Phone', '2026-09-29', 'No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 ', 'IEEE+Wireshark', 'Huawei Device Co., Ltd.', 'current', NULL, NULL),
-  ('F8:55:4B', 'Eagle Wireless Engineering Centre SDN BHD', 'MA-L', 'EagleWireles', 'Smart Home', '2025-07-18', 'SummerSkye Square, NO. 1-2-13 & 1-2, 13A, Jalan Sungai Tiram 8, 11900 Bayan Lepas Penang  MY 11900 ', 'IEEE+Wireshark+Nmap', 'Eagle Wireless Engineering Centre SDN BHD', 'current', NULL, 'WirelessMobility Engineering Centre SDN. BHD | Eagle Wireless Engineering Centre SDN BHD'),
+  ('E0:41:23', 'Huawei', 'MA-L', 'HuaweiDevice', 'Phone', '2026-09-29', 'No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 ', 'IEEE+Wireshark', 'Huawei Device Co., Ltd.', 'current', NULL, NULL),
   ('38:23:DA', 'Even Realities Ltd.', 'MA-L', 'EvenRealitie', 'Wearable', '2026-09-26', 'Building West 2603, LEPU TOWER, Nanshan District, Shenzhen, China Shenzhen Guangdong CN 518055 ', 'IEEE+Wireshark', 'Even Realities Ltd.', 'current', NULL, NULL),
-  ('04:23:36', 'Zyxel', 'MA-L', 'ZyxelCommuni', 'Router', '2026-09-25', 'No. 6 Innovation Road II, Science Park Hsichu Taiwan TW 300 ', 'IEEE+Wireshark', 'Zyxel Communications Corporation', 'current', NULL, NULL),
-  ('34:98:7C', 'AltoBeam', 'MA-L', 'AltoBeam', NULL, '2026-09-24', 'B808, Tsinghua Tongfang Hi-Tech Plaza, Haidian Beijing Beijing CN 100083 ', 'IEEE+Wireshark', 'AltoBeam Inc.', 'current', NULL, NULL),
-  ('94:37:6C', 'IoTronix Technologies Sdn. Bhd.', 'MA-L', 'IoTronixTech', NULL, '2026-10-01', 'No. 85A, Lintang Bayan Lepas 11, Bayan Lepas Industri Park, Phase IV. Bayan Lepas Penang MY 11900 ', 'IEEE+Wireshark', 'IoTronix Technologies Sdn. Bhd.', 'current', NULL, NULL),
-  ('E8:5C:C1', 'Hisense (Qingdao Intelligent & Precise Electronics)', 'MA-L', 'QingdaoIntel', NULL, '2026-10-01', 'No.218 Qianwangang Road Qingdao Shangdong CN 266510', 'IEEE+Wireshark', 'Qingdao Intelligent&Precise Electronics Co.,Ltd.', 'current', NULL, NULL),
+  ('F8:82:8A', 'Qingdao Haier Technology Co.,Ltd', 'MA-L', 'QingdaoHaier', 'Appliance', '2026-10-01', 'Building C01,Haier Information Park,No.1 Haier Road Qingdao  CN 266101 ', 'IEEE+Wireshark', 'Qingdao Haier Technology Co.Ltd', 'current', NULL, NULL),
+  ('C0:28:97', 'Cisco', 'MA-L', 'Cisco', 'Access Point', '2026-10-01', '80 West Tasman Drive San Jose  CA US 94568', 'IEEE+Wireshark', 'Cisco Systems, Inc', 'current', NULL, NULL),
+  ('40:09:99', 'Cisco', 'MA-L', 'Cisco', 'Access Point', '2026-10-01', '80 West Tasman Drive San Jose  CA US 94568', 'IEEE+Wireshark', 'Cisco Systems, Inc', 'current', NULL, NULL),
+  ('00:60:41', 'DTS INSIGHT Corporation', 'MA-L', 'DTSINSIGHT', 'Industrial', '1998-04-22', 'Shinjuku MIDWEST Bldg.4-30-3 Yoyogi Shibuya-ku, Tokyo JP 151-0053 ', 'IEEE+Wireshark+Nmap', 'DTS INSIGHT Corporation', 'current', NULL, '3A INTERNATIONAL, INC. | Yokogawa Electric Corporation | Yokogawa Digital Computer Corporation | DTS INSIGHT Corporation'),
   ('6C:CF:36', 'VISIONOX TECHNOLOGY,INC.', 'MA-L', 'VisionoxTech', NULL, '2026-10-03', 'ROOM1801,NO.658 XIADONG STREET KUNSHAN JIANGSU CN 215300 ', 'IEEE+Wireshark', 'VISIONOX TECHNOLOGY,INC.', 'current', NULL, NULL),
   ('64:1B:B7', 'ITEL MOBILE LIMITED', 'MA-L', 'ItelMobile', 'Phone', '2026-10-03', 'RM B3 & B4 BLOCK B, KO FAI INDUSTRIAL BUILDING  NO.7 KO FAI ROAD, YAU TONG, KLN, H.K Hong Kong KOWLOON HK 999077 ', 'IEEE+Wireshark', 'ITEL MOBILE LIMITED', 'current', NULL, NULL),
-  ('40:09:99', 'Cisco', 'MA-L', 'Cisco', 'Access Point', '2026-10-01', '80 West Tasman Drive San Jose  CA US 94568', 'IEEE+Wireshark', 'Cisco Systems, Inc', 'current', NULL, NULL),
-  ('C0:28:97', 'Cisco', 'MA-L', 'Cisco', 'Access Point', '2026-10-01', '80 West Tasman Drive San Jose  CA US 94568', 'IEEE+Wireshark', 'Cisco Systems, Inc', 'current', NULL, NULL),
-  ('E0:41:23', 'Huawei', 'MA-L', 'HuaweiDevice', 'Phone', '2026-09-29', 'No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 ', 'IEEE+Wireshark', 'Huawei Device Co., Ltd.', 'current', NULL, NULL),
-  ('C0:76:40', 'Trivedi Advanced Technologies LLC', 'MA-L', 'TrivediAdvan', NULL, '2026-10-01', '107 Otis st Northborough MA US 01532', 'IEEE+Wireshark', 'Trivedi Advanced Technologies LLC', 'current', NULL, NULL),
-  ('F8:82:8A', 'Qingdao Haier Technology Co.,Ltd', 'MA-L', 'QingdaoHaier', 'Appliance', '2026-10-01', 'Building C01,Haier Information Park,No.1 Haier Road Qingdao  CN 266101 ', 'IEEE+Wireshark', 'Qingdao Haier Technology Co.Ltd', 'current', NULL, NULL),
-  ('D0:43:41', 'Sichuan AI-Link (Changhong)', 'MA-L', 'SichuanAILin', NULL, '2026-10-14', 'Anzhou, Industrial Park Mianyang Sichuan CN 622650 ', 'IEEE+Wireshark', 'Sichuan AI-Link Technology Co., Ltd.', 'current', NULL, NULL),
   ('AC:8E:63', 'China Dragon Technology', 'MA-L', 'ChinaDragonT', NULL, '2026-10-08', 'B4 Building,No.3 First industrial Zone,Nanpu Road,Lao Community,Xinqian Street,Baoan District,Shenzhen,City ShenZhen  CN 518100 ', 'IEEE+Wireshark', 'CHINA DRAGON TECHNOLOGY LIMITED', 'current', NULL, NULL),
-  ('08:F7:8C', 'Nintendo', 'MA-L', 'Nintendo', 'Gaming', '2026-10-08', '11-1 HOKOTATE-CHO KAMITOBA,MINAMI-KU KYOTO KYOTO JP 601-8501 ', 'IEEE+Wireshark', 'Nintendo Co.,Ltd', 'current', NULL, NULL),
   ('74:E5:17', 'Microsoft', 'MA-L', 'Microsoft', 'Laptop', '2026-10-08', 'One Microsoft Way REDMOND WA US 98052', 'IEEE+Wireshark', 'Microsoft Corporation', 'current', NULL, NULL),
   ('0C:37:F7', 'HP Inc.', 'MA-L', 'HP', 'Printer', '2026-10-08', '10300 Energy Dr Spring TX US 77389', 'IEEE+Wireshark', 'HP Inc.', 'current', NULL, NULL),
-  ('D8:49:BF', 'Celestica Platform and Cloud Solution Malaysia Sdn Bhd', 'MA-L', 'CelesticaPla', NULL, '2024-11-13', 'Plot 1, No 13, Jalan Hi-Tech 9/1 Zon Industri Fasa 3A, Kulim Hi-Tech Park Kulim Kulim  MY 09090 ', 'IEEE+Wireshark+Nmap', 'Celestica Platform and Cloud Solution Malaysia Sdn Bhd', 'current', NULL, 'CELESTICA INC. | Celestica Platform and Cloud Solution Malaysia Sdn Bhd'),
   ('64:F6:4D', 'Celestica Platform and Cloud Solution Malaysia Sdn Bhd', 'MA-L', 'CelesticaPla', NULL, '2025-11-11', 'Plot 1, No 13, Jalan Hi-Tech 9/1 Zon Industri Fasa 3A, Kulim Hi-Tech Park Kulim Kulim  MY 09090 ', 'IEEE+Wireshark+Nmap', 'Celestica Platform and Cloud Solution Malaysia Sdn Bhd', 'current', NULL, 'CELESTICA INC. | Celestica Platform and Cloud Solution Malaysia Sdn Bhd'),
   ('5C:AA:A2', 'Celestica Platform and Cloud Solution Malaysia Sdn Bhd', 'MA-L', 'CelesticaPla', NULL, '2026-07-03', 'Plot 1, No 13, Jalan Hi-Tech 9/1 Zon Industri Fasa 3A, Kulim Hi-Tech Park Kulim Kulim  MY 09090 ', 'IEEE+Wireshark', 'Celestica Platform and Cloud Solution Malaysia Sdn Bhd', 'current', NULL, 'CELESTICA INC. | Celestica Platform and Cloud Solution Malaysia Sdn Bhd'),
-  ('2C:17:19', 'Lenovo / Motorola Mobility', 'MA-L', 'MotorolaMobi', 'Phone', '2026-10-20', '222 West Merchandise Mart Plaza Chicago IL US 60654', 'IEEE+Wireshark', 'Motorola Mobility LLC, a Lenovo Company', 'current', NULL, NULL),
+  ('D0:43:41', 'Sichuan AI-Link (Changhong)', 'MA-L', 'SichuanAILin', NULL, '2026-10-14', 'Anzhou, Industrial Park Mianyang Sichuan CN 622650 ', 'IEEE+Wireshark', 'Sichuan AI-Link Technology Co., Ltd.', 'current', NULL, NULL),
   ('90:DB:77', 'Arista Networks', 'MA-L', 'AristaNetwor', 'Switch', '2026-10-19', '5453 Great America Parkway Santa Clara CA US 95054', 'IEEE+Wireshark', 'Arista Networks', 'current', NULL, NULL),
   ('94:AA:7E', 'Inveya Limited', 'MA-L', 'Inveya', NULL, '2026-10-19', '7 Airbourne Road Rosedale Auckland NZ 0632', 'IEEE+Wireshark', 'Inveya Limited', 'current', NULL, NULL),
-  ('70:96:20', 'HPE Aruba Networking', 'MA-L', 'HewlettPacka', 'Access Point', '2026-10-21', '6280 America Center Dr San Jose CA US 95002', 'IEEE+Wireshark', 'Hewlett Packard Enterprise', 'current', NULL, NULL),
-  ('94:EA:36', 'Telink Semiconductor', 'MA-L', 'TelinkMicro', NULL, '2026-10-21', '2975 Scott Blvd #120 Santa Clara CA US 95054', 'IEEE+Wireshark', 'Telink Micro LLC', 'current', NULL, NULL),
-  ('A8:75:6A', 'Juniper Networks', 'MA-L', 'JuniperNetwo', 'Router', '2026-10-20', '1133 Innovation Way Sunnyvale CA US 94089', 'IEEE+Wireshark', 'Juniper Networks', 'current', NULL, NULL),
+  ('D8:49:BF', 'Celestica Platform and Cloud Solution Malaysia Sdn Bhd', 'MA-L', 'CelesticaPla', NULL, '2024-11-13', 'Plot 1, No 13, Jalan Hi-Tech 9/1 Zon Industri Fasa 3A, Kulim Hi-Tech Park Kulim Kulim  MY 09090 ', 'IEEE+Wireshark+Nmap', 'Celestica Platform and Cloud Solution Malaysia Sdn Bhd', 'current', NULL, 'CELESTICA INC. | Celestica Platform and Cloud Solution Malaysia Sdn Bhd'),
+  ('08:F7:8C', 'Nintendo', 'MA-L', 'Nintendo', 'Gaming', '2026-10-08', '11-1 HOKOTATE-CHO KAMITOBA,MINAMI-KU KYOTO KYOTO JP 601-8501 ', 'IEEE+Wireshark', 'Nintendo Co.,Ltd', 'current', NULL, NULL),
   ('5C:AB:22', 'IEEE Registration Authority', 'MA-L', NULL, NULL, '2026-10-17', '445 Hoes Lane Piscataway NJ US 08554', 'IEEE', 'IEEE Registration Authority', 'current', NULL, NULL),
-  ('8C:F4:F5', 'Apple', 'MA-L', 'Apple', 'Phone', '2026-10-23', '1 Infinite Loop Cupertino CA US 95014', 'IEEE+Wireshark', 'Apple, Inc.', 'current', NULL, NULL),
+  ('2C:17:19', 'Lenovo / Motorola Mobility', 'MA-L', 'MotorolaMobi', 'Phone', '2026-10-20', '222 West Merchandise Mart Plaza Chicago IL US 60654', 'IEEE+Wireshark', 'Motorola Mobility LLC, a Lenovo Company', 'current', NULL, NULL),
   ('48:2B:75', 'Apple', 'MA-L', 'Apple', 'Phone', '2026-10-23', '1 Infinite Loop Cupertino CA US 95014', 'IEEE+Wireshark', 'Apple, Inc.', 'current', NULL, NULL),
   ('88:03:9E', 'Apple', 'MA-L', 'Apple', 'Phone', '2026-10-23', '1 Infinite Loop Cupertino CA US 95014', 'IEEE+Wireshark', 'Apple, Inc.', 'current', NULL, NULL),
   ('D4:40:CF', 'Apple', 'MA-L', 'Apple', 'Phone', '2026-10-23', '1 Infinite Loop Cupertino CA US 95014', 'IEEE+Wireshark', 'Apple, Inc.', 'current', NULL, NULL),
   ('44:9D:76', 'Apple', 'MA-L', 'Apple', 'Phone', '2026-10-23', '1 Infinite Loop Cupertino CA US 95014', 'IEEE+Wireshark', 'Apple, Inc.', 'current', NULL, NULL),
-  ('BC:D8:10', 'Amazon', 'MA-L', 'AmazonTechno', 'Smart Home', '2026-10-27', 'P.O Box 8102  Reno NV US 89507', 'IEEE+Wireshark', 'Amazon Technologies Inc.', 'current', NULL, NULL),
+  ('70:96:20', 'HPE Aruba Networking', 'MA-L', 'HewlettPacka', 'Access Point', '2026-10-21', '6280 America Center Dr San Jose CA US 95002', 'IEEE+Wireshark', 'Hewlett Packard Enterprise', 'current', NULL, NULL),
+  ('94:EA:36', 'Telink Semiconductor', 'MA-L', 'TelinkMicro', NULL, '2026-10-21', '2975 Scott Blvd #120 Santa Clara CA US 95054', 'IEEE+Wireshark', 'Telink Micro LLC', 'current', NULL, NULL),
+  ('A8:75:6A', 'Juniper Networks', 'MA-L', 'JuniperNetwo', 'Router', '2026-10-20', '1133 Innovation Way Sunnyvale CA US 94089', 'IEEE+Wireshark', 'Juniper Networks', 'current', NULL, NULL),
   ('D4:0C:FD', 'Apple', 'MA-L', 'Apple', 'Phone', '2026-10-23', '1 Infinite Loop Cupertino CA US 95014', 'IEEE+Wireshark', 'Apple, Inc.', 'current', NULL, NULL),
-  ('B8:F4:53', 'IEEE Registration Authority', 'MA-L', NULL, NULL, '2026-10-27', '445 Hoes Lane Piscataway NJ US 08554', 'IEEE', 'IEEE Registration Authority', 'current', NULL, NULL),
-  ('C8:65:94', 'IP Yusupov Nargiz Nakibovich', 'MA-L', 'IPYusupovNar', NULL, '2026-11-04', 'Ulitsa Rinata Galeyeva, 25 Almetyevsk Respublika Tatarstan RU 423461 ', 'IEEE+Wireshark', 'IP Yusupov Nargiz Nakibovich', 'current', NULL, NULL),
-  ('2C:D7:FF', 'Rohde & Schwarz Networks and Cybersecurity GmbH', 'MA-L', 'RohdeSchwarz', NULL, '2023-02-03', 'Adenauer Straße 20 /B2 Würselen  DE 52146', 'IEEE+Wireshark+Nmap', 'Rohde & Schwarz Networks and Cybersecurity GmbH', 'current', NULL, 'LANCOM Systems GmbH | Rohde & Schwarz Networks and Cybersecurity GmbH'),
-  ('34:1E:64', 'Huawei', 'MA-L', 'HuaweiDevice', 'Phone', '2026-11-03', 'No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 ', 'IEEE+Wireshark', 'Huawei Device Co., Ltd.', 'current', NULL, NULL),
+  ('8C:F4:F5', 'Apple', 'MA-L', 'Apple', 'Phone', '2026-10-23', '1 Infinite Loop Cupertino CA US 95014', 'IEEE+Wireshark', 'Apple, Inc.', 'current', NULL, NULL),
   ('58:30:AC', 'Quectel', 'MA-L', 'QuectelWirel', NULL, '2026-10-28', '7th Floor, Hongye Building, No.1801 Hongmei Road, Xuhui District Shanghai  CN 200233 ', 'IEEE+Wireshark', 'Quectel Wireless Solutions Co.,Ltd.', 'current', NULL, NULL),
+  ('BC:D8:10', 'Amazon', 'MA-L', 'AmazonTechno', 'Smart Home', '2026-10-27', 'P.O Box 8102  Reno NV US 89507', 'IEEE+Wireshark', 'Amazon Technologies Inc.', 'current', NULL, NULL),
   ('88:8A:F5', 'Intel', 'MA-L', 'Intel', 'Laptop', '2026-10-29', 'Lot 8, Jalan Hi-Tech 2/3   Kulim Kedah MY 09000 ', 'IEEE+Wireshark', 'Intel Corporate', 'current', NULL, NULL),
+  ('B8:F4:53', 'IEEE Registration Authority', 'MA-L', NULL, NULL, '2026-10-27', '445 Hoes Lane Piscataway NJ US 08554', 'IEEE', 'IEEE Registration Authority', 'current', NULL, NULL),
   ('60:41:5A', 'Google', 'MA-L', 'Google', 'Router', '2026-10-30', '1600 Amphitheatre Parkway Mountain View  US 94043', 'IEEE+Wireshark', 'Google, Inc.', 'current', NULL, NULL),
-  ('AC:64:60', 'Nokia Solutions and Networks India Private Limited', 'MA-L', 'NokiaSolutio', NULL, '2026-11-12', 'Plot 45, Fathima NagarNemilicherry,Chrompet Chennai Taminadu IN 600044 ', 'IEEE+Wireshark', 'Nokia Solutions and Networks India Private Limited', 'current', NULL, NULL),
-  ('44:40:AB', 'ASUS', 'MA-L', 'ASUSTekCOMPU', 'Router', '2026-11-12', '15,Li-Te Rd., Peitou, Taipei 112, Taiwan Taipei Taiwan TW 112 ', 'IEEE+Wireshark', 'ASUSTek COMPUTER INC.', 'current', NULL, NULL),
-  ('90:C0:46', 'Foxconn (Hon Hai)', 'MA-L', 'HonHaiPrecis', NULL, '2026-11-11', 'No.2, 2nd donghuan Road, Longhua St., Longhua Dist., ShenZhen GuangDong CN 518109 ', 'IEEE+Wireshark', 'Hon Hai Precision Industry Co., Ltd.', 'current', NULL, NULL),
+  ('2C:D7:FF', 'Rohde & Schwarz Networks and Cybersecurity GmbH', 'MA-L', 'RohdeSchwarz', NULL, '2023-02-03', 'Adenauer Straße 20 /B2 Würselen  DE 52146', 'IEEE+Wireshark+Nmap', 'Rohde & Schwarz Networks and Cybersecurity GmbH', 'current', NULL, 'LANCOM Systems GmbH | Rohde & Schwarz Networks and Cybersecurity GmbH'),
+  ('C8:65:94', 'IP Yusupov Nargiz Nakibovich', 'MA-L', 'IPYusupovNar', NULL, '2026-11-04', 'Ulitsa Rinata Galeyeva, 25 Almetyevsk Respublika Tatarstan RU 423461 ', 'IEEE+Wireshark', 'IP Yusupov Nargiz Nakibovich', 'current', NULL, NULL),
   ('98:84:C1', 'New H3C Technologies Co., Ltd', 'MA-L', 'NewH3CTechno', 'Access Point', '2026-11-11', '466 Changhe Road, Binjiang District Hangzhou Zhejiang CN 310052 ', 'IEEE+Wireshark', 'New H3C Technologies Co., Ltd', 'current', NULL, NULL),
-  ('BC:47:D6', 'Sagemcom', 'MA-L', 'SagemcomBroa', 'Router', '2026-11-11', '4 Allée des Messageries Bois-Colombes haut de seine FR 92270', 'IEEE+Wireshark', 'Sagemcom Broadband SAS', 'current', NULL, NULL),
-  ('A8:AB:18', 'Tuya', 'MA-L', 'TuyaSmart', 'Smart Home', '2026-11-12', '160 Greentree Drive, Suite 101 Dover DE US 19904 ', 'IEEE+Wireshark', 'Tuya Smart Inc.', 'current', NULL, NULL),
+  ('34:1E:64', 'Huawei', 'MA-L', 'HuaweiDevice', 'Phone', '2026-11-03', 'No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 ', 'IEEE+Wireshark', 'Huawei Device Co., Ltd.', 'current', NULL, NULL),
   ('04:7B:43', 'IEEE Registration Authority', 'MA-L', NULL, NULL, '2026-11-06', '445 Hoes Lane Piscataway NJ US 08554', 'IEEE', 'IEEE Registration Authority', 'current', NULL, NULL),
-  ('E4:DC:16', 'EM Microelectronic', 'MA-L', 'EMMicroelect', NULL, '2026-11-16', 'Rue des Sors 3 Marin-Epagnier Neuchatel CH 2074', 'IEEE+Wireshark', 'EM Microelectronic', 'current', NULL, NULL),
-  ('C4:55:10', 'FRITZ! Technology GmbH', 'MA-L', 'FRITZ!Techno', 'Router', '2026-11-19', 'Alt-Moabit 95 Berlin Berlin DE 10559', 'IEEE+Wireshark', 'FRITZ! Technology GmbH', 'current', NULL, NULL),
+  ('AC:64:60', 'Nokia Solutions and Networks India Private Limited', 'MA-L', 'NokiaSolutio', NULL, '2026-11-12', 'Plot 45, Fathima NagarNemilicherry,Chrompet Chennai Taminadu IN 600044 ', 'IEEE+Wireshark', 'Nokia Solutions and Networks India Private Limited', 'current', NULL, NULL),
   ('8C:05:4D', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2026-11-13', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
   ('80:FF:60', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2026-11-13', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
+  ('90:C0:46', 'Foxconn (Hon Hai)', 'MA-L', 'HonHaiPrecis', NULL, '2026-11-11', 'No.2, 2nd donghuan Road, Longhua St., Longhua Dist., ShenZhen GuangDong CN 518109 ', 'IEEE+Wireshark', 'Hon Hai Precision Industry Co., Ltd.', 'current', NULL, NULL),
+  ('BC:47:D6', 'Sagemcom', 'MA-L', 'SagemcomBroa', 'Router', '2026-11-11', '4 Allée des Messageries Bois-Colombes haut de seine FR 92270', 'IEEE+Wireshark', 'Sagemcom Broadband SAS', 'current', NULL, NULL),
+  ('44:40:AB', 'ASUS', 'MA-L', 'ASUSTekCOMPU', 'Router', '2026-11-12', '15,Li-Te Rd., Peitou, Taipei 112, Taiwan Taipei Taiwan TW 112 ', 'IEEE+Wireshark', 'ASUSTek COMPUTER INC.', 'current', NULL, NULL),
+  ('A8:AB:18', 'Tuya', 'MA-L', 'TuyaSmart', 'Smart Home', '2026-11-12', '160 Greentree Drive, Suite 101 Dover DE US 19904 ', 'IEEE+Wireshark', 'Tuya Smart Inc.', 'current', NULL, NULL),
+  ('C4:55:10', 'FRITZ! Technology GmbH', 'MA-L', 'FRITZ!Techno', 'Router', '2026-11-19', 'Alt-Moabit 95 Berlin Berlin DE 10559', 'IEEE+Wireshark', 'FRITZ! Technology GmbH', 'current', NULL, NULL),
   ('74:DF:B9', 'Cisco', 'MA-L', 'Cisco', 'Access Point', '2026-11-18', '80 West Tasman Drive San Jose  CA US 94568', 'IEEE+Wireshark', 'Cisco Systems, Inc', 'current', NULL, NULL),
   ('F0:B8:F7', 'Cisco', 'MA-L', 'Cisco', 'Access Point', '2026-11-18', '80 West Tasman Drive San Jose  CA US 94568', 'IEEE+Wireshark', 'Cisco Systems, Inc', 'current', NULL, NULL),
+  ('E4:DB:52', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2026-11-24', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
   ('04:6E:E5', 'HI-POWER Solution CO.,LTD.', 'MA-L', 'HIPOWERSolut', NULL, '2026-11-14', 'Rm. 5F-1A, No. 6, Ln. 256, Sec. 2, Xitun Rd., Xitun Dist.,  Taichung City  TW 407428 ', 'IEEE+Wireshark', 'HI-POWER Solution CO.,LTD.', 'current', NULL, NULL),
+  ('E4:DC:16', 'EM Microelectronic', 'MA-L', 'EMMicroelect', NULL, '2026-11-16', 'Rue des Sors 3 Marin-Epagnier Neuchatel CH 2074', 'IEEE+Wireshark', 'EM Microelectronic', 'current', NULL, NULL),
   ('6C:7C:FD', 'eero', 'MA-L', 'eero', 'Router', '2026-11-20', '660 3rd Street  San Francisco CA US 94107', 'IEEE+Wireshark', 'eero inc.', 'current', NULL, NULL),
   ('E8:FB:99', 'Espressif', 'MA-L', 'Espressif', 'IoT', '2026-12-01', 'Vistra Corporate Services Centre, Wickhams Cay II Road Town Tortola VG VG1110 ', 'IEEE+Wireshark', 'Espressif Inc.', 'current', NULL, NULL),
   ('B8:1F:D6', 'Shenzhen Inovance Technology Co.,Ltd', 'MA-L', 'InovanceTech', NULL, '2026-12-01', 'LiuXian 2 Road Shenzhen Guangdong CN 518000', 'IEEE+Wireshark', 'Shenzhen Inovance Technology Co.,Ltd', 'current', NULL, NULL),
@@ -32816,9 +32853,8 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('88:B8:99', 'Huawei', 'MA-L', 'HuaweiDevice', 'Phone', '2026-12-01', 'No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 ', 'IEEE+Wireshark', 'Huawei Device Co., Ltd.', 'current', NULL, NULL),
   ('A4:7A:EB', 'Huawei', 'MA-L', 'HuaweiDevice', 'Phone', '2026-12-01', 'No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 ', 'IEEE+Wireshark', 'Huawei Device Co., Ltd.', 'current', NULL, NULL),
   ('54:0E:30', 'Huawei', 'MA-L', 'HuaweiDevice', 'Phone', '2026-12-01', 'No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 ', 'IEEE+Wireshark', 'Huawei Device Co., Ltd.', 'current', NULL, NULL),
-  ('0C:45:C6', 'IEEE Registration Authority', 'MA-L', NULL, NULL, '2026-11-24', '445 Hoes Lane Piscataway NJ US 08554', 'IEEE', 'IEEE Registration Authority', 'current', NULL, NULL),
   ('28:C5:0A', 'u-blox', 'MA-L', 'ublox', NULL, '2026-12-02', 'Zuercherstrasse, 68  Thalwil Switzerland CH CH-8800 ', 'IEEE+Wireshark', 'u-blox AG', 'current', NULL, NULL),
-  ('E4:DB:52', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2026-11-24', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
+  ('0C:45:C6', 'IEEE Registration Authority', 'MA-L', NULL, NULL, '2026-11-24', '445 Hoes Lane Piscataway NJ US 08554', 'IEEE', 'IEEE Registration Authority', 'current', NULL, NULL),
   ('A4:72:58', 'Quectel', 'MA-L', 'QuectelWirel', NULL, '2026-12-05', '7th Floor, Hongye Building, No.1801 Hongmei Road, Xuhui District Shanghai  CN 200233 ', 'IEEE+Wireshark', 'Quectel Wireless Solutions Co.,Ltd.', 'current', NULL, NULL),
   ('5C:F6:16', 'Phyplus Technology (Shanghai) Co., Ltd', 'MA-L', 'PhyplusTechn', NULL, '2026-12-05', '3th Floor, Building 23, 676 Wuxing Road, Pudong New District, Shanghai Shanghai Shanghai CN 201204 ', 'IEEE+Wireshark', 'Phyplus Technology (Shanghai) Co., Ltd', 'current', NULL, NULL),
   ('34:E2:FC', 'Hegel Music System AS', 'MA-L', 'HegelMusicSy', NULL, '2026-12-05', 'Børrestuveien 3 Oslo  NO 0373', 'IEEE+Wireshark', 'Hegel Music System AS', 'current', NULL, NULL),
@@ -32827,30 +32863,41 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('8C:D6:89', 'Sagemcom', 'MA-L', 'SagemcomBroa', 'Router', '2026-12-07', '4 Allée des Messageries Bois-Colombes haut de seine FR 92270', 'IEEE+Wireshark', 'Sagemcom Broadband SAS', 'current', NULL, NULL),
   ('48:84:12', 'NEC Platforms, Ltd.', 'MA-L', 'NECPlatforms', 'Router', '2026-12-03', '14-1, Shiba 4-chome Minato-ku Tokyo JP 108-8556 ', 'IEEE+Wireshark', 'NEC Platforms, Ltd.', 'current', NULL, NULL),
   ('64:FF:06', 'Cisco Meraki', 'MA-L', 'CiscoMeraki', 'Access Point', '2026-12-03', '500 Terry A. Francois Blvd San Francisco  US 94158', 'IEEE+Wireshark', 'Cisco Meraki', 'current', NULL, NULL),
+  ('28:47:47', 'GSD VIET NAM TECHNOLOGY COMPANY LIMITED', 'MA-L', 'GsdVietNamTe', NULL, '2026-12-10', 'PART OF FACTORY 2, LOT C2.10, D1 STREET, DONG AN 2 INDUSTRIAL PARK, BINHDUONG WARD HO CHI MINH CITY HO CHI MINH VN 820000 ', 'IEEE+Wireshark', 'GSD VIET NAM TECHNOLOGY COMPANY LIMITED', 'current', NULL, NULL),
   ('C0:BA:ED', 'Baovix Technology Co., Ltd', 'MA-L', 'BaovixTechno', NULL, '2026-12-08', 'No.1, 1st Floor, Building 3, No.62 Donggang 3rd Road Quzhou Zhejiang CN 324000 ', 'IEEE+Wireshark', 'Baovix Technology Co.,Ltd', 'current', NULL, NULL),
   ('A8:D8:8D', 'Lenovo / Motorola Mobility', 'MA-L', 'MotorolaMobi', 'Phone', '2026-12-08', '222 West Merchandise Mart Plaza Chicago IL US 60654', 'IEEE+Wireshark', 'Motorola Mobility LLC, a Lenovo Company', 'current', NULL, NULL),
-  ('8C:1A:47', 'Liteon', 'MA-L', 'LiteonTechno', NULL, '2026-12-11', '4F, 90, Chien 1 Road New Taipei City Taiwan TW 23585 ', 'IEEE+Wireshark', 'Liteon Technology Corporation', 'current', NULL, NULL),
-  ('D8:9E:81', 'SKY UK LIMITED', 'MA-L', 'SkyUk', 'Media Player', '2026-12-11', 'Grant Way Isleworth Middlesex GB TW7 5QD', 'IEEE+Wireshark', 'SKY UK LIMITED', 'current', NULL, NULL),
-  ('28:47:47', 'GSD VIET NAM TECHNOLOGY COMPANY LIMITED', 'MA-L', 'GsdVietNamTe', NULL, '2026-12-10', 'PART OF FACTORY 2, LOT C2.10, D1 STREET, DONG AN 2 INDUSTRIAL PARK, BINHDUONG WARD HO CHI MINH CITY HO CHI MINH VN 820000 ', 'IEEE+Wireshark', 'GSD VIET NAM TECHNOLOGY COMPANY LIMITED', 'current', NULL, NULL),
   ('24:89:10', 'TECNO MOBILE LIMITED', 'MA-L', 'TecnoMobile', 'Phone', '2026-12-09', 'ROOMS 05-15, 13A/F., SOUTH TOWER, WORLD FINANCE CENTRE, HARBOUR CITY, 17 CANTON ROAD, TSIM SHA TSUI, KOWLOON, HONG KONG Hong Kong Hong Kong HK 999077 ', 'IEEE+Wireshark', 'TECNO MOBILE LIMITED', 'current', NULL, NULL),
+  ('8C:1A:47', 'Liteon', 'MA-L', 'LiteonTechno', NULL, '2026-12-11', '4F, 90, Chien 1 Road New Taipei City Taiwan TW 23585 ', 'IEEE+Wireshark', 'Liteon Technology Corporation', 'current', NULL, NULL),
   ('E0:38:B0', 'Cisco', 'MA-L', 'Cisco', 'Access Point', '2026-12-08', '80 West Tasman Drive San Jose  CA US 94568', 'IEEE+Wireshark', 'Cisco Systems, Inc', 'current', NULL, NULL),
+  ('D8:9E:81', 'SKY UK LIMITED', 'MA-L', 'SkyUk', 'Media Player', '2026-12-11', 'Grant Way Isleworth Middlesex GB TW7 5QD', 'IEEE+Wireshark', 'SKY UK LIMITED', 'current', NULL, NULL),
   ('CC:79:4A', 'BLU Products', 'MA-L', 'BLUProducts', 'Phone', '2015-05-14', 'Tower 4, Excellence Century Center Shenzhen Guangdong CN 518000 ', 'IEEE+Wireshark+Nmap', 'BLU Products Inc', 'current', NULL, 'BLU Products Inc. | BLU Products Inc'),
-  ('D8:48:8E', 'Hutchison International', 'MA-L', NULL, NULL, '2026-12-15', '15 Luna Place, Dundee Technology Park Dundee Dundee GB DD2 1TP ', 'IEEE', 'Hutchison International', 'current', NULL, NULL),
-  ('B0:9A:0E', 'TSN Lab, Inc.', 'MA-L', NULL, NULL, '2026-12-15', 'Suite 1002, 10 Giheung-ro, Giheung-gu Yongin-si Gyeonggi-do KR 16975 ', 'IEEE', 'TSN Lab, Inc.', 'current', NULL, NULL),
-  ('40:C0:3A', 'TP-Link', 'MA-L', NULL, 'Router', '2026-12-15', '10 Mauchly  Irvine CA US 92618', 'IEEE', 'TP-Link Systems Inc.', 'current', NULL, NULL),
-  ('64:F0:08', 'SKYLINK NEXT GLOBAL PRIVATE LIMITED', 'MA-L', NULL, NULL, '2026-12-16', '3,RAJDANGA CHAKRABORTY PARA,1ST FLOOR ,NEAR ACROPLIS MALL , KOLKATA - 700107 KOLKATA WEST BENGAL  IN 700107 ', 'IEEE', 'SKYLINK NEXT GLOBAL PRIVATE LIMITED', 'current', NULL, NULL),
-  ('20:B4:04', 'UNIONMAN TECHNOLOGY CO.,LTD', 'MA-L', NULL, NULL, '2026-12-18', 'No.5,Huitai Road,Huinan High-Tech Park,Huiao Highway Huizhou Guangdong CN 516025 ', 'IEEE', 'UNIONMAN TECHNOLOGY CO.,LTD', 'current', NULL, NULL),
-  ('AC:57:A9', 'Cudy', 'MA-L', NULL, NULL, '2026-12-18', 'Room A606, Gaoxinqi Industrial Park, Baoan 67 Dist Baoan 67 District, Shenzhen  CN 518101 ', 'IEEE', 'Shenzhen Cudy Technology Co., Ltd.', 'current', NULL, NULL),
-  ('D0:40:C1', 'Mellanox Technologies', 'MA-L', NULL, 'Switch', '2026-12-17', '350 Oakmead Parkway, Suite 100   Sunnyvale CA US 94085 ', 'IEEE', 'Mellanox Technologies, Inc.', 'current', NULL, NULL),
-  ('48:5F:85', 'Juniper Networks', 'MA-L', NULL, 'Router', '2026-12-15', '1133 Innovation Way Sunnyvale CA US 94089', 'IEEE', 'Juniper Networks', 'current', NULL, NULL),
-  ('68:BA:E6', 'TP-Link', 'MA-L', NULL, 'Router', '2026-12-15', '10 Mauchly  Irvine CA US 92618', 'IEEE', 'TP-Link Systems Inc.', 'current', NULL, NULL),
-  ('48:0C:B8', 'Phyn LLC', 'MA-L', NULL, 'Appliance', '2026-12-19', '21250 Hawthorne Boulevard Suite 500 Torrance CA US 90501', 'IEEE', 'Phyn LLC', 'current', NULL, NULL),
-  ('88:9B:74', 'ZTE', 'MA-L', NULL, 'Phone', '2026-12-19', '12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China shenzhen  guangdong CN 518057 ', 'IEEE', 'zte corporation', 'current', NULL, NULL),
-  ('18:F0:D9', 'Mitsumi Electric', 'MA-L', NULL, NULL, '2026-12-19', '2-11-2, Tsurumaki Tama-shi Tokyo JP 206-8567 ', 'IEEE', 'MITSUMI ELECTRIC CO.,LTD.', 'current', NULL, NULL),
-  ('9C:CF:61', 'Huawei', 'MA-L', NULL, 'Phone', '2026-12-19', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
-  ('BC:89:B6', 'Huawei', 'MA-L', NULL, 'Phone', '2026-12-19', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
-  ('50:A7:5B', 'Huawei', 'MA-L', NULL, 'Phone', '2026-12-19', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
-  ('80:FD:EB', 'Shanghai Freedom-chips Microelectronics Co.,Ltd', 'MA-L', NULL, NULL, '2026-12-19', 'Room 501, F5, Building 3, No.50 Maoyuan Rd, Fengxian District Shanghai Shanghai CN 201400 ', 'IEEE', 'Shanghai Freedom-chips Microelectronics Co.,Ltd', 'current', NULL, NULL),
+  ('D8:48:8E', 'Hutchison International', 'MA-L', 'HutchisonInt', NULL, '2026-12-15', '15 Luna Place, Dundee Technology Park Dundee Dundee GB DD2 1TP ', 'IEEE+Wireshark', 'Hutchison International', 'current', NULL, NULL),
+  ('B0:9A:0E', 'TSN Lab, Inc.', 'MA-L', 'TSNLab', NULL, '2026-12-15', 'Suite 1002, 10 Giheung-ro, Giheung-gu Yongin-si Gyeonggi-do KR 16975 ', 'IEEE+Wireshark', 'TSN Lab, Inc.', 'current', NULL, NULL),
+  ('64:F0:08', 'SKYLINK NEXT GLOBAL PRIVATE LIMITED', 'MA-L', 'SkylinkNextG', NULL, '2026-12-16', '3,RAJDANGA CHAKRABORTY PARA,1ST FLOOR ,NEAR ACROPLIS MALL , KOLKATA - 700107 KOLKATA WEST BENGAL  IN 700107 ', 'IEEE+Wireshark', 'SKYLINK NEXT GLOBAL PRIVATE LIMITED', 'current', NULL, NULL),
+  ('20:B4:04', 'UNIONMAN TECHNOLOGY CO.,LTD', 'MA-L', 'UnionmanTech', NULL, '2026-12-18', 'No.5,Huitai Road,Huinan High-Tech Park,Huiao Highway Huizhou Guangdong CN 516025 ', 'IEEE+Wireshark', 'UNIONMAN TECHNOLOGY CO.,LTD', 'current', NULL, NULL),
+  ('40:C0:3A', 'TP-Link', 'MA-L', 'TPLink', 'Router', '2026-12-15', '10 Mauchly  Irvine CA US 92618', 'IEEE+Wireshark', 'TP-Link Systems Inc.', 'current', NULL, NULL),
+  ('68:BA:E6', 'TP-Link', 'MA-L', 'TPLink', 'Router', '2026-12-15', '10 Mauchly  Irvine CA US 92618', 'IEEE+Wireshark', 'TP-Link Systems Inc.', 'current', NULL, NULL),
+  ('AC:57:A9', 'Cudy', 'MA-L', 'CudyTechnolo', NULL, '2026-12-18', 'Room A606, Gaoxinqi Industrial Park, Baoan 67 Dist Baoan 67 District, Shenzhen  CN 518101 ', 'IEEE+Wireshark', 'Shenzhen Cudy Technology Co., Ltd.', 'current', NULL, NULL),
+  ('D0:40:C1', 'Mellanox Technologies', 'MA-L', 'MellanoxTech', 'Switch', '2026-12-17', '350 Oakmead Parkway, Suite 100   Sunnyvale CA US 94085 ', 'IEEE+Wireshark', 'Mellanox Technologies, Inc.', 'current', NULL, NULL),
+  ('48:5F:85', 'Juniper Networks', 'MA-L', 'JuniperNetwo', 'Router', '2026-12-15', '1133 Innovation Way Sunnyvale CA US 94089', 'IEEE+Wireshark', 'Juniper Networks', 'current', NULL, NULL),
+  ('18:F0:D9', 'Mitsumi Electric', 'MA-L', 'MitsumiElect', 'Appliance', '2026-12-19', '2-11-2, Tsurumaki Tama-shi Tokyo JP 206-8567 ', 'IEEE+Wireshark', 'MITSUMI ELECTRIC CO.,LTD.', 'current', NULL, NULL),
+  ('9C:CF:61', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2026-12-19', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
+  ('88:9B:74', 'ZTE', 'MA-L', 'zte', 'Phone', '2026-12-19', '12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China shenzhen  guangdong CN 518057 ', 'IEEE+Wireshark', 'zte corporation', 'current', NULL, NULL),
+  ('80:FD:EB', 'Shanghai Freedom-chips Microelectronics Co.,Ltd', 'MA-L', 'Freedomchips', NULL, '2026-12-19', 'Room 501, F5, Building 3, No.50 Maoyuan Rd, Fengxian District Shanghai Shanghai CN 201400 ', 'IEEE+Wireshark', 'Shanghai Freedom-chips Microelectronics Co.,Ltd', 'current', NULL, NULL),
+  ('BC:89:B6', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2026-12-19', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
+  ('50:A7:5B', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2026-12-19', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
+  ('48:0C:B8', 'Phyn LLC', 'MA-L', 'Phyn', 'Appliance', '2026-12-19', '21250 Hawthorne Boulevard Suite 500 Torrance CA US 90501', 'IEEE+Wireshark', 'Phyn LLC', 'current', NULL, NULL),
+  ('2C:4F:8B', 'GN A/S', 'MA-L', 'Gn', NULL, '2026-12-21', 'Lautrupbjerg 7 Ballerup  DK 2750', 'IEEE+Wireshark', 'GN A/S', 'current', NULL, NULL),
+  ('4C:58:03', 'NXP Semiconductors', 'MA-L', 'NXPSemicondu', 'IoT', '2026-12-22', 'No. 10, Jing 5th Rd., Nanzi Dist., Kaohsiung City 811643, Taiwan Nanzi Dist. Kaohsiung TW 811643 ', 'IEEE+Wireshark', 'NXP Semiconductors Taiwan Ltd.', 'current', NULL, NULL),
+  ('F8:71:6A', 'Fiberhome Telecommunication Technologies Co.,LTD', 'MA-L', 'FiberhomeTel', 'Modem', '2026-12-22', 'No.5 DongXin Road Wuhan Hubei CN 430074', 'IEEE+Wireshark', 'Fiberhome Telecommunication Technologies Co.,LTD', 'current', NULL, NULL),
+  ('54:97:29', 'MOZ-SOURCE,SA', 'MA-L', 'MozSource', NULL, '2026-12-25', 'Mao Tse Tung  Av. Nr 253 Maputo, 1100, Mozambique Maputo  MZ 1100 ', 'IEEE+Wireshark', 'MOZ-SOURCE,SA', 'current', NULL, NULL),
+  ('00:CD:E5', 'Juniper Networks', 'MA-L', 'JuniperNetwo', 'Router', '2026-12-22', '1133 Innovation Way Sunnyvale CA US 94089', 'IEEE+Wireshark', 'Juniper Networks', 'current', NULL, NULL),
+  ('78:28:1F', 'Zhejiang VMing Semiconductor Co., Ltd.', 'MA-L', NULL, 'Computer', '2026-12-30', 'Block B,Yihui Center,XixingSubdistrict Hangzhou Zhejiang CN 310051 ', 'IEEE', 'ZHEJIANG VMING SEMICONDUCTOR CO.,LTD', 'current', NULL, NULL),
+  ('30:58:AD', 'KOWIN TECHNOLOGY CO., LTD', 'MA-L', NULL, NULL, '2026-12-30', ' Room 301,Building 5,No.9 Linxi Road Quzhou City Zhejiang Province CN 518000 ', 'IEEE', 'KOWIN TECHNOLOGY CO., LTD', 'current', NULL, NULL),
+  ('DC:BA:1A', 'Zhejiang CHINT Instrument & Meter Co., Ltd', 'MA-L', NULL, NULL, '2026-12-31', 'CHINT Measurement Industrial Park, No. 1 Liangce Road Yueqing City, Wenzhou Zhejiang Province CN 325603 ', 'IEEE', 'Zhejiang CHINT Instrument & Meter Co., Ltd', 'current', NULL, NULL),
+  ('C0:31:19', 'Shenzhen ImagineVision Technology Limited', 'MA-L', NULL, NULL, '2026-12-31', 'Room 2201, Building 3, Shenzhen International Innovation Valley, Dashi 1st Road, Nanshan District,  Shenzhen Guangdong CN 518055 ', 'IEEE', 'Shenzhen ImagineVision Technology Limited', 'current', NULL, NULL),
+  ('74:12:02', 'shenzhen worldelite electronics co., LTD', 'MA-L', NULL, NULL, '2026-12-31', 'Office 5 F, Xiang Yu Industrial Park, Longsheng Road, Longgang Dist Shenzhen guangdong CN 518000 ', 'IEEE', 'shenzhen worldelite electronics co., LTD', 'current', NULL, NULL),
+  ('20:07:83', 'Tozed Kangwei Tech Co., Ltd', 'MA-L', NULL, 'Router', '2026-12-31', 'Room 1301, NO. 37 Jinlong , Nansha Street, Xiangjiang Financial Business Center, Nansha District Guangzhou Guangdong CN 511458 ', 'IEEE', 'Tozed Kangwei Tech Co., Ltd', 'current', NULL, NULL),
   ('C8:5C:E2', 'IEEE Registration Authority', 'MA-L', NULL, NULL, '2023-07-19', '445 Hoes Lane Piscataway NJ US 08554', 'IEEE+Nmap', 'IEEE Registration Authority', 'current', NULL, NULL),
   ('DC:EE:14', 'ADT Technology', 'MA-L', 'ADTTechnolog', NULL, '2023-07-19', 'Room 325, 3rd Floor, Building F, Xinmao Science and Technology Park, Huayuan Industrial Zone Tianjin Tianjin CN 300384 ', 'IEEE+Wireshark+Nmap', 'ADT Technology', 'current', NULL, NULL),
   ('10:FF:E0', 'GIGA-BYTE TECHNOLOGY CO.,LTD.', 'MA-L', 'GigaByteTech', 'Computer', '2023-07-20', 'Pin-Jen City, Taoyuan, Taiwan, R.O.C. Pin-Jen Taoyuan TW 324 ', 'IEEE+Wireshark+Nmap', 'GIGA-BYTE TECHNOLOGY CO.,LTD.', 'current', NULL, NULL),
@@ -33171,7 +33218,10 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('A4:E1:1A', 'Juniper Networks', 'MA-L', 'JuniperNetwo', 'Router', '2021-06-16', '1133 Innovation Way Sunnyvale CA US 94089', 'IEEE+Wireshark+Nmap', 'Juniper Networks', 'current', NULL, NULL),
   ('24:FC:4E', 'Juniper Networks', 'MA-L', 'JuniperNetwo', 'Router', '2021-07-11', '1133 Innovation Way Sunnyvale CA US 94089', 'IEEE+Wireshark+Nmap', 'Juniper Networks', 'current', NULL, NULL),
   ('A4:51:5E', 'Juniper Networks', 'MA-L', 'JuniperNetwo', 'Router', '2022-05-26', '1133 Innovation Way Sunnyvale CA US 94089', 'IEEE+Wireshark+Nmap', 'Juniper Networks', 'current', NULL, NULL),
-  ('F4:B5:2F', 'Juniper Networks', 'MA-L', 'JuniperNetwo', 'Router', '2013-11-20', '1133 Innovation Way Sunnyvale CA US 94089', 'IEEE+Wireshark+Nmap', 'Juniper Networks', 'current', NULL, 'Juniper networks | Juniper Networks'),
+  ('F4:B5:2F', 'Juniper Networks', 'MA-L', 'JuniperNetwo', 'Router', '2013-11-20', '1133 Innovation Way Sunnyvale CA US 94089', 'IEEE+Wireshark+Nmap', 'Juniper Networks', 'current', NULL, 'Juniper networks | Juniper Networks');
+
+-- Batch 67 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('00:14:F6', 'Juniper Networks', 'MA-L', 'JuniperNetwo', 'Router', '2005-06-19', '1133 Innovation Way Sunnyvale CA US 94089', 'IEEE+Wireshark+Nmap', 'Juniper Networks', 'current', NULL, 'Juniper Networks, Inc. | Juniper networks | Juniper Networks'),
   ('28:A2:4B', 'Juniper Networks', 'MA-L', 'JuniperNetwo', 'Router', '2016-10-25', '1133 Innovation Way Sunnyvale CA US 94089', 'IEEE+Wireshark+Nmap', 'Juniper Networks', 'current', NULL, NULL),
   ('00:1D:B5', 'Juniper Networks', 'MA-L', 'JuniperNetwo', 'Router', '2007-08-18', '1133 Innovation Way Sunnyvale CA US 94089', 'IEEE+Wireshark+Nmap', 'Juniper Networks', 'current', NULL, 'Juniper networks | Juniper Networks'),
@@ -33218,10 +33268,7 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('E4:62:C4', 'Cisco', 'MA-L', 'Cisco', 'Access Point', '2022-10-23', '80 West Tasman Drive San Jose CA US 94568', 'IEEE+Wireshark+Nmap', 'Cisco Systems, Inc', 'current', NULL, NULL),
   ('20:DE:1E', 'Nokia', 'MA-L', 'Nokia', 'Router', '2022-10-23', '600 March Road Kanata Ontario CA K2K 2E6', 'IEEE+Wireshark+Nmap', 'Nokia', 'current', NULL, NULL),
   ('60:77:71', 'Texas Instruments', 'MA-L', 'TexasInstrum', 'IoT', '2019-08-14', '12500 TI Blvd Dallas TX US 75243', 'IEEE+Wireshark+Nmap', 'Texas Instruments', 'current', NULL, NULL),
-  ('AC:B1:81', 'Belden Mooresville', 'MA-L', 'BeldenMoores', 'Industrial', '2022-10-22', '1113 N Main St. Mooresville  US 28115', 'IEEE+Wireshark+Nmap', 'Belden Mooresville', 'current', NULL, NULL);
-
--- Batch 67 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('AC:B1:81', 'Belden Mooresville', 'MA-L', 'BeldenMoores', 'Industrial', '2022-10-22', '1113 N Main St. Mooresville  US 28115', 'IEEE+Wireshark+Nmap', 'Belden Mooresville', 'current', NULL, NULL),
   ('AC:E4:03', 'Shenzhen Visteng Technology CO.,LTD', 'MA-L', 'VistengTechn', NULL, '2022-10-22', '6F, M7, MaQueLing, Hi-tech Park, Nanshan District Shenzhen  CN 518000 ', 'IEEE+Wireshark+Nmap', 'Shenzhen Visteng Technology CO.,LTD', 'current', NULL, NULL),
   ('A8:80:55', 'Tuya', 'MA-L', 'TuyaSmart', 'Smart Home', '2022-11-01', '160 Greentree Drive, Suite 101 Dover DE US 19904 ', 'IEEE+Wireshark+Nmap', 'Tuya Smart Inc.', 'current', NULL, NULL),
   ('50:8B:B9', 'Tuya', 'MA-L', 'TuyaSmart', 'Smart Home', '2022-11-01', '160 Greentree Drive, Suite 101 Dover DE US 19904 ', 'IEEE+Wireshark+Nmap', 'Tuya Smart Inc.', 'current', NULL, NULL),
@@ -33674,7 +33721,10 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('90:3E:7F', 'Fiberhome Telecommunication Technologies Co.,LTD', 'MA-L', 'FiberhomeTel', 'Modem', '2021-08-12', 'No.5 DongXin Road Wuhan Hubei CN 430074', 'IEEE+Wireshark+Nmap', 'Fiberhome Telecommunication Technologies Co.,LTD', 'current', NULL, NULL),
   ('14:C0:A1', 'UCloud Technology Co., Ltd.', 'MA-L', 'UCloudTechno', NULL, '2021-08-12', 'Building 10#B, LongChangRoad 619 ShangHai  CN 200093 ', 'IEEE+Wireshark+Nmap', 'UCloud Technology Co., Ltd.', 'current', NULL, NULL),
   ('DC:0E:96', 'Palo Alto Networks', 'MA-L', 'PaloAltoNetw', 'Router', '2021-08-14', '3000 Tannery Way Santa Clara CA US 95054', 'IEEE+Wireshark+Nmap', 'Palo Alto Networks', 'current', NULL, NULL),
-  ('94:02:30', 'Logitech', 'MA-L', 'Logitech', 'Computer', '2021-08-10', '7700 Gateway Blvd Newark CA US 94560', 'IEEE+Wireshark+Nmap', 'Logitech', 'current', NULL, NULL),
+  ('94:02:30', 'Logitech', 'MA-L', 'Logitech', 'Computer', '2021-08-10', '7700 Gateway Blvd Newark CA US 94560', 'IEEE+Wireshark+Nmap', 'Logitech', 'current', NULL, NULL);
+
+-- Batch 68 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('70:11:35', 'Livesecu co., Ltd', 'MA-L', 'Livesecu', NULL, '2021-07-31', '9F/925, Anyang SK V1 Center, 25-32, LS-ro 116beon-gil, Dongan-gu, Anyang-si, Gyeonggi-do anyang city Gyeonggi-do KR 14118 ', 'IEEE+Wireshark+Nmap', 'Livesecu co., Ltd', 'current', NULL, NULL),
   ('64:32:16', 'Weidu Technology (Beijing) Co., Ltd.', 'MA-L', 'WeiduTechnol', NULL, '2021-08-01', '1129-106, 11F, No.18 Zhongguancun Street, Haidian District, Beijing  CN 100080 ', 'IEEE+Wireshark+Nmap', 'Weidu Technology (Beijing) Co., Ltd.', 'current', NULL, NULL),
   ('C0:6B:55', 'Lenovo / Motorola Mobility', 'MA-L', 'MotorolaMobi', 'Phone', '2021-07-30', '222 West Merchandise Mart Plaza Chicago IL US 60654', 'IEEE+Wireshark+Nmap', 'Motorola Mobility LLC, a Lenovo Company', 'current', NULL, NULL),
@@ -33721,10 +33771,7 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('FC:1D:2A', 'vivo', 'MA-L', 'vivoMobileCo', 'Phone', '2021-06-23', 'No.1, vivo Road, Chang''an Dongguan Guangdong CN 523860 ', 'IEEE+Wireshark+Nmap', 'vivo Mobile Communication Co., Ltd.', 'current', NULL, NULL),
   ('9C:54:C2', 'New H3C Technologies Co., Ltd', 'MA-L', 'NewH3CTechno', 'Access Point', '2021-06-24', '466 Changhe Road, Binjiang District Hangzhou Zhejiang CN 310052 ', 'IEEE+Wireshark+Nmap', 'New H3C Technologies Co., Ltd', 'current', NULL, NULL),
   ('78:E9:CF', 'TELLESCOM INDUSTRIA E COMERCIO EM TELECOMUNICACAO', 'MA-L', 'TellescomInd', NULL, '2021-06-24', 'Av. Buriti, 1900 – Setor B – Distrito Industrial Manaus Amazonas BR 69075-000 ', 'IEEE+Wireshark+Nmap', 'TELLESCOM INDUSTRIA E COMERCIO EM TELECOMUNICACAO', 'current', NULL, NULL),
-  ('00:0D:67', 'Ericsson', 'MA-L', 'Ericsson', NULL, '2003-06-01', '349 Terry Fox Drive Kanata Ottawa CA K2K 2V6', 'IEEE+Wireshark+Nmap', 'Ericsson', 'current', NULL, 'BelAir Networks Inc. | Ericsson | BelAir Networks Inc. | Ericsson');
-
--- Batch 68 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('00:0D:67', 'Ericsson', 'MA-L', 'Ericsson', NULL, '2003-06-01', '349 Terry Fox Drive Kanata Ottawa CA K2K 2V6', 'IEEE+Wireshark+Nmap', 'Ericsson', 'current', NULL, 'BelAir Networks Inc. | Ericsson | BelAir Networks Inc. | Ericsson'),
   ('80:D2:E5', 'Nintendo', 'MA-L', 'Nintendo', 'Gaming', '2021-06-05', '11-1 HOKOTATE-CHO KAMITOBA,MINAMI-KU KYOTO KYOTO JP 601-8501 ', 'IEEE+Wireshark+Nmap', 'Nintendo Co.,Ltd', 'current', NULL, NULL),
   ('04:D4:42', 'GUANGDONG GENIUS TECHNOLOGY CO., LTD.', 'MA-L', 'GeniusTechno', 'Wearable', '2021-06-17', 'No.168, Middle Road Of East Gate Xiaobian Community Chang''an Town CN 523851 ', 'IEEE+Wireshark+Nmap', 'GUANGDONG GENIUS TECHNOLOGY CO., LTD.', 'current', NULL, NULL),
   ('1C:05:B7', 'Chongqing Trantor Technology Co., Ltd.', 'MA-L', 'ChongqingTra', NULL, '2019-12-03', 'No.69,Huoju Avenue,Jiulongpo District. Chongqing Chongqing CN 400050 ', 'IEEE+Wireshark+Nmap', 'Chongqing Trantor Technology Co., Ltd.', 'current', NULL, NULL),
@@ -34177,7 +34224,10 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('74:45:2D', 'Huawei', 'MA-L', 'HuaweiDevice', 'Phone', '2020-02-26', 'No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 ', 'IEEE+Wireshark+Nmap', 'Huawei Device Co., Ltd.', 'current', NULL, NULL),
   ('14:01:52', 'Samsung Electronics', 'MA-L', 'SamsungElect', 'Phone', '2020-03-05', '#94-1, Imsoo-Dong Gumi Gyeongbuk KR 730-350 ', 'IEEE+Wireshark+Nmap', 'Samsung Electronics Co.,Ltd', 'current', NULL, NULL),
   ('DC:1B:A1', 'Intel', 'MA-L', 'Intel', 'Laptop', '2020-03-15', 'Lot 8, Jalan Hi-Tech 2/3  Kulim Kedah MY 09000 ', 'IEEE+Wireshark+Nmap', 'Intel Corporate', 'current', NULL, NULL),
-  ('BC:33:AC', 'Silicon Labs', 'MA-L', 'SiliconLabor', NULL, '2020-03-05', '7000 W. William Cannon Dr. Austin TX US 78735', 'IEEE+Wireshark+Nmap', 'Silicon Laboratories', 'current', NULL, NULL),
+  ('BC:33:AC', 'Silicon Labs', 'MA-L', 'SiliconLabor', NULL, '2020-03-05', '7000 W. William Cannon Dr. Austin TX US 78735', 'IEEE+Wireshark+Nmap', 'Silicon Laboratories', 'current', NULL, NULL);
+
+-- Batch 69 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('00:13:29', 'VSST Co., LTD', 'MA-L', 'VSST', NULL, '2005-01-15', 'suit 3202, Korea World Trade Center 159-1 Seoul  KR 135-729 ', 'IEEE+Wireshark+Nmap', 'VSST Co., LTD', 'current', NULL, NULL),
   ('7C:F2:DD', 'Vence Corp', 'MA-L', 'Vence', 'Industrial', '2020-03-13', '16885 W Bernardo Dr., STE 209 San Diego CA US 92127 ', 'IEEE+Wireshark+Nmap', 'Vence Corp', 'current', NULL, NULL),
   ('98:8E:79', 'Qudelix, Inc.', 'MA-L', 'Qudelix', 'Audio', '2020-03-11', '605-ho, 21, Baekbeom-ro 31-gil, Mapo-gu Seoul  KR 12110 ', 'IEEE+Wireshark+Nmap', 'Qudelix, Inc.', 'current', NULL, NULL),
@@ -34224,10 +34274,7 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('AC:36:51', 'Jiangsu Hengtong Terahertz Technology Co., Ltd.', 'MA-L', 'JiangsuHengt', NULL, '2019-12-08', 'Room 1312, Beiyou Technology Building, Haidian District Beijing Beijing CN 100876 ', 'IEEE+Wireshark+Nmap', 'Jiangsu Hengtong Terahertz Technology Co., Ltd.', 'current', NULL, NULL),
   ('68:4A:76', 'eero', 'MA-L', 'eero', 'Router', '2019-12-08', '660 3rd Street San Francisco CA US 94107', 'IEEE+Wireshark+Nmap', 'eero inc.', 'current', NULL, NULL),
   ('8C:68:3A', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2019-12-07', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark+Nmap', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
-  ('B4:6E:08', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2019-12-07', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark+Nmap', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL);
-
--- Batch 69 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('B4:6E:08', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2019-12-07', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark+Nmap', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
   ('28:64:B0', 'Huawei', 'MA-L', 'HuaweiDevice', 'Phone', '2019-12-12', 'No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 ', 'IEEE+Wireshark+Nmap', 'Huawei Device Co., Ltd.', 'current', NULL, NULL),
   ('04:F1:69', 'Huawei', 'MA-L', 'HuaweiDevice', 'Phone', '2019-12-12', 'No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 ', 'IEEE+Wireshark+Nmap', 'Huawei Device Co., Ltd.', 'current', NULL, NULL),
   ('50:21:EC', 'Huawei', 'MA-L', 'HuaweiDevice', 'Phone', '2019-12-12', 'No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 ', 'IEEE+Wireshark+Nmap', 'Huawei Device Co., Ltd.', 'current', NULL, NULL),
@@ -34640,7 +34687,6 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('FC:AA:B6', 'Samsung Electronics', 'MA-L', 'SamsungElect', 'Phone', '2018-07-29', '#94-1, Imsoo-Dong Gumi Gyeongbuk KR 730-350 ', 'IEEE+Wireshark+Nmap', 'Samsung Electronics Co.,Ltd', 'current', NULL, NULL),
   ('78:23:27', 'Samsung Electronics', 'MA-L', 'SamsungElect', 'Phone', '2018-07-29', '#94-1, Imsoo-Dong Gumi Gyeongbuk KR 730-350 ', 'IEEE+Wireshark+Nmap', 'Samsung Electronics Co.,Ltd', 'current', NULL, NULL),
   ('DC:F7:56', 'Samsung Electronics', 'MA-L', 'SamsungElect', 'Phone', '2018-07-29', '#94-1, Imsoo-Dong Gumi Gyeongbuk KR 730-350 ', 'IEEE+Wireshark+Nmap', 'Samsung Electronics Co.,Ltd', 'current', NULL, NULL),
-  ('2C:A0:2F', 'Veroguard Systems Pty Ltd', 'MA-L', 'Veroguard', NULL, '2018-07-29', 'PO Box 5003 Clayton VIC AU 3168', 'IEEE+Wireshark+Nmap', 'Veroguard Systems Pty Ltd', 'current', NULL, NULL),
   ('90:C5:4A', 'vivo', 'MA-L', 'vivoMobileCo', 'Phone', '2018-07-20', '#283,BBK Road Wusha,Chang''An DongGuan City,Guangdong, CN 523860 ', 'IEEE+Wireshark+Nmap', 'vivo Mobile Communication Co., Ltd.', 'current', NULL, NULL),
   ('BC:75:96', 'Beijing Broadwit Technology Co., Ltd.', 'MA-L', 'BroadwitTech', NULL, '2018-07-20', 'Beijing Changping District Beijing International Information Industry Base Jizhida Building 3rd Floor Southeast Beijing Beijing CN 10000', 'IEEE+Wireshark+Nmap', 'Beijing Broadwit Technology Co., Ltd.', 'current', NULL, NULL),
   ('A0:B5:49', 'Arcadyan', 'MA-L', 'Arcadyan', 'Router', '2018-08-05', 'No.8, Sec.2, Guangfu Rd. Hsinchu City Hsinchu TW 30071 ', 'IEEE+Wireshark+Nmap', 'Arcadyan Corporation', 'current', NULL, NULL),
@@ -34681,7 +34727,10 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('28:6D:CD', 'Beijing Winner Microelectronics Co.,Ltd.', 'MA-L', 'WinnerMicroe', NULL, '2018-06-12', 'Floor 18, YinDu Building, No.67 FuCheng Road, HaiDian District Beijing  CN 100142 ', 'IEEE+Wireshark+Nmap', 'Beijing Winner Microelectronics Co.,Ltd.', 'current', NULL, NULL),
   ('54:10:31', 'SMARTO', 'MA-L', 'Smarto', NULL, '2018-06-12', '25 QUAI GALLIENI SURESNES HAUT DE SEINE FR 92150', 'IEEE+Wireshark+Nmap', 'SMARTO', 'current', NULL, NULL),
   ('44:A4:66', 'GROUPE LDLC', 'MA-L', 'GroupeLdlc', NULL, '2018-06-12', 'Groupe LDLC - 2 rue des Erables LIMONEST Rhone FR 69760', 'IEEE+Wireshark+Nmap', 'GROUPE LDLC', 'current', NULL, NULL),
-  ('8C:FC:A0', 'Shenzhen Smart Device Technology Co.,LTD', 'MA-L', 'SmartDeviceT', NULL, '2018-06-16', 'SSMEC Building,Gao Xin Nan First Avenue Hi-Tech Park South,Nanshan Shenzhen GuangDong CN 518057 ', 'IEEE+Wireshark+Nmap', 'Shenzhen Smart Device Technology Co., LTD.', 'current', NULL, NULL),
+  ('8C:FC:A0', 'Shenzhen Smart Device Technology Co.,LTD', 'MA-L', 'SmartDeviceT', NULL, '2018-06-16', 'SSMEC Building,Gao Xin Nan First Avenue Hi-Tech Park South,Nanshan Shenzhen GuangDong CN 518057 ', 'IEEE+Wireshark+Nmap', 'Shenzhen Smart Device Technology Co., LTD.', 'current', NULL, NULL);
+
+-- Batch 70 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('1C:42:7D', 'OPPO', 'MA-L', 'OppoMobileTe', 'Phone', '2018-06-15', 'NO.18 HAIBIN ROAD, DONG GUAN GUANG DONG CN 523860 ', 'IEEE+Wireshark+Nmap', 'GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD', 'current', NULL, NULL),
   ('9C:A5:25', 'Shandong USR IOT Technology Limited', 'MA-L', 'ShandongUSRI', NULL, '2018-06-26', 'Floor 11,Building 1,No.1166 Xinluo  Street,Gaoxin District,Jinan,Shandong,250101,China Jinan Shandong CN 250101 ', 'IEEE+Wireshark+Nmap', 'Shandong USR IOT Technology Limited', 'current', NULL, NULL),
   ('18:81:0E', 'Apple', 'MA-L', 'Apple', 'Phone', '2018-06-28', '1 Infinite Loop Cupertino CA US 95014', 'IEEE+Wireshark+Nmap', 'Apple, Inc.', 'current', NULL, NULL),
@@ -34727,10 +34776,7 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('8C:41:F4', 'IPmotion GmbH', 'MA-L', 'IPmotion', NULL, '2018-04-27', 'Ludwig-Rinn-Straße 8-16 Heuchelheim Hessen DE 35452', 'IEEE+Wireshark+Nmap', 'IPmotion GmbH', 'current', NULL, NULL),
   ('70:4F:08', 'Shenzhen Huisheng Information Technology Co., Ltd.', 'MA-L', 'HuishengInfo', NULL, '2018-04-26', ' Room 4A-205, Software Industry Base, Yuehai St Nanshan District, Shenzhen Guangdong CN 518000 ', 'IEEE+Wireshark+Nmap', 'Shenzhen Huisheng Information Technology Co., Ltd.', 'current', NULL, NULL),
   ('4C:0F:C7', 'Earda Technologies', 'MA-L', 'EardaTechnol', NULL, '2012-05-09', '5/F,Block 2 East area,Haosheng Industrial Park, Guangzhou Guangdong CN 511400 ', 'IEEE+Wireshark+Nmap', 'Earda Technologies co Ltd', 'current', NULL, 'Earda Electronics Co.,Ltd | Earda Technologies co Ltd'),
-  ('9C:F6:DD', 'IEEE Registration Authority', 'MA-L', NULL, NULL, '2018-05-03', '445 Hoes Lane Piscataway NJ US 08554', 'IEEE+Nmap', 'IEEE Registration Authority', 'current', NULL, NULL);
-
--- Batch 70 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('9C:F6:DD', 'IEEE Registration Authority', 'MA-L', NULL, NULL, '2018-05-03', '445 Hoes Lane Piscataway NJ US 08554', 'IEEE+Nmap', 'IEEE Registration Authority', 'current', NULL, NULL),
   ('48:88:1E', 'EthoSwitch LLC', 'MA-L', 'EthoSwitch', 'Switch', '2018-05-02', '1298 Evans Road Wall Township  NJ US 07719', 'IEEE+Wireshark+Nmap', 'EthoSwitch LLC', 'current', NULL, NULL),
   ('CC:21:19', 'Samsung Electronics', 'MA-L', 'SamsungElect', 'Phone', '2018-05-01', '#94-1, Imsoo-Dong Gumi Gyeongbuk KR 730-350 ', 'IEEE+Wireshark+Nmap', 'Samsung Electronics Co.,Ltd', 'current', NULL, NULL),
   ('80:A7:96', 'Neuralink Corp.', 'MA-L', 'Neuralink', 'Medical', '2018-04-25', '3180 18th St, Ste 200 San Francisco CA US 94110 ', 'IEEE+Wireshark+Nmap', 'Neuralink Corp.', 'current', NULL, 'Neurotek LLC | Neuralink Corp.'),
@@ -35184,7 +35230,10 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('C4:30:18', 'MCS Logic', 'MA-L', 'MCSLogic', NULL, '2016-10-01', '6F. Samho Center B Bldg., 275-6,Yangjae-Dong, Secho-Ku,Seoul Seoul  KR 137-941 ', 'IEEE+Wireshark+Nmap', 'MCS Logic Inc.', 'current', NULL, NULL),
   ('68:31:FE', 'Teladin Co.,Ltd.', 'MA-L', 'Teladin', NULL, '2016-10-01', 'Digital-ro 33 gil, Guro-gu Seoul  KR 08377 ', 'IEEE+Wireshark+Nmap', 'Teladin Co.,Ltd.', 'current', NULL, NULL),
   ('28:16:AD', 'Intel', 'MA-L', 'Intel', 'Laptop', '2016-10-05', 'Lot 8, Jalan Hi-Tech 2/3 Kulim Kedah MY 09000 ', 'IEEE+Wireshark+Nmap', 'Intel Corporate', 'current', NULL, NULL),
-  ('D0:FF:98', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2016-10-04', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark+Nmap', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
+  ('D0:FF:98', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2016-10-04', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark+Nmap', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL);
+
+-- Batch 71 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('94:65:2D', 'OnePlus', 'MA-L', 'OnePlusTechn', 'Phone', '2016-10-13', '18C02, 18C03, 18C04 ,18C05,TAIRAN BUILDING, Shenzhen Guangdong CN 518000 ', 'IEEE+Wireshark+Nmap', 'OnePlus Technology (Shenzhen) Co., Ltd', 'current', NULL, NULL),
   ('00:60:D3', 'AT&T', 'MA-L', 'At&T', 'Router', '1998-04-22', '3300 E Renner Road Richardson TX US 75082', 'IEEE+Wireshark+Nmap', 'AT&T', 'current', NULL, NULL),
   ('84:8D:C7', 'Cisco SPVTG (Scientific Atlanta)', 'MA-L', 'CiscoSPVTG', 'Router', '2014-01-10', '5030 Sugarloaf Parkway Lawrenceville GA US 30044', 'IEEE+Wireshark+Nmap', 'Cisco SPVTG', 'current', NULL, NULL),
@@ -35230,10 +35279,7 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('C0:9C:04', 'Shaanxi GuoLian Digital TV Technology Co.,Ltd.', 'MA-L', 'ShaanxiGuoLi', 'TV', '2016-08-10', 'No. 15, the first Gaoxin road Hi-tech development district Xi''an Shaanxi CN 710075 ', 'IEEE+Wireshark+Nmap', 'Shaanxi GuoLian Digital TV Technology Co.,Ltd.', 'current', NULL, NULL),
   ('AC:D6:57', 'Shaanxi GuoLian Digital TV Technology Co.,Ltd.', 'MA-L', 'ShaanxiGuoLi', 'TV', '2013-06-21', 'Chief Building, Fifth Yannan Road, Qujiang New District xi''an shaanxi CN 71000 ', 'IEEE+Wireshark+Nmap', 'Shaanxi GuoLian Digital TV Technology Co.,Ltd.', 'current', NULL, 'Shaanxi Guolian Digital TV Technology Co., Ltd. | Shaanxi GuoLian Digital TV Technology Co.,Ltd.'),
   ('3C:EF:8C', 'Dahua', 'MA-L', 'ZhejiangDahu', 'Camera', '2015-08-05', 'NO.1199 Bin An Road,Binjiang District,HangZhou,P.R.China HangZhou ZheJiang CN 310053 ', 'IEEE+Wireshark+Nmap', 'Zhejiang Dahua Technology Co., Ltd.', 'current', NULL, 'ZHEJIANG DAHUA TECHNOLOGY CO.,LTD. | Zhejiang Dahua Technology Co., Ltd.'),
-  ('8C:2F:A6', 'Solid Optics B.V.', 'MA-L', 'SolidOptics', NULL, '2016-08-19', 'Huchtstraat 35 Almere  NL 1327EC', 'IEEE+Wireshark+Nmap', 'Solid Optics B.V.', 'current', NULL, NULL);
-
--- Batch 71 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('8C:2F:A6', 'Solid Optics B.V.', 'MA-L', 'SolidOptics', NULL, '2016-08-19', 'Huchtstraat 35 Almere  NL 1327EC', 'IEEE+Wireshark+Nmap', 'Solid Optics B.V.', 'current', NULL, NULL),
   ('8C:19:2D', 'IEEE Registration Authority', 'MA-L', NULL, NULL, '2016-03-31', '445 Hoes Lane Piscataway NJ US 08554', 'IEEE+Nmap', 'IEEE Registration Authority', 'current', NULL, NULL),
   ('64:73:E2', 'Arbiter Systems, Inc.', 'MA-L', 'Arbiter', 'Smart Home', '2011-03-23', '1324 Vendels Circle Paso Robles California US 93446', 'IEEE+Wireshark+Nmap', 'Arbiter Systems, Inc.', 'current', NULL, NULL),
   ('E4:5D:52', 'Avaya', 'MA-L', 'Avaya', 'VoIP', '2014-04-26', '360 Mt Kemble Ave Morristown NJ US 07960', 'IEEE+Wireshark+Nmap', 'Avaya Inc', 'current', NULL, 'Avaya, Inc | Avaya Inc'),
@@ -35687,7 +35733,10 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('64:B3:10', 'Samsung Electronics', 'MA-L', 'SamsungElect', 'Phone', '2012-12-30', '#94-1,Imsoo-Dong Gumi Gyeongbuk KR 730-350 ', 'IEEE+Wireshark+Nmap', 'Samsung Electronics Co.,Ltd', 'current', NULL, NULL),
   ('A4:EB:D3', 'Samsung Electronics', 'MA-L', 'SamsungElect', 'Phone', '2012-12-30', '#94-1,Imsoo-Dong Gumi Gyeongbuk KR 730-350 ', 'IEEE+Wireshark+Nmap', 'Samsung Electronics Co.,Ltd', 'current', NULL, NULL),
   ('B8:C6:8E', 'Samsung Electronics', 'MA-L', 'SamsungElect', 'Phone', '2012-06-29', '#94-1,Imsoo-Dong Gumi Gyeongbuk KR 730-350 ', 'IEEE+Wireshark+Nmap', 'Samsung Electronics Co.,Ltd', 'current', NULL, NULL),
-  ('04:FE:31', 'Samsung Electronics', 'MA-L', 'SamsungElect', 'Phone', '2012-07-24', '#94-1,Imsoo-Dong Gumi Gyeongbuk KR 730-350 ', 'IEEE+Wireshark+Nmap', 'Samsung Electronics Co.,Ltd', 'current', NULL, NULL),
+  ('04:FE:31', 'Samsung Electronics', 'MA-L', 'SamsungElect', 'Phone', '2012-07-24', '#94-1,Imsoo-Dong Gumi Gyeongbuk KR 730-350 ', 'IEEE+Wireshark+Nmap', 'Samsung Electronics Co.,Ltd', 'current', NULL, NULL);
+
+-- Batch 72 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('4C:BC:A5', 'Samsung Electronics', 'MA-L', 'SamsungElect', 'Phone', '2012-09-05', '#94-1,Imsoo-Dong Gumi Gyeongbuk KR 730-350 ', 'IEEE+Wireshark+Nmap', 'Samsung Electronics Co.,Ltd', 'current', NULL, NULL),
   ('F8:8E:85', 'Comtrend Corporation', 'MA-L', 'Comtrend', 'Modem', '2012-07-13', '3F-1, 10 Lane 609, Chongxin Road, Section 5,  New Taipei City, Taiwan TW 24159 ', 'IEEE+Wireshark+Nmap', 'Comtrend Corporation', 'current', NULL, 'COMTREND CORPORATION | Comtrend Corporation'),
   ('02:CF:1C', 'Communication Machinery Corporation', 'MA-L', 'Communicatio', NULL, '2000-09-08', '1226 ANACAPA SANTA BARBARA CA US 93101', 'IEEE+Wireshark+Nmap', 'Communication Machinery Corporation', 'current', NULL, 'COMMUNICATION MACHINERY CORP. | Communication Machinery Corporation'),
@@ -35733,10 +35782,7 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('18:28:61', 'AirTies', 'MA-L', 'AirTiesWirel', 'Router', '2010-12-21', 'Gulbahar Mahallesi, Avni Diligil Sokak ISTANBUL ISTANBUL TR 34394 ', 'IEEE+Wireshark+Nmap', 'AirTies Wireless Networks', 'current', NULL, 'AirTies Wireless Networks | AirTies Wireless Netowrks | AirTies Wireless Networks'),
   ('44:6D:57', 'Liteon', 'MA-L', 'LiteonTechno', NULL, '2012-03-06', '4F,90,Chien 1 Road,ChungHo,Taipei Hsien,Taiwan, TaiPei TaiWan TW 23585 ', 'IEEE+Wireshark+Nmap', 'Liteon Technology Corporation', 'current', NULL, NULL),
   ('9C:B7:0D', 'Liteon', 'MA-L', 'LiteonTechno', NULL, '2011-10-29', '4F,90,Chien 1 Road,ChungHo,Taipei Hsien,Taiwan, TaiPei TaiWan TW 23585 ', 'IEEE+Wireshark+Nmap', 'Liteon Technology Corporation', 'current', NULL, NULL),
-  ('68:A3:C4', 'Liteon', 'MA-L', 'LiteonTechno', NULL, '2010-12-03', '4F,90,Chien 1 Road,ChungHo,Taipei Hsien,Taiwan, TaiPei TaiWan TW 23585 ', 'IEEE+Wireshark+Nmap', 'Liteon Technology Corporation', 'current', NULL, NULL);
-
--- Batch 72 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('68:A3:C4', 'Liteon', 'MA-L', 'LiteonTechno', NULL, '2010-12-03', '4F,90,Chien 1 Road,ChungHo,Taipei Hsien,Taiwan, TaiPei TaiWan TW 23585 ', 'IEEE+Wireshark+Nmap', 'Liteon Technology Corporation', 'current', NULL, NULL),
   ('70:F1:A1', 'Liteon', 'MA-L', 'LiteonTechno', NULL, '2009-12-31', '4F,90,Chien 1 Road,ChungHo,Taipei Hsien,Taiwan, TaiPei TaiWan TW 23585 ', 'IEEE+Wireshark+Nmap', 'Liteon Technology Corporation', 'current', NULL, NULL),
   ('EC:08:6B', 'TP-Link', 'MA-L', 'TpLinkTechno', 'Router', '2015-10-30', 'Building 24(floors 1,3,4,5)and 28(floors 1-4)Central Science and Technology Park,Shennan Road,Nanshan Shenzhen Guangdong CN 518057 ', 'IEEE+Wireshark+Nmap', 'TP-LINK TECHNOLOGIES CO.,LTD.', 'current', NULL, NULL),
   ('00:D9:D1', 'Sony Interactive Entertainment', 'MA-L', 'SonyInteract', 'Gaming', '2014-05-24', '1-7-1 Konan Minato-ku Tokyo JP 108-0075', 'IEEE+Wireshark+Nmap', 'Sony Interactive Entertainment Inc.', 'current', NULL, 'Sony Computer Entertainment Inc. | Sony Corporation | Sony Computer Entertainment Inc. | Sony Interactive Entertainment Inc.'),
@@ -36190,7 +36236,10 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('5C:B3:95', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2015-03-10', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark+Nmap', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
   ('90:6C:AC', 'Fortinet', 'MA-L', 'Fortinet', 'Router', '2015-03-07', '899 Kifer Road Sunnyvale California US 94086', 'IEEE+Wireshark+Nmap', 'Fortinet, Inc.', 'current', NULL, NULL),
   ('DC:A3:AC', 'RBcloudtech', 'MA-L', 'RBcloudtech', NULL, '2015-04-08', '5th Floor, Jiangnan Street NO.3900, Binjiang District, Hangzhou City. Hangzhou Zhejiang CN 310052 ', 'IEEE+Wireshark+Nmap', 'RBcloudtech', 'current', NULL, NULL),
-  ('F0:26:24', 'WAFA TECHNOLOGIES CO., LTD.', 'MA-L', 'WafaTechnolo', NULL, '2015-04-04', 'Room302, Longtaili Building Shenzhen Guangdong CN 518057 ', 'IEEE+Wireshark+Nmap', 'WAFA TECHNOLOGIES CO., LTD.', 'current', NULL, NULL),
+  ('F0:26:24', 'WAFA TECHNOLOGIES CO., LTD.', 'MA-L', 'WafaTechnolo', NULL, '2015-04-04', 'Room302, Longtaili Building Shenzhen Guangdong CN 518057 ', 'IEEE+Wireshark+Nmap', 'WAFA TECHNOLOGIES CO., LTD.', 'current', NULL, NULL);
+
+-- Batch 73 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('F8:F4:64', 'Rawe Electonic GmbH', 'MA-L', 'RaweElectoni', 'Automotive', '2015-04-03', 'Bregenzer Str. 67-69 Weiler im Allgäu Bavaria DE 88171', 'IEEE+Wireshark+Nmap', 'Rawe Electonic GmbH', 'current', NULL, NULL),
   ('D0:04:92', 'Fiberhome Telecommunication Technologies Co.,LTD', 'MA-L', 'FiberhomeTel', 'Modem', '2015-03-14', 'No.5 DongXin Road Wuhan Hubei CN 430074', 'IEEE+Wireshark+Nmap', 'Fiberhome Telecommunication Technologies Co.,LTD', 'current', NULL, NULL),
   ('5C:51:88', 'Lenovo / Motorola Mobility', 'MA-L', 'MotorolaMobi', 'Phone', '2015-04-15', '222 West Merchandise Mart Plaza Chicago IL US 60654', 'IEEE+Wireshark+Nmap', 'Motorola Mobility LLC, a Lenovo Company', 'current', NULL, NULL),
@@ -36236,10 +36285,7 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('0C:41:3E', 'Microsoft', 'MA-L', 'Microsoft', 'Laptop', '2015-01-06', '1 Microsoft Way Redmond Washington FI 98052', 'IEEE+Wireshark+Nmap', 'Microsoft Corporation', 'current', NULL, NULL),
   ('80:74:59', 'K''s Co.,Ltd.', 'MA-L', 'Ks', NULL, '2014-12-17', '2864-16 Ryomitsuyanagi Yonago Tottori JP 683-0853', 'IEEE+Wireshark+Nmap', 'K''s Co.,Ltd.', 'current', NULL, NULL),
   ('E4:69:5A', 'Dictum Health, Inc.', 'MA-L', 'DictumHealth', 'Medical', '2014-12-06', '255 3rd Street, Suite 102 Oakland CA US 94607 ', 'IEEE+Wireshark+Nmap', 'Dictum Health, Inc.', 'current', NULL, NULL),
-  ('7C:7A:53', 'Phytrex Technology Corp.', 'MA-L', 'PhytrexTechn', NULL, '2014-12-06', '8F-16, No.81, Shuili Rd., Hsinchu Taiwan TW 30059 ', 'IEEE+Wireshark+Nmap', 'Phytrex Technology Corp.', 'current', NULL, NULL);
-
--- Batch 73 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('7C:7A:53', 'Phytrex Technology Corp.', 'MA-L', 'PhytrexTechn', NULL, '2014-12-06', '8F-16, No.81, Shuili Rd., Hsinchu Taiwan TW 30059 ', 'IEEE+Wireshark+Nmap', 'Phytrex Technology Corp.', 'current', NULL, NULL),
   ('10:78:73', 'Shenzhen Jinkeyi Communication Co., Ltd.', 'MA-L', 'JinkeyiCommu', NULL, '2014-12-06', 'No. 10 Shun King Road, Zhen Ping Xi Cun, Shenzhen Guangdong CN 518117 ', 'IEEE+Wireshark+Nmap', 'Shenzhen Jinkeyi Communication Co., Ltd.', 'current', NULL, NULL),
   ('48:EE:0C', 'D-Link', 'MA-L', 'DLinkInterna', 'Router', '2014-12-06', '1 Internal Business Park, #03-12,The Synergy Singapore  Singapore SG 609917 ', 'IEEE+Wireshark+Nmap', 'D-Link International', 'current', NULL, NULL),
   ('70:AD:54', 'Malvern Instruments Ltd', 'MA-L', 'MalvernInstr', 'Industrial', '2014-12-06', 'Grovewood Rd Malvern Worcestershire GB WR14 1XZ', 'IEEE+Wireshark+Nmap', 'Malvern Instruments Ltd', 'current', NULL, NULL),
@@ -36693,7 +36739,10 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('F8:05:1C', 'DRS Imaging and Targeting Solutions', 'MA-L', 'DRSImagingan', NULL, '2012-06-12', '100 N Babcock St Melbourne FL US 32935', 'IEEE+Wireshark+Nmap', 'DRS Imaging and Targeting Solutions', 'current', NULL, NULL),
   ('78:D3:4F', 'Pace-O-Matic, Inc.', 'MA-L', 'PaceOMatic', 'Gaming', '2012-06-12', '4150 Blue Ridge Industrial Parkway Norcross GA US 30071', 'IEEE+Wireshark+Nmap', 'Pace-O-Matic, Inc.', 'current', NULL, NULL),
   ('A4:46:6B', 'EOC Technology', 'MA-L', 'EOCTechnolog', NULL, '2012-06-12', '#1601 Acro Palace, 1594 Gwanyang-dong, Dongan-gu Anyang-si Gyeonggi-do KR 431-060 ', 'IEEE+Wireshark+Nmap', 'EOC Technology', 'current', NULL, NULL),
-  ('7C:38:6C', 'Real Time Logic', 'MA-L', 'RealTimeLogi', NULL, '2012-06-12', '12515 Academy Ridge View Colorado Springs Colorado US 80921', 'IEEE+Wireshark+Nmap', 'Real Time Logic', 'current', NULL, NULL),
+  ('7C:38:6C', 'Real Time Logic', 'MA-L', 'RealTimeLogi', NULL, '2012-06-12', '12515 Academy Ridge View Colorado Springs Colorado US 80921', 'IEEE+Wireshark+Nmap', 'Real Time Logic', 'current', NULL, NULL);
+
+-- Batch 74 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('20:67:B1', 'Pluto inc.', 'MA-L', 'Pluto', NULL, '2012-06-12', 'Hongo5-21-1-303 Bunkyo-ku Tokyo JP 113-0033', 'IEEE+Wireshark+Nmap', 'Pluto inc.', 'current', NULL, NULL),
   ('7C:02:BC', 'Hansung Electronics Co. LTD', 'MA-L', 'HansungElect', NULL, '2012-06-02', '319, Bong san-ri, San dong-myun Gumi  KR 730-853 ', 'IEEE+Wireshark+Nmap', 'Hansung Electronics Co. LTD', 'current', NULL, NULL),
   ('B8:24:10', 'Marelli (Magneti Marelli)', 'MA-L', 'MagnetiMarel', 'Automotive', '2012-06-02', 'Industrial Park Kechnec Kechnec  SK 04458', 'IEEE+Wireshark+Nmap', 'Magneti Marelli Slovakia s.r.o.', 'current', NULL, NULL),
@@ -36739,10 +36788,7 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('B0:58:C4', 'Broadcast Microwave Services, Inc', 'MA-L', 'BroadcastMic', 'IoT', '2012-02-16', '12367 Crosthwaite Circle Poway CA US 92064', 'IEEE+Wireshark+Nmap', 'Broadcast Microwave Services, Inc', 'current', NULL, NULL),
   ('A0:07:B6', 'Advanced Technical Support, Inc.', 'MA-L', 'AdvancedTech', NULL, '2012-02-16', '10 Grassmere Ave West Hartford CT US 06110', 'IEEE+Wireshark+Nmap', 'Advanced Technical Support, Inc.', 'current', NULL, NULL),
   ('0C:D2:B5', 'Binatone Telecommunication Pvt. Ltd', 'MA-L', 'BinatoneTele', 'Phone', '2012-02-16', 'A36, G/F, Sector 4  Uttar Pradesh IN 201301 ', 'IEEE+Wireshark+Nmap', 'Binatone Telecommunication Pvt. Ltd', 'current', NULL, NULL),
-  ('48:46:F1', 'Uros Oy', 'MA-L', 'Uros', 'Router', '2012-02-14', 'Tutkijantie 4 OULU  FI 90590', 'IEEE+Wireshark+Nmap', 'Uros Oy', 'current', NULL, NULL);
-
--- Batch 74 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('48:46:F1', 'Uros Oy', 'MA-L', 'Uros', 'Router', '2012-02-14', 'Tutkijantie 4 OULU  FI 90590', 'IEEE+Wireshark+Nmap', 'Uros Oy', 'current', NULL, NULL),
   ('B8:27:EB', 'Raspberry Pi', 'MA-L', 'RaspberryPiF', 'IoT', '2012-02-11', 'Mitchell Wood House Caldecote Cambridgeshire US CB23 7NU', 'IEEE+Wireshark+Nmap', 'Raspberry Pi Foundation', 'current', NULL, NULL),
   ('08:BE:09', 'Astrol Electronic AG', 'MA-L', 'AstrolElectr', 'Industrial', '2012-02-07', 'Vorderi Böde 3 Oberrohrdorf AG CH 5452', 'IEEE+Wireshark+Nmap', 'Astrol Electronic AG', 'current', NULL, NULL),
   ('B4:1D:EF', 'Internet Laboratories, Inc.', 'MA-L', 'InternetLabo', NULL, '2012-02-03', 'P.O. Box 7697 Atlanta GA US 30357', 'IEEE+Wireshark+Nmap', 'Internet Laboratories, Inc.', 'current', NULL, NULL),
@@ -37196,7 +37242,10 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('E8:0B:13', 'Akib Systems Taiwan, INC', 'MA-L', 'AkibTaiwan', NULL, '2009-08-14', 'No.582-1, RuiGuang Rd Taipei  TW 114 ', 'IEEE+Wireshark+Nmap', 'Akib Systems Taiwan, INC', 'current', NULL, NULL),
   ('00:26:F7', 'Nivetti Systems Pvt. Ltd.', 'MA-L', 'Nivetti', NULL, '2009-07-24', '#727,8th Main, JP Nagar 3rd Phase Bangalore  IN 560078 ', 'IEEE+Wireshark+Nmap', 'Nivetti Systems Pvt. Ltd.', 'current', NULL, 'Infosys Technologies Ltd. | Nivetti Systems Pvt. Ltd.'),
   ('00:26:F6', 'Military Communication Institute', 'MA-L', 'MilitaryComm', NULL, '2009-07-24', 'ul. Warszawska 22A Zegrze  PL 05-130', 'IEEE+Wireshark+Nmap', 'Military Communication Institute', 'current', NULL, NULL),
-  ('00:26:F0', 'cTrixs International GmbH.', 'MA-L', 'cTrixsIntern', NULL, '2009-07-23', 'Lieferinger Hauptstr. 140 Salzburg Salzburg AT 5020', 'IEEE+Wireshark+Nmap', 'cTrixs International GmbH.', 'current', NULL, NULL),
+  ('00:26:F0', 'cTrixs International GmbH.', 'MA-L', 'cTrixsIntern', NULL, '2009-07-23', 'Lieferinger Hauptstr. 140 Salzburg Salzburg AT 5020', 'IEEE+Wireshark+Nmap', 'cTrixs International GmbH.', 'current', NULL, NULL);
+
+-- Batch 75 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('00:26:EA', 'Cheerchip Electronic Technology (ShangHai) Co., Ltd.', 'MA-L', 'CheerchipEle', NULL, '2009-07-22', 'ROOM 1202, NO. 51, 7 Area, NO. 1467 CAOBAO ROAD; SHANGHAI  CN 201101 ', 'IEEE+Wireshark+Nmap', 'Cheerchip Electronic Technology (ShangHai) Co., Ltd.', 'current', NULL, NULL),
   ('00:26:DD', 'Fival Science & Technology Co.,Ltd.', 'MA-L', 'FivalScience', NULL, '2009-07-17', '1/F, Building 57, No.461 Shanghai Shanghai CN 200233 ', 'IEEE+Wireshark+Nmap', 'Fival Science & Technology Co.,Ltd.', 'current', NULL, 'Fival Corporation | Fival Science & Technology Co.,Ltd.'),
   ('00:26:DE', 'FDI-MATELEC', 'MA-L', 'FdiMatelec', NULL, '2009-07-17', 'Route de saint symphorien Les landes Génusson  FR 85130', 'IEEE+Wireshark+Nmap', 'FDI MATELEC', 'current', NULL, NULL),
@@ -37242,10 +37291,7 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('00:25:EB', 'Reutech Radar Systems (PTY) Ltd', 'MA-L', 'ReutechRadar', 'Camera', '2009-04-26', '35 Elektron Avenue Stellenbosch Western Cape ZA 7600', 'IEEE+Wireshark+Nmap', 'Reutech Radar Systems (PTY) Ltd', 'current', NULL, NULL),
   ('00:25:EE', 'Avtex Ltd', 'MA-L', 'Avtex', NULL, '2009-04-26', 'Unit G5 Capital Business Park Cardiff  GB CF3 2PX', 'IEEE+Wireshark+Nmap', 'Avtex Ltd', 'current', NULL, NULL),
   ('00:25:D6', 'The Kroger Co.', 'MA-L', 'Kroger', NULL, '2009-04-12', '11450 Grooms Road Blue Ash OH US 45242', 'IEEE+Wireshark+Nmap', 'The Kroger Co.', 'current', NULL, NULL),
-  ('00:25:D1', 'Eastern Asia Technology Limited', 'MA-L', 'EasternAsiaT', NULL, '2009-04-12', '8F-1, No. 188, Baoqiao Rd., Xindian Dist. New Taipei City  TW 23145 ', 'IEEE+Wireshark+Nmap', 'Eastern Asia Technology Limited', 'current', NULL, 'Eastech Electronics (Taiwan) Inc. | Eastern Asia Technology Limited');
-
--- Batch 75 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('00:25:D1', 'Eastern Asia Technology Limited', 'MA-L', 'EasternAsiaT', NULL, '2009-04-12', '8F-1, No. 188, Baoqiao Rd., Xindian Dist. New Taipei City  TW 23145 ', 'IEEE+Wireshark+Nmap', 'Eastern Asia Technology Limited', 'current', NULL, 'Eastech Electronics (Taiwan) Inc. | Eastern Asia Technology Limited'),
   ('00:25:CD', 'Skylane Optics', 'MA-L', 'SkylaneOptic', NULL, '2009-04-12', 'Rue d''Arlon, 6 Windhof  LU 8399 ', 'IEEE+Wireshark+Nmap', 'Skylane Optics', 'current', NULL, NULL),
   ('00:25:8C', 'ESUS ELEKTRONIK SAN. VE DIS. TIC. LTD. STI.', 'MA-L', 'EsusElektron', NULL, '2009-03-22', 'ESENSEHIR MAHALLESI KURKCULER CADDESI ISTANBUL  TR 34776', 'IEEE+Wireshark+Nmap', 'ESUS ELEKTRONIK SAN. VE DIS. TIC. LTD. STI.', 'current', NULL, NULL),
   ('00:25:A5', 'Walnut Media Network', 'MA-L', 'WalnutMediaN', NULL, '2009-03-29', '440 N Wolfe Rd Sunnyvale CA US 94085', 'IEEE+Wireshark+Nmap', 'Walnut Media Network', 'current', NULL, NULL),
@@ -37699,7 +37745,10 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('00:19:91', 'avinfo', 'MA-L', 'avinfo', NULL, '2006-09-03', 'Jiahuiyuan 703,Huaao Center,31# Zizhuyuan Road, Beijing  CN 100089 ', 'IEEE+Wireshark+Nmap', 'avinfo', 'current', NULL, NULL),
   ('00:19:8C', 'iXSea', 'MA-L', 'iXSea', 'Automotive', '2006-09-03', '55 av auguste Renoir Marly le Roi  FR 78160', 'IEEE+Wireshark+Nmap', 'iXSea', 'current', NULL, NULL),
   ('00:19:62', 'Commerciant, LP', 'MA-L', 'CommerciantL', 'IoT', '2006-08-20', '2901 Wilcrest Houston Texas US 77042', 'IEEE+Wireshark+Nmap', 'Commerciant, LP', 'current', NULL, NULL),
-  ('00:19:B8', 'Boundary Devices, LLC', 'MA-L', 'BoundaryDevi', 'IoT', '2006-09-25', '7200 W. Oakland Chandler AZ US 85226', 'IEEE+Wireshark+Nmap', 'Boundary Devices', 'current', NULL, NULL),
+  ('00:19:B8', 'Boundary Devices, LLC', 'MA-L', 'BoundaryDevi', 'IoT', '2006-09-25', '7200 W. Oakland Chandler AZ US 85226', 'IEEE+Wireshark+Nmap', 'Boundary Devices', 'current', NULL, NULL);
+
+-- Batch 76 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('00:18:E4', 'YIGUANG', 'MA-L', 'Yiguang', NULL, '2006-07-01', '3/FL.Industry zone,Fuxinlin,Hangcheng,Xixiang,Baoan Shenzhen Guangdong CN 518126 ', 'IEEE+Wireshark+Nmap', 'YIGUANG', 'current', NULL, NULL),
   ('00:18:E5', 'Adhoco AG', 'MA-L', 'Adhoco', 'Smart Home', '2006-07-01', 'Technopark Winterthur ZH CH CH-8406', 'IEEE+Wireshark+Nmap', 'Adhoco AG', 'current', NULL, NULL),
   ('00:18:DD', 'Silicondust Engineering Ltd', 'MA-L', 'SilicondustE', 'Media Player', '2006-07-01', '38 Lillington Road Auckland  NZ', 'IEEE+Wireshark+Nmap', 'Silicondust Engineering Ltd', 'current', NULL, NULL),
@@ -37745,10 +37794,7 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('00:18:4F', '8 Ways Technology Corp.', 'MA-L', '8WaysTechnol', NULL, '2006-06-13', '2F-1, No. 216, Sec. 3, Roosevelt Rd.  Taipei TW 231 ', 'IEEE+Wireshark+Nmap', '8 Ways Technology Corp.', 'current', NULL, NULL),
   ('00:18:73', 'Cisco', 'MA-L', 'Cisco', 'Access Point', '2006-06-13', '80 West Tasman Drive San Jose CA US 94568', 'IEEE+Wireshark+Nmap', 'Cisco Systems, Inc', 'current', NULL, 'Cisco Systems | CISCO SYSTEMS, INC. | Cisco Systems | CISCO SYSTEMS, INC. | Cisco Systems, Inc'),
   ('00:18:7A', 'Wiremold', 'MA-L', 'Wiremold', NULL, '2006-06-13', '60 Woodlawn St. West Hartford CT US 06110', 'IEEE+Wireshark+Nmap', 'Wiremold', 'current', NULL, NULL),
-  ('00:18:6C', 'Neonode AB', 'MA-L', 'Neonode', 'Phone', '2006-06-13', 'Biblioteksgatan 11, 1st floor Stockholm  SE S-111 46 ', 'IEEE+Wireshark+Nmap', 'Neonode AB', 'current', NULL, NULL);
-
--- Batch 76 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('00:18:6C', 'Neonode AB', 'MA-L', 'Neonode', 'Phone', '2006-06-13', 'Biblioteksgatan 11, 1st floor Stockholm  SE S-111 46 ', 'IEEE+Wireshark+Nmap', 'Neonode AB', 'current', NULL, NULL),
   ('00:18:44', 'Heads Up Technologies, Inc.', 'MA-L', 'HeadsUpTechn', 'Automotive', '2006-06-13', '2033 Chennault Drive, Suite 100 Carrollton Texas US 75006-5119 ', 'IEEE+Wireshark+Nmap', 'Heads Up Technologies, Inc.', 'current', NULL, NULL),
   ('00:18:2B', 'Softier', 'MA-L', 'Softier', NULL, '2006-06-13', 'Tidhar 3 Ra''anana none IL 43665', 'IEEE+Wireshark+Nmap', 'Softier', 'current', NULL, NULL),
   ('00:18:29', 'Gatsometer', 'MA-L', 'Gatsometer', 'Camera', '2006-06-13', 'Claes Tillyweg 2 Haarlem Noord-Holland NL 2031 CW', 'IEEE+Wireshark+Nmap', 'Gatsometer', 'current', NULL, NULL),
@@ -38202,7 +38248,10 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('00:0C:2E', 'Openet information technology(shenzhen) Co., Ltd.', 'MA-L', 'Openetinform', NULL, '2003-01-21', '2/F,A tower,international tech-innovatio shenzhen guangdong CN 518057 ', 'IEEE+Wireshark+Nmap', 'Openet information technology(shenzhen) Co., Ltd.', 'current', NULL, NULL),
   ('00:0C:2C', 'Enwiser Inc.', 'MA-L', 'Enwiser', NULL, '2003-01-21', '4F, Cheongseok B/D Seoul Seoul KR 135-010 ', 'IEEE+Wireshark+Nmap', 'Enwiser Inc.', 'current', NULL, NULL),
   ('00:0C:28', 'RIFATRON', 'MA-L', 'Rifatron', 'Camera', '2003-01-21', '9th FL, SHINTAEYANG BLDG SEOUL SEOCHO-GU KR 137-041 ', 'IEEE+Wireshark+Nmap', 'RIFATRON', 'current', NULL, NULL),
-  ('00:0C:21', 'Faculty of Science and Technology, Keio University', 'MA-L', 'FacultyScien', NULL, '2003-01-21', '3-14-1 Hiyoshi, Kohoku-ku Yokohama Kanagawa JP 223-8522 ', 'IEEE+Wireshark+Nmap', 'Faculty of Science and Technology, Keio University', 'current', NULL, NULL),
+  ('00:0C:21', 'Faculty of Science and Technology, Keio University', 'MA-L', 'FacultyScien', NULL, '2003-01-21', '3-14-1 Hiyoshi, Kohoku-ku Yokohama Kanagawa JP 223-8522 ', 'IEEE+Wireshark+Nmap', 'Faculty of Science and Technology, Keio University', 'current', NULL, NULL);
+
+-- Batch 77 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('00:0C:1B', 'ORACOM Co, Ltd.', 'MA-L', 'ORACOM', NULL, '2003-01-21', '3rd Fl, A-Sung Bldg, 999-3 Seoul  KR 135-280 ', 'IEEE+Wireshark+Nmap', 'ORACOM Co, Ltd.', 'current', NULL, NULL),
   ('00:0C:44', 'Automated Interfaces, Inc.', 'MA-L', 'AutomatedInt', NULL, '2003-01-21', '120 Confederate Lane Greer South Carolina US 29651', 'IEEE+Wireshark+Nmap', 'Automated Interfaces, Inc.', 'current', NULL, NULL),
   ('00:0C:3B', 'Orion Electric Co., Ltd.', 'MA-L', 'OrionElectri', NULL, '2003-01-21', '41-1, Iehisa-cho Takefu-shi Fukui JP 915-8555 ', 'IEEE+Wireshark+Nmap', 'Orion Electric Co., Ltd.', 'current', NULL, NULL),
@@ -38248,10 +38297,7 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('00:0A:F5', 'Qualcomm', 'MA-L', 'AirgoNetwork', NULL, '2002-09-09', '900 Arastradero Rd Palo Alto CA US 94304', 'IEEE+Wireshark+Nmap', 'Airgo Networks, Inc.', 'current', NULL, NULL),
   ('00:0A:F4', 'Cisco', 'MA-L', 'Cisco', 'Access Point', '2002-09-09', '80 West Tasman Drive San Jose CA US 94568', 'IEEE+Wireshark+Nmap', 'Cisco Systems, Inc', 'current', NULL, 'Cisco Systems | CISCO SYSTEMS, INC. | Cisco Systems | CISCO SYSTEMS, INC. | Cisco Systems, Inc'),
   ('00:0A:F0', 'SHIN-OH ELECTRONICS CO., LTD. R&D', 'MA-L', 'ShinOhElectr', NULL, '2002-09-09', '#729-5, Bonoh-Dong, Ansan-City, Kyunggi- Ansan-City Kyunggi-Do KR 425-180 ', 'IEEE+Wireshark+Nmap', 'SHIN-OH ELECTRONICS CO., LTD. R&D', 'current', NULL, NULL),
-  ('00:0A:EE', 'GCD Hard- & Software GmbH', 'MA-L', 'GCDHardSoftw', NULL, '2002-09-09', 'Henkestraße 79 Erlangen Bayern DE 91052', 'IEEE+Wireshark+Nmap', 'GCD Hard- & Software GmbH', 'current', NULL, NULL);
-
--- Batch 77 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('00:0A:EE', 'GCD Hard- & Software GmbH', 'MA-L', 'GCDHardSoftw', NULL, '2002-09-09', 'Henkestraße 79 Erlangen Bayern DE 91052', 'IEEE+Wireshark+Nmap', 'GCD Hard- & Software GmbH', 'current', NULL, NULL),
   ('00:0A:E9', 'AirVast Technology Inc.', 'MA-L', 'AirVastTechn', NULL, '2002-08-03', '3F.-5, No.6, Lane 609, Sec. 5, Chongsin Rd. Sanchong City Taipei TW 241 ', 'IEEE+Wireshark+Nmap', 'AirVast Technology Inc.', 'current', NULL, NULL),
   ('00:0A:CD', 'Sunrich Technology, Ltd', 'MA-L', 'SunrichTechn', NULL, '2002-08-03', 'Unit 1301, Eastern Centre, 1065 King''s R Quarry Bay  HK  ', 'IEEE+Wireshark+Nmap', 'Sunrich Technology Limited', 'current', NULL, NULL),
   ('00:0A:CC', 'Winnow Networks, Inc.', 'MA-L', 'WinnowNetwor', NULL, '2002-08-03', '701 Emerson Road St. Louis MO US 63141', 'IEEE+Wireshark+Nmap', 'Winnow Networks, Inc.', 'current', NULL, NULL),
@@ -38705,7 +38751,10 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('00:01:8C', 'Mega Vision', 'MA-L', 'MegaVision', 'Camera', '2000-09-08', '5765 Thornwood Drive Goleta CA US 93117', 'IEEE+Wireshark+Nmap', 'Mega Vision', 'current', NULL, NULL),
   ('00:01:8F', 'Kenetec, Inc.', 'MA-L', 'Kenetec', NULL, '2000-09-08', '115 Hurley Road Oxford CT US 06748', 'IEEE+Wireshark+Nmap', 'Kenetec, Inc.', 'current', NULL, NULL),
   ('00:01:7B', 'Heidelberger Druckmaschinen AG', 'MA-L', 'Heidelberger', NULL, '2000-09-08', 'Kurfürsten-Anlage  52-60   DE', 'IEEE+Wireshark+Nmap', 'Heidelberger Druckmaschinen AG', 'current', NULL, NULL),
-  ('00:01:73', 'AMCC', 'MA-L', 'Amcc', NULL, '2000-09-08', '6290 Sequence Drive San Diego CA US 92121', 'IEEE+Wireshark+Nmap', 'AMCC', 'current', NULL, 'JNI Corporation | AMCC'),
+  ('00:01:73', 'AMCC', 'MA-L', 'Amcc', NULL, '2000-09-08', '6290 Sequence Drive San Diego CA US 92121', 'IEEE+Wireshark+Nmap', 'AMCC', 'current', NULL, 'JNI Corporation | AMCC');
+
+-- Batch 78 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('00:01:6C', 'Foxconn (Hon Hai)', 'MA-L', 'Foxconn', NULL, '2000-09-08', '105 S Puente St. Brea CA US 92821', 'IEEE+Wireshark+Nmap', 'FOXCONN', 'current', NULL, NULL),
   ('00:01:75', 'Radiant Communications Corp.', 'MA-L', 'RadiantCommu', NULL, '2000-09-08', '5001 Hadley Road South Plainfield NJ US 07080', 'IEEE+Wireshark+Nmap', 'Radiant Communications Corp.', 'current', NULL, NULL),
   ('00:01:5C', 'CADANT INC.', 'MA-L', 'Cadant', 'Router', '2000-09-08', '4343 Commerce Court - Ste. #207 Lisle IL US 60532', 'IEEE+Wireshark+Nmap', 'CADANT INC.', 'current', NULL, NULL),
@@ -38751,10 +38800,7 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('00:01:09', 'Nagano Japan Radio Co., Ltd', 'MA-L', 'NaganoJapanR', NULL, '2000-09-08', 'Shimohigano 1163, Inasato-machi Nagano 381-2288  JP  ', 'IEEE+Wireshark+Nmap', 'Nagano Japan Radio Co., Ltd.', 'current', NULL, NULL),
   ('00:30:5F', 'Hasselblad', 'MA-L', 'Hasselblad', 'Camera', '2000-09-08', 'Hejrevej 30 Copenhagen NV DK DK-2400', 'IEEE+Wireshark+Nmap', 'Hasselblad', 'current', NULL, 'IMACON APS | Hasselblad'),
   ('00:30:DC', 'RIGHTECH CORPORATION', 'MA-L', 'Rightech', NULL, '2000-09-08', '4F, NO. 351, CHUNG-SHUN RD. TAIWAN TAIWAN TW R.O.C. ', 'IEEE+Wireshark+Nmap', 'RIGHTECH CORPORATION', 'current', NULL, NULL),
-  ('00:30:25', 'CHECKOUT COMPUTER SYSTEMS, LTD', 'MA-L', 'CheckoutComp', 'IoT', '2000-09-08', 'TOWNSEND FARM ROAD  UNITED GB KINGDOM', 'IEEE+Wireshark+Nmap', 'CHECKOUT COMPUTER SYSTEMS, LTD', 'current', NULL, NULL);
-
--- Batch 78 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('00:30:25', 'CHECKOUT COMPUTER SYSTEMS, LTD', 'MA-L', 'CheckoutComp', 'IoT', '2000-09-08', 'TOWNSEND FARM ROAD  UNITED GB KINGDOM', 'IEEE+Wireshark+Nmap', 'CHECKOUT COMPUTER SYSTEMS, LTD', 'current', NULL, NULL),
   ('00:30:C6', 'Control Solutions LLC', 'MA-L', 'ControlSolut', NULL, '2000-09-08', '201 85TH AVENUE NW MINNEAPOLIS MN US 55433', 'IEEE+Wireshark+Nmap', 'CONTROL SOLUTIONS, INC.', 'current', NULL, NULL),
   ('00:30:E3', 'SEDONA NETWORKS CORP.', 'MA-L', 'SedonaNetwor', NULL, '2000-09-08', '10A HEARST WAY CANADA K2L CA 2P4', 'IEEE+Wireshark+Nmap', 'SEDONA NETWORKS CORP.', 'current', NULL, NULL),
   ('00:30:BF', 'MULTIDATA GMBH', 'MA-L', 'Multidata', NULL, '2000-09-08', 'Dieburger Str. 96a   DE', 'IEEE+Wireshark+Nmap', 'MULTIDATA GMBH', 'current', NULL, NULL),
@@ -39208,7 +39254,10 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('00:80:50', 'Ziatech Corporation', 'MA-L', 'Ziatech', 'IoT', '1999-12-23', '3433 ROBERTO COURT SAN LUIS OBISPO CA US 93401', 'IEEE+Wireshark+Nmap', 'ZIATECH CORPORATION', 'current', NULL, NULL),
   ('00:80:D2', 'SHINNIHONDENKO CO., LTD.', 'MA-L', 'Shinnihonden', NULL, '2000-09-08', '6-8 NISHITENMA 2 CHOME   JP', 'IEEE+Wireshark+Nmap', 'SHINNIHONDENKO CO., LTD.', 'current', NULL, NULL),
   ('00:80:89', 'TECNETICS (PTY) LTD.', 'MA-L', 'Tecnetics', NULL, '1998-04-22', 'P.O. BOX/POSBUS 56412  SOUTH ZA AFRICA', 'IEEE+Wireshark+Nmap', 'TECNETICS (PTY) LTD.', 'current', NULL, NULL),
-  ('00:80:6F', 'ONELAN LTD.', 'MA-L', 'Onelan', 'TV', '1998-04-22', 'P.O. BOX 107  UNITED GB KINGDOM', 'IEEE+Wireshark+Nmap', 'ONELAN LTD.', 'current', NULL, NULL),
+  ('00:80:6F', 'ONELAN LTD.', 'MA-L', 'Onelan', 'TV', '1998-04-22', 'P.O. BOX 107  UNITED GB KINGDOM', 'IEEE+Wireshark+Nmap', 'ONELAN LTD.', 'current', NULL, NULL);
+
+-- Batch 79 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('00:80:84', 'THE CLOUD INC.', 'MA-L', 'Cloud', NULL, '2000-09-08', 'CLOUD BLDG.   KR KOREA', 'IEEE+Wireshark+Nmap', 'THE CLOUD INC.', 'current', NULL, NULL),
   ('00:80:A6', 'REPUBLIC TECHNOLOGY, INC.', 'MA-L', 'RepublicTech', NULL, '1998-04-22', 'P.O. BOX 141006 AUSTIN TX US 78714', 'IEEE+Wireshark+Nmap', 'REPUBLIC TECHNOLOGY, INC.', 'current', NULL, NULL),
   ('00:40:FC', 'IBR COMPUTER TECHNIK GMBH', 'MA-L', 'IbrComputerT', NULL, '2000-09-08', 'FRANKFURTER STR. 114  WEST DE', 'IEEE+Wireshark+Nmap', 'IBR COMPUTER TECHNIK GMBH', 'current', NULL, NULL),
@@ -39254,10 +39303,7 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('00:80:96', 'HUMAN DESIGNED SYSTEMS, INC.', 'MA-L', 'HumanDesigne', NULL, '1998-04-22', '421 FEHELEY DRIVE KING OF PRUSSIA PA US 19406', 'IEEE+Wireshark+Nmap', 'HUMAN DESIGNED SYSTEMS, INC.', 'current', NULL, NULL),
   ('00:80:DA', 'Hottinger Brüel & Kjær A/S', 'MA-L', 'HottingerBrü', 'Industrial', '1998-04-22', 'Teknikerbyen 28 Virum  DK DK-2830', 'IEEE+Wireshark+Nmap', 'Hottinger Brüel & Kjær A/S', 'current', NULL, 'BRUEL & KJAER | Bruel & Kjaer Sound & Vibration Measurement A/S | Hottinger Brüel & Kjær A/S'),
   ('00:80:3E', 'SYNERNETICS', 'MA-L', 'Synernetics', 'Switch', '1998-04-22', '85 RANGEWAY ROAD NORTH BILLERICA MA US 01862', 'IEEE+Wireshark+Nmap', 'SYNERNETICS', 'current', NULL, NULL),
-  ('00:80:DE', 'GIPSI S.A.', 'MA-L', 'Gipsi', NULL, '2000-09-08', '2,BD VAUBAN - B.P. 268   FR  ', 'IEEE+Wireshark+Nmap', 'GIPSI S.A.', 'current', NULL, NULL);
-
--- Batch 79 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('00:80:DE', 'GIPSI S.A.', 'MA-L', 'Gipsi', NULL, '2000-09-08', '2,BD VAUBAN - B.P. 268   FR  ', 'IEEE+Wireshark+Nmap', 'GIPSI S.A.', 'current', NULL, NULL),
   ('00:80:6D', 'CENTURY SYSTEMS CORP.', 'MA-L', 'Century', NULL, '1998-04-22', '2-8-12 MINAMI-CHO  185 JP', 'IEEE+Wireshark+Nmap', 'CENTURY SYSTEMS CORP.', 'current', NULL, NULL),
   ('00:80:94', 'ALFA LAVAL AUTOMATION AB', 'MA-L', 'AlfaLavalAut', 'Industrial', '1998-04-22', 'ADN   SE', 'IEEE+Wireshark+Nmap', 'ALFA LAVAL AUTOMATION AB', 'current', NULL, NULL),
   ('00:80:02', 'SATELCOM (UK) LTD', 'MA-L', 'Satelcom', NULL, '2000-09-08', 'TECHNOLOGY TRANSFER CENTRE   GB ENGLAND', 'IEEE+Wireshark+Nmap', 'SATELCOM (UK) LTD', 'current', NULL, NULL),
@@ -39711,7 +39757,10 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('BC:04:35', 'Midea', 'MA-L', 'GDMideaAirCo', 'Appliance', '2024-07-06', 'Midea Global Innovation Center,Beijiao Town,Shunde Foshan Guangdong CN 528311 ', 'IEEE+Wireshark+Nmap', 'GD Midea Air-Conditioning Equipment Co.,Ltd.', 'current', NULL, NULL),
   ('E4:30:22', 'Hanwha Vision', 'MA-L', 'HanwhaVision', 'Camera', '2017-09-28', 'Plot O-2, Que Vo industrial park (Expanded area),  Nam Son Commune, Bac Ninh City Bac Ninh Province VN 000 ', 'IEEE+Wireshark+Nmap', 'Hanwha Vision VietNam', 'current', NULL, 'Hanwha Techwin Security Vietnam | Hanwha Vision VietNam'),
   ('C0:96:A4', 'Fiberhome Telecommunication Technologies Co.,LTD', 'MA-L', 'FiberhomeTel', 'Modem', '2024-06-29', 'No.5 DongXin Road Wuhan Hubei CN 430074', 'IEEE+Wireshark+Nmap', 'Fiberhome Telecommunication Technologies Co.,LTD', 'current', NULL, NULL),
-  ('EC:73:59', 'Shenzhen Cloudsky Technologies Co., Ltd.', 'MA-L', 'CloudskyTech', NULL, '2024-06-29', '1-3F, M10 East, 2nd Kewen Rd, Nanshan District, Shenzhen shenzhen  CN 518000 ', 'IEEE+Wireshark+Nmap', 'Shenzhen Cloudsky Technologies Co., Ltd.', 'current', NULL, NULL),
+  ('EC:73:59', 'Shenzhen Cloudsky Technologies Co., Ltd.', 'MA-L', 'CloudskyTech', NULL, '2024-06-29', '1-3F, M10 East, 2nd Kewen Rd, Nanshan District, Shenzhen shenzhen  CN 518000 ', 'IEEE+Wireshark+Nmap', 'Shenzhen Cloudsky Technologies Co., Ltd.', 'current', NULL, NULL);
+
+-- Batch 80 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('80:C0:1E', 'Intel', 'MA-L', 'Intel', 'Laptop', '2024-07-06', 'Lot 8, Jalan Hi-Tech 2/3   Kulim Kedah MY 09000 ', 'IEEE+Wireshark+Nmap', 'Intel Corporate', 'current', NULL, NULL),
   ('4C:49:29', 'TCL King Electrical Appliances(Huizhou)Co.,Ltd', 'MA-L', 'TCLKingElect', 'TV', '2024-07-10', 'B Area, 10th floor, TCL multimedia Building, TCL International E City, #1001 Zhonshanyuan road,Shenzhen guangdong China CN 518058 ', 'IEEE+Wireshark+Nmap', 'TCL King Electrical Appliances(Huizhou)Co.,Ltd', 'current', NULL, NULL),
   ('94:EC:32', 'Silicon Labs', 'MA-L', 'SiliconLabor', NULL, '2024-07-09', '400 West Cesar Chavez Austin TX US 78701', 'IEEE+Wireshark+Nmap', 'Silicon Laboratories', 'current', NULL, NULL),
@@ -39757,10 +39806,7 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('BC:2B:02', 'China Dragon Technology', 'MA-L', 'ChinaDragonT', NULL, '2024-08-22', 'B4 Building,No.3 First industrial Zone,Nanpu Road,Lao Community,Xinqian Street,Baoan District,Shenzhen,City ShenZhen  CN 518100 ', 'IEEE+Wireshark+Nmap', 'CHINA DRAGON TECHNOLOGY LIMITED', 'current', NULL, NULL),
   ('D4:A3:65', 'Xiaomi', 'MA-L', 'XiaomiCommun', 'Phone', '2024-08-16', '#019, 9th Floor, Building 6, 33 Xi''erqi Middle Road Beijing Haidian District CN 100085 ', 'IEEE+Wireshark+Nmap', 'Xiaomi Communications Co Ltd', 'current', NULL, NULL),
   ('7C:60:DB', 'ZTE', 'MA-L', 'zte', 'Phone', '2024-08-20', '12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China shenzhen  guangdong CN 518057 ', 'IEEE+Wireshark+Nmap', 'zte corporation', 'current', NULL, NULL),
-  ('C0:48:2F', 'IEEE Registration Authority', 'MA-L', NULL, NULL, '2024-08-21', '445 Hoes Lane Piscataway NJ US 08554', 'IEEE+Nmap', 'IEEE Registration Authority', 'current', NULL, NULL);
-
--- Batch 80 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('C0:48:2F', 'IEEE Registration Authority', 'MA-L', NULL, NULL, '2024-08-21', '445 Hoes Lane Piscataway NJ US 08554', 'IEEE+Nmap', 'IEEE Registration Authority', 'current', NULL, NULL),
   ('00:75:32', 'Integrated Engineering BV', 'MA-L', 'IntegratedEn', 'Smart Home', '2014-02-28', 'Mariettahof 27 Haarlem NH NL 2033WS', 'IEEE+Wireshark+Nmap', 'Integrated Engineering BV', 'current', NULL, 'INID BV | Integrated Engineering BV'),
   ('58:59:24', 'Nanjing Simon Info Tech Co.,Ltd.', 'MA-L', 'NanjingSimon', NULL, '2024-08-24', 'Room 1009, Building 3, No. 50, Jialingjiang East Street, Jianye District, Nanjing Nanjing Jiangsu CN 210019 ', 'IEEE+Wireshark+Nmap', 'Nanjing Simon Info Tech Co.,Ltd.', 'current', NULL, NULL),
   ('90:9D:AC', 'Infinix (Transsion)', 'MA-L', 'Infinixmobil', 'Phone', '2024-08-22', 'RMS 05-15, 13A/F SOUTH TOWER WORLD FINANCE CTR HARBOUR CITY 17 CANTON RD TST KLN HONG KONG HongKong HongKong HK 999077 ', 'IEEE+Wireshark+Nmap', 'Infinix mobility limited', 'current', NULL, NULL),
@@ -40214,7 +40260,10 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('DC:93:96', 'Apple', 'MA-L', 'Apple', 'Phone', '2025-06-14', '1 Infinite Loop Cupertino CA US 95014', 'IEEE+Wireshark+Nmap', 'Apple, Inc.', 'current', NULL, NULL),
   ('18:E6:71', 'Apple', 'MA-L', 'Apple', 'Phone', '2025-06-14', '1 Infinite Loop Cupertino CA US 95014', 'IEEE+Wireshark+Nmap', 'Apple, Inc.', 'current', NULL, NULL),
   ('CC:EA:27', 'GE Appliances', 'MA-L', 'GEAppliances', 'Appliance', '2025-06-13', '4000 Buechel Bank Road Louisville KY US 40225', 'IEEE+Wireshark+Nmap', 'GE Appliances', 'current', NULL, NULL),
-  ('8C:3D:16', 'Range extender ODMs (Winstars, Kingjon, G-link, Four Seas)', 'MA-L', 'FourSeasGlob', NULL, '2025-06-20', '9/F, Block H, South China Digital Valley, No.1 South China Road, Longhua District, Shenzhen ,China Shenzhen  CN 518000 ', 'IEEE+Wireshark+Nmap', 'Shenzhen Four Seas Global Link Network Technology Co.,Ltd', 'current', NULL, NULL),
+  ('8C:3D:16', 'Range extender ODMs (Winstars, Kingjon, G-link, Four Seas)', 'MA-L', 'FourSeasGlob', NULL, '2025-06-20', '9/F, Block H, South China Digital Valley, No.1 South China Road, Longhua District, Shenzhen ,China Shenzhen  CN 518000 ', 'IEEE+Wireshark+Nmap', 'Shenzhen Four Seas Global Link Network Technology Co.,Ltd', 'current', NULL, NULL);
+
+-- Batch 81 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('C0:88:40', 'Midea', 'MA-L', 'GDMideaAirCo', 'Appliance', '2025-06-19', 'Midea Global Innovation Center,Beijiao Town,Shunde Foshan Guangdong CN 528311 ', 'IEEE+Wireshark+Nmap', 'GD Midea Air-Conditioning Equipment Co.,Ltd.', 'current', NULL, NULL),
   ('D0:C6:7F', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2025-06-20', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark+Nmap', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
   ('98:F3:F6', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2025-06-20', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark+Nmap', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
@@ -40260,10 +40309,7 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('D8:52:FA', 'Texas Instruments', 'MA-L', 'TexasInstrum', 'IoT', '2025-08-06', '12500 TI Blvd Dallas TX US 75243', 'IEEE+Wireshark+Nmap', 'Texas Instruments', 'current', NULL, NULL),
   ('F4:33:B7', 'Apple', 'MA-L', 'Apple', 'Phone', '2025-08-05', '1 Infinite Loop Cupertino CA US 95014', 'IEEE+Wireshark+Nmap', 'Apple, Inc.', 'current', NULL, NULL),
   ('D4:BE:D7', 'Dell', 'MA-L', 'Dell', 'Laptop', '2025-08-05', 'One Dell Way Round Rock  TX US 78682', 'IEEE+Wireshark+Nmap', 'Dell Inc.', 'current', NULL, NULL),
-  ('D4:2F:4B', 'Foxconn (Hon Hai)', 'MA-L', 'HonHaiPrecis', NULL, '2025-08-08', '66.Chung Shan RD, TU-CHENG Industrial , district new TAIPEI CITY,23678 , TAIWAN CHINA  TAIPEI 66.Chung Shan RD, TU-CHENG Industrial , district new TAIPEI  CN 33859 ', 'IEEE+Wireshark+Nmap', 'Hon Hai Precision Industry Co.,LTD', 'current', NULL, NULL);
-
--- Batch 81 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('D4:2F:4B', 'Foxconn (Hon Hai)', 'MA-L', 'HonHaiPrecis', NULL, '2025-08-08', '66.Chung Shan RD, TU-CHENG Industrial , district new TAIPEI CITY,23678 , TAIWAN CHINA  TAIPEI 66.Chung Shan RD, TU-CHENG Industrial , district new TAIPEI  CN 33859 ', 'IEEE+Wireshark+Nmap', 'Hon Hai Precision Industry Co.,LTD', 'current', NULL, NULL),
   ('38:E2:C4', 'Texas Instruments', 'MA-L', 'TexasInstrum', 'IoT', '2025-08-06', '12500 TI Blvd Dallas TX US 75243', 'IEEE+Wireshark+Nmap', 'Texas Instruments', 'current', NULL, NULL),
   ('C8:C8:3F', 'Texas Instruments', 'MA-L', 'TexasInstrum', 'IoT', '2025-08-06', '12500 TI Blvd Dallas TX US 75243', 'IEEE+Wireshark+Nmap', 'Texas Instruments', 'current', NULL, NULL),
   ('E0:D4:91', 'Cisco', 'MA-L', 'Cisco', 'Access Point', '2025-08-06', '80 West Tasman Drive San Jose CA US 94568', 'IEEE+Wireshark+Nmap', 'Cisco Systems, Inc', 'current', NULL, NULL),
@@ -40717,7 +40763,10 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('D4:8C:49', 'Espressif', 'MA-L', 'Espressif', 'IoT', '2024-07-04', 'Vistra Corporate Services Centre, Wickhams Cay II Road Town Tortola VG VG1110 ', 'IEEE+Wireshark+Nmap', 'Espressif Inc.', 'current', NULL, NULL),
   ('DC:1E:D5', 'Espressif', 'MA-L', 'Espressif', 'IoT', '2024-09-05', 'Vistra Corporate Services Centre, Wickhams Cay II Road Town Tortola VG VG1110 ', 'IEEE+Wireshark+Nmap', 'Espressif Inc.', 'current', NULL, NULL),
   ('30:ED:A0', 'Espressif', 'MA-L', 'Espressif', 'IoT', '2024-09-28', 'Vistra Corporate Services Centre, Wickhams Cay II Road Town Tortola VG VG1110 ', 'IEEE+Wireshark+Nmap', 'Espressif Inc.', 'current', NULL, NULL),
-  ('38:32:7A', 'MikroTik', 'MA-L', 'Routerboardc', 'Router', '2026-06-09', 'Mikrotikls SIA Riga Riga LV LV1009', 'IEEE+Wireshark', 'Routerboard.com', 'current', NULL, NULL),
+  ('38:32:7A', 'MikroTik', 'MA-L', 'Routerboardc', 'Router', '2026-06-09', 'Mikrotikls SIA Riga Riga LV LV1009', 'IEEE+Wireshark', 'Routerboard.com', 'current', NULL, NULL);
+
+-- Batch 82 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('84:C0:65', 'Nintendo', 'MA-L', 'Nintendo', 'Gaming', '2026-06-09', '11-1 HOKOTATE-CHO KAMITOBA,MINAMI-KU KYOTO KYOTO JP 601-8501 ', 'IEEE+Wireshark', 'Nintendo Co.,Ltd', 'current', NULL, NULL),
   ('30:62:22', 'Samsung Electronics', 'MA-L', 'SamsungElect', 'Phone', '2026-06-09', '129, Samsung-ro, Youngtongl-Gu Suwon Gyeonggi-Do KR 16677 ', 'IEEE+Wireshark', 'Samsung Electronics Co.,Ltd', 'current', NULL, NULL),
   ('D0:CF:13', 'Espressif', 'MA-L', 'Espressif', 'IoT', '2025-05-09', 'Vistra Corporate Services Centre, Wickhams Cay II Road Town Tortola VG VG1110 ', 'IEEE+Wireshark+Nmap', 'Espressif Inc.', 'current', NULL, NULL),
@@ -40763,10 +40812,7 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('00:E0:2B', 'Extreme Networks', 'MA-L', 'ExtremeNetwo', 'Access Point', '1998-04-22', '2121 RDU Center Drive  Morrisville NC US 27560', 'IEEE+Wireshark+Nmap', 'Extreme Networks, Inc.', 'current', NULL, 'EXTREME NETWORKS | Extreme Networks | Extreme Networks, Inc. | Extreme Networks Headquarters | Extreme Networks, Inc.'),
   ('00:04:96', 'Extreme Networks', 'MA-L', 'ExtremeNetwo', 'Access Point', '2000-12-04', '2121 RDU Center Drive  Morrisville NC US 27560', 'IEEE+Wireshark+Nmap', 'Extreme Networks, Inc.', 'current', NULL, 'Extreme Networks | Extreme Networks, Inc. | Extreme Networks Headquarters | Extreme Networks, Inc.'),
   ('D8:84:66', 'Extreme Networks', 'MA-L', 'ExtremeNetwo', 'Access Point', '2014-08-12', '2121 RDU Center Drive  Morrisville NC US 27560', 'IEEE+Wireshark+Nmap', 'Extreme Networks, Inc.', 'current', NULL, 'Extreme Networks | Extreme Networks, Inc. | Extreme Networks Headquarters | Extreme Networks, Inc.'),
-  ('20:9E:F7', 'Extreme Networks', 'MA-L', 'ExtremeNetwo', 'Access Point', '2019-12-26', '2121 RDU Center Drive  Morrisville NC US 27560', 'IEEE+Wireshark+Nmap', 'Extreme Networks, Inc.', 'current', NULL, 'Extreme Networks, Inc. | Extreme Networks Headquarters | Extreme Networks, Inc.');
-
--- Batch 82 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('20:9E:F7', 'Extreme Networks', 'MA-L', 'ExtremeNetwo', 'Access Point', '2019-12-26', '2121 RDU Center Drive  Morrisville NC US 27560', 'IEEE+Wireshark+Nmap', 'Extreme Networks, Inc.', 'current', NULL, 'Extreme Networks, Inc. | Extreme Networks Headquarters | Extreme Networks, Inc.'),
   ('78:7D:53', 'Extreme Networks', 'MA-L', 'ExtremeNetwo', 'Access Point', '2018-06-23', '2121 RDU Center Drive  Morrisville NC US 27560', 'IEEE+Wireshark+Nmap', 'Extreme Networks, Inc.', 'current', NULL, 'Aerohive Networks Inc. | Extreme Networks, Inc. | Extreme Networks Headquarters | Extreme Networks, Inc.'),
   ('58:59:C2', 'Extreme Networks', 'MA-L', 'ExtremeNetwo', 'Access Point', '2019-07-10', '2121 RDU Center Drive  Morrisville NC US 27560', 'IEEE+Wireshark+Nmap', 'Extreme Networks, Inc.', 'current', NULL, 'Aerohive Networks Inc. | Extreme Networks, Inc. | Extreme Networks Headquarters | Extreme Networks, Inc.'),
   ('7C:95:B1', 'Extreme Networks', 'MA-L', 'ExtremeNetwo', 'Access Point', '2016-08-04', '2121 RDU Center Drive  Morrisville NC US 27560', 'IEEE+Wireshark+Nmap', 'Extreme Networks, Inc.', 'current', NULL, 'Aerohive Networks Inc. | Extreme Networks, Inc. | Extreme Networks Headquarters | Extreme Networks, Inc.'),
@@ -40808,14 +40854,14 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('60:EB:B4', 'GUANGDONG GENIUS TECHNOLOGY CO., LTD.', 'MA-L', 'GeniusTechno', 'Wearable', '2026-07-11', 'No.168, Middle Road Of East Gate Xiaobian Community Chang''an Town CN 523851 ', 'IEEE+Wireshark', 'GUANGDONG GENIUS TECHNOLOGY CO., LTD.', 'current', NULL, NULL),
   ('78:48:FC', 'SYSTEM LOCO LTD', 'MA-L', 'SystemLoco', NULL, '2026-07-14', '3-2-6 Storey House Lancaster  GB LA1 4XQ', 'IEEE+Wireshark', 'System Loco Ltd', 'current', NULL, NULL),
   ('68:8D:2B', 'GSD VIET NAM TECHNOLOGY COMPANY LIMITED', 'MA-L', 'GsdVietNamTe', NULL, '2026-07-14', 'PART OF FACTORY 2, LOT C2.10, D1 STREET, DONG AN 2 INDUSTRIAL PARK, BINHDUONG WARD HO CHI MINH CITY HO CHI MINH VN 820000 ', 'IEEE+Wireshark', 'GSD VIET NAM TECHNOLOGY COMPANY LIMITED', 'current', NULL, NULL),
+  ('54:EF:33', 'SHENZHEN BILIAN', 'MA-L', 'BilianElectr', NULL, '2021-06-12', 'Room 501, Building 3, No.32 Dafu Road, Zhangge Community, Fucheng Subdistrict, Longhua District, Shenzhen City Guangdong Province CN 518000 ', 'IEEE+Wireshark+Nmap', 'SHENZHEN BILIAN ELECTRONIC CO.，LTD', 'current', NULL, NULL),
+  ('30:7B:C9', 'SHENZHEN BILIAN', 'MA-L', 'BilianElectr', NULL, '2021-08-28', 'Room 501, Building 3, No.32 Dafu Road, Zhangge Community, Fucheng Subdistrict, Longhua District, Shenzhen City Guangdong Province CN 518000 ', 'IEEE+Wireshark+Nmap', 'SHENZHEN BILIAN ELECTRONIC CO.，LTD', 'current', NULL, NULL),
   ('B4:6D:C2', 'SHENZHEN BILIAN', 'MA-L', 'BilianElectr', NULL, '2022-08-20', 'Room 501, Building 3, No.32 Dafu Road, Zhangge Community, Fucheng Subdistrict, Longhua District, Shenzhen City Guangdong Province CN 518000 ', 'IEEE+Wireshark+Nmap', 'SHENZHEN BILIAN ELECTRONIC CO.，LTD', 'current', NULL, NULL),
   ('78:22:88', 'SHENZHEN BILIAN', 'MA-L', 'BilianElectr', NULL, '2024-07-17', 'Room 501, Building 3, No.32 Dafu Road, Zhangge Community, Fucheng Subdistrict, Longhua District, Shenzhen City Guangdong Province CN 518000 ', 'IEEE+Wireshark+Nmap', 'SHENZHEN BILIAN ELECTRONIC CO.，LTD', 'current', NULL, NULL),
   ('FC:23:CD', 'SHENZHEN BILIAN', 'MA-L', 'BilianElectr', NULL, '2025-01-10', 'Room 501, Building 3, No.32 Dafu Road, Zhangge Community, Fucheng Subdistrict, Longhua District, Shenzhen City Guangdong Province CN 518000 ', 'IEEE+Wireshark+Nmap', 'SHENZHEN BILIAN ELECTRONIC CO.，LTD', 'current', NULL, NULL),
   ('88:49:2D', 'SHENZHEN BILIAN', 'MA-L', 'BilianElectr', NULL, '2025-08-22', 'Room 501, Building 3, No.32 Dafu Road, Zhangge Community, Fucheng Subdistrict, Longhua District, Shenzhen City Guangdong Province CN 518000 ', 'IEEE+Wireshark+Nmap', 'SHENZHEN BILIAN ELECTRONIC CO.，LTD', 'current', NULL, NULL),
   ('08:EA:40', 'SHENZHEN BILIAN', 'MA-L', 'BilianElectr', NULL, '2016-12-15', 'Room 501, Building 3, No.32 Dafu Road, Zhangge Community, Fucheng Subdistrict, Longhua District, Shenzhen City Guangdong Province CN 518000 ', 'IEEE+Wireshark+Nmap', 'SHENZHEN BILIAN ELECTRONIC CO.，LTD', 'current', NULL, NULL),
   ('EC:3D:FD', 'SHENZHEN BILIAN', 'MA-L', 'BilianElectr', NULL, '2017-04-04', 'Room 501, Building 3, No.32 Dafu Road, Zhangge Community, Fucheng Subdistrict, Longhua District, Shenzhen City Guangdong Province CN 518000 ', 'IEEE+Wireshark+Nmap', 'SHENZHEN BILIAN ELECTRONIC CO.，LTD', 'current', NULL, NULL),
-  ('54:EF:33', 'SHENZHEN BILIAN', 'MA-L', 'BilianElectr', NULL, '2021-06-12', 'Room 501, Building 3, No.32 Dafu Road, Zhangge Community, Fucheng Subdistrict, Longhua District, Shenzhen City Guangdong Province CN 518000 ', 'IEEE+Wireshark+Nmap', 'SHENZHEN BILIAN ELECTRONIC CO.，LTD', 'current', NULL, NULL),
-  ('30:7B:C9', 'SHENZHEN BILIAN', 'MA-L', 'BilianElectr', NULL, '2021-08-28', 'Room 501, Building 3, No.32 Dafu Road, Zhangge Community, Fucheng Subdistrict, Longhua District, Shenzhen City Guangdong Province CN 518000 ', 'IEEE+Wireshark+Nmap', 'SHENZHEN BILIAN ELECTRONIC CO.，LTD', 'current', NULL, NULL),
   ('28:AF:E5', 'Shenzhen C-Data Technology Co., Ltd.', 'MA-L', 'CDataTechnol', 'Modem', '2026-07-14', '#201, Building A4, Nanshan Zhiyuan, No.1001, Xueyuan Avenue, Changyuan Community,Taoyuan,Nanshan Shenzhen Guangdong CN 518055 ', 'IEEE+Wireshark', 'Shenzhen C-Data Technology Co., Ltd.', 'current', NULL, NULL),
   ('98:75:52', 'Xiaomi', 'MA-L', 'XiaomiCommun', 'Phone', '2026-07-18', '#019, 9th Floor, Building 6, 33 Xi''erqi Middle Road Beijing Haidian District CN 100085 ', 'IEEE+Wireshark', 'Xiaomi Communications Co Ltd', 'current', NULL, NULL),
   ('24:4A:F8', 'Silicon Labs', 'MA-L', 'SiliconLabor', NULL, '2026-07-18', '400 West Cesar Chavez Austin TX US 78701', 'IEEE+Wireshark', 'Silicon Laboratories', 'current', NULL, NULL),
@@ -40826,23 +40872,23 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('48:31:06', 'NVIDIA', 'MA-L', 'NVIDIA', 'Computer', '2026-07-22', '2701 San Tomas Expressway Santa Clara CA US 95050', 'IEEE+Wireshark', 'NVIDIA Corporation', 'current', NULL, NULL),
   ('34:91:F0', 'DJI BAIWANG TECHNOLOGY CO LTD', 'MA-L', 'DjiBaiwangTe', NULL, '2026-07-24', 'Room 101, Building 12, Baiwangxin Industrial Park, 1002 Songbai Road, Sunshine Community, Xili Street Shenzhen Guangdong CN 518057 ', 'IEEE+Wireshark', 'DJI BAIWANG TECHNOLOGY CO LTD', 'current', NULL, NULL),
   ('34:AC:2F', 'ZTE', 'MA-L', 'zte', 'Phone', '2026-07-24', '12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China shenzhen  guangdong CN 518057 ', 'IEEE+Wireshark', 'zte corporation', 'current', NULL, NULL),
+  ('84:3C:FC', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2026-07-24', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
+  ('78:49:D7', 'Samsung Electronics', 'MA-L', 'SamsungElect', 'Phone', '2026-07-29', '#94-1, Imsoo-Dong Gumi Gyeongbuk KR 730-350 ', 'IEEE+Wireshark', 'Samsung Electronics Co.,Ltd', 'current', NULL, NULL),
+  ('90:F8:0C', 'Samsung Electronics', 'MA-L', 'SamsungElect', 'Phone', '2026-07-29', '#94-1, Imsoo-Dong Gumi Gyeongbuk KR 730-350 ', 'IEEE+Wireshark', 'Samsung Electronics Co.,Ltd', 'current', NULL, NULL),
   ('80:53:E0', 'Espressif', 'MA-L', 'Espressif', 'IoT', '2026-07-27', 'Vistra Corporate Services Centre, Wickhams Cay II Road Town Tortola VG VG1110 ', 'IEEE+Wireshark', 'Espressif Inc.', 'current', NULL, NULL),
   ('1C:29:04', 'Espressif', 'MA-L', 'Espressif', 'IoT', '2026-07-27', 'Vistra Corporate Services Centre, Wickhams Cay II Road Town Tortola VG VG1110 ', 'IEEE+Wireshark', 'Espressif Inc.', 'current', NULL, NULL),
   ('20:25:65', 'Espressif', 'MA-L', 'Espressif', 'IoT', '2026-07-27', 'Vistra Corporate Services Centre, Wickhams Cay II Road Town Tortola VG VG1110 ', 'IEEE+Wireshark', 'Espressif Inc.', 'current', NULL, NULL),
   ('C8:E8:AF', 'eero', 'MA-L', 'eero', 'Router', '2026-07-27', '660 3rd Street  San Francisco CA US 94107', 'IEEE+Wireshark', 'eero inc.', 'current', NULL, NULL),
-  ('84:3C:FC', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2026-07-24', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
+  ('3C:75:DE', 'OPPO', 'MA-L', 'OppoMobileTe', 'Phone', '2026-07-28', 'NO.18 HAIBIN ROAD, DONG GUAN GUANG DONG CN 523860 ', 'IEEE+Wireshark', 'GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD', 'current', NULL, NULL),
   ('10:3B:54', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2026-07-24', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
   ('34:EF:D7', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2026-07-24', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
-  ('3C:75:DE', 'OPPO', 'MA-L', 'OppoMobileTe', 'Phone', '2026-07-28', 'NO.18 HAIBIN ROAD, DONG GUAN GUANG DONG CN 523860 ', 'IEEE+Wireshark', 'GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD', 'current', NULL, NULL),
-  ('78:49:D7', 'Samsung Electronics', 'MA-L', 'SamsungElect', 'Phone', '2026-07-29', '#94-1, Imsoo-Dong Gumi Gyeongbuk KR 730-350 ', 'IEEE+Wireshark', 'Samsung Electronics Co.,Ltd', 'current', NULL, NULL),
-  ('90:F8:0C', 'Samsung Electronics', 'MA-L', 'SamsungElect', 'Phone', '2026-07-29', '#94-1, Imsoo-Dong Gumi Gyeongbuk KR 730-350 ', 'IEEE+Wireshark', 'Samsung Electronics Co.,Ltd', 'current', NULL, NULL),
   ('1C:84:A6', 'Cisco', 'MA-L', 'Cisco', 'Access Point', '2026-07-20', '500 Terry A. Francois Blvd San Francisco  US 94158', 'IEEE+Wireshark', 'Cisco Systems, Inc', 'current', NULL, 'Cisco Meraki | Cisco Systems, Inc'),
   ('1C:22:26', 'Cisco', 'MA-L', 'Cisco', 'Access Point', '2026-07-20', '500 Terry A. Francois Blvd San Francisco  US 94158', 'IEEE+Wireshark', 'Cisco Systems, Inc', 'current', NULL, 'Cisco Meraki | Cisco Systems, Inc'),
   ('B4:CF:49', 'WNC (Wistron NeWeb)', 'MA-L', 'WNC', 'Automotive', '2026-07-27', 'No.20,Park Avenue II,Hsinchu Science Park Hsin-Chu R.O.C. TW 308 ', 'IEEE+Wireshark', 'WNC Corporation', 'current', NULL, NULL),
-  ('48:82:DF', 'Huawei', 'MA-L', 'HuaweiDevice', 'Phone', '2026-07-31', 'No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 ', 'IEEE+Wireshark', 'Huawei Device Co., Ltd.', 'current', NULL, NULL),
-  ('4C:3C:E2', 'Huawei', 'MA-L', 'HuaweiDevice', 'Phone', '2026-07-31', 'No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 ', 'IEEE+Wireshark', 'Huawei Device Co., Ltd.', 'current', NULL, NULL),
   ('08:76:83', 'AltoBeam', 'MA-L', 'AltoBeam', NULL, '2026-07-30', 'B808, Tsinghua Tongfang Hi-Tech Plaza, Haidian Beijing Beijing CN 100083 ', 'IEEE+Wireshark', 'AltoBeam Inc.', 'current', NULL, NULL),
   ('AC:87:3F', 'Bouffalo Lab', 'MA-L', 'BouffaloLab', NULL, '2026-07-30', '5F, Gongxiang Space, No.100 Tuanjie Road, Nanjing, China Nanjing Jiangsu CN 211800 ', 'IEEE+Wireshark', 'Bouffalo Lab (Nanjing) Co., Ltd.', 'current', NULL, NULL),
+  ('48:82:DF', 'Huawei', 'MA-L', 'HuaweiDevice', 'Phone', '2026-07-31', 'No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 ', 'IEEE+Wireshark', 'Huawei Device Co., Ltd.', 'current', NULL, NULL),
+  ('4C:3C:E2', 'Huawei', 'MA-L', 'HuaweiDevice', 'Phone', '2026-07-31', 'No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 ', 'IEEE+Wireshark', 'Huawei Device Co., Ltd.', 'current', NULL, NULL),
   ('F8:31:25', 'Xiamen uink Technology Co., Ltd', 'MA-L', 'XiamenuinkTe', NULL, '2026-08-01', 'Unit 401-10, Floor 4, Building C12, Software Park Phase III, Xiamen 361024, Fujian, China Xiamen Fujian  Porvince CN 361024 ', 'IEEE+Wireshark', 'Xiamen uink Technology Co., Ltd', 'current', NULL, NULL),
   ('90:D5:29', 'Accton Technology Corp.', 'MA-L', 'AcctonTechno', 'Switch', '2026-08-03', 'No.1, Creation Road 3, Hsinchu Science Park, Hsinchu  TW 30077 ', 'IEEE+Wireshark', 'ACCTON TECHNOLOGY CORPORATION', 'current', NULL, NULL),
   ('90:91:6E', 'nFore / IVT (Bluetooth stacks)', 'MA-L', 'nForeTechnol', NULL, '2026-08-04', '5F, No.31, Ln. 258, Ruiguang Rd., Neihu Dist.,  Taipei city  TW 114 ', 'IEEE+Wireshark', 'nFore Technology Co., Ltd.', 'current', NULL, NULL),
@@ -40858,32 +40904,32 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('F4:89:74', 'Cisco', 'MA-L', 'Cisco', 'Access Point', '2026-08-14', '80 West Tasman Drive San Jose  CA US 94568', 'IEEE+Wireshark', 'Cisco Systems, Inc', 'current', NULL, NULL),
   ('F4:4E:35', 'Meta Platforms (Oculus)', 'MA-L', 'MetaPlatform', 'Gaming', '2026-08-14', '1601 Willow Rd Menlo Park CA US 94052', 'IEEE+Wireshark', 'Meta Platforms, Inc.', 'current', NULL, NULL),
   ('6C:70:28', 'EYKON Solutions S.A.', 'MA-L', 'EYKONSolutio', NULL, '2026-06-22', '78th km Old National Road Athens-Corinth Corinth  GR 20100', 'IEEE+Wireshark', 'EYKON Solutions S.A.', 'current', NULL, 'Landis+Gyr S.A. | EYKON Solutions S.A.'),
-  ('DC:55:B1', 'Espressif', 'MA-L', 'Espressif', 'IoT', '2026-08-23', 'Vistra Corporate Services Centre, Wickhams Cay II Road Town Tortola VG VG1110 ', 'IEEE+Wireshark', 'Espressif Inc.', 'current', NULL, NULL),
-  ('54:9D:EA', 'Espressif', 'MA-L', 'Espressif', 'IoT', '2026-08-23', 'Vistra Corporate Services Centre, Wickhams Cay II Road Town Tortola VG VG1110 ', 'IEEE+Wireshark', 'Espressif Inc.', 'current', NULL, NULL),
-  ('64:89:14', 'Espressif', 'MA-L', 'Espressif', 'IoT', '2026-08-23', 'Vistra Corporate Services Centre, Wickhams Cay II Road Town Tortola VG VG1110 ', 'IEEE+Wireshark', 'Espressif Inc.', 'current', NULL, NULL),
+  ('C8:B0:B2', 'ZTE', 'MA-L', 'zte', 'Phone', '2026-08-23', '12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China shenzhen  guangdong CN 518057 ', 'IEEE+Wireshark', 'zte corporation', 'current', NULL, NULL),
   ('AC:F8:78', 'Tuya', 'MA-L', 'TuyaSmart', 'Smart Home', '2026-08-23', '160 Greentree Drive, Suite 101 Dover DE US 19904 ', 'IEEE+Wireshark', 'Tuya Smart Inc.', 'current', NULL, NULL),
   ('A8:DD:BC', 'Tuya', 'MA-L', 'TuyaSmart', 'Smart Home', '2026-08-23', '160 Greentree Drive, Suite 101 Dover DE US 19904 ', 'IEEE+Wireshark', 'Tuya Smart Inc.', 'current', NULL, NULL),
   ('3C:FF:E4', 'Siemens AG', 'MA-L', 'Siemens', 'Industrial', '2026-08-18', 'Werner-von-Siemens-Str. 50 Amberg  DE 92224', 'IEEE+Wireshark', 'Siemens AG', 'current', NULL, NULL),
   ('3C:87:CF', 'Quanta', 'MA-L', 'QuantaComput', 'Server', '2026-08-18', 'No. 211, Wenhua 2nd Rd., Guishan Dist. Taoyuan City Taiwan TW 33377 ', 'IEEE+Wireshark', 'Quanta Computer Inc.', 'current', NULL, NULL),
+  ('DC:55:B1', 'Espressif', 'MA-L', 'Espressif', 'IoT', '2026-08-23', 'Vistra Corporate Services Centre, Wickhams Cay II Road Town Tortola VG VG1110 ', 'IEEE+Wireshark', 'Espressif Inc.', 'current', NULL, NULL),
+  ('54:9D:EA', 'Espressif', 'MA-L', 'Espressif', 'IoT', '2026-08-23', 'Vistra Corporate Services Centre, Wickhams Cay II Road Town Tortola VG VG1110 ', 'IEEE+Wireshark', 'Espressif Inc.', 'current', NULL, NULL),
+  ('64:89:14', 'Espressif', 'MA-L', 'Espressif', 'IoT', '2026-08-23', 'Vistra Corporate Services Centre, Wickhams Cay II Road Town Tortola VG VG1110 ', 'IEEE+Wireshark', 'Espressif Inc.', 'current', NULL, NULL),
   ('FC:E3:3D', 'Foxconn (Hon Hai)', 'MA-L', 'CloudNetwork', NULL, '2026-08-15', 'B22 Building,NO.51 Tongle Road, Shajing Town, Jiangnan District, Nanning, Guangxi Province, China Nanning Guangxi CN 530007 ', 'IEEE+Wireshark', 'CLOUD NETWORK TECHNOLOGY SINGAPORE PTE. LTD.', 'current', NULL, NULL),
   ('28:E8:88', 'Lingban Technology (Hangzhou) Co., Ltd', 'MA-L', 'LingbanTechn', 'Wearable', '2026-08-20', ' 101, Building 8, No.1288, Liangmu Road, Cangqian Street,Yuhang District Hangzhou  Zhejiang CN 311100 ', 'IEEE+Wireshark', 'Lingban Technology (Hangzhou) Co., Ltd', 'current', NULL, NULL),
   ('98:F3:64', 'Yantai Dongfang Wisdom Elrctic Co.,Ltd.', 'MA-L', 'YantaiDongfa', 'Smart Home', '2026-08-19', '6 Jindu Road Yantai, Shandong Yantai Shandong CN 264000 ', 'IEEE+Wireshark', 'Yantai Dongfang Wisdom Elrctic Co.,Ltd.', 'current', NULL, NULL),
-  ('C8:B0:B2', 'ZTE', 'MA-L', 'zte', 'Phone', '2026-08-23', '12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China shenzhen  guangdong CN 518057 ', 'IEEE+Wireshark', 'zte corporation', 'current', NULL, NULL),
   ('AC:9A:3F', 'Texas Instruments', 'MA-L', 'TexasInstrum', 'IoT', '2026-08-20', '12500 TI Blvd Dallas TX US 75243', 'IEEE+Wireshark', 'Texas Instruments', 'current', NULL, NULL),
-  ('10:C2:83', 'Suzhou Pairlink Network Technology', 'MA-L', 'SuzhouPairli', 'Automotive', '2026-08-26', 'Room304, Building 4, No.209, Zhu Yuan Road, Suzhou new district Suzhou Jiangsu CN 215011 ', 'IEEE+Wireshark', 'Suzhou Pairlink Network Technology', 'current', NULL, NULL),
   ('94:36:8B', 'Midea', 'MA-L', 'GDMideaAirCo', 'Appliance', '2026-08-27', 'Midea Global Innovation Center,Beijiao Town,Shunde Foshan Guangdong CN 528311 ', 'IEEE+Wireshark', 'GD Midea Air-Conditioning Equipment Co.,Ltd.', 'current', NULL, NULL),
   ('BC:93:88', 'Nokia Solutions (Shanghai) Co.,Ltd.', 'MA-L', 'NokiaSolutio', 'Router', '2026-09-01', 'No.388 Ning Qiao Road,Jin Qiao Pudong Shanghai 201206,P.R.China Shanghai  Pudong New Area CN 201206 ', 'IEEE+Wireshark', 'Nokia Solutions (Shanghai) Co.,Ltd.', 'current', NULL, NULL),
+  ('24:77:55', 'Huawei', 'MA-L', 'HuaweiDevice', 'Phone', '2026-09-01', 'No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 ', 'IEEE+Wireshark', 'Huawei Device Co., Ltd.', 'current', NULL, NULL),
   ('D8:93:33', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2026-08-25', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
   ('7C:19:60', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2026-08-25', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
+  ('10:C2:83', 'Suzhou Pairlink Network Technology', 'MA-L', 'SuzhouPairli', 'Automotive', '2026-08-26', 'Room304, Building 4, No.209, Zhu Yuan Road, Suzhou new district Suzhou Jiangsu CN 215011 ', 'IEEE+Wireshark', 'Suzhou Pairlink Network Technology', 'current', NULL, NULL),
   ('48:F7:3C', 'Elecom Co., Ltd', 'MA-L', 'Elecom', 'Router', '2026-08-23', '2-6 Kinkocho, Kanagawa-ku, Yokohama Plaza Building 4F Yokohama Kanagawa JP 221-0056 ', 'IEEE+Wireshark', 'ELECOM CO.,LTD', 'current', NULL, NULL),
   ('BC:51:6C', 'Tiandy Technologies Co.,LTD', 'MA-L', 'TiandyTechno', 'Camera', '2026-08-25', 'Tiandy Technologies CO.,LTD tianjin tianjin CN 300384 ', 'IEEE+Wireshark', 'Tiandy Technologies Co.,LTD', 'current', NULL, NULL),
-  ('24:77:55', 'Huawei', 'MA-L', 'HuaweiDevice', 'Phone', '2026-09-01', 'No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 ', 'IEEE+Wireshark', 'Huawei Device Co., Ltd.', 'current', NULL, NULL),
-  ('4C:CB:EA', 'Huawei', 'MA-L', 'HuaweiDevice', 'Phone', '2026-09-01', 'No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 ', 'IEEE+Wireshark', 'Huawei Device Co., Ltd.', 'current', NULL, NULL),
+  ('14:A6:B9', 'Samsung Electronics', 'MA-L', 'SamsungElect', 'Phone', '2026-09-04', '129, Samsung-ro, Youngtongl-Gu Suwon Gyeonggi-Do KR 16677 ', 'IEEE+Wireshark', 'Samsung Electronics Co.,Ltd', 'current', NULL, NULL),
+  ('64:FB:CE', 'Amplitech Group, Inc.', 'MA-L', 'AmplitechGro', 'IoT', '2026-09-02', '155 Plant Avenue Hauppauge NY US 11788', 'IEEE+Wireshark', 'Amplitech Group, Inc.', 'current', NULL, NULL),
   ('38:C1:ED', 'Xiaomi', 'MA-L', 'XiaomiCommun', 'Phone', '2026-09-02', '#019, 9th Floor, Building 6, 33 Xi''erqi Middle Road Beijing Haidian District CN 100085 ', 'IEEE+Wireshark', 'Xiaomi Communications Co Ltd', 'current', NULL, NULL),
+  ('4C:CB:EA', 'Huawei', 'MA-L', 'HuaweiDevice', 'Phone', '2026-09-01', 'No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 ', 'IEEE+Wireshark', 'Huawei Device Co., Ltd.', 'current', NULL, NULL),
   ('50:27:E4', 'Marvell Semiconductors', 'MA-L', 'MarvellSemic', NULL, '2026-09-03', '15485 Sand Canyon Ave IRVINE CA US 92618', 'IEEE+Wireshark', 'Marvell Semiconductors', 'current', NULL, NULL),
   ('94:76:C3', 'FRITZ! Technology GmbH', 'MA-L', 'FRITZ!Techno', 'Router', '2026-09-04', 'Alt-Moabit 95 Berlin Berlin DE 10559', 'IEEE+Wireshark', 'FRITZ! Technology GmbH', 'current', NULL, NULL),
-  ('64:FB:CE', 'Amplitech Group, Inc.', 'MA-L', 'AmplitechGro', 'IoT', '2026-09-02', '155 Plant Avenue Hauppauge NY US 11788', 'IEEE+Wireshark', 'Amplitech Group, Inc.', 'current', NULL, NULL),
-  ('14:A6:B9', 'Samsung Electronics', 'MA-L', 'SamsungElect', 'Phone', '2026-09-04', '129, Samsung-ro, Youngtongl-Gu Suwon Gyeonggi-Do KR 16677 ', 'IEEE+Wireshark', 'Samsung Electronics Co.,Ltd', 'current', NULL, NULL),
   ('7C:0C:F1', 'Xiaomi', 'MA-L', 'XiaomiMobile', 'Phone', '2026-09-10', 'The Rainbow City Office Building, 68 Qinghe Middle Street Haidian District Beijing Beijing CN 100085 ', 'IEEE+Wireshark', 'Beijing Xiaomi Mobile Software Co., Ltd', 'current', NULL, NULL),
   ('80:2A:13', 'realme', 'MA-L', 'RealmeChongq', 'Phone', '2026-09-10', 'No.178 Yulong Avenue, Yufengshan, Yubei District, Chongqing. Chongqing  China CN 401120 ', 'IEEE+Wireshark', 'Realme Chongqing Mobile Telecommunications Corp.,Ltd.', 'current', NULL, NULL),
   ('BC:EB:E8', 'Samsung Electronics', 'MA-L', 'SamsungElect', 'Phone', '2026-09-09', '#94-1, Imsoo-Dong Gumi Gyeongbuk KR 730-350 ', 'IEEE+Wireshark', 'Samsung Electronics Co.,Ltd', 'current', NULL, NULL),
@@ -40891,13 +40937,13 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('94:B4:3A', 'Samsung Electronics', 'MA-L', 'SamsungElect', 'Phone', '2026-09-09', '#94-1, Imsoo-Dong Gumi Gyeongbuk KR 730-350 ', 'IEEE+Wireshark', 'Samsung Electronics Co.,Ltd', 'current', NULL, NULL),
   ('68:7D:AC', 'Samsung Electronics', 'MA-L', 'SamsungElect', 'Phone', '2026-09-09', '#94-1, Imsoo-Dong Gumi Gyeongbuk KR 730-350 ', 'IEEE+Wireshark', 'Samsung Electronics Co.,Ltd', 'current', NULL, NULL),
   ('38:90:FE', 'New H3C Technologies Co., Ltd', 'MA-L', 'NewH3CTechno', 'Access Point', '2026-09-05', '466 Changhe Road, Binjiang District Hangzhou Zhejiang CN 310052 ', 'IEEE+Wireshark', 'New H3C Technologies Co., Ltd', 'current', NULL, NULL),
+  ('34:2D:0F', 'ZTE', 'MA-L', 'zte', 'Phone', '2026-09-15', '12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China shenzhen  guangdong CN 518057 ', 'IEEE+Wireshark', 'zte corporation', 'current', NULL, NULL),
   ('20:CC:73', 'Samsung Electronics', 'MA-L', 'SamsungElect', 'Phone', '2026-09-09', '#94-1, Imsoo-Dong Gumi Gyeongbuk KR 730-350 ', 'IEEE+Wireshark', 'Samsung Electronics Co.,Ltd', 'current', NULL, NULL),
   ('9C:0A:B3', 'Vantiva (Technicolor)', 'MA-L', 'VantivaUSA', 'Router', '2026-09-08', '4855 Peachtree Industrial Blvd, Suite 200 Norcross GA US 30902 ', 'IEEE+Wireshark', 'Vantiva USA LLC', 'current', NULL, NULL),
   ('1C:42:B8', 'Taicang T&W Electronics', 'MA-L', 'TaicangT&WEl', NULL, '2026-09-09', '89# Jiang Nan RD Suzhou Jiangsu CN 215412', 'IEEE+Wireshark', 'Taicang T&W Electronics', 'current', NULL, NULL),
   ('30:96:4C', 'EGYM SE', 'MA-L', 'EgymSe', 'Appliance', '2026-09-11', 'Einsteinstraße 172 München Bayern DE 81677', 'IEEE+Wireshark', 'EGYM SE', 'current', NULL, NULL),
   ('78:0E:3E', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2026-09-17', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
   ('F8:29:3A', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2026-09-17', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
-  ('34:2D:0F', 'ZTE', 'MA-L', 'zte', 'Phone', '2026-09-15', '12/F.,zte R&D building ,kejinan Road,Shenzhen,P.R.China shenzhen  guangdong CN 518057 ', 'IEEE+Wireshark', 'zte corporation', 'current', NULL, NULL),
   ('E4:07:B4', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2026-09-17', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
   ('3C:1F:52', 'eero', 'MA-L', 'eero', 'Router', '2026-09-17', '660 3rd Street  San Francisco CA US 94107', 'IEEE+Wireshark', 'eero inc.', 'current', NULL, NULL),
   ('34:C2:29', 'Calix', 'MA-L', 'Calix', 'Router', '2026-09-16', '2777 Orchard Pkwy San Jose CA US 95131', 'IEEE+Wireshark', 'Calix Inc.', 'current', NULL, NULL),
@@ -40905,6 +40951,7 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('90:94:12', 'OPPO', 'MA-L', 'OppoMobileTe', 'Phone', '2026-09-22', 'NO.18 HAIBIN ROAD, DONG GUAN GUANG DONG CN 523860 ', 'IEEE+Wireshark', 'GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD', 'current', NULL, NULL),
   ('74:89:27', 'Espressif', 'MA-L', 'Espressif', 'IoT', '2026-09-22', 'Vistra Corporate Services Centre, Wickhams Cay II Road Town Tortola VG VG1110 ', 'IEEE+Wireshark', 'Espressif Inc.', 'current', NULL, NULL),
   ('5C:23:D6', 'China Electronics Cloud Computing Technology Co., Ltd', 'MA-L', 'ChinaElectro', NULL, '2026-09-24', 'N3013,3F,N R&D building, A.I. Technology Park, Economic and Technological Development Zone Wuhan Hubei CN 430090 ', 'IEEE+Wireshark', 'China Electronics Cloud Computing Technology Co., Ltd', 'current', NULL, NULL),
+  ('88:4D:DE', 'Nubia Technology Co.,Ltd.', 'MA-L', 'NubiaTechnol', 'Phone', '2026-09-25', 'Room 1801, Building 2, Chongwen Park, Nanshan Zhiyuan,No.3370,Liuxian Rd， Nanshan District, Shenzhen City, Shenzhen Guandong CN 518055 ', 'IEEE+Wireshark', 'Nubia Technology Co.,Ltd.', 'current', NULL, NULL),
   ('00:68:FE', 'UNINET Co.,Ltd.', 'MA-L', 'UNINET', NULL, '2026-09-22', '#1803, Daerung Techno Town15, 401, Simin-daero, Dongan-gu Anyang-si Gyunggi-do KR 14057 ', 'IEEE+Wireshark', 'UNINET Co.,Ltd.', 'current', NULL, NULL),
   ('14:04:98', 'Apple', 'MA-L', 'Apple', 'Phone', '2026-09-21', '1 Infinite Loop Cupertino CA US 95014', 'IEEE+Wireshark', 'Apple, Inc.', 'current', NULL, NULL),
   ('14:D5:5C', 'Apple', 'MA-L', 'Apple', 'Phone', '2026-09-21', '1 Infinite Loop Cupertino CA US 95014', 'IEEE+Wireshark', 'Apple, Inc.', 'current', NULL, NULL),
@@ -40914,23 +40961,23 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('AC:4E:74', 'SHEN ZHEN TENDA TECHNOLOGY CO.,LTD', 'MA-L', 'ShenZhenTend', 'Router', '2026-09-25', '6-8 Floor, Tower E3, No. 1001, Zhongshanyuan Road, Nanshan District, Shenzhen,China Shenzhen  CN 518052 ', 'IEEE+Wireshark', 'SHEN ZHEN TENDA TECHNOLOGY CO.,LTD', 'current', NULL, NULL),
   ('3C:FF:DD', 'vivo', 'MA-L', 'vivoMobileCo', 'Phone', '2026-09-25', 'No.1, vivo Road, Chang''an Dongguan Guangdong CN 523860 ', 'IEEE+Wireshark', 'vivo Mobile Communication Co., Ltd.', 'current', NULL, NULL),
   ('BC:23:9F', 'vivo', 'MA-L', 'vivoMobileCo', 'Phone', '2026-09-25', 'No.1, vivo Road, Chang''an Dongguan Guangdong CN 523860 ', 'IEEE+Wireshark', 'vivo Mobile Communication Co., Ltd.', 'current', NULL, NULL),
-  ('88:4D:DE', 'Nubia Technology Co.,Ltd.', 'MA-L', 'NubiaTechnol', 'Phone', '2026-09-25', 'Room 1801, Building 2, Chongwen Park, Nanshan Zhiyuan,No.3370,Liuxian Rd， Nanshan District, Shenzhen City, Shenzhen Guandong CN 518055 ', 'IEEE+Wireshark', 'Nubia Technology Co.,Ltd.', 'current', NULL, NULL),
+  ('80:84:26', 'Huawei', 'MA-L', 'HuaweiDevice', 'Phone', '2026-09-29', 'No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 ', 'IEEE+Wireshark', 'Huawei Device Co., Ltd.', 'current', NULL, NULL),
   ('4C:84:21', 'Espressif', 'MA-L', 'Espressif', 'IoT', '2026-09-26', 'Vistra Corporate Services Centre, Wickhams Cay II Road Town Tortola VG VG1110 ', 'IEEE+Wireshark', 'Espressif Inc.', 'current', NULL, NULL),
   ('34:80:0D', 'Marvell Semiconductors', 'MA-L', 'MarvellSemic', NULL, '2018-03-27', '15485 Sand Canyon Ave Irvine CA US 92618', 'IEEE+Wireshark+Nmap', 'Marvell Semiconductors', 'current', NULL, 'Cavium Inc | Marvell Semiconductors'),
   ('E0:BF:0B', 'Silicon Labs', 'MA-L', 'SiliconLabor', NULL, '2026-09-26', '400 West Cesar Chavez Austin TX US 78701', 'IEEE+Wireshark', 'Silicon Laboratories', 'current', NULL, NULL),
   ('5C:9A:E1', 'Ericsson', 'MA-L', 'Ericsson', NULL, '2026-09-25', 'Torshamnsgatan 36 Stockholm  SE SE-164 80', 'IEEE+Wireshark', 'Ericsson AB', 'current', NULL, NULL),
+  ('2C:37:FB', 'Nanjing Qinheng Microelectronics Co., Ltd.', 'MA-L', 'NanjingQinhe', NULL, '2026-10-08', 'No.18, Ningshuang Road  Nanjing Jiangsu CN 210012 ', 'IEEE+Wireshark', 'Nanjing Qinheng Microelectronics Co., Ltd.', 'current', NULL, NULL),
+  ('D0:5D:01', 'TP-Link', 'MA-L', 'TPLink', 'Router', '2026-10-01', '10 Mauchly  Irvine CA US 92618', 'IEEE+Wireshark', 'TP-Link Systems Inc.', 'current', NULL, NULL),
   ('04:AA:B1', 'Growatt Technology Co.,Limited.', 'MA-L', 'GrowattTechn', NULL, '2026-10-02', 'No. 291 Yunchang Road, Smart Green Energy Industrial Park, Sanwei Community, Hangcheng Street, Bao''an District Shenzhen Guangdong CN 518108  ', 'IEEE+Wireshark', 'Growatt Technology Co.,Limited.', 'current', NULL, NULL),
   ('2C:91:EF', 'Golmar Sistemas de Comunicacion SA', 'MA-L', 'GolmarSistem', NULL, '2026-10-02', 'Silici 13 Cornella de Llobregat Barcelona ES 08940', 'IEEE+Wireshark', 'Golmar Sistemas de Comunicacion SA', 'current', NULL, NULL),
-  ('80:84:26', 'Huawei', 'MA-L', 'HuaweiDevice', 'Phone', '2026-09-29', 'No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 ', 'IEEE+Wireshark', 'Huawei Device Co., Ltd.', 'current', NULL, NULL),
-  ('D0:5D:01', 'TP-Link', 'MA-L', 'TPLink', 'Router', '2026-10-01', '10 Mauchly  Irvine CA US 92618', 'IEEE+Wireshark', 'TP-Link Systems Inc.', 'current', NULL, NULL),
-  ('2C:37:FB', 'Nanjing Qinheng Microelectronics Co., Ltd.', 'MA-L', 'NanjingQinhe', NULL, '2026-10-08', 'No.18, Ningshuang Road  Nanjing Jiangsu CN 210012 ', 'IEEE+Wireshark', 'Nanjing Qinheng Microelectronics Co., Ltd.', 'current', NULL, NULL),
   ('B0:3F:70', 'Sichuan Tianyi Comheart Telecom Co.,LTD', 'MA-L', 'SichuanTiany', NULL, '2026-10-15', 'No.198,First Section,Snow Mountain Avenue, Jinyuan Town, Dayi County Chengdu Sichuan CN 611330 ', 'IEEE+Wireshark', 'Sichuan Tianyi Comheart Telecom Co.,LTD', 'current', NULL, NULL),
   ('3C:E2:55', 'Espressif', 'MA-L', 'Espressif', 'IoT', '2026-10-15', 'Vistra Corporate Services Centre, Wickhams Cay II Road Town Tortola VG VG1110 ', 'IEEE+Wireshark', 'Espressif Inc.', 'current', NULL, NULL),
-  ('14:CC:E7', 'Vizio', 'MA-L', 'Vizio', 'TV', '2026-10-14', '39 Tesla Irvine CA US 92618', 'IEEE+Wireshark', 'Vizio, Inc', 'current', NULL, NULL),
-  ('F4:3E:46', 'Xenox IT & Kommunikations GmbH', 'MA-L', 'XenoxITKommu', NULL, '2026-10-14', 'Blumengasse 9 Lanzenkirchen  AT 2821', 'IEEE+Wireshark', 'Xenox IT & Kommunikations GmbH', 'current', NULL, NULL),
   ('CC:9E:EB', 'Elentec', 'MA-L', 'Elentec', NULL, '2026-10-08', '64-3, Dongtangiheung-ro Hwaseong-si Gyeonggi-do KR 18487 ', 'IEEE+Wireshark', 'Elentec', 'current', NULL, NULL),
+  ('F4:3E:46', 'Xenox IT & Kommunikations GmbH', 'MA-L', 'XenoxITKommu', NULL, '2026-10-14', 'Blumengasse 9 Lanzenkirchen  AT 2821', 'IEEE+Wireshark', 'Xenox IT & Kommunikations GmbH', 'current', NULL, NULL),
+  ('14:CC:E7', 'Vizio', 'MA-L', 'Vizio', 'TV', '2026-10-14', '39 Tesla Irvine CA US 92618', 'IEEE+Wireshark', 'Vizio, Inc', 'current', NULL, NULL),
   ('10:12:01', 'AMD', 'MA-L', 'Amd', 'Computer', '2026-10-14', '2485 Augustine Dr. Santa Clara CA US 95054', 'IEEE+Wireshark', 'AMD', 'current', NULL, NULL),
   ('00:90:DD', 'FURUKAWA MIHARU SOLUTIONS CORPORATION', 'MA-L', 'FurukawaMiha', NULL, '2000-09-08', '1285 Iwase,Kamakura-CITY KANAGAWA  JP 247-8538 ', 'IEEE+Wireshark+Nmap', 'FURUKAWA MIHARU SOLUTIONS CORPORATION', 'current', NULL, 'THE MIHARU COMMUNICATIONS | THE MIHARU COMMUNICATIONS CO., LTD. | MIHARU COMMUNICATIONS Inc | FURUKAWA MIHARU SOLUTIONS CORPORATION'),
+  ('34:7D:53', 'Juniper Networks', 'MA-L', 'JuniperNetwo', 'Router', '2026-10-24', '1133 Innovation Way Sunnyvale CA US 94089', 'IEEE+Wireshark', 'Juniper Networks', 'current', NULL, NULL),
   ('60:C8:07', 'Apple', 'MA-L', 'Apple', 'Phone', '2026-10-23', '1 Infinite Loop Cupertino CA US 95014', 'IEEE+Wireshark', 'Apple, Inc.', 'current', NULL, NULL),
   ('58:B1:45', 'Espressif', 'MA-L', 'EspressifPte', 'IoT', '2026-10-21', '1 FUSIONOPOLIS VIEW#07-02ECLIPSE Singapore  SG 138577', 'IEEE+Wireshark', 'Espressif Systems (Singapore) Pte. Ltd', 'current', NULL, NULL),
   ('CC:E7:32', 'Espressif', 'MA-L', 'Espressif', 'IoT', '2026-10-21', 'Vistra Corporate Services Centre, Wickhams Cay II Road Town Tortola VG VG1110 ', 'IEEE+Wireshark', 'Espressif Inc.', 'current', NULL, NULL),
@@ -40938,88 +40985,102 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('F0:2E:7A', 'Lenovo / Motorola Mobility', 'MA-L', 'MotorolaMobi', 'Phone', '2026-10-20', '222 West Merchandise Mart Plaza Chicago IL US 60654', 'IEEE+Wireshark', 'Motorola Mobility LLC, a Lenovo Company', 'current', NULL, NULL),
   ('08:29:9E', 'Nokia', 'MA-L', 'Nokia', 'Router', '2026-10-21', '600 March Road Kanata Ontario CA K2K 2E6', 'IEEE+Wireshark', 'Nokia', 'current', NULL, NULL),
   ('6C:C5:1F', 'WNC (Wistron NeWeb)', 'MA-L', 'WNC', 'Automotive', '2026-10-24', 'No.20,Park Avenue II,Hsinchu Science Park Hsin-Chu R.O.C. TW 308 ', 'IEEE+Wireshark', 'WNC Corporation', 'current', NULL, NULL),
-  ('34:7D:53', 'Juniper Networks', 'MA-L', 'JuniperNetwo', 'Router', '2026-10-24', '1133 Innovation Way Sunnyvale CA US 94089', 'IEEE+Wireshark', 'Juniper Networks', 'current', NULL, NULL),
-  ('C0:80:09', 'Vantiva (Technicolor)', 'MA-L', 'VantivaUSA', 'Router', '2026-10-27', '4855 Peachtree Industrial Blvd, Suite 200 Norcross GA US 30902 ', 'IEEE+Wireshark', 'Vantiva USA LLC', 'current', NULL, NULL),
   ('54:2B:88', 'Espressif', 'MA-L', 'EspressifPte', 'IoT', '2026-10-28', '1 FUSIONOPOLIS VIEW#07-02ECLIPSE Singapore  SG 138577', 'IEEE+Wireshark', 'Espressif Systems (Singapore) Pte. Ltd', 'current', NULL, NULL),
-  ('2C:0C:88', 'Silicon Labs', 'MA-L', 'SiliconLabor', NULL, '2026-10-27', '400 West Cesar Chavez Austin TX US 78701', 'IEEE+Wireshark', 'Silicon Laboratories', 'current', NULL, NULL),
-  ('94:85:80', 'Amazon', 'MA-L', 'AmazonTechno', 'Smart Home', '2026-10-27', 'P.O Box 8102  Reno NV US 89507', 'IEEE+Wireshark', 'Amazon Technologies Inc.', 'current', NULL, NULL),
   ('70:C3:BE', 'Ingram Micro Services', 'MA-L', 'IngramMicroS', NULL, '2026-10-28', '100 CHEMIN DE BAILLOT MONTAUBAN  FR 82000', 'IEEE+Wireshark', 'INGRAM MICRO SERVICES', 'current', NULL, NULL),
   ('14:5C:DA', 'OPPO', 'MA-L', 'OppoMobileTe', 'Phone', '2026-10-28', 'NO.18 HAIBIN ROAD, DONG GUAN GUANG DONG CN 523860 ', 'IEEE+Wireshark', 'GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD', 'current', NULL, NULL),
+  ('C0:80:09', 'Vantiva (Technicolor)', 'MA-L', 'VantivaUSA', 'Router', '2026-10-27', '4855 Peachtree Industrial Blvd, Suite 200 Norcross GA US 30902 ', 'IEEE+Wireshark', 'Vantiva USA LLC', 'current', NULL, NULL),
+  ('2C:0C:88', 'Silicon Labs', 'MA-L', 'SiliconLabor', NULL, '2026-10-27', '400 West Cesar Chavez Austin TX US 78701', 'IEEE+Wireshark', 'Silicon Laboratories', 'current', NULL, NULL),
+  ('94:85:80', 'Amazon', 'MA-L', 'AmazonTechno', 'Smart Home', '2026-10-27', 'P.O Box 8102  Reno NV US 89507', 'IEEE+Wireshark', 'Amazon Technologies Inc.', 'current', NULL, NULL),
   ('D4:05:11', 'TCL King Electrical Appliances(Huizhou)Co.,Ltd', 'MA-L', 'TCLKingElect', 'TV', '2026-10-29', 'B Area, 10th floor, TCL multimedia Building, TCL International E City, #1001 Zhonshanyuan road,Shenzhen guangdong China CN 518058 ', 'IEEE+Wireshark', 'TCL King Electrical Appliances(Huizhou)Co.,Ltd', 'current', NULL, NULL),
   ('1C:FC:4E', 'EFORT Intelligent Robot Co., Ltd. Copyright', 'MA-L', 'EFORTIntelli', NULL, '2026-10-28', 'No.96 East Wanchun Road,China(Anhui) Pilot Free Trade Zone Wuhu Area, Wuhu, Anhui Province, China Wuhu Anhui CN 241000 ', 'IEEE+Wireshark', 'EFORT Intelligent Robot Co., Ltd. Copyright', 'current', NULL, NULL),
-  ('24:5D:5B', 'Bouffalo Lab', 'MA-L', 'BouffaloLab', NULL, '2026-10-28', '5F, Gongxiang Space, No.100 Tuanjie Road, Nanjing, China Nanjing Jiangsu CN 211800 ', 'IEEE+Wireshark', 'Bouffalo Lab (Nanjing) Co., Ltd.', 'current', NULL, NULL),
-  ('08:F6:79', 'Huawei', 'MA-L', 'HuaweiDevice', 'Phone', '2026-11-03', 'No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 ', 'IEEE+Wireshark', 'Huawei Device Co., Ltd.', 'current', NULL, NULL),
   ('4C:64:C9', 'Huawei', 'MA-L', 'HuaweiDevice', 'Phone', '2026-11-03', 'No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 ', 'IEEE+Wireshark', 'Huawei Device Co., Ltd.', 'current', NULL, NULL),
   ('50:25:FE', 'Huawei', 'MA-L', 'HuaweiDevice', 'Phone', '2026-11-03', 'No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 ', 'IEEE+Wireshark', 'Huawei Device Co., Ltd.', 'current', NULL, NULL),
   ('70:BE:8E', 'Huawei', 'MA-L', 'HuaweiDevice', 'Phone', '2026-11-03', 'No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 ', 'IEEE+Wireshark', 'Huawei Device Co., Ltd.', 'current', NULL, NULL),
+  ('24:5D:5B', 'Bouffalo Lab', 'MA-L', 'BouffaloLab', NULL, '2026-10-28', '5F, Gongxiang Space, No.100 Tuanjie Road, Nanjing, China Nanjing Jiangsu CN 211800 ', 'IEEE+Wireshark', 'Bouffalo Lab (Nanjing) Co., Ltd.', 'current', NULL, NULL),
+  ('08:F6:79', 'Huawei', 'MA-L', 'HuaweiDevice', 'Phone', '2026-11-03', 'No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 ', 'IEEE+Wireshark', 'Huawei Device Co., Ltd.', 'current', NULL, NULL),
   ('E4:22:24', 'Lenovo / Motorola Mobility', 'MA-L', 'MotorolaMobi', 'Phone', '2026-11-05', '222 West Merchandise Mart Plaza Chicago IL US 60654', 'IEEE+Wireshark', 'Motorola Mobility LLC, a Lenovo Company', 'current', NULL, NULL),
   ('8C:A0:2C', 'Arcadyan', 'MA-L', 'Arcadyan', 'Router', '2026-11-03', 'No.8, Sec.2, Guangfu Rd. Hsinchu City Hsinchu TW 30071 ', 'IEEE+Wireshark', 'Arcadyan Corporation', 'current', NULL, NULL),
+  ('0C:33:1B', 'TydenBrooks', 'MA-L', 'TydenBrooks', NULL, '2025-07-30', '1 Stoffel Drive Tallapoosa GA US 30176', 'IEEE+Wireshark+Nmap', 'TydenBrooks', 'current', NULL, NULL),
   ('B0:0D:A8', 'Sagemcom', 'MA-L', 'SagemcomBroa', 'Router', '2026-11-11', '4 Allée des Messageries Bois-Colombes haut de seine FR 92270', 'IEEE+Wireshark', 'Sagemcom Broadband SAS', 'current', NULL, NULL),
+  ('E4:C1:D8', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2026-11-13', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
+  ('04:95:8E', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2026-11-13', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
+  ('D4:3F:38', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2026-11-13', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
   ('E4:20:0B', 'Polystack Technologies Private Limited', 'MA-L', 'PolystackTec', NULL, '2026-11-11', 'HOUSE NO. 51 P, BASEMENT, RYAN INTERNATIONAL SCHOOL, SECTOR 40, GURUGRAM, HARYANA- 122001 Gurugram HARYANA IN 122001 ', 'IEEE+Wireshark', 'Polystack Technologies Private Limited', 'current', NULL, NULL),
   ('18:21:62', 'New H3C Technologies Co., Ltd', 'MA-L', 'NewH3CTechno', 'Access Point', '2026-11-11', '466 Changhe Road, Binjiang District Hangzhou Zhejiang CN 310052 ', 'IEEE+Wireshark', 'New H3C Technologies Co., Ltd', 'current', NULL, NULL),
   ('4C:E2:0C', 'New H3C Technologies Co., Ltd', 'MA-L', 'NewH3CTechno', 'Access Point', '2026-11-11', '466 Changhe Road, Binjiang District Hangzhou Zhejiang CN 310052 ', 'IEEE+Wireshark', 'New H3C Technologies Co., Ltd', 'current', NULL, NULL),
-  ('E4:C1:D8', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2026-11-13', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
-  ('04:95:8E', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2026-11-13', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
+  ('14:F4:74', 'Network Orbiter Private Limited', 'MA-L', 'NetworkOrbit', NULL, '2026-11-13', 'C-79 4th Floor DDA Shed Okhla PH-1 New Delhi Delhi IN 110020', 'IEEE+Wireshark', 'Network Orbiter Private Limited', 'current', NULL, NULL),
   ('F0:27:6E', 'AltoBeam', 'MA-L', 'AltoBeam', NULL, '2026-11-07', 'B808, Tsinghua Tongfang Hi-Tech Plaza, Haidian Beijing Beijing CN 100083 ', 'IEEE+Wireshark', 'AltoBeam Inc.', 'current', NULL, NULL),
   ('2C:1D:BB', 'Tuya', 'MA-L', 'TuyaSmart', 'Smart Home', '2026-11-12', '160 Greentree Drive, Suite 101 Dover DE US 19904 ', 'IEEE+Wireshark', 'Tuya Smart Inc.', 'current', NULL, NULL),
-  ('0C:33:1B', 'TydenBrooks', 'MA-L', 'TydenBrooks', NULL, '2025-07-30', '1 Stoffel Drive Tallapoosa GA US 30176', 'IEEE+Wireshark+Nmap', 'TydenBrooks', 'current', NULL, NULL),
   ('0C:84:73', 'Bouffalo Lab', 'MA-L', 'BouffaloLab', NULL, '2026-11-19', '5F, Gongxiang Space, No.100 Tuanjie Road, Nanjing, China Nanjing Jiangsu CN 211800 ', 'IEEE+Wireshark', 'Bouffalo Lab (Nanjing) Co., Ltd.', 'current', NULL, NULL),
-  ('B4:41:6B', 'GX India Pvt Ltd', 'MA-L', 'GXIndia', NULL, '2026-11-14', '595, SECTOR-8, IMT MANESAR GURGAON Haryana IN 122051 ', 'IEEE+Wireshark', 'GX India Pvt Ltd', 'current', NULL, NULL),
-  ('FC:27:31', 'EM Microelectronic', 'MA-L', 'EMMicroelect', NULL, '2026-11-16', 'Rue des Sors 3 Marin-Epagnier Neuchatel CH 2074', 'IEEE+Wireshark', 'EM Microelectronic', 'current', NULL, NULL),
-  ('70:7F:7D', 'Infinix (Transsion)', 'MA-L', 'Infinixmobil', 'Phone', '2026-11-18', 'RMS 05-15, 13A/F SOUTH TOWER WORLD FINANCE CTR HARBOUR CITY 17 CANTON RD TST KLN HONG KONG HongKong HongKong HK 999077 ', 'IEEE+Wireshark', 'Infinix mobility limited', 'current', NULL, NULL),
   ('C8:4A:F0', 'Mellanox Technologies', 'MA-L', 'MellanoxTech', 'Switch', '2026-11-16', '350 Oakmead Parkway, Suite 100   Sunnyvale CA US 94085 ', 'IEEE+Wireshark', 'Mellanox Technologies, Inc.', 'current', NULL, NULL),
   ('2C:B5:09', 'Mellanox Technologies', 'MA-L', 'MellanoxTech', 'Switch', '2026-11-16', '350 Oakmead Parkway, Suite 100   Sunnyvale CA US 94085 ', 'IEEE+Wireshark', 'Mellanox Technologies, Inc.', 'current', NULL, NULL),
-  ('14:F4:74', 'Network Orbiter Private Limited', 'MA-L', 'NetworkOrbit', NULL, '2026-11-13', 'C-79 4th Floor DDA Shed Okhla PH-1 New Delhi Delhi IN 110020', 'IEEE+Wireshark', 'Network Orbiter Private Limited', 'current', NULL, NULL),
-  ('D4:3F:38', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2026-11-13', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
+  ('FC:27:31', 'EM Microelectronic', 'MA-L', 'EMMicroelect', NULL, '2026-11-16', 'Rue des Sors 3 Marin-Epagnier Neuchatel CH 2074', 'IEEE+Wireshark', 'EM Microelectronic', 'current', NULL, NULL),
+  ('90:B9:70', 'Shenzhen V-Link Technology CO., LTD.', 'MA-L', 'VLinkTechnol', NULL, '2026-11-20', 'Room 1803, BaiRuiDa Building, Bantian Sub-district, LongGang District Shenzhen GuangDong CN 518000 ', 'IEEE+Wireshark', 'Shenzhen V-Link Technology CO., LTD.', 'current', NULL, NULL),
+  ('00:FD:05', 'Silicon Labs', 'MA-L', 'SiliconLabor', NULL, '2026-11-20', '400 West Cesar Chavez Austin TX US 78701', 'IEEE+Wireshark', 'Silicon Laboratories', 'current', NULL, NULL),
   ('E0:DD:4B', 'Microsoft', 'MA-L', 'Microsoft', 'Laptop', '2026-11-16', 'One Microsoft Way REDMOND WA US 98052', 'IEEE+Wireshark', 'Microsoft Corporation', 'current', NULL, NULL),
+  ('B4:41:6B', 'GX India Pvt Ltd', 'MA-L', 'GXIndia', NULL, '2026-11-14', '595, SECTOR-8, IMT MANESAR GURGAON Haryana IN 122051 ', 'IEEE+Wireshark', 'GX India Pvt Ltd', 'current', NULL, NULL),
+  ('70:7F:7D', 'Infinix (Transsion)', 'MA-L', 'Infinixmobil', 'Phone', '2026-11-18', 'RMS 05-15, 13A/F SOUTH TOWER WORLD FINANCE CTR HARBOUR CITY 17 CANTON RD TST KLN HONG KONG HongKong HongKong HK 999077 ', 'IEEE+Wireshark', 'Infinix mobility limited', 'current', NULL, NULL),
+  ('14:BF:9A', 'HavocAI, Inc.', 'MA-L', 'HavocAI', 'Automotive', '2026-11-19', '56 Broad St. Suite 14130 Boston MA US 02109', 'IEEE+Wireshark', 'HavocAI, Inc.', 'current', NULL, NULL),
   ('C8:2F:A4', 'Lyntera Singapore Pte. Ltd.', 'MA-L', 'LynteraSinga', NULL, '2026-11-21', '135 Cecil St., #10-01 Philippine Airlines Bldg Singapore  SG 069536 ', 'IEEE+Wireshark', 'Lyntera Singapore Pte. Ltd.', 'current', NULL, NULL),
   ('E0:BC:C8', 'nFore / IVT (Bluetooth stacks)', 'MA-L', 'nForeTechnol', NULL, '2026-11-21', '9F., No. 333, Ruiguang Rd., Neihu Dist., Taipei City 114063, Taiwan (R.O.C.) Taipei  TW 114 ', 'IEEE+Wireshark', 'nFore Technology Co.,Ltd.', 'current', NULL, NULL),
   ('C4:BE:AF', 'Murata', 'MA-L', 'MurataManufa', 'Smart Home', '2026-11-24', '1-10-1, Higashikotari Nagaokakyo-shi Kyoto JP 617-8555 ', 'IEEE+Wireshark', 'Murata Manufacturing Co., Ltd.', 'current', NULL, NULL),
   ('70:3C:07', 'Dongguan Huayin Electronic Technology Co., Ltd.', 'MA-L', 'DongguanHuay', NULL, '2026-11-25', 'Room 101, No.8 Xinglong 3rd Road, Shipai Town Dongguan Guangdong CN 523000 ', 'IEEE+Wireshark', 'Dongguan Huayin Electronic Technology Co., Ltd.', 'current', NULL, NULL),
-  ('90:B9:70', 'Shenzhen V-Link Technology CO., LTD.', 'MA-L', 'VLinkTechnol', NULL, '2026-11-20', 'Room 1803, BaiRuiDa Building, Bantian Sub-district, LongGang District Shenzhen GuangDong CN 518000 ', 'IEEE+Wireshark', 'Shenzhen V-Link Technology CO., LTD.', 'current', NULL, NULL),
-  ('00:FD:05', 'Silicon Labs', 'MA-L', 'SiliconLabor', NULL, '2026-11-20', '400 West Cesar Chavez Austin TX US 78701', 'IEEE+Wireshark', 'Silicon Laboratories', 'current', NULL, NULL),
+  ('18:79:7C', 'Fujitsu, Ltd', 'MA-L', 'Fujitsu', 'Laptop', '2026-11-30', '4-1-1 Kamikodanaka, Nakahara-ku Kawasaki-shi Kanagawa JP 211-8588 ', 'IEEE+Wireshark', 'Fujitsu Limited', 'current', NULL, NULL),
+  ('34:7A:06', 'Intelbras', 'MA-L', 'Intelbras', 'Camera', '2026-11-30', 'BR 101, km 210, S/N° São José Santa Catarina BR 88104800 ', 'IEEE+Wireshark', 'Intelbras', 'current', NULL, NULL),
   ('7C:81:AA', 'Shenzhen Enrigin Technology Co., Ltd.', 'MA-L', 'EnriginTechn', NULL, '2026-11-21', ' Room 3401, Unit 1, Chengjian Yunqi Building, No. 19 Jinhua Street, Xinwei Community, Guiyuan Street, Luohu District Shenzhen Guangdong CN 518010 ', 'IEEE+Wireshark', 'Shenzhen Enrigin Technology Co. ,Ltd.', 'current', NULL, NULL),
   ('BC:90:1C', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2026-11-24', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
   ('EC:92:0E', 'Silicon Labs', 'MA-L', 'SiliconLabor', NULL, '2026-11-24', '400 West Cesar Chavez Austin TX US 78701', 'IEEE+Wireshark', 'Silicon Laboratories', 'current', NULL, NULL),
-  ('14:BF:9A', 'HavocAI, Inc.', 'MA-L', 'HavocAI', 'Automotive', '2026-11-19', '56 Broad St. Suite 14130 Boston MA US 02109', 'IEEE+Wireshark', 'HavocAI, Inc.', 'current', NULL, NULL),
+  ('E0:9C:05', 'Arista Networks', 'MA-L', 'AristaNetwor', 'Switch', '2026-11-30', '5453 Great America Parkway Santa Clara CA US 95054', 'IEEE+Wireshark', 'Arista Networks', 'current', NULL, NULL),
   ('B4:FE:40', 'Guangzhou Haoyang Electronic Co., Ltd.', 'MA-L', 'GuangzhouHao', NULL, '2026-12-01', 'No. 18, Lianyun 1st Cross Road, Shiqi Town, Panyu District Guangzhou Guangdong CN 511450 ', 'IEEE+Wireshark', 'Guangzhou Haoyang Electronic Co., Ltd.', 'current', NULL, NULL),
   ('24:0E:1F', 'Qingdao Hisense Mobile Communication Technology Co,Ltd', 'MA-L', 'QingdaoHisen', 'Phone', '2026-12-01', '218 Qianwangang Road,Huangdao District Qingdao Shandong CN 266510 ', 'IEEE+Wireshark', 'Qingdao Hisense Mobile Communication Technology Co.,Ltd', 'current', NULL, NULL),
   ('EC:87:7C', 'Huawei', 'MA-L', 'HuaweiDevice', 'Phone', '2026-12-01', 'No.2 of Xincheng Road, Songshan Lake Zone Dongguan Guangdong CN 523808 ', 'IEEE+Wireshark', 'Huawei Device Co., Ltd.', 'current', NULL, NULL),
-  ('18:79:7C', 'Fujitsu, Ltd', 'MA-L', 'Fujitsu', 'Laptop', '2026-11-30', '4-1-1 Kamikodanaka, Nakahara-ku Kawasaki-shi Kanagawa JP 211-8588 ', 'IEEE+Wireshark', 'Fujitsu Limited', 'current', NULL, NULL),
-  ('34:7A:06', 'Intelbras', 'MA-L', 'Intelbras', 'Camera', '2026-11-30', 'BR 101, km 210, S/N° São José Santa Catarina BR 88104800 ', 'IEEE+Wireshark', 'Intelbras', 'current', NULL, NULL),
   ('5C:2D:4A', 'Micro-Star INTL CO., LTD.', 'MA-L', 'MicroStarINT', 'Laptop', '2026-12-03', 'No.69, Lide St., Zhonghe Dist., New Taipei City TW 235 ', 'IEEE+Wireshark', 'Micro-Star INTL CO., LTD.', 'current', NULL, NULL),
-  ('E0:9C:05', 'Arista Networks', 'MA-L', 'AristaNetwor', 'Switch', '2026-11-30', '5453 Great America Parkway Santa Clara CA US 95054', 'IEEE+Wireshark', 'Arista Networks', 'current', NULL, NULL),
-  ('20:8D:04', 'UNIONMAN TECHNOLOGY CO.,LTD', 'MA-L', 'UnionmanTech', NULL, '2026-12-05', 'No.5,Huitai Road,Huinan High-Tech Park,Huiao Highway Huizhou Guangdong CN 516025 ', 'IEEE+Wireshark', 'UNIONMAN TECHNOLOGY CO.,LTD', 'current', NULL, NULL),
-  ('A4:39:A2', 'IoTronix Technologies Sdn. Bhd.', 'MA-L', 'IoTronixTech', NULL, '2026-12-05', 'No. 85A, Lintang Bayan Lepas 11, Bayan Lepas Industri Park, Phase IV. Bayan Lepas Penang MY 11900 ', 'IEEE+Wireshark', 'IoTronix Technologies Sdn. Bhd.', 'current', NULL, NULL),
-  ('E0:C7:1B', 'Iton Technology', 'MA-L', 'ItonTechnolo', NULL, '2026-12-08', 'Room 1302, Block A, Building 4, Tianan Cyber Park, Huangge Road,Longgang District Shenzhen Guangdong CN  518116 ', 'IEEE+Wireshark', 'Iton Technology Corp.', 'current', NULL, NULL),
+  ('7C:7A:0B', 'Synaptics, Inc.', 'MA-L', 'Synaptics', NULL, '2026-12-03', '1109 McKay Drive San Jose CA US 95131-1709', 'IEEE+Wireshark', 'Synaptics Incorporated.', 'current', NULL, NULL),
   ('54:A2:C2', 'Mellanox Technologies', 'MA-L', 'MellanoxTech', 'Switch', '2026-12-04', '350 Oakmead Parkway, Suite 100   Sunnyvale CA US 94085 ', 'IEEE+Wireshark', 'Mellanox Technologies, Inc.', 'current', NULL, NULL),
   ('00:23:60', 'SHENZHEN ZHEREN TECHNOLOGY CO., LTD.', 'MA-L', 'ZherenTechno', NULL, '2008-10-08', 'Unit 820Z3, Building A, International Chamber of Commerce Tower, No. 138 Fuhua 1st Road, Futian District Shenzhen Guangdong CN 518100 ', 'IEEE+Wireshark+Nmap', 'SHENZHEN ZHEREN TECHNOLOGY CO., LTD.', 'current', NULL, 'Lookit Technology Co., Ltd | SHENZHEN ZHEREN TECHNOLOGY CO., LTD.'),
-  ('7C:7A:0B', 'Synaptics, Inc.', 'MA-L', 'Synaptics', NULL, '2026-12-03', '1109 McKay Drive San Jose CA US 95131-1709', 'IEEE+Wireshark', 'Synaptics Incorporated.', 'current', NULL, NULL),
-  ('6C:00:1E', 'Accton Technology Corp.', 'MA-L', 'AcctonTechno', 'Switch', '2026-12-05', 'No.1, Creation Road 3, Hsinchu Science Park, Hsinchu  TW 30077 ', 'IEEE+Wireshark', 'ACCTON TECHNOLOGY CORPORATION', 'current', NULL, NULL),
   ('84:C9:76', 'Shanghai Qinyun Electronic Technology Co., Ltd.', 'MA-L', 'QinyunElectr', NULL, '2026-12-08', 'No. 699 Lvke Road, Beicai Town, Pudong New Area Shanghai Shanghai CN 201203 ', 'IEEE+Wireshark', 'Shanghai Qinyun Electronic Technology Co., Ltd.', 'current', NULL, NULL),
   ('4C:5A:40', 'CIG Shanghai', 'MA-L', 'CigShanghai', NULL, '2026-12-08', '5th Floor, Building 8 No 2388 Chenhang Road  SHANGHAI  CN 201114 ', 'IEEE+Wireshark', 'CIG SHANGHAI CO LTD', 'current', NULL, NULL),
   ('FC:DC:55', 'Espressif', 'MA-L', 'EspressifPte', 'IoT', '2026-12-08', '1 FUSIONOPOLIS VIEW#07-02ECLIPSE Singapore  SG 138577', 'IEEE+Wireshark', 'Espressif Systems (Singapore) Pte. Ltd', 'current', NULL, NULL),
   ('F0:52:4D', 'Samsung Electronics', 'MA-L', 'SamsungElect', 'Phone', '2026-12-08', '129, Samsung-ro, Youngtongl-Gu Suwon Gyeonggi-Do KR 16677 ', 'IEEE+Wireshark', 'Samsung Electronics Co.,Ltd', 'current', NULL, NULL),
-  ('AC:6F:73', 'Xiaomi', 'MA-L', 'XiaomiMobile', 'Phone', '2026-12-11', 'The Rainbow City Office Building, 68 Qinghe Middle Street Haidian District Beijing Beijing CN 100085 ', 'IEEE+Wireshark', 'Beijing Xiaomi Mobile Software Co., Ltd', 'current', NULL, NULL),
-  ('3C:EF:59', 'Xiaomi', 'MA-L', 'XiaomiMobile', 'Phone', '2026-12-11', 'The Rainbow City Office Building, 68 Qinghe Middle Street Haidian District Beijing Beijing CN 100085 ', 'IEEE+Wireshark', 'Beijing Xiaomi Mobile Software Co., Ltd', 'current', NULL, NULL),
+  ('20:8D:04', 'UNIONMAN TECHNOLOGY CO.,LTD', 'MA-L', 'UnionmanTech', NULL, '2026-12-05', 'No.5,Huitai Road,Huinan High-Tech Park,Huiao Highway Huizhou Guangdong CN 516025 ', 'IEEE+Wireshark', 'UNIONMAN TECHNOLOGY CO.,LTD', 'current', NULL, NULL),
+  ('A4:39:A2', 'IoTronix Technologies Sdn. Bhd.', 'MA-L', 'IoTronixTech', NULL, '2026-12-05', 'No. 85A, Lintang Bayan Lepas 11, Bayan Lepas Industri Park, Phase IV. Bayan Lepas Penang MY 11900 ', 'IEEE+Wireshark', 'IoTronix Technologies Sdn. Bhd.', 'current', NULL, NULL),
   ('90:A2:5D', 'Shenzhen Hailingwei Electronics Co.,Ltd', 'MA-L', 'HailingweiEl', NULL, '2026-04-17', 'Building 9, Longwangmiao Industrial Zone,Baishixia Community,Fuyong Sub-district,Bao''an District,Shenzhen City Shenzhen Guangdong CN 518100 ', 'IEEE+Wireshark', 'Shenzhen Hailingwei Electronics Co.,Ltd', 'current', NULL, NULL),
-  ('04:4B:C5', 'Welink Robotics Technology (Shenzhen) Co., Ltd.', 'MA-L', 'WelinkRoboti', NULL, '2026-12-10', 'Room 1507, Bay Area Industrial Investment Building, No. 2100, Haixiu Road, Haibin Community, Xin''an Subdistrict, Bao''an District Shenzhen City CN 518000 ', 'IEEE+Wireshark', 'Welink Robotics Technology (Shenzhen) Co., Ltd.', 'current', NULL, NULL),
+  ('E0:C7:1B', 'Iton Technology', 'MA-L', 'ItonTechnolo', NULL, '2026-12-08', 'Room 1302, Block A, Building 4, Tianan Cyber Park, Huangge Road,Longgang District Shenzhen Guangdong CN  518116 ', 'IEEE+Wireshark', 'Iton Technology Corp.', 'current', NULL, NULL),
   ('24:D9:76', 'MikroTik', 'MA-L', 'Routerboardc', 'Router', '2026-12-08', 'Mikrotikls SIA Riga Riga LV LV1009', 'IEEE+Wireshark', 'Routerboard.com', 'current', NULL, NULL),
   ('38:EE:C4', 'Google', 'MA-L', 'Google', 'Router', '2026-12-08', '1600 Amphitheatre Parkway Mountain View  US 94043', 'IEEE+Wireshark', 'Google, Inc.', 'current', NULL, NULL),
+  ('6C:00:1E', 'Accton Technology Corp.', 'MA-L', 'AcctonTechno', 'Switch', '2026-12-05', 'No.1, Creation Road 3, Hsinchu Science Park, Hsinchu  TW 30077 ', 'IEEE+Wireshark', 'ACCTON TECHNOLOGY CORPORATION', 'current', NULL, NULL),
+  ('08:A7:E9', 'Cisco', 'MA-L', 'Cisco', 'Access Point', '2026-12-08', '80 West Tasman Drive San Jose  CA US 94568', 'IEEE+Wireshark', 'Cisco Systems, Inc', 'current', NULL, NULL),
+  ('AC:6F:73', 'Xiaomi', 'MA-L', 'XiaomiMobile', 'Phone', '2026-12-11', 'The Rainbow City Office Building, 68 Qinghe Middle Street Haidian District Beijing Beijing CN 100085 ', 'IEEE+Wireshark', 'Beijing Xiaomi Mobile Software Co., Ltd', 'current', NULL, NULL),
+  ('3C:EF:59', 'Xiaomi', 'MA-L', 'XiaomiMobile', 'Phone', '2026-12-11', 'The Rainbow City Office Building, 68 Qinghe Middle Street Haidian District Beijing Beijing CN 100085 ', 'IEEE+Wireshark', 'Beijing Xiaomi Mobile Software Co., Ltd', 'current', NULL, NULL),
+  ('04:4B:C5', 'Welink Robotics Technology (Shenzhen) Co., Ltd.', 'MA-L', 'WelinkRoboti', NULL, '2026-12-10', 'Room 1507, Bay Area Industrial Investment Building, No. 2100, Haixiu Road, Haibin Community, Xin''an Subdistrict, Bao''an District Shenzhen City CN 518000 ', 'IEEE+Wireshark', 'Welink Robotics Technology (Shenzhen) Co., Ltd.', 'current', NULL, NULL),
+  ('90:15:83', 'InnoCAT Ltd.', 'MA-L', 'InnoCAT', NULL, '2026-12-15', '25 Hameyasdim Street Kfar Yehoshua  IL 3658200', 'IEEE+Wireshark', 'InnoCAT Ltd.', 'current', NULL, NULL),
+  ('44:75:4C', 'IEEE Registration Authority', 'MA-L', NULL, NULL, '2026-12-15', '445 Hoes Lane Piscataway NJ US 08554', 'IEEE', 'IEEE Registration Authority', 'current', NULL, NULL),
   ('E8:2F:C6', 'Sichuan Tianyi Comheart Telecom Co.,LTD', 'MA-L', 'SichuanTiany', NULL, '2026-12-11', 'No.198,First Section,Snow Mountain Avenue, Jinyuan Town, Dayi County Chengdu Sichuan CN 611330 ', 'IEEE+Wireshark', 'Sichuan Tianyi Comheart Telecom Co.,LTD', 'current', NULL, NULL),
   ('74:5F:12', 'WUXI FUNIDE DIGITAL CO.,LTD', 'MA-L', 'WuxiFunideDi', NULL, '2026-12-12', 'No.55 Youshen Road, Yunlin Street, Xishan District WUXI JIANGSU CN 214101 ', 'IEEE+Wireshark', 'WUXI FUNIDE DIGITAL CO.,LTD', 'current', NULL, NULL),
-  ('08:A7:E9', 'Cisco', 'MA-L', 'Cisco', 'Access Point', '2026-12-08', '80 West Tasman Drive San Jose  CA US 94568', 'IEEE+Wireshark', 'Cisco Systems, Inc', 'current', NULL, NULL),
-  ('90:15:83', 'InnoCAT Ltd.', 'MA-L', NULL, NULL, '2026-12-15', '25 Hameyasdim Street Kfar Yehoshua  IL 3658200', 'IEEE', 'InnoCAT Ltd.', 'current', NULL, NULL),
-  ('44:75:4C', 'IEEE Registration Authority', 'MA-L', NULL, NULL, '2026-12-15', '445 Hoes Lane Piscataway NJ US 08554', 'IEEE', 'IEEE Registration Authority', 'current', NULL, NULL),
-  ('38:66:76', 'E-FLOPS LLC', 'MA-L', NULL, NULL, '2026-12-16', 'ter. Highway Baltia, 26th km, house 5, building 3, unit II, office 501 Krasnogorsk Moscow region RU 143421 ', 'IEEE', 'E-FLOPS LLC', 'current', NULL, NULL),
-  ('A4:6E:17', 'Cisco', 'MA-L', NULL, 'Access Point', '2026-12-17', '80 West Tasman Drive San Jose  CA US 94568', 'IEEE', 'Cisco Systems, Inc', 'current', NULL, NULL),
   ('58:F1:02', 'BLU Products', 'MA-L', 'BLUProducts', 'Phone', '2015-04-02', 'Tower 4, Excellence Century Center Shenzhen Guangdong CN 518000 ', 'IEEE+Wireshark+Nmap', 'BLU Products Inc', 'current', NULL, 'BLU Products Inc. | BLU Products Inc'),
-  ('04:90:14', 'TR Electronic GmbH', 'MA-L', NULL, NULL, '2026-12-16', 'Eglishalde 6 Trossingen  DE 78647', 'IEEE', 'TR Electronic GmbH', 'current', NULL, NULL),
-  ('F8:84:D0', 'Dell', 'MA-L', NULL, 'Laptop', '2026-12-18', 'One Dell Way Round Rock  TX US 78682', 'IEEE', 'Dell Inc.', 'current', NULL, NULL),
-  ('28:82:6A', 'Espressif', 'MA-L', NULL, 'IoT', '2026-12-19', '1 FUSIONOPOLIS VIEW#07-02ECLIPSE Singapore  SG 138577', 'IEEE', 'Espressif Systems (Singapore) Pte. Ltd', 'current', NULL, NULL),
-  ('F4:4D:3D', 'Huawei', 'MA-L', NULL, 'Phone', '2026-12-19', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
-  ('DC:8A:43', 'EFM Networks', 'MA-L', NULL, 'Router', '2026-12-19', '6th Floor, Benposra II B/D 15, Jukjeon-ro, Giheung-gu Yongin-si Kyunggi-do KR 16897 ', 'IEEE', 'EFM Networks', 'current', NULL, NULL),
-  ('B4:27:9B', 'Xiaomi', 'MA-L', NULL, 'Phone', '2026-12-21', 'Xiaomi Campus No. 33 Xi erqi Middle RoadHaidian District Beijing Beijing CN 100085', 'IEEE', 'Beijing Xiaomi Electronics Co.,Ltd', 'current', NULL, NULL),
+  ('28:82:6A', 'Espressif', 'MA-L', 'EspressifPte', 'IoT', '2026-12-19', '1 FUSIONOPOLIS VIEW#07-02ECLIPSE Singapore  SG 138577', 'IEEE+Wireshark', 'Espressif Systems (Singapore) Pte. Ltd', 'current', NULL, NULL),
+  ('38:66:76', 'E-FLOPS LLC', 'MA-L', 'EFlops', NULL, '2026-12-16', 'ter. Highway Baltia, 26th km, house 5, building 3, unit II, office 501 Krasnogorsk Moscow region RU 143421 ', 'IEEE+Wireshark', 'E-FLOPS LLC', 'current', NULL, NULL),
+  ('DC:8A:43', 'EFM Networks', 'MA-L', 'EFMNetworks', 'Router', '2026-12-19', '6th Floor, Benposra II B/D 15, Jukjeon-ro, Giheung-gu Yongin-si Kyunggi-do KR 16897 ', 'IEEE+Wireshark', 'EFM Networks', 'current', NULL, NULL),
+  ('F4:4D:3D', 'Huawei', 'MA-L', 'HuaweiTechno', 'Phone', '2026-12-19', 'No.2 Xin Cheng Road, Room R6,Songshan Lake Technology Park Dongguan  CN 523808 ', 'IEEE+Wireshark', 'HUAWEI TECHNOLOGIES CO.,LTD', 'current', NULL, NULL),
+  ('A4:6E:17', 'Cisco', 'MA-L', 'Cisco', 'Access Point', '2026-12-17', '80 West Tasman Drive San Jose  CA US 94568', 'IEEE+Wireshark', 'Cisco Systems, Inc', 'current', NULL, NULL),
+  ('F8:84:D0', 'Dell', 'MA-L', 'Dell', 'Laptop', '2026-12-18', 'One Dell Way Round Rock  TX US 78682', 'IEEE+Wireshark', 'Dell Inc.', 'current', NULL, NULL),
+  ('04:90:14', 'TR Electronic GmbH', 'MA-L', 'TRElectronic', NULL, '2026-12-16', 'Eglishalde 6 Trossingen  DE 78647', 'IEEE+Wireshark', 'TR Electronic GmbH', 'current', NULL, NULL),
+  ('28:36:02', 'Terasys Co., Ltd.', 'MA-L', 'Terasys', NULL, '2026-12-24', 'Room 520, 521, G-Tower, 755 Taejang-ro Gimpo-si Gyeonggi-do KR 10090 ', 'IEEE+Wireshark', 'Terasys Co., Ltd.', 'current', NULL, NULL),
+  ('70:95:A7', 'Zhanwang', 'MA-L', 'Zhanwang', NULL, '2026-12-24', 'Citywlin Industrial Park, Lane 56, Boyu Road, Pudong New Area Shanghai Shanghai CN 201204 ', 'IEEE+Wireshark', 'Zhanwang', 'current', NULL, NULL),
+  ('A4:C8:92', 'Midea', 'MA-L', 'GDMideaAirCo', 'Appliance', '2026-12-25', 'Midea Global Innovation Center,Beijiao Town,Shunde Foshan Guangdong CN 528311 ', 'IEEE+Wireshark', 'GD Midea Air-Conditioning Equipment Co.,Ltd.', 'current', NULL, NULL),
+  ('14:1D:51', 'OLANIX Inc.', 'MA-L', 'OLANIX', NULL, '2026-12-25', '7F, No. 25, Sec. 1, Dunhua S. Rd., Songshan Dist. Taipei  TW 105408 ', 'IEEE+Wireshark', 'OLANIX Inc.', 'current', NULL, NULL),
+  ('34:40:86', 'Silicon Labs', 'MA-L', 'SiliconLabor', NULL, '2026-12-22', '400 West Cesar Chavez Austin TX US 78701', 'IEEE+Wireshark', 'Silicon Laboratories', 'current', NULL, NULL),
+  ('BC:28:9B', 'Vehere Technologies', 'MA-L', 'VehereTechno', NULL, '2026-12-25', '1603, PS Srijan Corporate Park, Block GP, Sector V, Salt Lake, Kolkata, West Bengal 700091  Kolkata West Bengal IN 700091 ', 'IEEE+Wireshark', 'Vehere Technologies', 'current', NULL, NULL),
+  ('B4:27:9B', 'Xiaomi', 'MA-L', 'XiaomiElectr', 'Phone', '2026-12-21', 'Xiaomi Campus No. 33 Xi erqi Middle RoadHaidian District Beijing Beijing CN 100085', 'IEEE+Wireshark', 'Beijing Xiaomi Electronics Co.,Ltd', 'current', NULL, NULL),
+  ('00:93:A2', 'Maritime Infrastructure Partners', 'MA-L', 'MaritimeInfr', NULL, '2026-12-23', '59 Maple Street Sugar Grove IL US 60554', 'IEEE+Wireshark', 'Maritime Infrastructure Partners', 'current', NULL, NULL),
+  ('50:EB:40', 'AMD', 'MA-L', 'Amd', 'Computer', '2026-12-23', '2485 Augustine Dr. Santa Clara CA US 95054', 'IEEE+Wireshark', 'AMD', 'current', NULL, NULL),
+  ('5C:38:D5', 'Prolabs', 'MA-L', NULL, NULL, '2026-12-29', '15775 Gateway Cir Tustin CA US 92780-6470', 'IEEE', 'Prolabs', 'current', NULL, NULL),
+  ('FC:D2:71', 'Viettel Manufacturing Corporation One Member Limited Liability Company', 'MA-L', NULL, 'Router', '2026-12-30', 'Truong An Hamlet, An Khanh Commune Ha Noi City  VN 10000 ', 'IEEE', 'Viettel Manufacturing Corporation - One Member Limited Liability Company', 'current', NULL, NULL),
+  ('2C:A0:2F', 'Keyek, Incorporated', 'MA-L', 'Keyek', NULL, '2018-07-29', '390, St. Kilda Road Melbourne Victoria AU 3004 ', 'IEEE+Wireshark+Nmap', 'Keyek, Incorporated', 'current', NULL, 'Veroguard Systems Pty Ltd | Keyek, Incorporated'),
+  ('D4:85:62', 'Vantiva (Technicolor)', 'MA-L', NULL, 'Router', '2026-12-31', '4855 Peachtree Industrial Blvd, Suite 200 Norcross GA US 30902 ', 'IEEE', 'Vantiva USA LLC', 'current', NULL, NULL),
+  ('D4:12:02', 'EKINOPS SAS', 'MA-L', NULL, 'Router', '2027-01-01', '3, Rue Blaise Pascal LANNION FRANCE FR 22300 ', 'IEEE', 'EKINOPS SAS', 'current', NULL, NULL),
+  ('88:6E:F4', 'AplusRF Co.,Ltd', 'MA-L', NULL, NULL, '2027-01-01', '#504 LI Center, Hogupo-ro 50, Namdong-Gu Incheon  KR 21688 ', 'IEEE', 'AplusRF Co.,Ltd', 'current', NULL, NULL),
+  ('4C:28:4C', 'Wistron Infocomm (Zhongshan) Corporation', 'MA-L', NULL, 'Laptop', '2027-01-01', 'Lots CN09 and CN10, Dong Van III Supporting Industrial Zone phase II, Tien Son Ward, Duy Ha Ward Ninh Binh Province  VN 430000 ', 'IEEE', 'Wistron Infocomm(Vietnam) CO,LTD', 'current', NULL, NULL),
   ('C8:5C:E2:7', 'SYNERGY SYSTEMS AND SOLUTIONS', 'MA-M', 'SynergyAndSo', 'Industrial', '2023-07-19', 'A1526, GREEN FIELDS COLONY Faridabad HARYANA IN 121001 ', 'IEEE+Wireshark+Nmap', 'SYNERGY SYSTEMS AND SOLUTIONS', 'current', NULL, NULL),
   ('74:1A:E0:9', 'Private (undisclosed IEEE registrant)', 'MA-M', 'Private', NULL, '2017-07-16', '', 'IEEE+Wireshark+Nmap', 'Private', 'current', NULL, NULL),
   ('C8:5C:E2:A', 'San Telequip (P) Ltd.,', 'MA-M', 'SanTelequip', NULL, '2023-07-19', '504 505 Deron Heights, Baner Road, Baner Pune Maharashtra IN 411045 ', 'IEEE+Wireshark+Nmap', 'San Telequip (P) Ltd.', 'current', NULL, NULL),
@@ -41205,7 +41266,10 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('50:A0:30:B', 'SHANGHAI ZXELINK Co.,Ltd', 'MA-M', 'ZXELINK', NULL, '2021-10-27', 'No.889 Bibo Road, Zhangjiang Hi-Tech Park Shanghai Shanghai Province CN 200000 ', 'IEEE+Wireshark+Nmap', 'SHANGHAI ZXELINK Co.,Ltd', 'current', NULL, NULL),
   ('50:A0:30:E', 'HANKOOK CTEC CO,. LTD.', 'MA-M', 'HankookCtec', NULL, '2021-11-02', '404 Hallasigmavalley, 53, Gasandigital 2-ro Geumcheongu Seoul  KR 08588 ', 'IEEE+Wireshark+Nmap', 'HANKOOK CTEC CO,. LTD.', 'current', NULL, NULL),
   ('04:EE:E8:C', 'daishin', 'MA-M', 'daishin', NULL, '2021-11-07', '9828-15 Kataokaimaizumi Shiojiri-shi Nagano-ken JP 3990711', 'IEEE+Wireshark+Nmap', 'daishin', 'current', NULL, NULL),
-  ('04:EE:E8:D', 'SHENZHEN TOPWELL TECHNOLOGY CO., LTD.', 'MA-M', 'TopwellTechn', NULL, '2021-11-07', '15/F, Building A1, Qiaode Science & Technology Park, No.7 Road, Hi-Tech Industry Park ,Guangming new district Shenzhen Guang Dong  CN 518000 ', 'IEEE+Wireshark+Nmap', 'SHENZHEN TOPWELL TECHNOLOGY CO., LTD.', 'current', NULL, NULL),
+  ('04:EE:E8:D', 'SHENZHEN TOPWELL TECHNOLOGY CO., LTD.', 'MA-M', 'TopwellTechn', NULL, '2021-11-07', '15/F, Building A1, Qiaode Science & Technology Park, No.7 Road, Hi-Tech Industry Park ,Guangming new district Shenzhen Guang Dong  CN 518000 ', 'IEEE+Wireshark+Nmap', 'SHENZHEN TOPWELL TECHNOLOGY CO., LTD.', 'current', NULL, NULL);
+
+-- Batch 83 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('94:C9:B7:1', 'C-Mer Rainsoptics Limited', 'MA-M', 'CMerRainsopt', NULL, '2021-10-23', 'Room 607, 6/F, 17W of Hong Kong Science Park, No.17 Science Park West Avenue  Shatin Hong Kong HK 000000 ', 'IEEE+Wireshark+Nmap', 'C-Mer Rainsoptics Limited', 'current', NULL, NULL),
   ('94:C9:B7:2', 'Annapurna labs', 'MA-M', 'Annapurnalab', NULL, '2021-10-21', 'Matam Scientific Industries Center,   Building 8.2 Mail box 15123 Haifa IL 3508409 ', 'IEEE+Wireshark+Nmap', 'Annapurna labs', 'current', NULL, NULL),
   ('50:A0:30:5', 'Jiangsu Jinshi Legend Technology Co.,Ltd', 'MA-M', 'JiangsuJinsh', NULL, '2021-10-27', 'North-2, floor 13, building A3, No. 8, Bailongjiang East Street, Xincheng Science Park, Jianye District, Nanjing Nanjing  CN 210005 ', 'IEEE+Wireshark+Nmap', 'Jiangsu Jinshi Legend Technology Co.,Ltd', 'current', NULL, NULL),
@@ -41266,10 +41330,7 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('C8:F5:D6:2', 'Qbic Technology Co., Ltd', 'MA-M', 'QbicTechnolo', 'TV', '2021-03-10', '26F.-12, No.99, Sec. 1, Xintai 5th Rd., Xizhi Dist., New Taipei   TW 22175 ', 'IEEE+Wireshark+Nmap', 'Qbic Technology Co., Ltd', 'current', NULL, NULL),
   ('C8:F5:D6:4', 'EVOTOR LLC', 'MA-M', 'Evotor', 'IoT', '2021-03-07', 'Timura Frunze Str., 24 Moscow  RU 119021 ', 'IEEE+Wireshark+Nmap', 'EVOTOR LLC', 'current', NULL, NULL),
   ('C8:F5:D6:1', 'Valeo', 'MA-M', 'ValeoInterio', NULL, '2021-03-07', 'North Junyi Ind. Park, Huaide Vil., Fuyong Town, Baoan Dist. Shenzhen Guangzhong CN 518103 ', 'IEEE+Wireshark+Nmap', 'Valeo Interior Controls (Shenzhen) Co.,Ltd', 'current', NULL, NULL),
-  ('C8:F5:D6:8', 'Yarward Electronics Co., Ltd.', 'MA-M', 'YarwardElect', 'Medical', '2021-03-03', '9509 Qinglongshan Street Zibo Shandong CN 255089', 'IEEE+Wireshark+Nmap', 'Yarward Electronics Co., Ltd.', 'current', NULL, NULL);
-
--- Batch 83 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('C8:F5:D6:8', 'Yarward Electronics Co., Ltd.', 'MA-M', 'YarwardElect', 'Medical', '2021-03-03', '9509 Qinglongshan Street Zibo Shandong CN 255089', 'IEEE+Wireshark+Nmap', 'Yarward Electronics Co., Ltd.', 'current', NULL, NULL),
   ('88:C9:B3:B', 'Shenzhen MMUI Co.,Ltd', 'MA-M', 'MMUI', NULL, '2021-03-02', 'Shenzhen MMUI Co.,Ltd Shenzhen Guangdong CN 518000 ', 'IEEE+Wireshark+Nmap', 'Shenzhen MMUI Co.,Ltd', 'current', NULL, NULL),
   ('88:C9:B3:7', 'Robert Bosch JuP1', 'MA-M', 'RobertBoschJ', NULL, '2021-02-26', 'Robert Bosch 1150 Juarez Chihuahua MX 32557', 'IEEE+Wireshark+Nmap', 'Robert Bosch JuP1', 'current', NULL, NULL),
   ('1C:A0:EF:1', 'Wisnu and Supak Co.,Ltd.', 'MA-M', 'WisnuandSupa', NULL, '2021-02-09', '102/111-112  Mooban  Sinpattanatanee,, Tessabansongkroh  Road.,     Ladyao,  Jatujak, Jatujak Bangkok Metropolis TH 10900 ', 'IEEE+Wireshark+Nmap', 'Wisnu and Supak Co.,Ltd.', 'current', NULL, NULL),
@@ -41708,7 +41769,10 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('7C:BA:CC:3', 'Izkare', 'MA-M', 'Izkare', NULL, '2017-04-09', 'Suite 2812, 800 MinHe Rd Hangzhou Zhejiang CN 311200 ', 'IEEE+Wireshark+Nmap', 'Izkare', 'current', NULL, NULL),
   ('7C:BA:CC:9', 'Yongguan Electronic Technology (D.G)LTD', 'MA-M', 'YongguanElec', NULL, '2017-04-16', 'xinfeng west 3RD Dongguan  CN 523041', 'IEEE+Wireshark+Nmap', 'Yongguan Electronic Technology (D.G)LTD', 'current', NULL, NULL),
   ('7C:BA:CC:A', 'Annapurna labs', 'MA-M', 'Annapurnalab', NULL, '2017-04-09', 'Matam Scientific Industries Center,   Building 8.2 Mail box 15123 Haifa IL 3508409 ', 'IEEE+Wireshark+Nmap', 'Annapurna labs', 'current', NULL, NULL),
-  ('4C:65:A8:9', 'SHENZHEN LISAIER TRONICS CO.,LTD', 'MA-M', 'LisaierTroni', 'Audio', '2017-03-26', 'No.22 xihu industrial park ,xikeng henggang Town Longgang District        shenzhen  Guang Dong   CN   518115 ', 'IEEE+Wireshark+Nmap', 'SHENZHEN LISAIER TRONICS CO.,LTD', 'current', NULL, NULL),
+  ('4C:65:A8:9', 'SHENZHEN LISAIER TRONICS CO.,LTD', 'MA-M', 'LisaierTroni', 'Audio', '2017-03-26', 'No.22 xihu industrial park ,xikeng henggang Town Longgang District        shenzhen  Guang Dong   CN   518115 ', 'IEEE+Wireshark+Nmap', 'SHENZHEN LISAIER TRONICS CO.,LTD', 'current', NULL, NULL);
+
+-- Batch 84 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('F8:8A:3C:7', 'Josh.ai', 'MA-M', 'Joshai', 'Audio', '2017-03-26', '191 University Blvd #188 Denver CO US 80206', 'IEEE+Wireshark+Nmap', 'Josh.ai', 'current', NULL, NULL),
   ('4C:65:A8:1', 'Beijing Bluehalo Internet Inc.', 'MA-M', 'BluehaloInte', NULL, '2017-03-26', '901B,Building A of Power Creative,NO.1 Shangdi East Road,Haidian District, Beijing   CN 100085 ', 'IEEE+Wireshark+Nmap', 'Beijing Bluehalo Internet Inc.', 'current', NULL, NULL),
   ('4C:65:A8:0', 'WELT Corporation', 'MA-M', 'WELT', NULL, '2017-03-26', 'Seocho, Bangbae, 481-5 Seoul  KR 06699 ', 'IEEE+Wireshark+Nmap', 'WELT Corporation', 'current', NULL, NULL),
@@ -41769,10 +41833,7 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('50:0B:91:8', 'Panasonic Enterprise Solutions Company', 'MA-M', 'PanasonicEnt', NULL, '2016-09-04', '6144 N Panasonic Way Denver CO US 80249', 'IEEE+Wireshark+Nmap', 'Panasonic Enterprise Solutions Company', 'current', NULL, NULL),
   ('50:0B:91:7', 'Shenzhen Xinfa Electronic Co.,ltd', 'MA-M', 'XinfaElectro', NULL, '2016-08-28', 'No 57, Baoli Road, Buji Town Longgang District Shenzhen, Guangdong  CN 518112 ', 'IEEE+Wireshark+Nmap', 'Shenzhen Xinfa Electronic Co.,ltd', 'current', NULL, NULL),
   ('24:4E:7B:4', 'Leshi Internet Information & Technology (Beijing) Corp.', 'MA-M', 'LeshiInterne', 'TV', '2016-08-22', 'Fl 16, Letv Building, 105 Yaojiayuan Road, Chaoyang District, Beijing,China Beijing  CN 100025 ', 'IEEE+Wireshark+Nmap', 'Leshi Internet Information & Technology (Beijing) Corp.', 'current', NULL, NULL),
-  ('24:4E:7B:E', 'WithWin Technology ShenZhen CO.,LTD', 'MA-M', 'WithWinTechn', NULL, '2016-08-22', '29F, East Tower, NanShan Digital Technology & Cultural Industry Park, ShenNan Throughfare10128# ShenZhen China CN 518000 ', 'IEEE+Wireshark+Nmap', 'WithWin Technology ShenZhen CO.,LTD', 'current', NULL, NULL);
-
--- Batch 84 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('24:4E:7B:E', 'WithWin Technology ShenZhen CO.,LTD', 'MA-M', 'WithWinTechn', NULL, '2016-08-22', '29F, East Tower, NanShan Digital Technology & Cultural Industry Park, ShenNan Throughfare10128# ShenZhen China CN 518000 ', 'IEEE+Wireshark+Nmap', 'WithWin Technology ShenZhen CO.,LTD', 'current', NULL, NULL),
   ('24:4E:7B:5', 'Jiangsu Xuanbo Electronic Technologies Co.,Ltd', 'MA-M', 'JiangsuXuanb', NULL, '2016-08-22', 'Nearby the Bus stop of Hanzi Industrial Park,Danjin Road,Hengtang Town Danyang Jiangsu CN 212300 ', 'IEEE+Wireshark+Nmap', 'Jiangsu Xuanbo Electronic Technologies Co.,Ltd', 'current', NULL, NULL),
   ('7C:CB:E2:8', 'Polarteknik Oy', 'MA-M', 'Polarteknik', 'Wearable', '2016-08-28', 'Klaavolantie 1 Huittinen  FI 32700', 'IEEE+Wireshark+Nmap', 'Polarteknik Oy', 'current', NULL, NULL),
   ('48:65:EE:4', 'Mission Microwave Technologies, Inc', 'MA-M', 'MissionMicro', 'Modem', '2016-08-14', '10012 Norwalk Blvd, Suite 150 Santa Fe Springs CA US 90670 ', 'IEEE+Wireshark+Nmap', 'Mission Microwave Technologies, Inc', 'current', NULL, NULL),
@@ -42211,7 +42272,10 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('F0:12:04:6', 'Shenzhen FENVI Technology co.,ltd', 'MA-M', 'FENVITechnol', 'Computer', '2025-04-26', '401C West Area,North Block, High-tech Industrial Park,Beier Road,Bantian Community, Bantian Street,  Longgang District,  Shenzhen GuangDong CN 518129 ', 'IEEE+Wireshark+Nmap', 'Shenzhen FENVI Technology co.,ltd', 'current', NULL, NULL),
   ('F0:12:04:1', 'MetaX', 'MA-M', 'MetaX', NULL, '2025-04-29', 'Pudong Shanghai  CN 200000', 'IEEE+Wireshark+Nmap', 'MetaX', 'current', NULL, NULL),
   ('2C:7A:F4:4', 'Kegao Intelligent Garden Technology(Guangdong) Co.,Ltd.', 'MA-M', 'KegaoIntelli', NULL, '2025-05-08', '8/F Building D,No.39, East Keji Avenue, Shishan Town Nanhai District Foshan  Guangdong  CN 528225  ', 'IEEE+Wireshark+Nmap', 'Kegao Intelligent Garden Technology(Guangdong) Co.,Ltd.', 'current', NULL, NULL),
-  ('2C:7A:F4:3', 'Shenzhen Yitoa Digital Technology Co., Ltd.', 'MA-M', 'YitoaDigital', NULL, '2025-05-08', '7th floor, Building 1, Jiancang Technology Park, Bao''an, Shenzhen, China Shenzhen GuangDong CN 518000 ', 'IEEE+Wireshark+Nmap', 'Shenzhen Yitoa Digital Technology Co., Ltd.', 'current', NULL, NULL),
+  ('2C:7A:F4:3', 'Shenzhen Yitoa Digital Technology Co., Ltd.', 'MA-M', 'YitoaDigital', NULL, '2025-05-08', '7th floor, Building 1, Jiancang Technology Park, Bao''an, Shenzhen, China Shenzhen GuangDong CN 518000 ', 'IEEE+Wireshark+Nmap', 'Shenzhen Yitoa Digital Technology Co., Ltd.', 'current', NULL, NULL);
+
+-- Batch 85 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('2C:7A:F4:6', 'ShangYu Auto Technology Co.,Ltd', 'MA-M', 'ShangYuAutoT', NULL, '2025-05-10', 'No. 69 Yuanda Road, Anting Town, Jiading District, Shanghai Shanghai Anting Town CN 201805 ', 'IEEE+Wireshark+Nmap', 'ShangYu Auto Technology Co.,Ltd', 'current', NULL, NULL),
   ('2C:7A:F4:8', 'Xi''an PESCO Electronic Technology Co., Ltd', 'MA-M', 'XianPESCOEle', NULL, '2025-05-10', 'Room 302, Building B3, Junmin Ronghe Industrial Park, No.176, Biyuan Second Road, Hi-tech Development Zone, Xi''An Shaanxi CN 710000 ', 'IEEE+Wireshark+Nmap', 'Xi''an PESCO Electronic Technology Co., Ltd', 'current', NULL, NULL),
   ('FC:A2:DF:C', 'TiGHT AV', 'MA-M', 'TiGHTAV', 'Audio', '2025-05-13', 'Uggledalsvägen 23 Billdal  SE 427 40', 'IEEE+Wireshark+Nmap', 'TiGHT AV', 'current', NULL, NULL),
@@ -42272,10 +42336,7 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('5C:5C:75:4', 'Bkeen International Corporated', 'MA-M', 'BkeenInterna', NULL, '2025-11-26', 'No.11 xingyung street chungli dist taoyuan city  Taoyuan  TW 320', 'IEEE+Wireshark+Nmap', 'Bkeen International Corporated', 'current', NULL, NULL),
   ('5C:5C:75:E', 'Deuta America', 'MA-M', 'DeutaAmerica', 'Automotive', '2025-12-03', '5547 A1A S, Suite 111 St Augustine FL US 32080 ', 'IEEE+Wireshark+Nmap', 'Deuta America', 'current', NULL, NULL),
   ('58:AD:08:8', 'Mobileye Vision Technologies LTD', 'MA-M', 'MobileyeVisi', 'Automotive', '2025-12-10', '7-9 Hacharutzim St. Petach Tiqwa Israel IL 4929909', 'IEEE+Wireshark+Nmap', 'Mobileye Vision Technologies LTD', 'current', NULL, NULL),
-  ('58:AD:08:B', 'Triton Sensors', 'MA-M', 'TritonSensor', NULL, '2025-12-09', '922 N. Third Street  Harrisburg PA US 17111', 'IEEE+Wireshark+Nmap', 'Triton Sensors', 'current', NULL, NULL);
-
--- Batch 85 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('58:AD:08:B', 'Triton Sensors', 'MA-M', 'TritonSensor', NULL, '2025-12-09', '922 N. Third Street  Harrisburg PA US 17111', 'IEEE+Wireshark+Nmap', 'Triton Sensors', 'current', NULL, NULL),
   ('B4:AB:F3:A', 'Shenzhen zhuomi SmartHome Technology Co., Ltd.', 'MA-M', 'zhuomiSmartH', NULL, '2025-12-16', 'No. 469, North Block, Zhongdian Lighting R&D Center, 010 Kexue Nan 12th Road, Gaoxinqu Community, Yuehai Street, Nanshan District, Shenzhen 深圳 shenzhen CN 518000 ', 'IEEE+Wireshark+Nmap', 'Shenzhen zhuomi SmartHome Technology Co., Ltd.', 'current', NULL, NULL),
   ('B4:AB:F3:1', 'NTR-RRL LLC', 'MA-M', 'NtrRrl', 'Access Point', '2025-12-16', 'Sushchevsky val 18 Moscow  RU 127018', 'IEEE+Wireshark+Nmap', 'NTR-RRL LLC', 'current', NULL, NULL),
   ('B4:AB:F3:D', 'Atlas Tech Inc', 'MA-M', 'AtlasTech', NULL, '2025-12-17', '201-990 Lorimer Blvd Winnipeg  Manitoba CA R3S0A1', 'IEEE+Wireshark+Nmap', 'Atlas Tech Inc', 'current', NULL, NULL),
@@ -42392,7 +42453,11 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('0C:45:C6:2', 'RADA Technologies LLC', 'MA-M', 'RADATechnolo', NULL, '2026-12-03', '20511 Seneca Meadows Parkway, Suite 100  Germantown MD US 20876 ', 'IEEE+Wireshark', 'RADA Technologies LLC', 'current', NULL, NULL),
   ('0C:45:C6:B', 'Hefei BOE Vision-electronic Technology Co.,Ltd.', 'MA-M', 'HefeiBOEVisi', NULL, '2026-11-25', 'No.2177 Dongfang RD,Xinzhan General Pilot Zone,Hefei,Anhui,230012,P.R.China Hefei Anhui CN 230012 ', 'IEEE+Wireshark', 'Hefei BOE Vision-electronic Technology Co.,Ltd.', 'current', NULL, NULL),
   ('B0:C5:93:C', 'ESAVVO INTERNATIONAL LIMITED', 'MA-M', 'EsavvoIntern', NULL, '2026-12-08', 'FLAT A, 6/F KIU YIN COMMERCIAL BUILDING NOS. 361AND 363 LOCKHART ROAD WANCHAI HONG KONG Hong Kong  HK 000000 ', 'IEEE+Wireshark', 'ESAVVO INTERNATIONAL LIMITED', 'current', NULL, NULL),
-  ('44:75:4C:3', 'Triorail Bahnfunk GmbH', 'MA-M', NULL, NULL, '2026-12-15', 'Luitpoldstr. 2a Pfaffenhofen an der Ilm  DE 85276', 'IEEE', 'Triorail Bahnfunk GmbH', 'current', NULL, NULL),
+  ('44:75:4C:3', 'Triorail Bahnfunk GmbH', 'MA-M', 'TriorailBahn', NULL, '2026-12-15', 'Luitpoldstr. 2a Pfaffenhofen an der Ilm  DE 85276', 'IEEE+Wireshark', 'Triorail Bahnfunk GmbH', 'current', NULL, NULL),
+  ('DC:39:18:3', 'astTECS Communications Private Limited', 'MA-M', 'astTECSCommu', NULL, '2026-12-22', 'No# 35, Krishna Reddy Layout,Domlur Bangalore Karnataka IN 560071 ', 'IEEE+Wireshark', 'astTECS Communications Private Limited', 'current', NULL, NULL),
+  ('DC:39:18:A', 'Versa Controls Measurement Technologies Private Limited', 'MA-M', 'VersaControl', NULL, '2026-12-22', 'Survey No. 143/1/D, Milkat No. 2450/1, Village Vadgaon,Tal- Maval Pune Maharashtra IN 412106 ', 'IEEE+Wireshark', 'Versa Controls Measurement Technologies Private Limited', 'current', NULL, NULL),
+  ('74:54:6A:5', 'Logic S.p.A.', 'MA-M', 'Logic', NULL, '2026-12-25', 'Via del Tovo 5/3 Travacò Siccomario Pavia IT 27020', 'IEEE+Wireshark', 'Logic S.r.l.', 'current', NULL, NULL),
+  ('74:54:6A:9', 'Xi''an Pinying Wujie Software Technology CO., Ltd', 'MA-M', NULL, NULL, '2026-12-30', 'Yanta District of Xi''an Zhangba East Road, Room 10101, Shijia Xingcheng Phase II Clubhouse Xi''an Shaanxi CN 710000 ', 'IEEE', 'Xi''an Pinying Wujie Software Technology CO., Ltd', 'current', NULL, NULL),
   ('B8:4C:87:3', 'Shenzhen Link-all Technology Co., Ltd', 'MA-M', 'LinkallTechn', NULL, '2023-07-15', 'Floor 5th, Block 9th, Sunny Industrial Zone, Xili Town, Nanshan District, Shenzhen, China  Shenzhen Guangdong CN 518108 ', 'IEEE+Wireshark+Nmap', 'Shenzhen Link-all Technology Co., Ltd', 'current', NULL, NULL),
   ('B8:4C:87:C', 'SOND', 'MA-M', 'Sond', NULL, '2023-07-13', '1295 Beacon St, Unit #899 Brookline  US 02446 ', 'IEEE+Wireshark+Nmap', 'SOND', 'current', NULL, NULL),
   ('B8:4C:87:B', 'Beijing Yunji Technology Co., Ltd.', 'MA-M', 'YunjiTechnol', 'IoT', '2023-07-13', 'Floor 7?Hailong Mansion?No.1 Zhongguancun Avenue,Haidian District,Beijing Beijing  CN 100080 ', 'IEEE+Wireshark+Nmap', 'Beijing Yunji Technology Co., Ltd.', 'current', NULL, NULL),
@@ -42710,7 +42775,10 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('4C:93:A6:7', '5Voxel Co., Ltd.', 'MA-M', '5Voxel', 'Camera', '2020-06-10', '6F-2, No.273, Nong-an St. Taipei City  TW 10482 ', 'IEEE+Wireshark+Nmap', '5Voxel Co., Ltd.', 'current', NULL, NULL),
   ('28:B7:7C:4', 'Annapurna labs', 'MA-M', 'Annapurnalab', NULL, '2020-06-20', 'Matam Scientific Industries Center,   Building 8.2 Mail box 15123 Haifa IL 3508409 ', 'IEEE+Wireshark+Nmap', 'Annapurna labs', 'current', NULL, NULL),
   ('4C:93:A6:6', 'Shandong Senter Electronic Co., Ltd', 'MA-M', 'ShandongSent', 'Industrial', '2020-06-13', 'No. 18 Liuyishan Road, New&High-tech area Zibo Shandong CN 255086 ', 'IEEE+Wireshark+Nmap', 'Shandong Senter Electronic Co., Ltd', 'current', NULL, NULL),
-  ('28:B7:7C:2', 'Zhuhai RongBang Electronic Technology Co., Ltd.', 'MA-M', 'ZhuhaiRongBa', NULL, '2020-06-16', 'Room 110-400(central office) , building 18, Creative Valley, 1889 Huandao East road, Hengqin New District, Zhuhai GuangDong CN 519000 ', 'IEEE+Wireshark+Nmap', 'Zhuhai RongBang Electronic Technology Co., Ltd.', 'current', NULL, NULL),
+  ('28:B7:7C:2', 'Zhuhai RongBang Electronic Technology Co., Ltd.', 'MA-M', 'ZhuhaiRongBa', NULL, '2020-06-16', 'Room 110-400(central office) , building 18, Creative Valley, 1889 Huandao East road, Hengqin New District, Zhuhai GuangDong CN 519000 ', 'IEEE+Wireshark+Nmap', 'Zhuhai RongBang Electronic Technology Co., Ltd.', 'current', NULL, NULL);
+
+-- Batch 86 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('F4:69:D5:9', 'Terminus Technology Inc.', 'MA-M', 'TerminusTech', NULL, '2020-05-29', '17F,building 2,CES west bund center,No.277 longlan road,xuhui,district Shanghai  CN 200232 ', 'IEEE+Wireshark+Nmap', 'Terminus (Shanghai) Technology Co.,Ltd.', 'current', NULL, NULL),
   ('5C:85:7E:2', 'mobilogix HongKong', 'MA-M', 'mobilogixHon', 'IoT', '2020-05-20', 'Limited Flat/RM 705A, 7/F, New East Ocean Centre No. 9 Science Museum Road Kowloon Hong Kong  CN 000000 ', 'IEEE+Wireshark+Nmap', 'mobilogix HongKong', 'current', NULL, NULL),
   ('5C:85:7E:C', 'Annapurna labs', 'MA-M', 'Annapurnalab', NULL, '2020-05-16', 'Matam Scientific Industries Center,   Building 8.2 Mail box 15123 Haifa IL 3508409 ', 'IEEE+Wireshark+Nmap', 'Annapurna labs', 'current', NULL, NULL),
@@ -42775,10 +42843,7 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('50:62:55:C', 'AED Distribution', 'MA-M', 'AEDDistribut', NULL, '2019-09-07', 'Bedrijvenpark De Veert 13/004 Willebroek  BE 2830', 'IEEE+Wireshark+Nmap', 'AED Distribution', 'current', NULL, NULL),
   ('50:62:55:5', 'Suzhou Ruixinjie Information Technology Co.,Ltd', 'MA-M', 'SuzhouRuixin', NULL, '2019-09-04', 'Room 907,No. 99 Changli Road Suzhou Jiangsu CN 215000 ', 'IEEE+Wireshark+Nmap', 'Suzhou Ruixinjie Information Technology Co.,Ltd', 'current', NULL, NULL),
   ('50:62:55:3', 'Hypertech Advance Co., LTD', 'MA-M', 'HypertechAdv', NULL, '2019-08-31', '1F., No. 9, Changchun 6th Rd., Zhongli Dist.,  Taoyuan City  TW 320 ', 'IEEE+Wireshark+Nmap', 'Hypertech Advance Co., LTD', 'current', NULL, NULL),
-  ('50:62:55:7', 'AVTECH Software, Inc.', 'MA-M', 'AVTECHSoftwa', 'Industrial', '2019-08-29', '16 Cutler Str, Cutler Mill Warren RI US 02885 ', 'IEEE+Wireshark+Nmap', 'AVTECH Software, Inc.', 'current', NULL, NULL);
-
--- Batch 86 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('50:62:55:7', 'AVTECH Software, Inc.', 'MA-M', 'AVTECHSoftwa', 'Industrial', '2019-08-29', '16 Cutler Str, Cutler Mill Warren RI US 02885 ', 'IEEE+Wireshark+Nmap', 'AVTECH Software, Inc.', 'current', NULL, NULL),
   ('44:03:77:B', 'Hangzhou Asia Infrastructure Tech. Co., Ltd.', 'MA-M', 'AsiaInfrastr', NULL, '2019-08-22', 'No.7 Xiyuan Rd, Sandun Town, Westlake District Hangzhou Zhejiang CN 310000 ', 'IEEE+Wireshark+Nmap', 'Hangzhou Asia Infrastructure Tech. Co., Ltd.', 'current', NULL, NULL),
   ('04:D1:6E:C', 'PacPort Corporation', 'MA-M', 'PacPort', NULL, '2019-08-07', 'Ginza 6-10-1, GINZA SIX 13F, Chuo-ku Tokyo Tokyo JP 1040061 ', 'IEEE+Wireshark+Nmap', 'PacPort Corporation', 'current', NULL, NULL),
   ('24:4E:7B:D', 'Church & Dwight Co., Inc.', 'MA-M', 'ChurchDwight', 'Appliance', '2016-08-22', '500 Charles Ewing Blvd Ewing NJ US 08628', 'IEEE+Wireshark+Nmap', 'Church & Dwight Co., Inc.', 'current', NULL, 'Private | Church & Dwight Co., Inc.'),
@@ -43213,7 +43278,10 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('DC:44:27:A', 'Shanghai Huahong Integrated Circuit Co.,Ltd', 'MA-M', 'HuahongInteg', NULL, '2015-10-16', 'No.39,Lane572,Bi Bo Road,Zhangjiang High-Tech Park,Shanghai Shanghai Shanghai CN 201203 ', 'IEEE+Wireshark+Nmap', 'Shanghai Huahong Integrated Circuit Co.,Ltd', 'current', NULL, NULL),
   ('DC:44:27:4', 'Nex Technologies PTY LTD', 'MA-M', 'NexTechnolog', NULL, '2015-10-16', '7 Pimpala Street Lithgow New South Wales AU 2790', 'IEEE+Wireshark+Nmap', 'Nex Technologies PTY LTD', 'current', NULL, NULL),
   ('B0:C5:CA:9', 'D&T Inc.', 'MA-M', 'D&T', NULL, '2015-10-16', 'Gajungbukro 26-121 YouSung Gu Daejeon KR 305-343', 'IEEE+Wireshark+Nmap', 'D&T Inc.', 'current', NULL, NULL),
-  ('78:C2:C0:A', 'Ombitron, Inc.', 'MA-M', 'Ombitron', NULL, '2015-10-16', '1425 Broadway Seattle Washington US 98122', 'IEEE+Wireshark+Nmap', 'Ombitron, Inc.', 'current', NULL, NULL),
+  ('78:C2:C0:A', 'Ombitron, Inc.', 'MA-M', 'Ombitron', NULL, '2015-10-16', '1425 Broadway Seattle Washington US 98122', 'IEEE+Wireshark+Nmap', 'Ombitron, Inc.', 'current', NULL, NULL);
+
+-- Batch 87 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('78:C2:C0:8', 'Beijing Coilabs technology co.,ltd', 'MA-M', 'Coilabstechn', NULL, '2015-10-16', 'The 8th floor, Zhongguancun Dream Lab Building, No.1 Haidian Street, Haidian District, Beijing City, China Beijing Beijing CN 100086 ', 'IEEE+Wireshark+Nmap', 'Beijing Coilabs technology co.,ltd', 'current', NULL, NULL),
   ('78:C2:C0:D', 'KORF Inc.', 'MA-M', 'KORF', NULL, '2015-10-16', '201, Radio Engineering Center Yuseong-gu Daejeon KR 305-510 ', 'IEEE+Wireshark+Nmap', 'KORF Inc.', 'current', NULL, NULL),
   ('78:C2:C0:7', 'Guangzhou Hongcai Stage Equipment co.,ltd', 'MA-M', 'GuangzhouHon', 'Industrial', '2015-10-16', 'no.32 Changsha Rd Shayong village Guangzhou Guangdong CN 511450', 'IEEE+Wireshark+Nmap', 'Guangzhou Hongcai Stage Equipment co.,ltd', 'current', NULL, NULL),
@@ -43278,10 +43346,7 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('BC:66:41:A', 'EBlink', 'MA-M', 'EBlink', 'Access Point', '2015-10-16', '3-5 Rue Marcel Pagnol Boussy Saint Antoine France FR 91800', 'IEEE+Wireshark+Nmap', 'EBlink', 'current', NULL, NULL),
   ('BC:66:41:8', 'Shenzhen Yaguang communication CO.,LTD', 'MA-M', 'Yaguangcommu', NULL, '2015-10-16', '7 Floor,3 building,Guangqian community ,Bagua Load Shenzhen Guangdong CN 518029 ', 'IEEE+Wireshark+Nmap', 'Shenzhen Yaguang communication CO.,LTD', 'current', NULL, NULL),
   ('E4:95:6E:7', 'NationalchipKorea', 'MA-M', 'Nationalchip', NULL, '2015-10-16', '#1109, Ace PyeongchonTower Anyang-si Gyeonggi-do KR 431-804 ', 'IEEE+Wireshark+Nmap', 'NationalchipKorea', 'current', NULL, NULL),
-  ('E4:95:6E:3', 'Shanghai DGE Co., Ltd', 'MA-M', 'DGE', NULL, '2015-10-16', 'No.6608, Beisong Road,  Shanghai CN 201611 ', 'IEEE+Wireshark+Nmap', 'Shanghai DGE Co., Ltd', 'current', NULL, NULL);
-
--- Batch 87 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('E4:95:6E:3', 'Shanghai DGE Co., Ltd', 'MA-M', 'DGE', NULL, '2015-10-16', 'No.6608, Beisong Road,  Shanghai CN 201611 ', 'IEEE+Wireshark+Nmap', 'Shanghai DGE Co., Ltd', 'current', NULL, NULL),
   ('74:E1:4A:3', 'emz-Hanauer GmbH & Co. KGaA', 'MA-M', 'emzHanauerKG', 'Appliance', '2015-10-16', 'Siemensstrasse 1 Nabburg Bavaria DE 92507', 'IEEE+Wireshark+Nmap', 'emz-Hanauer GmbH & Co. KGaA', 'current', NULL, NULL),
   ('74:E1:4A:4', 'open joint stock company YUG-SISTEMA plus', 'MA-M', 'openjointsto', NULL, '2015-10-16', 'Krasnodar  Krasnodar Region RU 350072', 'IEEE+Wireshark+Nmap', 'open joint stock company "YUG-SISTEMA plus"', 'current', NULL, NULL),
   ('E4:95:6E:E', 'Tacom Projetos Bilhetagem Inteligente ltda', 'MA-M', 'TacomProjeto', 'Industrial', '2015-10-16', '3800 Raja Gabaglia avenue Belo Horizonte Minas Gerais BR 30494310', 'IEEE+Wireshark+Nmap', 'Tacom Projetos Bilhetagem Inteligente ltda', 'current', NULL, NULL),
@@ -43680,10 +43745,15 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('0C:45:C6:5', 'Antillion Ltd', 'MA-M', 'Antillion', NULL, '2026-12-02', 'Rio House, 715 Waterside Drive, Aztec West Bristol City of Bristol GB BS32 4UD ', 'IEEE+Wireshark', 'Antillion Ltd', 'current', NULL, NULL),
   ('0C:45:C6:E', 'Depths For Safety international and investment', 'MA-M', 'DepthsForSaf', NULL, '2026-12-05', 'Unit 601 • No. 896 • Tathmeer T8 • 51 Way • Block 255 • South Al Khuwair • Bawsher • Muscat • Oman muscat  OM 111', 'IEEE+Wireshark', 'Depths For Safety international and investment', 'current', NULL, NULL),
   ('B0:C5:93:D', 'AMKmotion GmbH + Co. KG', 'MA-M', 'AMKmotion', NULL, '2026-12-07', 'Gaussstrasse 37-39 Kirchheim unter Teck Baden-Wuerttemberg DE 73230', 'IEEE+Wireshark', 'AMKmotion GmbH + Co. KG', 'current', NULL, NULL),
-  ('44:75:4C:8', 'Shenzhen RimeLynx Technology Co., Ltd.', 'MA-M', NULL, NULL, '2026-12-14', 'Room 805-C51, Qianhai Xiangbin Building, No. 18 Free Trade West Street, Nanshan Subdistrict, Qianhai Shenzhen-Hong Kong Cooperation Zone Shenzhen Guangdong CN 518054 ', 'IEEE', 'Shenzhen RimeLynx Technology Co., Ltd.', 'current', NULL, NULL),
-  ('44:75:4C:2', 'Zenali Innovative Technologies Private Limted', 'MA-M', NULL, NULL, '2026-12-16', 'BHIVE Platinum Old Airport Road Campus Indiranagar, HAL Old Airport Rd HAL 2nd Stage, Stage 2, Kodihalli Bangalore Karnataka IN 560008 ', 'IEEE', 'Zenali Innovative Technologies Private Limted', 'current', NULL, NULL),
-  ('44:75:4C:4', 'CICOR ROMANIA SRL', 'MA-M', NULL, NULL, '2026-12-18', 'Street 3 Zona Industriala Arad Vest, No. 14 Arad Arad RO 310491 ', 'IEEE', 'CICOR ROMANIA SRL', 'current', NULL, NULL),
-  ('44:75:4C:E', 'Oy Halton Group Ltd.', 'MA-M', NULL, NULL, '2026-12-19', 'Haltonintie 1-3 Kausala  FI 47400', 'IEEE', 'Oy Halton Group Ltd.', 'current', NULL, NULL),
+  ('44:75:4C:8', 'Shenzhen RimeLynx Technology Co., Ltd.', 'MA-M', 'RimeLynxTech', NULL, '2026-12-14', 'Room 805-C51, Qianhai Xiangbin Building, No. 18 Free Trade West Street, Nanshan Subdistrict, Qianhai Shenzhen-Hong Kong Cooperation Zone Shenzhen Guangdong CN 518054 ', 'IEEE+Wireshark', 'Shenzhen RimeLynx Technology Co., Ltd.', 'current', NULL, NULL),
+  ('44:75:4C:2', 'Zenali Innovative Technologies Private Limted', 'MA-M', 'ZenaliInnova', NULL, '2026-12-16', 'BHIVE Platinum Old Airport Road Campus Indiranagar, HAL Old Airport Rd HAL 2nd Stage, Stage 2, Kodihalli Bangalore Karnataka IN 560008 ', 'IEEE+Wireshark', 'Zenali Innovative Technologies Private Limted', 'current', NULL, NULL),
+  ('44:75:4C:4', 'CICOR ROMANIA SRL', 'MA-M', 'CicorRomania', NULL, '2026-12-18', 'Street 3 Zona Industriala Arad Vest, No. 14 Arad Arad RO 310491 ', 'IEEE+Wireshark', 'CICOR ROMANIA SRL', 'current', NULL, NULL),
+  ('44:75:4C:E', 'Oy Halton Group Ltd.', 'MA-M', 'OyHaltonGrou', NULL, '2026-12-19', 'Haltonintie 1-3 Kausala  FI 47400', 'IEEE+Wireshark', 'Oy Halton Group Ltd.', 'current', NULL, NULL),
+  ('DC:39:18:0', 'WUHAN ENVOVE INFORMATION TECHNOLOGY CO.,LTD', 'MA-M', 'EnvoveInform', NULL, '2026-12-22', 'Room2201,Zhaofu Building,No.717 Wuluo Road WUHAN HUBEI CN 430072 ', 'IEEE+Wireshark', 'WUHAN ENVOVE INFORMATION TECHNOLOGY CO.,LTD', 'current', NULL, NULL),
+  ('74:54:6A:7', 'Shanghai Hengnan Intelligent Technology Co., Ltd.', 'MA-M', NULL, NULL, '2026-12-29', 'Room 405, Building D, No. 666 Shengxia Road, Pudong New Area, Shanghai, China Shanghai  CN 201210 ', 'IEEE', 'Shanghai Hengnan Intelligent Technology Co., Ltd.', 'current', NULL, NULL),
+  ('74:54:6A:D', 'Wuhan Xinshu Zhilian Technology Co,. Ltd', 'MA-M', NULL, NULL, '2026-12-31', '2nd Floor, Zone D, Optics Valley Innovation Industrial Park, Yunke Town, No. 22 Gaoxin Fourth Road, Donghu High-tech Zone Wuhan Hubei CN 430205 ', 'IEEE', 'Wuhan Xinshu Zhilian Technology Co,. Ltd', 'current', NULL, NULL),
+  ('74:54:6A:B', 'RDM Industrial Electronics Inc.', 'MA-M', NULL, NULL, '2026-12-31', '850 Harmony Grove Road Nebo NC US 28761', 'IEEE', 'RDM Industrial Electronics Inc.', 'current', NULL, NULL),
+  ('74:54:6A:C', 'Bonsai Enterprises Private Limited', 'MA-M', 'BonsaiEnterp', NULL, '2026-12-25', '4th Floor, FBD One corporate tower, 402, near Badarpur Border Faridabad Haryana IN 121003 ', 'IEEE+Wireshark', 'Bonsai Enterprises Private Limited', 'current', NULL, NULL),
   ('B8:4C:87:A', 'Altronix Corporation', 'MA-M', 'Altronix', 'Industrial', '2023-07-15', '140 58th St. Bldg A, Ste 2N Brooklyn NY US 11220 ', 'IEEE+Wireshark+Nmap', 'Altronix , Corp', 'current', NULL, NULL),
   ('8C:C8:F4:7', 'TableSafe', 'MA-M', 'TableSafe', 'IoT', '2016-10-30', '12220 113th Ave NE, Suite 220 Kirkland WA US 98034 ', 'IEEE+Wireshark+Nmap', 'TableSafe', 'current', NULL, 'Private | TableSafe'),
   ('58:E8:76:0', 'Zhuhai Raysharp Technology Co.,Ltd', 'MA-M', 'ZhuhaiRaysha', 'Camera', '2016-05-07', 'No.100 of Keji Liu Rd.6, Hi-Tech Zone Zhuhai Guangdong CN  519080 ', 'IEEE+Wireshark+Nmap', 'Zhuhai Raysharp Technology Co.,Ltd', 'current', NULL, 'Private | Zhuhai Raysharp Technology Co.,Ltd'),
@@ -43711,7 +43781,10 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('58:C4:1E:2', 'Truesense Srl', 'MA-M', 'Truesense', NULL, '2023-04-25', 'Viale Lombardia 217 Monza MB IT 20900', 'IEEE+Wireshark+Nmap', 'Truesense Srl', 'current', NULL, NULL),
   ('C8:6B:BC:E', 'Waterkotte GmbH', 'MA-M', 'Waterkotte', 'Industrial', '2023-04-15', 'Gewerkenstr. 15 Herne  DE 44628', 'IEEE+Wireshark+Nmap', 'Waterkotte GmbH', 'current', NULL, NULL),
   ('C8:6B:BC:C', 'ZEUS', 'MA-M', 'Zeus', NULL, '2023-04-14', '132, Annyeongnam-ro Hwaseong Gyeonggi KR 18363 ', 'IEEE+Wireshark+Nmap', 'ZEUS', 'current', NULL, NULL),
-  ('C8:6B:BC:4', 'Liuzhou Zuo You Trade Co., Ltd.', 'MA-M', 'LiuzhouZuoYo', NULL, '2023-04-13', 'Unit 1004, Unit 4, Building 1, Tsui Yin Kai Court, 234 Tung Wan Road, Tuen Mun, new Liuzhou liuzhou guangxi CN 545001 ', 'IEEE+Wireshark+Nmap', 'Liuzhou Zuo You Trade Co., Ltd.', 'current', NULL, NULL),
+  ('C8:6B:BC:4', 'Liuzhou Zuo You Trade Co., Ltd.', 'MA-M', 'LiuzhouZuoYo', NULL, '2023-04-13', 'Unit 1004, Unit 4, Building 1, Tsui Yin Kai Court, 234 Tung Wan Road, Tuen Mun, new Liuzhou liuzhou guangxi CN 545001 ', 'IEEE+Wireshark+Nmap', 'Liuzhou Zuo You Trade Co., Ltd.', 'current', NULL, NULL);
+
+-- Batch 88 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('B0:FF:72:2', 'MVT Elektrik Sanayi ve Ticaret Limited Sirketi', 'MA-M', 'MVTElektrikS', NULL, '2023-03-31', 'Ismet Kaptan Mh. Sehit Nevres Blv. Deren Plaza Blok no 10, Interior Door:11 Izmir Konak TR 35210 ', 'IEEE+Wireshark+Nmap', 'MVT Elektrik Sanayi ve Ticaret Limited Sirketi', 'current', NULL, NULL),
   ('BC:31:98:7', 'Zhejiang Delixi Electric Appliance Co., Ltd', 'MA-M', 'ZhejiangDeli', 'Industrial', '2023-04-06', 'Delixi Hutou Industrial Park (joint-stock company), No. 155 Zhandong Road, Dianhou Village, Liushi Town, Yueqing City, Wenzhou City Wenzhou Zhejiang CN 325088 ', 'IEEE+Wireshark+Nmap', 'Zhejiang Delixi Electric Appliance Co., Ltd', 'current', NULL, NULL),
   ('BC:31:98:2', 'JSC Megapolis-telecom region', 'MA-M', 'JSCMegapolis', NULL, '2023-04-06', 'Dekabrkih sobitiy, 100 Irkutsk  RU 664007 ', 'IEEE+Wireshark+Nmap', 'JSC Megapolis-telecom region', 'current', NULL, NULL),
@@ -43781,10 +43854,7 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('70:5A:6F:1', 'BMR', 'MA-M', 'BMRsro', NULL, '2022-10-29', 'Lipovka 17 Rychnov nad Kneznou  CZ 51601', 'IEEE+Wireshark+Nmap', 'BMR s.r.o.', 'current', NULL, NULL),
   ('94:C9:B7:9', 'Titanium union(shenzhen)technology co.,ltd', 'MA-M', 'Titaniumunio', NULL, '2021-10-23', '35F, Shenzhen Bay VC&PE Bldg, No.25, Haitian 2nd Rd, Binhai  Comm, Yuehai St., Nanshan Dist, Shenzhen shenzhen guangdong CN 518000 ', 'IEEE+Wireshark+Nmap', 'Titanium union(shenzhen)technology co.,ltd', 'current', NULL, 'Private | Titanium union(shenzhen)technology co.,ltd | Private | Titanium union(shenzhen)technology co.,ltd'),
   ('70:5A:6F:3', 'Wavelab Telecom Equipment (GZ) Ltd.', 'MA-M', 'WavelabTelec', 'Access Point', '2022-11-02', 'Room 2301, Binhe 9, Guangzhou Economic and Technological Development District Guangzhou Guangdong CN 510730 ', 'IEEE+Wireshark+Nmap', 'Wavelab Telecom Equipment (GZ) Ltd.', 'current', NULL, NULL),
-  ('C4:A5:59:D', 'MINOLTA SECURITY', 'MA-M', 'MinoltaSecur', NULL, '2022-10-22', '29 Park Place Englewood NJ US 07631', 'IEEE+Wireshark+Nmap', 'MINOLTA SECURITY', 'current', NULL, NULL);
-
--- Batch 88 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('C4:A5:59:D', 'MINOLTA SECURITY', 'MA-M', 'MinoltaSecur', NULL, '2022-10-22', '29 Park Place Englewood NJ US 07631', 'IEEE+Wireshark+Nmap', 'MINOLTA SECURITY', 'current', NULL, NULL),
   ('C4:A5:59:7', 'Aviron Interactive Inc.', 'MA-M', 'AvironIntera', 'Appliance', '2022-10-22', '251 Bartley Drive. Unit 2  Toronto Ontario CA M4A 2N7', 'IEEE+Wireshark+Nmap', 'Aviron Interactive Inc.', 'current', NULL, NULL),
   ('C4:A5:59:8', 'METICS', 'MA-M', 'Metics', NULL, '2022-10-18', 'Koehorstmaat 7 Deurningen Overijssel NL 7561 BM', 'IEEE+Wireshark+Nmap', 'METICS', 'current', NULL, NULL),
   ('0C:CC:47:1', 'General Industrial Controls Pvt Ltd', 'MA-M', 'GeneralIndus', NULL, '2022-10-01', 'T107, M.I.D.C.  Pune Maharashtra IN 411026 ', 'IEEE+Wireshark+Nmap', 'General Industrial Controls Pvt Ltd', 'current', NULL, NULL),
@@ -44214,7 +44284,10 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('B0:FD:0B:5', 'Taian Yuqi Communication Technology Co., Ltd', 'MA-M', 'TaianYuqiCom', NULL, '2019-02-16', 'Building 4, Fengxiang Road, Tai''an Development Zone Tai’an Shandong CN 271000 ', 'IEEE+Wireshark+Nmap', 'Taian Yuqi Communication Technology Co., Ltd', 'current', NULL, NULL),
   ('B0:FD:0B:9', 'Eagle Acoustics Manufacturing, LLC', 'MA-M', 'EagleAcousti', 'Smart Home', '2019-02-16', '333 E IL ROUTE 83, Ste. 100 MUNDELEIN IL US 60060-4214 ', 'IEEE+Wireshark+Nmap', 'Eagle Acoustics Manufacturing, LLC', 'current', NULL, NULL),
   ('B0:FD:0B:2', 'Vista Manufacturing', 'MA-M', 'VistaManufac', 'Smart Home', '2019-02-13', '53345 Columbia Drive Elkhart IN US 46514', 'IEEE+Wireshark+Nmap', 'Vista Manufacturing', 'current', NULL, NULL),
-  ('C8:2C:2B:5', 'DALCO AG', 'MA-M', 'Dalco', 'Server', '2019-02-06', 'Industriestr. 28 Volketswil ZH CH 8604', 'IEEE+Wireshark+Nmap', 'DALCO AG', 'current', NULL, NULL),
+  ('C8:2C:2B:5', 'DALCO AG', 'MA-M', 'Dalco', 'Server', '2019-02-06', 'Industriestr. 28 Volketswil ZH CH 8604', 'IEEE+Wireshark+Nmap', 'DALCO AG', 'current', NULL, NULL);
+
+-- Batch 89 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('C8:2C:2B:3', 'RF Engineering and Energy Resource', 'MA-M', 'RFEngineerin', 'Access Point', '2019-02-05', '4460 Commercial Ave. Portage MI US 49002', 'IEEE+Wireshark+Nmap', 'RF Engineering and Energy Resource', 'current', NULL, NULL),
   ('E4:1E:0A:7', 'Tritium Pty Ltd', 'MA-M', 'Tritium', 'Smart Home', '2019-01-26', '1/31 Archimedes PL. Murarrie QLD AU  4172', 'IEEE+Wireshark+Nmap', 'Tritium Pty Ltd', 'current', NULL, NULL),
   ('E4:1E:0A:0', 'Zavod № 423', 'MA-M', 'Zavod№423', 'Industrial', '2019-01-29', '2B, Zavodskoy proezd Bogoroditsk Tula RU 301830 ', 'IEEE+Wireshark+Nmap', 'Zavod № 423', 'current', NULL, NULL),
@@ -44284,10 +44357,7 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('30:09:F9:A', 'Shenzhen Tencent Computer System Co., Ltd.', 'MA-M', 'TencentCompu', NULL, '2018-05-13', '5-10 Building High-tech Zone, Nanshan District,  Shenzhen Guangdong Province CN 518057 ', 'IEEE+Wireshark+Nmap', 'Shenzhen Tencent Computer System Co., Ltd.', 'current', NULL, NULL),
   ('84:89:EC:A', 'Newell Brands', 'MA-M', 'NewellBrands', NULL, '2018-05-20', '221 River Street Hoboken NJ US 07030', 'IEEE+Wireshark+Nmap', 'Newell Brands', 'current', NULL, NULL),
   ('84:89:EC:B', 'EPSa Elektronik & Präzisionsbau Saalfeld GmbH', 'MA-M', 'EPSaElektron', NULL, '2018-05-20', 'Remschuetzer Str. 1 Saalfeld/Saale  DE 07318', 'IEEE+Wireshark+Nmap', 'EPSa Elektronik & Präzisionsbau Saalfeld GmbH', 'current', NULL, NULL),
-  ('30:09:F9:6', 'Beijing Mydreamplus Information Technology Co., Ltd.', 'MA-M', 'MydreamplusI', NULL, '2018-05-20', 'Room 301-2, North Building, No. 11, CangJingGuan Lane, DongCheng District, Beijing Beijing CN 100005 ', 'IEEE+Wireshark+Nmap', 'Beijing Mydreamplus Information Technology Co., Ltd.', 'current', NULL, NULL);
-
--- Batch 89 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('30:09:F9:6', 'Beijing Mydreamplus Information Technology Co., Ltd.', 'MA-M', 'MydreamplusI', NULL, '2018-05-20', 'Room 301-2, North Building, No. 11, CangJingGuan Lane, DongCheng District, Beijing Beijing CN 100005 ', 'IEEE+Wireshark+Nmap', 'Beijing Mydreamplus Information Technology Co., Ltd.', 'current', NULL, NULL),
   ('30:09:F9:8', 'essence security', 'MA-M', 'essencesecur', 'Smart Home', '2018-05-20', 'Aba Even 12 st  Herzelia  IL 4672530', 'IEEE+Wireshark+Nmap', 'essence security', 'current', NULL, NULL),
   ('A0:28:33:9', 'IMESHX CORPORATION LIMITED', 'MA-M', 'Imeshx', NULL, '2018-05-27', '10A7F, ShenZhen Bay Technology Ecological Park, NanShan District, Shenzhen Guangdong CN 518000 ', 'IEEE+Wireshark+Nmap', 'IMESHX CORPORATION LIMITED', 'current', NULL, NULL),
   ('30:09:F9:5', 'VELSITEC-CLIBASE', 'MA-M', 'VelsitecClib', NULL, '2018-05-13', 'LA RATELIERE SAINT-JUST-MALMONT Haute-Loire FR 43240', 'IEEE+Wireshark+Nmap', 'VELSITEC-CLIBASE', 'current', NULL, NULL),
@@ -44717,7 +44787,10 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('78:39:2D:4', 'Annapurna labs', 'MA-M', 'Annapurnalab', NULL, '2023-11-01', 'Matam Scientific Industries Center,   Building 8.2 Mail box 15123 Haifa IL 3508409 ', 'IEEE+Wireshark+Nmap', 'Annapurna labs', 'current', NULL, NULL),
   ('78:39:2D:A', 'Edgenectar Inc.', 'MA-M', 'Edgenectar', NULL, '2023-11-01', '111 N, Market St. #300 San Jose CA US 95113 ', 'IEEE+Wireshark+Nmap', 'Edgenectar Inc.', 'current', NULL, NULL),
   ('8C:55:70:5', 'Private (undisclosed IEEE registrant)', 'MA-M', 'Private', NULL, '2023-11-04', '', 'IEEE+Wireshark+Nmap', 'Private', 'current', NULL, NULL),
-  ('8C:55:70:0', 'AST International GmbH', 'MA-M', 'ASTInternati', NULL, '2023-11-09', 'Baerental 26 Calw  DE 75365', 'IEEE+Wireshark+Nmap', 'AST International GmbH', 'current', NULL, NULL),
+  ('8C:55:70:0', 'AST International GmbH', 'MA-M', 'ASTInternati', NULL, '2023-11-09', 'Baerental 26 Calw  DE 75365', 'IEEE+Wireshark+Nmap', 'AST International GmbH', 'current', NULL, NULL);
+
+-- Batch 90 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('8C:55:70:2', 'Microvision', 'MA-M', 'Microvision', NULL, '2023-11-10', '18390 NE 68th Street Redmond WA US 98052', 'IEEE+Wireshark+Nmap', 'Microvision Inc', 'current', NULL, NULL),
   ('28:F8:C6:C', 'Annapurna labs', 'MA-M', 'Annapurnalab', NULL, '2023-11-16', 'Matam Scientific Industries Center,   Building 8.2 Mail box 15123 Haifa IL 3508409 ', 'IEEE+Wireshark+Nmap', 'Annapurna labs', 'current', NULL, NULL),
   ('E8:FF:1E:B', 'Melisono AB', 'MA-M', 'Melisono', NULL, '2023-11-28', 'Kyrkogatan 17 Lund  SE 22222', 'IEEE+Wireshark+Nmap', 'Melisono AB', 'current', NULL, NULL),
@@ -44787,10 +44860,7 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('C4:FF:84:8', 'IBM', 'MA-M', 'Ibm', NULL, '2024-07-26', '23 Airport Boul. Bromont Quebec CA J2L 1A3', 'IEEE+Wireshark+Nmap', 'IBM', 'current', NULL, NULL),
   ('EC:A7:B1:7', 'Shenzhen Lanroot Technology Co., Ltd', 'MA-M', 'LanrootTechn', NULL, '2024-08-03', 'Room 209,Bldg.1B,Software Industry Base,No.1003Keyuan Rd,Nanshan Shenzhen Guangdong CN 518000 ', 'IEEE+Wireshark+Nmap', 'Shenzhen Lanroot Technology Co., Ltd', 'current', NULL, NULL),
   ('EC:A7:B1:0', 'Nanjing Xinyun Technology Co., Ltd', 'MA-M', 'NanjingXinyu', NULL, '2024-08-02', 'Building 4-608b, No. 180 Software Avenue, Yuhua District Nanjing Jiangsu CN 210000 ', 'IEEE+Wireshark+Nmap', 'Nanjing Xinyun Technology Co., Ltd', 'current', NULL, NULL),
-  ('EC:A7:B1:4', 'Sichuan Ruiting Zhihui Technology Co., Ltd', 'MA-M', 'SichuanRuiti', NULL, '2024-07-31', '999 Tianfu Fifth Street, High tech Zone Building 1, 6th floor Chengdu  CN 610095 ', 'IEEE+Wireshark+Nmap', 'Sichuan Ruiting Zhihui Technology Co., Ltd', 'current', NULL, NULL);
-
--- Batch 90 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('EC:A7:B1:4', 'Sichuan Ruiting Zhihui Technology Co., Ltd', 'MA-M', 'SichuanRuiti', NULL, '2024-07-31', '999 Tianfu Fifth Street, High tech Zone Building 1, 6th floor Chengdu  CN 610095 ', 'IEEE+Wireshark+Nmap', 'Sichuan Ruiting Zhihui Technology Co., Ltd', 'current', NULL, NULL),
   ('C4:FF:84:3', 'Cloudhop Inc', 'MA-M', 'Cloudhop', NULL, '2024-07-27', '7 Industrial Ave Upper Saddle River NJ US 07458', 'IEEE+Wireshark+Nmap', 'Cloudhop Inc', 'current', NULL, NULL),
   ('EC:A7:B1:5', 'Chicony Electronics', 'MA-M', 'ChiconyPower', NULL, '2024-08-09', 'Room 101, No. 353, Section Liaobu, Shida Road, Liaobu Town Dongguan Guangdong CN 523000 ', 'IEEE+Wireshark+Nmap', 'CHICONY POWER TECHNOLOGY (DONGGUAN) CO,. LTD.', 'current', NULL, NULL),
   ('EC:A7:B1:A', 'Annapurna labs', 'MA-M', 'Annapurnalab', NULL, '2024-08-07', 'Matam Scientific Industries Center,   Building 8.2 Mail box 15123 Haifa IL 3508409 ', 'IEEE+Wireshark+Nmap', 'Annapurna labs', 'current', NULL, NULL),
@@ -45077,10 +45147,13 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('B0:C5:93:A', 'Suzhou Inovance Automotive Co.,Ltd', 'MA-M', 'SuzhouInovan', NULL, '2026-12-05', 'No.52, Tian''eddang Road, Yuexi, Wuzhong District, Suzhou City Suzhou Jiangsu CN 215104 ', 'IEEE+Wireshark', 'Suzhou Inovance Automotive Co.,Ltd', 'current', NULL, NULL),
   ('B0:C5:93:2', 'MB SRL', 'MA-M', 'Mb', NULL, '2026-12-08', 'Via Santa Margherita 8 Alba CN IT 12051', 'IEEE+Wireshark', 'MB SRL', 'current', NULL, NULL),
   ('B0:C5:93:E', 'HighFinesse Laser and Electronic Systems GmbH', 'MA-M', 'HighFinesseL', NULL, '2026-12-12', 'Neckarsulmer Straße 5 Tübingen  DE 72072', 'IEEE+Wireshark', 'HighFinesse Laser and Electronic Systems GmbH', 'current', NULL, NULL),
-  ('44:75:4C:1', 'Fasetto, Inc.', 'MA-M', NULL, NULL, '2026-12-16', '8175 E Evans Rd, #14365 Scottsdale AZ US 85267 ', 'IEEE', 'Fasetto, Inc', 'current', NULL, NULL),
-  ('44:75:4C:7', 'Shenzhen Simap Electronic Technology Co., Ltd.', 'MA-M', NULL, NULL, '2026-12-18', 'Pinghu Street, Longgang Dsitrict, Shenzhen Shenzhen Guangdong CN 518111 ', 'IEEE', 'Shenzhen Simap Electronic Technology Co., Ltd.', 'current', NULL, NULL),
-  ('DC:39:18:1', 'Spectrum Camera Solutions', 'MA-M', NULL, 'Camera', '2026-12-19', '8935 Almeda Genoa Rd Houston TX US 77075', 'IEEE', 'Spectrum Camera Solutions', 'current', NULL, NULL),
-  ('DC:39:18:5', 'TIKMANY TELESYSTEMS PVT LTD', 'MA-M', NULL, NULL, '2026-12-20', '8C ALIPORE ROAD, 3RD FLOOR  KOLKATA WEST BENGAL IN 700027 ', 'IEEE', 'TIKMANY TELESYSTEMS PVT LTD', 'current', NULL, NULL),
+  ('44:75:4C:1', 'Fasetto, Inc.', 'MA-M', 'Fasetto', NULL, '2026-12-16', '8175 E Evans Rd, #14365 Scottsdale AZ US 85267 ', 'IEEE+Wireshark', 'Fasetto, Inc', 'current', NULL, NULL),
+  ('44:75:4C:7', 'Shenzhen Simap Electronic Technology Co., Ltd.', 'MA-M', 'SimapElectro', NULL, '2026-12-18', 'Pinghu Street, Longgang Dsitrict, Shenzhen Shenzhen Guangdong CN 518111 ', 'IEEE+Wireshark', 'Shenzhen Simap Electronic Technology Co., Ltd.', 'current', NULL, NULL),
+  ('DC:39:18:1', 'Spectrum Camera Solutions', 'MA-M', 'SpectrumCame', 'Camera', '2026-12-19', '8935 Almeda Genoa Rd Houston TX US 77075', 'IEEE+Wireshark', 'Spectrum Camera Solutions', 'current', NULL, NULL),
+  ('DC:39:18:5', 'TIKMANY TELESYSTEMS PVT LTD', 'MA-M', 'TikmanyTeles', NULL, '2026-12-20', '8C ALIPORE ROAD, 3RD FLOOR  KOLKATA WEST BENGAL IN 700027 ', 'IEEE+Wireshark', 'TIKMANY TELESYSTEMS PVT LTD', 'current', NULL, NULL),
+  ('74:54:6A:6', 'LLP QR Systems', 'MA-M', NULL, NULL, '2026-12-30', 'Buirat Street, building 41/2 Astana  KZ 010000 ', 'IEEE', 'LLP "QR Systems"', 'current', NULL, NULL),
+  ('DC:39:18:6', 'MicroView OPTO-Electronic Co., Ltd', 'MA-M', 'MicroViewOPT', NULL, '2026-12-24', '2 F., No. 208, Jian 8th Rd., Zhonghe Dist., New Taipei City  TW 235042 ', 'IEEE+Wireshark', 'MicroView OPTO-Electronic Co., Ltd', 'current', NULL, NULL),
+  ('74:54:6A:0', 'Andrii Co.', 'MA-M', NULL, NULL, '2026-12-31', '11826 NE 167th St Bothell WA US 98011', 'IEEE', 'Andrii Co.', 'current', NULL, NULL),
   ('D0:14:11:1', 'P.B. Elettronica srl', 'MA-M', 'PBElettronic', NULL, '2020-05-05', 'Via Santorelli, 8 Grugliasco Torino IT 10095 ', 'IEEE+Wireshark+Nmap', 'P.B. Elettronica srl', 'current', NULL, 'Private | P.B. Elettronica srl'),
   ('B8:4C:87:6', 'HORIBA Precision Instruments (Beijing) Co.,Ltd', 'MA-M', 'HORIBAPrecis', 'Industrial', '2023-07-11', 'Building 1, No.3 Xixing Road, Houshayu Town, Shunyi District, Beijing, China Beijing Shunyi CN 101318 ', 'IEEE+Wireshark+Nmap', 'HORIBA Precision Instruments (Beijing) Co.,Ltd', 'current', NULL, NULL),
   ('C0:22:F1:3', 'Spectra Technologies India Private Limited', 'MA-M', 'SpectraTechn', NULL, '2023-07-06', '8/33-C, FF, SF, Kirti Nagar Industrial Area, New Delhi New Delhi Delhi IN 110015 ', 'IEEE+Wireshark+Nmap', 'Spectra Technologies India Private Limited', 'current', NULL, NULL),
@@ -45217,7 +45290,10 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('2C:69:1D:2', 'Abode Systems', 'MA-M', 'Abode', 'Smart Home', '2022-05-18', '2625 Middlefield Road Palo Alto CA US 94306', 'IEEE+Wireshark+Nmap', 'Abode Systems Inc', 'current', NULL, NULL),
   ('30:3D:51:9', 'Annapurna labs', 'MA-M', 'Annapurnalab', NULL, '2022-05-13', 'Matam Scientific Industries Center,   Building 8.2 Mail box 15123 Haifa IL 3508409 ', 'IEEE+Wireshark+Nmap', 'Annapurna labs', 'current', NULL, NULL),
   ('F4:90:CB:A', 'Fend Incorporated', 'MA-M', 'Fend', 'Router', '2020-02-12', '4600 Fairfax Dr Ste 410 Arlington VA US 22203-1553', 'IEEE+Wireshark+Nmap', 'Fend Incorporated', 'current', NULL, 'Private | Fend Incorporated'),
-  ('FC:61:79:6', 'Hangzhou LiDe Communication Co.,Ltd', 'MA-M', 'LiDeCommunic', NULL, '2022-04-27', 'No.188,DongJia Rd,Tonglu Econominc Development Zone,Hangzhou,Zhejiang, Hangzhou  CN 311500 ', 'IEEE+Wireshark+Nmap', 'Hangzhou LiDe Communication Co.,Ltd', 'current', NULL, NULL),
+  ('FC:61:79:6', 'Hangzhou LiDe Communication Co.,Ltd', 'MA-M', 'LiDeCommunic', NULL, '2022-04-27', 'No.188,DongJia Rd,Tonglu Econominc Development Zone,Hangzhou,Zhejiang, Hangzhou  CN 311500 ', 'IEEE+Wireshark+Nmap', 'Hangzhou LiDe Communication Co.,Ltd', 'current', NULL, NULL);
+
+-- Batch 91 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('FC:61:79:4', 'CHOEUNENG', 'MA-M', 'Choeuneng', NULL, '2022-04-23', '22, Ildong-ro, Sangnok-gu Ansan-si Gyeonggi-do KR 15326 ', 'IEEE+Wireshark+Nmap', 'CHOEUNENG', 'current', NULL, NULL),
   ('FC:61:79:3', 'DISH Technologies', 'MA-M', 'EchoStarMobi', 'Media Player', '2022-04-23', '25/28 NORTH WALL QUAY, DUBLIN 1, D01H104         Ireland Dublin Ireland IE D01H104 ', 'IEEE+Wireshark+Nmap', 'EchoStar Mobile', 'current', NULL, NULL),
   ('0C:7F:ED:E', 'environmental systems corporation', 'MA-M', 'environmenta', NULL, '2022-04-23', '122F Commerce Park Drive Barrie   Ontario CA L4N 8W8', 'IEEE+Wireshark+Nmap', 'environmental systems corporation', 'current', NULL, NULL),
@@ -45290,10 +45366,7 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('F4:70:0C:7', 'Changde xsound lnnovation technologies co;ltd.', 'MA-M', 'Changdexsoun', NULL, '2021-09-09', '2nd Floor, Building 6, Electroacoustic Industrial Park, Economic Development Zone, Deshan Town, Wuling District changde hunan CN 415000 ', 'IEEE+Wireshark+Nmap', 'Changde xsound lnnovation technologies co;ltd.', 'current', NULL, NULL),
   ('78:72:64:E', 'Heltec Automation', 'MA-M', 'HeltecAutoma', NULL, '2021-09-02', '64 Chenghong Rd., Longtan Industrial Park, Chenghua District Chengdu Sichuan CN 610000 ', 'IEEE+Wireshark+Nmap', 'Heltec Automation', 'current', NULL, NULL),
   ('78:72:64:5', 'CALTTA TECHNOLOGIES CO.,LTD.', 'MA-M', 'CalttaTechno', 'IoT', '2021-09-01', 'Building G2, International E-City, Nanshan District, ShenZhen Guangdong CN 518052 ', 'IEEE+Wireshark+Nmap', 'CALTTA TECHNOLOGIES CO.,LTD.', 'current', NULL, NULL),
-  ('78:72:64:1', 'Zhengzhou Reform Intelligent Device Co., Ltd', 'MA-M', 'ZhengzhouRef', NULL, '2021-08-31', 'Kangqiao Business Plaza, Chengdong Road, Zhengbian Road, Guancheng District 2122 Zhengzhou City Henan Province CN 450000 ', 'IEEE+Wireshark+Nmap', 'Zhengzhou Reform Intelligent Device Co., Ltd', 'current', NULL, NULL);
-
--- Batch 91 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('78:72:64:1', 'Zhengzhou Reform Intelligent Device Co., Ltd', 'MA-M', 'ZhengzhouRef', NULL, '2021-08-31', 'Kangqiao Business Plaza, Chengdong Road, Zhengbian Road, Guancheng District 2122 Zhengzhou City Henan Province CN 450000 ', 'IEEE+Wireshark+Nmap', 'Zhengzhou Reform Intelligent Device Co., Ltd', 'current', NULL, NULL),
   ('98:80:BB:E', 'D.Med Technical Products GmbH', 'MA-M', 'DMedTechnica', 'Medical', '2021-08-21', 'Klaus-Bungert-Str. 3 Düsseldorf  DE 40468', 'IEEE+Wireshark+Nmap', 'D.Med Technical Products GmbH', 'current', NULL, NULL),
   ('98:80:BB:1', 'GreatWall Information Co.,Ltd', 'MA-M', 'GreatWallInf', 'Computer', '2021-08-21', 'No.5,3rd EastRoad,ChangshaEconomic and TechnologicalDevelopment Zone,Hunan,Chian Changsha Hunan CN 410000 ', 'IEEE+Wireshark+Nmap', 'GreatWall Information Co.,Ltd', 'current', NULL, NULL),
   ('98:80:BB:6', 'Neusoft Reach Automotive Technology (Shenyang) Co.,Ltd', 'MA-M', 'NeusoftReach', NULL, '2021-08-19', 'No.2 Xinxiu Street, Hunnan District, Shenyang Shenyang Liaoning CN 110000 ', 'IEEE+Wireshark+Nmap', 'Neusoft Reach Automotive Technology (Shenyang) Co.,Ltd', 'current', NULL, NULL),
@@ -45720,7 +45793,10 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('9C:43:1E:C', 'SuZhou Jinruiyang Information Technology CO.,LTD', 'MA-M', 'SuZhouJinrui', NULL, '2017-10-22', 'NO.1003 Room A1 Buliding Tengfei Business Park in Suzhou Industrial Park. Suzhou Jiangsu CN 215123', 'IEEE+Wireshark+Nmap', 'SuZhou Jinruiyang Information Technology CO.,LTD', 'current', NULL, NULL),
   ('C4:FF:BC:3', 'SHENZHEN KALIF ELECTRONICS CO.,LTD', 'MA-M', 'KalifElectro', NULL, '2017-10-22', '1、2 and 3 Floor, No.114, Haochong No.2 Industry Area, Hongxing Community, Songgang, Baoan, Shenzhen  SHENZHEN GuangDong CN 518105 ', 'IEEE+Wireshark+Nmap', 'SHENZHEN KALIF ELECTRONICS CO.,LTD', 'current', NULL, NULL),
   ('28:2C:02:4', 'EFENTO T P SZYDŁOWSKI K ZARĘBA SPÓŁKA JAWNA', 'MA-M', 'EfentoTPSzyd', NULL, '2017-10-22', 'Dietla 93/6 Kraków  PL 31-031', 'IEEE+Wireshark+Nmap', 'EFENTO T P SZYDŁOWSKI K ZARĘBA SPÓŁKA JAWNA', 'current', NULL, NULL),
-  ('F8:B5:68:1', 'PT. Eyro Digital Teknologi', 'MA-M', 'PTEyroDigita', NULL, '2017-10-22', 'Jalan Amir Mahmud IX/23 Surabaya Jawa Timur ID 60294', 'IEEE+Wireshark+Nmap', 'PT. Eyro Digital Teknologi', 'current', NULL, NULL),
+  ('F8:B5:68:1', 'PT. Eyro Digital Teknologi', 'MA-M', 'PTEyroDigita', NULL, '2017-10-22', 'Jalan Amir Mahmud IX/23 Surabaya Jawa Timur ID 60294', 'IEEE+Wireshark+Nmap', 'PT. Eyro Digital Teknologi', 'current', NULL, NULL);
+
+-- Batch 92 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('28:2C:02:C', 'Epoch International Enterprises, Inc.', 'MA-M', 'EpochInterna', NULL, '2017-10-22', '10542 Calle Lee, #114 Los Alamitos CA US 90720 ', 'IEEE+Wireshark+Nmap', 'Epoch International Enterprises, Inc.', 'current', NULL, NULL),
   ('40:48:FD:3', 'RL Controls LLC.', 'MA-M', 'RLControls', NULL, '2017-09-11', '2 G Gill St Woburn MA US 01801', 'IEEE+Wireshark+Nmap', 'RL Controls LLC.', 'current', NULL, NULL),
   ('40:48:FD:4', 'Dynamic Engineering', 'MA-M', 'DynamicEngin', 'Smart Home', '2017-09-11', 'Dynamic Engineering, 150 DuBois St. Suite C Santa Cruz CA US 95060 ', 'IEEE+Wireshark+Nmap', 'Dynamic Engineering', 'current', NULL, NULL),
@@ -45793,10 +45869,7 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('98:AA:FC:2', 'Shenzhen UniStrong Science & Technology Co., Ltd', 'MA-M', 'UniStrongSci', NULL, '2016-12-25', 'B，4-4Factory,Zhengcheng Road, Fuyong Baoan District, Shenzhen  CN 518103 ', 'IEEE+Wireshark+Nmap', 'Shenzhen UniStrong Science & Technology Co., Ltd', 'current', NULL, NULL),
   ('98:AA:FC:B', 'Resonant Systems Inc.', 'MA-M', 'Resonant', NULL, '2017-01-08', 'Tsurumi chiyoda building,4-34-26,Tsurumi-tyuou,Tsurumi Yokohama-shi kanagawa-ken JP 230-0051 ', 'IEEE+Wireshark+Nmap', 'Resonant Systems Inc.', 'current', NULL, NULL),
   ('98:AA:FC:A', 'SENKO Co.,Ltd.', 'MA-M', 'SENKO', NULL, '2016-12-25', '73 Oesammiro15beon-gil  Osan-si Gyeonggi-do KR 18111', 'IEEE+Wireshark+Nmap', 'SENKO Co.,Ltd.', 'current', NULL, NULL),
-  ('08:ED:02:8', 'HANTAS CO., LTD.', 'MA-M', 'Hantas', NULL, '2017-01-08', '474 Dunchondaero, Jungwon-gu Seongnam-si Kyonggi-do KR 13229 ', 'IEEE+Wireshark+Nmap', 'HANTAS CO., LTD.', 'current', NULL, NULL);
-
--- Batch 92 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('08:ED:02:8', 'HANTAS CO., LTD.', 'MA-M', 'Hantas', NULL, '2017-01-08', '474 Dunchondaero, Jungwon-gu Seongnam-si Kyonggi-do KR 13229 ', 'IEEE+Wireshark+Nmap', 'HANTAS CO., LTD.', 'current', NULL, NULL),
   ('14:4F:D7:4', 'Red Technology Limited', 'MA-M', 'RedTechnolog', NULL, '2016-12-18', 'Room 702, 7/F., Fu Fai Commercial Centre, 27 Hillier Street, Sheung Wan Hong Kong  HK 999077 ', 'IEEE+Wireshark+Nmap', 'Red Technology Limited', 'current', NULL, NULL),
   ('14:4F:D7:3', 'Qingdao Wodatong Electronics Co., Ltd.', 'MA-M', 'QingdaoWodat', NULL, '2016-12-18', 'West of Committees, HouHaiXi Community, JiHongTan Street, Chengyang District, Qingdao Shandong CN 266111 ', 'IEEE+Wireshark+Nmap', 'Qingdao Wodatong Electronics Co., Ltd.', 'current', NULL, NULL),
   ('14:4F:D7:A', 'Unirobot Corporation', 'MA-M', 'Unirobot', 'Appliance', '2016-12-18', 'MK Hatagaya Sasazuka building 6F, Hatagaya, Shibuya-ku Tokyo Japan JP 1510072 ', 'IEEE+Wireshark+Nmap', 'Unirobot Corporation', 'current', NULL, NULL),
@@ -46223,7 +46296,10 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('DC:76:C3:2', 'IRE SOLUTION', 'MA-M', 'IreSolution', NULL, '2025-04-12', 'D1203, Hanam-Daero 947 HaNam GyeongGi KR 12982 ', 'IEEE+Wireshark+Nmap', 'IRE SOLUTION', 'current', NULL, NULL),
   ('DC:76:C3:6', 'ShangHai Zhousheng Intelligent Technology Co., Ltd', 'MA-M', 'ZhoushengInt', NULL, '2025-04-17', 'Building 1, No.5500 Yuanjiang Road Shanghai Shanghai CN 201108 ', 'IEEE+Wireshark+Nmap', 'ShangHai Zhousheng Intelligent Technology Co., Ltd', 'current', NULL, NULL),
   ('DC:76:C3:0', 'Genius Vision Digital Private Limited', 'MA-M', 'GeniusVision', NULL, '2025-04-17', 'S-39, GF JANTA MARKET, RAJOURI GARDEN,NEW DELHI - 110027 new delhi new delhi IN 110027 ', 'IEEE+Wireshark+Nmap', 'Genius Vision Digital Private Limited', 'current', NULL, NULL),
-  ('DC:76:C3:4', 'seadee', 'MA-M', 'seadee', NULL, '2025-04-16', '中国（四川）自由贸易试验区成都高新区益州大道中段1800号4栋2楼202室 成都  CN 610000', 'IEEE+Wireshark+Nmap', 'seadee', 'current', NULL, NULL),
+  ('DC:76:C3:4', 'seadee', 'MA-M', 'seadee', NULL, '2025-04-16', '中国（四川）自由贸易试验区成都高新区益州大道中段1800号4栋2楼202室 成都  CN 610000', 'IEEE+Wireshark+Nmap', 'seadee', 'current', NULL, NULL);
+
+-- Batch 93 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('F0:12:04:7', 'Autani LLC', 'MA-M', 'Autani', NULL, '2025-04-24', '7001 Columbia Gateway Drive STE 210 Columbia MD US 21046', 'IEEE+Wireshark+Nmap', 'Autani LLC', 'current', NULL, NULL),
   ('F0:12:04:3', 'APCON, Inc.', 'MA-M', 'APCON', 'Router', '2025-04-24', '9255 SW Pioneer Court Wilsonville OR US 97070', 'IEEE+Wireshark+Nmap', 'APCON, Inc.', 'current', NULL, NULL),
   ('2C:7A:F4:A', 'Risuntek Inc', 'MA-M', 'Risuntek', 'Audio', '2025-05-10', 'Jiuwei Industrial Zone,Qishi Town Donguan  CN 523500 ', 'IEEE+Wireshark+Nmap', 'Risuntek Inc', 'current', NULL, NULL),
@@ -46296,10 +46372,7 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('58:76:07:1', 'Shing Chong International Co., Ltd.', 'MA-M', 'ShingChongIn', NULL, '2025-11-19', '8 F., No. 268, Sec. 2, Zhonghua Rd., Xinzhuang Dist. New Taipei City  TW 242 ', 'IEEE+Wireshark+Nmap', 'Shing Chong International Co., Ltd.', 'current', NULL, NULL),
   ('5C:5C:75:3', 'O-cubes Shanghai Microelectronics Technology Co., Ltd', 'MA-M', 'OcubesShangh', NULL, '2025-11-25', 'NO. 294 , Taiyuan Rd shanghai  CN 200031 ', 'IEEE+Wireshark+Nmap', 'O-cubes Shanghai Microelectronics Technology Co., Ltd', 'current', NULL, NULL),
   ('58:AD:08:9', 'Wuxi Qinghexiaobei Technology Co., Ltd.', 'MA-M', 'WuxiQinghexi', NULL, '2025-12-05', '801C,Building E, Yingchuang Power, NO.1 Shangdi East Road, Haidian District, Beijing  Beijing Beijing CN 100085  ', 'IEEE+Wireshark+Nmap', 'Wuxi Qinghexiaobei Technology Co., Ltd.', 'current', NULL, NULL),
-  ('58:AD:08:C', 'Also, Inc.', 'MA-M', 'Also', 'Automotive', '2025-12-05', '630 Hansen Way Palo Alto CA US 94306', 'IEEE+Wireshark+Nmap', 'Also, Inc.', 'current', NULL, NULL);
-
--- Batch 93 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('58:AD:08:C', 'Also, Inc.', 'MA-M', 'Also', 'Automotive', '2025-12-05', '630 Hansen Way Palo Alto CA US 94306', 'IEEE+Wireshark+Nmap', 'Also, Inc.', 'current', NULL, NULL),
   ('5C:5C:75:B', 'Anhui Haima Cloud Technology Co.,Ltd', 'MA-M', 'AnhuiHaimaCl', NULL, '2025-12-02', 'Wangjiang West Road 900#  Hefei Anhui CN 230009', 'IEEE+Wireshark+Nmap', 'Anhui Haima Cloud Technology Co.,Ltd', 'current', NULL, NULL),
   ('58:AD:08:2', 'Beijing ShiYan Technology Co., Ltd', 'MA-M', 'ShiYanTechno', NULL, '2025-12-09', 'No.8 Xihuanzhong RD,BDA Beijing Beijing CN 100176 ', 'IEEE+Wireshark+Nmap', 'Beijing ShiYan Technology Co., Ltd', 'current', NULL, NULL),
   ('60:15:9F:1', 'Klaric GmbH & Co. KG', 'MA-M', 'Klaric', 'Industrial', '2025-12-19', 'Kesselstr. 17 Stuttgart  DE 70327', 'IEEE+Wireshark+Nmap', 'Klaric GmbH & Co. KG', 'current', NULL, NULL),
@@ -46424,13 +46497,20 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('B0:C5:93:1', 'NSComm Technology Limited', 'MA-M', 'NSCommTechno', NULL, '2026-12-08', 'D2106A, Building 3, ABCD Sections, Cloud Park Phase 1, Gangtou Community, Bantian Street Shenzhen Guangdong CN 518129 ', 'IEEE+Wireshark', 'NSComm Technology Limited', 'current', NULL, NULL),
   ('B0:C5:93:8', 'ShenZhen Rti-Tek co., Ltd.', 'MA-M', 'RtiTek', NULL, '2026-12-05', '802, Building A, Huizhi Research and Development Center, Xixiang Street, Baoan District, Shenzhen, China Shenzhen Guangdong CN 518102 ', 'IEEE+Wireshark', 'ShenZhen Rti-Tek co., Ltd.', 'current', NULL, NULL),
   ('B0:C5:93:9', 'FlexHome.Energy GmbH', 'MA-M', 'FlexHomeEner', NULL, '2026-12-05', 'Reiterweg 2 Altenstadt  DE 86972', 'IEEE+Wireshark', 'FlexHome.Energy GmbH', 'current', NULL, NULL),
-  ('44:75:4C:6', 'Brown Bear Technologies, LLC.', 'MA-M', NULL, NULL, '2026-12-14', 'N14W24200 Tower Pl #205 Waukesha WI US 53188', 'IEEE', 'Brown Bear Technologies, LLC.', 'current', NULL, NULL),
-  ('44:75:4C:A', 'SMOAD Networks Private Limited', 'MA-M', NULL, NULL, '2026-12-14', '8th Floor, Gee Gee Emerald Tower Sterling Rd, Seetha Nagar, Nungambakkam Chennai Tamil Nadu IN 600034 ', 'IEEE', 'SMOAD Networks Private Limited', 'current', NULL, NULL),
-  ('44:75:4C:D', 'Nanjing Jingyi Power New Energy Co.,Ltd', 'MA-M', NULL, NULL, '2026-12-14', 'Industrial Concentration Zone，Dongping Town ,Lishui District,Nanjing City Lishui  CN 211212 ', 'IEEE', 'Nanjing Jingyi Power New Energy Co.,Ltd', 'current', NULL, NULL),
-  ('DC:39:18:C', 'Yancheng Ruisuan Electronic Technology Co.,Ltd.', 'MA-M', NULL, NULL, '2026-12-19', 'Intersection of Hengli Avenue and Qinchuan Road, Yanlong Subdistrict, Yandu District, Yancheng City (Building 14, Phase II, Intelligent Terminal Entrepreneurship Park) (D) Yancheng Jiangsu CN 224000 ', 'IEEE', 'Yancheng Ruisuan Electronic Technology Co.,Ltd.', 'current', NULL, NULL),
-  ('DC:39:18:9', 'Hexing Electrical Co.,Ltd.', 'MA-M', NULL, NULL, '2026-12-19', 'No. 1418-35 Moganshan Road (Shangcheng Industrial Park), Gongshu District, Hangzhou, Zhejiang Province Hangzhou  CN 310011 ', 'IEEE', 'Hexing Electrical Co.,Ltd.', 'current', NULL, NULL),
-  ('DC:39:18:2', 'Chamsys Ltd', 'MA-M', NULL, 'Industrial', '2026-12-19', 'Unit 5Adanac Park southampton Hampshire  GB SO16 0BT', 'IEEE', 'Chamsys Ltd', 'current', NULL, NULL),
-  ('DC:39:18:4', 'DEBIX TECHNOLOGY INC', 'MA-M', NULL, NULL, '2026-12-19', '8345 Gold River Ct Las Vegas , NV  Las Vegas  US 89113 ', 'IEEE', 'DEBIX TECHNOLOGY INC', 'current', NULL, NULL),
+  ('44:75:4C:6', 'Brown Bear Technologies, LLC.', 'MA-M', 'BrownBearTec', NULL, '2026-12-14', 'N14W24200 Tower Pl #205 Waukesha WI US 53188', 'IEEE+Wireshark', 'Brown Bear Technologies, LLC.', 'current', NULL, NULL),
+  ('44:75:4C:A', 'SMOAD Networks Private Limited', 'MA-M', 'SMOADNetwork', NULL, '2026-12-14', '8th Floor, Gee Gee Emerald Tower Sterling Rd, Seetha Nagar, Nungambakkam Chennai Tamil Nadu IN 600034 ', 'IEEE+Wireshark', 'SMOAD Networks Private Limited', 'current', NULL, NULL),
+  ('44:75:4C:D', 'Nanjing Jingyi Power New Energy Co.,Ltd', 'MA-M', 'NanjingJingy', NULL, '2026-12-14', 'Industrial Concentration Zone，Dongping Town ,Lishui District,Nanjing City Lishui  CN 211212 ', 'IEEE+Wireshark', 'Nanjing Jingyi Power New Energy Co.,Ltd', 'current', NULL, NULL),
+  ('DC:39:18:C', 'Yancheng Ruisuan Electronic Technology Co.,Ltd.', 'MA-M', 'YanchengRuis', NULL, '2026-12-19', 'Intersection of Hengli Avenue and Qinchuan Road, Yanlong Subdistrict, Yandu District, Yancheng City (Building 14, Phase II, Intelligent Terminal Entrepreneurship Park) (D) Yancheng Jiangsu CN 224000 ', 'IEEE+Wireshark', 'Yancheng Ruisuan Electronic Technology Co.,Ltd.', 'current', NULL, NULL),
+  ('DC:39:18:2', 'Chamsys Ltd', 'MA-M', 'Chamsys', 'Industrial', '2026-12-19', 'Unit 5Adanac Park southampton Hampshire  GB SO16 0BT', 'IEEE+Wireshark', 'Chamsys Ltd', 'current', NULL, NULL),
+  ('DC:39:18:9', 'Hexing Electrical Co.,Ltd.', 'MA-M', 'HexingElectr', NULL, '2026-12-19', 'No. 1418-35 Moganshan Road (Shangcheng Industrial Park), Gongshu District, Hangzhou, Zhejiang Province Hangzhou  CN 310011 ', 'IEEE+Wireshark', 'Hexing Electrical Co.,Ltd.', 'current', NULL, NULL),
+  ('DC:39:18:4', 'DEBIX TECHNOLOGY INC', 'MA-M', 'DebixTechnol', NULL, '2026-12-19', '8345 Gold River Ct Las Vegas , NV  Las Vegas  US 89113 ', 'IEEE+Wireshark', 'DEBIX TECHNOLOGY INC', 'current', NULL, NULL),
+  ('DC:39:18:B', 'SHENZHEN CHUANGWEI ELECTRONIC APPLIANCE TECH CO., LTD.', 'MA-M', 'ChuangweiEle', 'TV', '2026-12-23', '6F Floor, Overseas Factory, Skyworth Technology Industrial Park, Tangtou Community, Shiyan Street, Bao''an District Shenzhen Guangdong CN 518000 ', 'IEEE+Wireshark', 'SHENZHEN CHUANGWEI ELECTRONIC APPLIANCE TECH CO., LTD.', 'current', NULL, NULL),
+  ('DC:39:18:8', 'SoulWorks LLC', 'MA-M', 'SoulWorks', NULL, '2026-12-24', '25 Walnut St New Orleans LA US 70118', 'IEEE+Wireshark', 'SoulWorks LLC', 'current', NULL, NULL),
+  ('DC:39:18:E', 'Shanghai Quality Intelligence Technology Co., Ltd.', 'MA-M', 'QualityIntel', NULL, '2026-12-25', 'Room 801-804, 8F No.700 Yunjin Rd., Xuhui District, Shanghai, China  Shanghai  CN 200000 ', 'IEEE+Wireshark', 'Shanghai Quality Intelligence Technology Co., Ltd.', 'current', NULL, NULL),
+  ('74:54:6A:2', 'Pontual.com LTDA', 'MA-M', NULL, NULL, '2026-12-29', 'Av Olavo Bilac, 139 galpao 202 Juiz de Fora Minas Gerais BR 36080-350 ', 'IEEE', 'Pontual.com LTDA', 'current', NULL, NULL),
+  ('74:54:6A:A', 'Flextroincs International (Taiwain Ltd', 'MA-M', NULL, NULL, '2026-12-29', '5F., No.6, Sec. 1, Jhongsing Rd., Wugu Dist., New Taipei City 24872,Taiwan Taipei New Taipei City TW 24872 ', 'IEEE', 'Flextroincs International (Taiwain Ltd', 'current', NULL, NULL),
+  ('74:54:6A:4', 'Inspinia Technology s.r.o.', 'MA-M', NULL, 'Smart Home', '2027-01-01', 'Paleckeho 493 Holesov  CZ 76901', 'IEEE', 'Inspinia Technology s.r.o.', 'current', NULL, NULL),
+  ('74:54:6A:8', 'Dongguan Yunjie Intelliegnt Technology Co.,Ltd.', 'MA-M', NULL, NULL, '2027-01-01', 'Room 1103, Building 4, No. 88, Qingxi Section, Qingzhang Road, Qingxi Town Dongguan Guangdong CN 523660 ', 'IEEE', 'Dongguan Yunjie Intelliegnt Technology Co.,Ltd.', 'current', NULL, NULL),
   ('C8:5C:E2:0', 'Fela Management AG', 'MA-M', 'FelaManageme', NULL, '2023-07-20', 'Basadingerstrasse 18 Diessenhofen  CH 8253', 'IEEE+Wireshark+Nmap', 'Fela Management AG', 'current', NULL, NULL),
   ('B8:4C:87:E', 'Private (undisclosed IEEE registrant)', 'MA-M', 'Private', NULL, '2023-07-20', '', 'IEEE+Wireshark+Nmap', 'Private', 'current', NULL, NULL),
   ('B8:4C:87:1', 'em-trak', 'MA-M', 'emtrak', 'Automotive', '2023-07-07', 'wireless house, westfield industrial estate Midsomer Norton Bath Somerset GB BA3 4BS ', 'IEEE+Wireshark+Nmap', 'em-trak', 'current', NULL, NULL),
@@ -46719,7 +46799,10 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('0C:5C:B5:A', 'Zhengzhou coal machinery hydraulic electric control Co.,Ltd', 'MA-M', 'Zhengzhoucoa', 'Industrial', '2021-01-29', '167 Jingkai 9th Street, Zhengzhou Economic Development Zone Zhengzhou  CN 45000 ', 'IEEE+Wireshark+Nmap', 'Zhengzhou coal machinery hydraulic electric control Co.,Ltd', 'current', NULL, NULL),
   ('1C:A0:EF:B', 'BMK professional electronics GmbH', 'MA-M', 'BMKprofessio', NULL, '2021-02-04', 'Werner-von-Siemens-Straße 6 Augsburg   DE 86159', 'IEEE+Wireshark+Nmap', 'BMK professional electronics GmbH', 'current', NULL, NULL),
   ('1C:A0:EF:9', 'Atlas Aerospace', 'MA-M', 'AtlasAerospa', 'IoT', '2021-02-04', 'Ulbrokas 19a Riga Riga LV LV-1021', 'IEEE+Wireshark+Nmap', 'Atlas Aerospace', 'current', NULL, NULL),
-  ('1C:A0:EF:A', 'Henrich Electronics Corporation', 'MA-M', 'HenrichElect', 'Industrial', '2021-02-05', '225 Deming Place Westmont  US 60559', 'IEEE+Wireshark+Nmap', 'Henrich Electronics Corporation', 'current', NULL, NULL),
+  ('1C:A0:EF:A', 'Henrich Electronics Corporation', 'MA-M', 'HenrichElect', 'Industrial', '2021-02-05', '225 Deming Place Westmont  US 60559', 'IEEE+Wireshark+Nmap', 'Henrich Electronics Corporation', 'current', NULL, NULL);
+
+-- Batch 94 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('60:15:92:8', 'Yangzhou Wanfang Electronic Technology,CO .,Ltd.', 'MA-M', 'YangzhouWanf', NULL, '2021-01-15', 'No.96 Anlin Road,Guangling District Yangzhou City Jiangsu Province CN 225000 ', 'IEEE+Wireshark+Nmap', 'Yangzhou Wanfang Electronic Technology,CO .,Ltd.', 'current', NULL, NULL),
   ('A4:53:EE:6', 'Shenzhen Xunqi Interconnet Technology Co., Ltd', 'MA-M', 'XunqiInterco', NULL, '2020-10-25', '26G, block B, Haiwang building, Chuangye Road, Nanshan District, Shenzhen Guangdong CN 518000 ', 'IEEE+Wireshark+Nmap', 'Shenzhen Xunqi Interconnet Technology Co., Ltd', 'current', NULL, 'Aura Home, Inc. | Shenzhen Xunqi Interconnet Technology Co., Ltd'),
   ('60:15:92:6', 'BEIJING KUANGSHI TECHNOLOGY CO., LTD', 'MA-M', 'KuangshiTech', 'Camera', '2021-01-17', 'Room 1018,10th Floor, No.1 Zhongguancun Street, Haidian District,  Beijing Beijing CN 100086 ', 'IEEE+Wireshark+Nmap', 'BEIJING KUANGSHI TECHNOLOGY CO., LTD', 'current', NULL, NULL),
@@ -46799,10 +46882,7 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('5C:85:7E:E', 'Guoyi Liangzi (Hefei) Technology Co., Ltd(CIQTEK)', 'MA-M', 'GuoyiLiangzi', 'Industrial', '2020-05-28', '1-4th Floor, Building No.E2, Chuangxin Industrial Park, No.2800, Chuangxin Road Gaoxin District Hefei  Anhui CN Hefei  ', 'IEEE+Wireshark+Nmap', 'Guoyi Liangzi (Hefei) Technology Co., Ltd(CIQTEK)', 'current', NULL, NULL),
   ('F4:69:D5:D', 'Nantong ZYDZ Electronic.,Co.Ltd', 'MA-M', 'NantongZYDZE', NULL, '2020-05-28', '# F, High-Tech business Incubator, No.86 East Waihuan Road, Nantong Jiangsu CN 226300 ', 'IEEE+Wireshark+Nmap', 'Nantong ZYDZ Electronic.,Co.Ltd', 'current', NULL, NULL),
   ('F4:69:D5:4', 'Stype CS d.o.o.', 'MA-M', 'StypeCSdoo', 'Camera', '2020-06-05', 'Velikopoljska 32 Zagreb  HR 10010', 'IEEE+Wireshark+Nmap', 'Stype CS d.o.o.', 'current', NULL, NULL),
-  ('D0:14:11:D', 'Guangdong Shiqi Manufacture Co., Ltd.', 'MA-M', 'ShiqiManufac', NULL, '2020-05-15', 'No. D10~11, Lunjiao intensive industrial Zone,  Licun  Village committee, Lunjiao street office, Shunde District Foshan Guangdong CN 528300 ', 'IEEE+Wireshark+Nmap', 'Guangdong Shiqi Manufacture Co., Ltd.', 'current', NULL, NULL);
-
--- Batch 94 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('D0:14:11:D', 'Guangdong Shiqi Manufacture Co., Ltd.', 'MA-M', 'ShiqiManufac', NULL, '2020-05-15', 'No. D10~11, Lunjiao intensive industrial Zone,  Licun  Village committee, Lunjiao street office, Shunde District Foshan Guangdong CN 528300 ', 'IEEE+Wireshark+Nmap', 'Guangdong Shiqi Manufacture Co., Ltd.', 'current', NULL, NULL),
   ('D0:14:11:6', 'Ahnnet', 'MA-M', 'Ahnnet', NULL, '2020-05-13', 'B-313, Samhwan HIPEX, 230, Pangyoyeok-ro, Bundang-gu Seongnam-si Gyeonggi-do KR 13493 ', 'IEEE+Wireshark+Nmap', 'Ahnnet', 'current', NULL, NULL),
   ('5C:85:7E:9', 'Express LUCK Industrial Ltd.', 'MA-M', 'ExpressLUCKI', NULL, '2020-05-22', 'No. 88, Baotongnan Road, Xikeng, Yuanshan Street, Longgang District Shenzhen Guangdong CN 518100 ', 'IEEE+Wireshark+Nmap', 'Express LUCK Industrial Ltd.', 'current', NULL, NULL),
   ('1C:88:79:1', 'ANDRA Sp. z o. o.', 'MA-M', 'ANDRASpzoo', NULL, '2015-10-31', 'Pryzmaty 6/8 Warszawa  PL 02-226', 'IEEE+Wireshark+Nmap', 'ANDRA Sp. z o. o.', 'current', NULL, 'ANDRA Sp. z o.o. | ANDRA Sp. z o. o.'),
@@ -47222,7 +47302,10 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('70:F8:E7:4', 'CLIP Inc.', 'MA-M', 'CLIP', NULL, '2016-06-05', '4－5－18,Hommachi,Chuo-ku Osaka-city Osaka-fu JP 541-0053 ', 'IEEE+Wireshark+Nmap', 'CLIP Inc.', 'current', NULL, NULL),
   ('70:F8:E7:D', 'System-on-Chip Engineering S.L.', 'MA-M', 'SystemonChip', 'Industrial', '2016-06-12', 'Jose María Escuza 23 Entreplanta Dcha D Bilbao Bizkaia ES ES48013', 'IEEE+Wireshark+Nmap', 'System-on-Chip engineering', 'current', NULL, NULL),
   ('70:F8:E7:7', 'NST Technology Limited Co.,Ltd.', 'MA-M', 'NSTTechnolog', NULL, '2016-06-05', '1F,ABuilding,Juxie Zuo,No.18 Zhenze Road,  wuxi Jiangsu CN 214073 ', 'IEEE+Wireshark+Nmap', 'NST Technology Limited Co.,Ltd.', 'current', NULL, NULL),
-  ('C4:FF:BC:7', 'Critical Link LLC', 'MA-M', 'CriticalLink', NULL, '2017-10-29', '6712 Brooklawn  Parkway Syracuse null US 13211', 'IEEE+Wireshark+Nmap', 'Critical Link', 'current', NULL, NULL),
+  ('C4:FF:BC:7', 'Critical Link LLC', 'MA-M', 'CriticalLink', NULL, '2017-10-29', '6712 Brooklawn  Parkway Syracuse null US 13211', 'IEEE+Wireshark+Nmap', 'Critical Link', 'current', NULL, NULL);
+
+-- Batch 95 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('84:E0:F4:4', 'PetroInTrade', 'MA-M', 'PetroInTrade', NULL, '2016-05-29', 'Engelsa 71 Saint-Peterburg  RU 194214', 'IEEE+Wireshark+Nmap', 'PetroInTrade', 'current', NULL, NULL),
   ('84:E0:F4:D', 'Logos01 Srl', 'MA-M', 'Logos01', NULL, '2016-05-29', 'Via Pertini 23 Marmirolo MN IT 46045', 'IEEE+Wireshark+Nmap', 'Logos01 Srl', 'current', NULL, NULL),
   ('C0:D3:91:0', 'Fuzhou Jinshi Technology Co.,Ltd.', 'MA-M', 'FuzhouJinshi', NULL, '2016-05-22', 'Block A, Building 39#，District D, Software Park Fuzhou Fujian Province CN 350003 ', 'IEEE+Wireshark+Nmap', 'Fuzhou Jinshi Technology Co.,Ltd.', 'current', NULL, NULL),
@@ -47302,10 +47385,7 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('1C:21:D1:6', 'Wuhan TieChi Detection Technology Co., Ltd.', 'MA-M', 'TieChiDetect', NULL, '2015-10-16', 'Hongshan District Luo Yu RoadBainaohui room 1513 Wuhan Hubei CN 430000', 'IEEE+Wireshark+Nmap', 'Wuhan TieChi Detection Technology Co., Ltd.', 'current', NULL, NULL),
   ('1C:21:D1:7', 'Soundtrack Your Brand Sweden AB', 'MA-M', 'SoundtrackYo', NULL, '2015-10-16', 'Birger Jarlsgatan 43 Stockholm  SE 11145', 'IEEE+Wireshark+Nmap', 'Soundtrack Your Brand Sweden AB', 'current', NULL, NULL),
   ('C8:8E:D1:7', 'Ube, Inc. (dba Plum)', 'MA-M', 'Ube', 'Smart Home', '2015-10-16', '9800 N. Lamar Blvd., STE 310 Austin TX US 78753-4160 ', 'IEEE+Wireshark+Nmap', 'Ube, Inc. (dba Plum)', 'current', NULL, NULL),
-  ('DC:44:27:E', 'VerifEye Technologies', 'MA-M', 'VerifEyeTech', 'Camera', '2015-10-16', '2-151 Whitehall Dr. Markham ON CA L3R9T1', 'IEEE+Wireshark+Nmap', 'VerifEye Technologies', 'current', NULL, NULL);
-
--- Batch 95 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('DC:44:27:E', 'VerifEye Technologies', 'MA-M', 'VerifEyeTech', 'Camera', '2015-10-16', '2-151 Whitehall Dr. Markham ON CA L3R9T1', 'IEEE+Wireshark+Nmap', 'VerifEye Technologies', 'current', NULL, NULL),
   ('C8:8E:D1:D', 'PHOENIX ENGINEERING CORP.', 'MA-M', 'PhoenixEngin', 'Smart Home', '2015-10-16', '466-3 Fujikubo Irumagun Saitama JP 354-0041', 'IEEE+Wireshark+Nmap', 'PHOENIX ENGINEERING CORP.', 'current', NULL, NULL),
   ('C8:8E:D1:C', 'Shanghai Bwave Technology Co.,Ltd', 'MA-M', 'BwaveTechnol', NULL, '2015-10-16', '6F,Building12,399 Keyuan Road, Zhangjiang Hi-Tech Park,shanghai,china Shanghai Shanghai CN 201203 ', 'IEEE+Wireshark+Nmap', 'Shanghai Bwave Technology Co.,Ltd', 'current', NULL, NULL),
   ('A0:3E:6B:4', 'Shenzhen Nufilo Inc.', 'MA-M', 'Nufilo', NULL, '2015-10-16', 'Tianliao Building F3,(New Materials Industrial Park),Xueyuan Road,Nanshan District,Shenzhen City,P.R.China Shenzhen Guangdong CN 518055 ', 'IEEE+Wireshark+Nmap', 'Shenzhen Nufilo Inc.', 'current', NULL, NULL),
@@ -47725,7 +47805,10 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('F8:C9:D6:4', 'Active Research Limited', 'MA-M', 'ActiveResear', 'Automotive', '2026-05-06', '21 Harwell Road Poole Dorset GB BH17 0GE', 'IEEE+Wireshark', 'Active Research Limited', 'current', NULL, NULL),
   ('F8:75:28:5', 'NORBIT ASA', 'MA-M', 'NorbitAsa', 'Automotive', '2026-05-08', 'Stiklestadveien 1 Trondheim  NO 7041', 'IEEE+Wireshark', 'NORBIT ASA', 'current', NULL, NULL),
   ('F8:75:28:A', 'Siact Hinton (Beijing) Intelligent Control Technology Co., Ltd.', 'MA-M', 'SiactHintonI', NULL, '2026-05-12', '6th Floor, Building 6, Courtyard 5, West Laiguangying Road, Chaoyang District, Beijing  Beijing Beijing CN 100024 ', 'IEEE+Wireshark', 'Siact Hinton (Beijing) Intelligent Control Technology Co., Ltd.', 'current', NULL, NULL),
-  ('F8:75:28:2', 'Lyte AI', 'MA-M', 'LyteAI', NULL, '2026-05-12', '185 N Wolfe Rd. Sunnyvale CA US 94583', 'IEEE+Wireshark', 'Lyte AI', 'current', NULL, NULL),
+  ('F8:75:28:2', 'Lyte AI', 'MA-M', 'LyteAI', NULL, '2026-05-12', '185 N Wolfe Rd. Sunnyvale CA US 94583', 'IEEE+Wireshark', 'Lyte AI', 'current', NULL, NULL);
+
+-- Batch 96 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('F8:75:28:4', 'Annapurna labs', 'MA-M', 'Annapurnalab', NULL, '2026-05-08', 'Matam Scientific Industries Center,   Building 8.2 Mail box 15123 Haifa IL 3508409 ', 'IEEE+Wireshark', 'Annapurna labs', 'current', NULL, NULL),
   ('0C:0E:C1:6', 'COGITO TECH COMPANY LIMITED', 'MA-M', 'CogitoTech', NULL, '2026-05-15', '21/F TAI YAU BLDG 181 JOHNSON RD WANCHAI HONG KONG HONG KONG  CN 999077', 'IEEE+Wireshark', 'COGITO TECH COMPANY LIMITED', 'current', NULL, NULL),
   ('0C:0E:C1:3', 'Lupa Tecnologia e Sistemas Ltda', 'MA-M', 'LupaTecnolog', NULL, '2026-05-15', 'Rua Viscondessa de Cavalcanti, 50 - Poço Rico Juiz de Fora Minas Gerais BR 36020-070 ', 'IEEE+Wireshark', 'Lupa Tecnologia e Sistemas Ltda', 'current', NULL, NULL),
@@ -47804,14 +47887,15 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('0C:45:C6:C', 'LambdaConcept', 'MA-M', 'LambdaConcep', NULL, '2026-12-04', '42 Rue Monge PARIS  FR 75005', 'IEEE+Wireshark', 'LambdaConcept', 'current', NULL, NULL),
   ('B0:C5:93:4', 'LANDERT Group AG', 'MA-M', 'LANDERTGroup', NULL, '2026-12-05', 'Unterweg 14 Bülach Zurich CH 8180', 'IEEE+Wireshark', 'LANDERT Group AG', 'current', NULL, NULL),
   ('B0:C5:93:6', 'Ganzhou Lingganxin Technology Co., Ltd.', 'MA-M', 'GanzhouLingg', NULL, '2026-12-11', 'Workshop No.1, Jiangxi Hongyaoda Communication Co., Ltd., No.66 Jiangao Road, Hubian Town, Ganzhou Economic and Technological Development Zone Ganzhou Jiangxi CN 341000 ', 'IEEE+Wireshark', 'Ganzhou Lingganxin Technology Co., Ltd.', 'current', NULL, NULL),
-  ('44:75:4C:C', 'Witine Limited', 'MA-M', NULL, NULL, '2026-12-14', 'Council Offices, London Road Saffron Walden  GB CB11 4ER ', 'IEEE', 'Witine Limited', 'current', NULL, NULL),
-  ('44:75:4C:5', 'Nuance Hearing Ltd.', 'MA-M', NULL, 'Medical', '2026-12-14', 'Raoul Wallenberg 24, Building A1, Floor 3 Tel Aviv  IL 6971920 ', 'IEEE', 'Nuance Hearing Ltd.', 'current', NULL, NULL);
-
--- Batch 96 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
-  ('44:75:4C:B', 'BAIRY KOREA Co.,Ltd.', 'MA-M', NULL, NULL, '2026-12-14', '#601-603, 130 Digital-ro, Geumcheon-gu  Seoul  Seoul KR 08589 ', 'IEEE', 'BAIRY KOREA Co.,Ltd.', 'current', NULL, NULL),
-  ('44:75:4C:0', 'Guangzhou Felicity Solar Technology Co., Ltd', 'MA-M', NULL, NULL, '2026-12-14', '(Airport Baiyun)No.2, 4, 6, 8, 10, and 12 Donghua Huaye Road, Renhe Town, Baiyun District, Guangzhou, Guangdong, P. R. China guangzhou guangdong CN 510000 ', 'IEEE', 'Guangzhou Felicity Solar Technology Co., Ltd', 'current', NULL, NULL),
-  ('44:75:4C:9', 'Shenzhen Xiaohu Xingtong Technology Co., Ltd.', 'MA-M', NULL, NULL, '2026-12-18', 'Room 1209, Building 2B, Yichuang International Center, No. 8 Golf Avenue, Guangpei Community, Guanlan Subdistrict, Longhua District Shenzhen Guangdong CN 518110 ', 'IEEE', 'Shenzhen Xiaohu Xingtong Technology Co., Ltd.', 'current', NULL, NULL),
+  ('44:75:4C:C', 'Witine Limited', 'MA-M', 'Witine', NULL, '2026-12-14', 'Council Offices, London Road Saffron Walden  GB CB11 4ER ', 'IEEE+Wireshark', 'Witine Limited', 'current', NULL, NULL),
+  ('44:75:4C:5', 'Nuance Hearing Ltd.', 'MA-M', 'NuanceHearin', 'Medical', '2026-12-14', 'Raoul Wallenberg 24, Building A1, Floor 3 Tel Aviv  IL 6971920 ', 'IEEE+Wireshark', 'Nuance Hearing Ltd.', 'current', NULL, NULL),
+  ('44:75:4C:B', 'BAIRY KOREA Co.,Ltd.', 'MA-M', 'BAIRYKOREA', NULL, '2026-12-14', '#601-603, 130 Digital-ro, Geumcheon-gu  Seoul  Seoul KR 08589 ', 'IEEE+Wireshark', 'BAIRY KOREA Co.,Ltd.', 'current', NULL, NULL),
+  ('44:75:4C:0', 'Guangzhou Felicity Solar Technology Co., Ltd', 'MA-M', 'GuangzhouFel', NULL, '2026-12-14', '(Airport Baiyun)No.2, 4, 6, 8, 10, and 12 Donghua Huaye Road, Renhe Town, Baiyun District, Guangzhou, Guangdong, P. R. China guangzhou guangdong CN 510000 ', 'IEEE+Wireshark', 'Guangzhou Felicity Solar Technology Co., Ltd', 'current', NULL, NULL),
+  ('DC:39:18:7', 'CoolPoint Co., Ltd.', 'MA-M', 'CoolPoint', NULL, '2026-12-22', '201-34, 2nd Floor, 83, Gasan digital 1-ro, Geumcheon-gu Seoul Seoul KR 08589 ', 'IEEE+Wireshark', 'CoolPoint Co., Ltd.', 'current', NULL, NULL),
+  ('44:75:4C:9', 'Shenzhen Xiaohu Xingtong Technology Co., Ltd.', 'MA-M', 'XiaohuXingto', NULL, '2026-12-18', 'Room 1209, Building 2B, Yichuang International Center, No. 8 Golf Avenue, Guangpei Community, Guanlan Subdistrict, Longhua District Shenzhen Guangdong CN 518110 ', 'IEEE+Wireshark', 'Shenzhen Xiaohu Xingtong Technology Co., Ltd.', 'current', NULL, NULL),
+  ('74:54:6A:3', 'Meigao Innovation Technology (Shenzhen) Co., Ltd', 'MA-M', NULL, NULL, '2026-12-29', 'Room 201, 2nd Floor, Building B, Baoneng Zhi Pinghu Street, Longgang District Shenzhen, Guangdong CHINA ShenZhen Guangdong CN 518111 ', 'IEEE', 'Meigao Innovation Technology (Shenzhen) Co., Ltd', 'current', NULL, NULL),
+  ('74:54:6A:1', 'Shenzhen Jumping-Spider Technology Co., Ltd.', 'MA-M', NULL, NULL, '2026-12-29', 'Room 608, 6/F, Block B, #168 Baoyuan Rd, Xixiang Subdisctrict, Baoan District, Shenzhen, Guangdong 518001, China  Shenzhen Guangdong CN 518001 ', 'IEEE', 'Shenzhen Jumping-Spider Technology Co., Ltd.', 'current', NULL, NULL),
+  ('DC:39:18:D', 'IOSS GmbH', 'MA-M', 'IOSS', NULL, '2026-12-24', 'Fritz-Reichle-Ring 18 Radolfzell  DE 78315', 'IEEE+Wireshark', 'IOSS GmbH', 'current', NULL, NULL),
   ('8C:1F:64:AF:A', 'DATA ELECTRONIC DEVICES, INC', 'MA-S', 'DataElectron', NULL, '2023-07-18', '32 NORTHWESTERN DR SALEM NH US 03079', 'IEEE+Wireshark+Nmap', 'DATA ELECTRONIC DEVICES, INC', 'current', NULL, NULL),
   ('8C:1F:64:9B:9', 'QUERCUS TECHNOLOGIES, S.L.', 'MA-S', 'QuercusTechn', 'Industrial', '2023-07-20', 'Av. Onze de Setembre 19 Reus Tarragona ES 43203', 'IEEE+Wireshark+Nmap', 'QUERCUS TECHNOLOGIES, S.L.', 'current', NULL, NULL),
   ('8C:1F:64:D0:F', 'Mecco LLC', 'MA-S', 'Mecco', 'Industrial', '2023-07-20', '290 Executive Drive Cranberry Township PA US 16066', 'IEEE+Wireshark+Nmap', 'Mecco LLC', 'current', NULL, NULL),
@@ -48224,7 +48308,10 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('70:B3:D5:EB:F', 'AUTOMATICA Y REGULACION S.A.', 'MA-S', 'AutomaticaYR', NULL, '2020-01-15', 'Condell 1735, Nunoa Santiago RM CL 7770331 ', 'IEEE+Wireshark+Nmap', 'AUTOMATICA Y REGULACION S.A.', 'current', NULL, NULL),
   ('70:B3:D5:5A:F', 'JENG IoT BV', 'MA-S', 'JENGIoT', NULL, '2019-12-19', 'Steenbokstraat 33 APELDOORN Gelderland NL 7324 AZ', 'IEEE+Wireshark+Nmap', 'JENG IoT BV', 'current', NULL, NULL),
   ('70:B3:D5:E7:2', 'KDT', 'MA-S', 'KDT', NULL, '2019-12-31', 'no1705-1, BLDG 3#, Lantian shixin plaza, keqiao zone shaoxing zhejiang CN 312030 ', 'IEEE+Wireshark+Nmap', 'KDT Corp.', 'current', NULL, NULL),
-  ('70:B3:D5:C5:2', 'sensorway', 'MA-S', 'sensorway', NULL, '2019-12-28', 'A-339 samsong techno valley, 140 tongilro, deockyanggu goyangsi gyeonggido KR 10594 ', 'IEEE+Wireshark+Nmap', 'sensorway', 'current', NULL, NULL),
+  ('70:B3:D5:C5:2', 'sensorway', 'MA-S', 'sensorway', NULL, '2019-12-28', 'A-339 samsong techno valley, 140 tongilro, deockyanggu goyangsi gyeonggido KR 10594 ', 'IEEE+Wireshark+Nmap', 'sensorway', 'current', NULL, NULL);
+
+-- Batch 97 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('70:B3:D5:8A:7', 'Tucsen Photonics Co., Ltd.', 'MA-S', 'TucsenPhoton', 'Camera', '2019-12-25', '6F NO.1 building Caimao Zone, 756# Qi an Road, Gaishan Town, Cangshan Area, Fuzhou, Fujian, PR, CHINA. fuzhou  CN 350000 ', 'IEEE+Wireshark+Nmap', 'Tucsen Photonics Co., Ltd.', 'current', NULL, NULL),
   ('70:B3:D5:F4:7', 'TXMission Ltd.', 'MA-S', 'TXMission', 'Modem', '2019-12-19', 'CP House, Otterspool Way Watford Hertfordshire GB WD25 8HU ', 'IEEE+Wireshark+Nmap', 'TXMission Ltd.', 'current', NULL, NULL),
   ('70:B3:D5:B1:B', 'Technology Link Corporation', 'MA-S', 'TechnologyLi', NULL, '2019-12-18', 'Shin-Yokohama Kohoku-ku yokohama kanagawa JP 222-0033', 'IEEE+Wireshark+Nmap', 'Technology Link Corporation', 'current', NULL, NULL),
@@ -48308,10 +48395,7 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('70:B3:D5:CF:8', 'IDNEO TECHNOLOGIES,S.A.U.', 'MA-S', 'IdneoTechnol', NULL, '2019-03-23', 'Gran Via Carlos III , 98 Planta 5 Barcelona Barcelona ES 08028 ', 'IEEE+Wireshark+Nmap', 'Idneo Technologies S.A.U.', 'current', NULL, NULL),
   ('70:B3:D5:57:E', 'Ascon Tecnologic S.r.l.', 'MA-S', 'AsconTecnolo', NULL, '2019-03-26', 'via Indipendenza, 56 Vigevano PV IT 27029 ', 'IEEE+Wireshark+Nmap', 'Ascon Tecnologic S.r.l.', 'current', NULL, NULL),
   ('70:B3:D5:5E:1', 'Arevita', 'MA-S', 'Arevita', NULL, '2019-03-19', 'Baltu ave 145 Kaunas Select LT 47125', 'IEEE+Wireshark+Nmap', 'Arevita', 'current', NULL, NULL),
-  ('70:B3:D5:1F:9', 'Automata GmbH & Co. KG', 'MA-S', 'Automata', NULL, '2019-02-23', 'Gewerbering 5 Ried Bavaria DE 86510', 'IEEE+Wireshark+Nmap', 'Automata GmbH & Co. KG', 'current', NULL, NULL);
-
--- Batch 97 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('70:B3:D5:1F:9', 'Automata GmbH & Co. KG', 'MA-S', 'Automata', NULL, '2019-02-23', 'Gewerbering 5 Ried Bavaria DE 86510', 'IEEE+Wireshark+Nmap', 'Automata GmbH & Co. KG', 'current', NULL, NULL),
   ('70:B3:D5:15:1', 'Virsae Group Ltd', 'MA-S', 'VirsaeGroup', NULL, '2019-03-02', 'B:HIVE, 74 Taharoto Road, Smales Farm Takapuna Auckland NZ 0622 ', 'IEEE+Wireshark+Nmap', 'Virsae Group Ltd', 'current', NULL, NULL),
   ('70:B3:D5:A2:B', 'Clever Devices', 'MA-S', 'CleverDevice', 'Automotive', '2019-02-21', '300 Crossways Park Dr Woodbury NY US 11797', 'IEEE+Wireshark+Nmap', 'Clever Devices', 'current', NULL, NULL),
   ('70:B3:D5:50:A', 'AMEDTEC Medizintechnik Aue GmbH', 'MA-S', 'AMEDTECMediz', 'Medical', '2019-03-07', 'Schneeberger Str. 5 Aue  DE 08280', 'IEEE+Wireshark+Nmap', 'AMEDTEC Medizintechnik Aue GmbH', 'current', NULL, NULL),
@@ -48727,7 +48811,10 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('70:B3:D5:2F:9', 'CONSOSPY', 'MA-S', 'Consospy', NULL, '2015-09-06', '2, AVENUE GALILEE CHASSENEUIL-DU-POITOU VIENNE FR 86360 ', 'IEEE+Wireshark+Nmap', 'CONSOSPY', 'current', NULL, NULL),
   ('70:B3:D5:11:D', 'Dakton Microlabs LLC', 'MA-S', 'DaktonMicrol', NULL, '2015-09-06', '520 Brickell Key Drive, A-1811 Miami FL US 33131 ', 'IEEE+Wireshark+Nmap', 'Dakton Microlabs LLC', 'current', NULL, NULL),
   ('70:B3:D5:39:D', 'Comark Interactive Solutions', 'MA-S', 'ComarkIntera', NULL, '2015-08-30', '430 Fortune Blvd Milford MA US 01757', 'IEEE+Wireshark+Nmap', 'Comark Interactive Solutions', 'current', NULL, NULL),
-  ('70:B3:D5:A3:C', 'Wave Music Ltd', 'MA-S', 'WaveMusic', NULL, '2015-08-30', 'Suite 1309 Asia Standard Tower 59-65 Queens Road Central  Hong Kong HK 000000', 'IEEE+Wireshark+Nmap', 'Wave Music Ltd', 'current', NULL, NULL),
+  ('70:B3:D5:A3:C', 'Wave Music Ltd', 'MA-S', 'WaveMusic', NULL, '2015-08-30', 'Suite 1309 Asia Standard Tower 59-65 Queens Road Central  Hong Kong HK 000000', 'IEEE+Wireshark+Nmap', 'Wave Music Ltd', 'current', NULL, NULL);
+
+-- Batch 98 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('70:B3:D5:C7:7', 'Yönnet Akıllı Bina ve Otomasyon Sistemleri', 'MA-S', 'YönnetAkıllı', 'Industrial', '2015-08-30', 'Şebnem Sokak Tavukçuoglu Istanbul Bostancı/Kadıköy TR 34744', 'IEEE+Wireshark+Nmap', 'Yönnet Akıllı Bina ve Otomasyon Sistemleri', 'current', NULL, NULL),
   ('70:B3:D5:A9:5', 'DEUTA-WERKE GmbH', 'MA-S', 'DEUTAWERKE', 'Automotive', '2015-08-09', 'Paffrather Str. 140 Bergisch Gladbach North Rhine-Westphalia DE 51465', 'IEEE+Wireshark+Nmap', 'DEUTA-WERKE GmbH', 'current', NULL, NULL),
   ('70:B3:D5:5B:1', 'EPD Electronics', 'MA-S', 'EPDElectroni', NULL, '2015-08-02', '5 Acee Drive Natrona Heights PA US 15065', 'IEEE+Wireshark+Nmap', 'EPD Electronics', 'current', NULL, NULL),
@@ -48811,10 +48898,7 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('70:B3:D5:0E:C', 'ACS Motion Control', 'MA-S', 'AcsMotionCon', 'Industrial', '2014-08-24', '1 Hataasia St., Ramat Gabriel Industrial Park, Migdal Ha''Emek Israel IL 2307037 ', 'IEEE+Wireshark+Nmap', 'ACS MOTION CONTROL', 'current', NULL, NULL),
   ('70:B3:D5:CD:E', 'Multipure International', 'MA-S', 'MultipureInt', 'Appliance', '2014-06-29', '7251 Cathedral Rock Dr. Las Vegas Nevada US 89128', 'IEEE+Wireshark+Nmap', 'Multipure International', 'current', NULL, NULL),
   ('70:B3:D5:6F:3', 'iungo', 'MA-S', 'iungo', NULL, '2014-07-13', 'Vrouwenlaan 62 Zwolle Overijssel NL 8017 HS', 'IEEE+Wireshark+Nmap', 'iungo', 'current', NULL, NULL),
-  ('70:B3:D5:0A:B', 'KST technology', 'MA-S', 'KSTtechnolog', NULL, '2014-06-29', '164-1, KST b/d., Bangi-dong, songpa-gu SEOUL N/A KR 138-050 ', 'IEEE+Wireshark+Nmap', 'KST technology', 'current', NULL, NULL);
-
--- Batch 98 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('70:B3:D5:0A:B', 'KST technology', 'MA-S', 'KSTtechnolog', NULL, '2014-06-29', '164-1, KST b/d., Bangi-dong, songpa-gu SEOUL N/A KR 138-050 ', 'IEEE+Wireshark+Nmap', 'KST technology', 'current', NULL, NULL),
   ('70:B3:D5:10:4', 'Plum sp. z.o.o.', 'MA-S', 'Plumsp', 'Industrial', '2014-07-13', 'Ignatki 27a Kleosin podlaskie PL 16-001', 'IEEE+Wireshark+Nmap', 'Plum sp. z o.o', 'current', NULL, NULL),
   ('70:B3:D5:82:C', 'NELS Ltd.', 'MA-S', 'NELS', NULL, '2014-06-01', 'bldg.23, h.5, proezd 4806. Moscow, Zelenograd Moscow RU 124498 ', 'IEEE+Wireshark+Nmap', 'NELS Ltd.', 'current', NULL, NULL),
   ('70:B3:D5:A6:2', 'Environexus', 'MA-S', 'Environexus', NULL, '2014-05-25', '50 Ricketts Road Mount Waverley VIC AU 3149', 'IEEE+Wireshark+Nmap', 'Environexus', 'current', NULL, NULL),
@@ -49230,7 +49314,10 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('8C:1F:64:D8:4', 'OES Inc.', 'MA-S', 'OES', NULL, '2026-08-06', '4056 Blakie Road London ON CA N6L1P7', 'IEEE+Wireshark', 'OES Inc.', 'current', NULL, NULL),
   ('8C:1F:64:EC:D', 'Beijing BITMC Technology co.Ltd', 'MA-S', 'BITMCTechnol', NULL, '2026-08-06', 'Room 701, 7th Floor, Building 6, No. 8 Courtyard, Kegu 1st Street, Beijing Economic-Technological Development Area, Beijing Beijing Beijing CN 100000 ', 'IEEE+Wireshark', 'Beijing BITMC Technology co.Ltd', 'current', NULL, NULL),
   ('8C:1F:64:76:D', 'uHoo Pte. Ltd.', 'MA-S', 'uHooPte', 'Industrial', '2026-08-07', '160 Robinson Road, #14-04, Singapore Business Federation Centre Singapore  SG 068914 ', 'IEEE+Wireshark', 'uHoo Pte. Ltd.', 'current', NULL, NULL),
-  ('8C:1F:64:F8:F', 'Dovideq Medical Systems BV', 'MA-S', 'DovideqMedic', 'Industrial', '2026-08-14', 'Hassinkweg 10 Hengelo  NL 7556 BV', 'IEEE+Wireshark', 'Dovideq Medical Systems BV', 'current', NULL, NULL),
+  ('8C:1F:64:F8:F', 'Dovideq Medical Systems BV', 'MA-S', 'DovideqMedic', 'Industrial', '2026-08-14', 'Hassinkweg 10 Hengelo  NL 7556 BV', 'IEEE+Wireshark', 'Dovideq Medical Systems BV', 'current', NULL, NULL);
+
+-- Batch 99 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('8C:1F:64:2B:2', 'Infosoft Digital Design and Services P L', 'MA-S', 'InfosoftDigi', NULL, '2026-08-14', '484, SECTOR-8 ,IMT MANESER,GURGAON MANESER GURGAON Haryana IN 122050 ', 'IEEE+Wireshark', 'Infosoft Digital Design and Services P L', 'current', NULL, NULL),
   ('8C:1F:64:BF:9', 'Hitachi Energy', 'MA-S', 'Hitachienerg', NULL, '2026-08-15', '#4A, 5 & 6, 2nd Phase, Peenya Industrial Estate Bangalore Karnataka  IN 560058 ', 'IEEE+Wireshark', 'Hitachi energy India ltd', 'current', NULL, NULL),
   ('8C:1F:64:99:0', 'Traxara Robotics', 'MA-S', 'TraxaraRobot', 'Industrial', '2026-08-18', '1872 Notre-Dame west, Suite 100 Montreal Quebec CA H3J1M6 ', 'IEEE+Wireshark', 'Traxara Robotics', 'current', NULL, NULL),
@@ -49283,8 +49370,11 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('8C:1F:64:71:E', 'ATrack Technology Inc.', 'MA-S', 'ATrackTechno', NULL, '2026-12-10', '6F., No. 539, Tanmei St., Neihu Dist., Taipei City 114044 , Taiwan (R.O.C.) Taipei  TW 114044 ', 'IEEE+Wireshark', 'ATrack Technology Inc.', 'current', NULL, NULL),
   ('8C:1F:64:2B:D', 'SEVENSTAX GmbH', 'MA-S', 'SEVENSTAX', NULL, '2026-12-11', 'Günther-Wagner-Allee 19 Hannover Niedersachsen DE 30177', 'IEEE+Wireshark', 'SEVENSTAX GmbH', 'current', NULL, NULL),
   ('8C:1F:64:78:8', 'SURUGA SEIKI CO.,LTD.', 'MA-S', 'SurugaSeiki', 'Industrial', '2026-12-10', '505, Nanatsushinya, Shimizu-ku Shizuoka-shi Shizuoka 424-8566 JP Shizuoka  JP 424-8566 ', 'IEEE+Wireshark', 'SURUGA SEIKI CO.,LTD.', 'current', NULL, NULL),
-  ('8C:1F:64:52:7', 'Performance Drone Works', 'MA-S', 'Pdw', NULL, '2024-06-20', '3414 Governors Dr. SW STE 350 PDW Huntsville AL US 35805', 'IEEE+Wireshark+Nmap', 'Performance Drone Works', 'current', NULL, 'PDW | Performance Drone Works'),
-  ('8C:1F:64:05:A', 'YUYAMA MFG Co.,Ltd', 'MA-S', NULL, 'Medical', '2026-12-14', '1-4-30 MEISHINGUCHI,TOYONAKA OSAKA JP 561-0841 ', 'IEEE', 'YUYAMA MFG Co.,Ltd', 'current', NULL, NULL),
+  ('8C:1F:64:52:7', 'Performance Drone Works', 'MA-S', 'PerformanceD', NULL, '2024-06-20', '3414 Governors Dr. SW STE 350 PDW Huntsville AL US 35805', 'IEEE+Wireshark+Nmap', 'Performance Drone Works', 'current', NULL, 'PDW | Performance Drone Works'),
+  ('8C:1F:64:05:A', 'YUYAMA MFG Co.,Ltd', 'MA-S', 'YUYAMAMFG', 'Medical', '2026-12-14', '1-4-30 MEISHINGUCHI,TOYONAKA OSAKA JP 561-0841 ', 'IEEE+Wireshark', 'YUYAMA MFG Co.,Ltd', 'current', NULL, NULL),
+  ('8C:1F:64:62:A', 'Mistral Solutions Pvt. Ltd', 'MA-S', 'MistralSolut', 'Access Point', '2026-12-22', 'No 60, Adarsh Regent, 100Ft. Ring Road, Domlur Extension, Bengaluru – 560071. INDIA Banglore Karnataka IN 560071 ', 'IEEE+Wireshark', 'Mistral Solutions Pvt Ltd', 'current', NULL, NULL),
+  ('8C:1F:64:5C:1', 'CreevX', 'MA-S', 'CreevX', NULL, '2026-12-21', '158A Staffordstown Rd Randalstown Antrim GB BT41 3LH', 'IEEE+Wireshark', 'CreevX', 'current', NULL, NULL),
+  ('8C:1F:64:D5:F', 'Digital System Integration Co., Ltd', 'MA-S', NULL, NULL, '2026-12-31', '7F., No. 55, Xing-ai Rd., Neihu Dist. Taipei City  TW 11494 ', 'IEEE', 'Digital System Integration Co., Ltd', 'current', NULL, NULL),
   ('8C:1F:64:A9:8', 'Jacobs Technology, Inc.', 'MA-S', 'JacobsTechno', NULL, '2023-07-14', '7765 Old Telegraph Road Severn MD US 21144', 'IEEE+Wireshark+Nmap', 'Jacobs Technology, Inc.', 'current', NULL, NULL),
   ('8C:1F:64:4A:9', 'Martec Marine S.p.a.', 'MA-S', 'MartecMarine', 'Automotive', '2023-07-14', 'Via dell''industria 1/3 Vignate Milano IT 20052', 'IEEE+Wireshark+Nmap', 'Martec Marine S.p.a.', 'current', NULL, NULL),
   ('8C:1F:64:DE:5', 'Gogo Business Aviation', 'MA-S', 'GogoBusiness', 'Automotive', '2023-07-07', '105 Edgeview Dr., Suite 300 Broomfield CO US 80021 ', 'IEEE+Wireshark+Nmap', 'Gogo Business Aviation', 'current', NULL, NULL),
@@ -49314,10 +49404,7 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('8C:1F:64:06:A', 'Intellisense Systems Inc.', 'MA-S', 'Intellisense', 'Industrial', '2023-05-27', '21041 S. Western Ave Torrance CA US 90501', 'IEEE+Wireshark+Nmap', 'Intellisense Systems Inc.', 'current', NULL, NULL),
   ('8C:1F:64:2D:E', 'Polar Bear Design', 'MA-S', 'PolarBearDes', 'Wearable', '2023-05-23', '51 Conifer Crest Newbury Berkshire GB RG14 6RS', 'IEEE+Wireshark+Nmap', 'Polar Bear Design', 'current', NULL, NULL),
   ('70:B3:D5:C1:D', 'Kranze Technology Solutions, Inc.', 'MA-S', 'KranzeTechno', NULL, '2017-06-04', '1794 Winthrop Dr. Des Plaines IL US 60018', 'IEEE+Wireshark+Nmap', 'Kranze Technology Solutions, Inc.', 'current', NULL, 'Kranze Technology Solutions | Kranze Technology Solutions, Inc.'),
-  ('8C:1F:64:10:7', 'SCI Technology Inc.', 'MA-S', 'SCITechnolog', NULL, '2023-07-20', '13000 Memorial Pkwy SW Huntsville AL US 35803', 'IEEE+Wireshark+Nmap', 'SCI Technology, Inc.', 'current', NULL, NULL);
-
--- Batch 99 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('8C:1F:64:10:7', 'SCI Technology Inc.', 'MA-S', 'SCITechnolog', NULL, '2023-07-20', '13000 Memorial Pkwy SW Huntsville AL US 35803', 'IEEE+Wireshark+Nmap', 'SCI Technology, Inc.', 'current', NULL, NULL),
   ('8C:1F:64:86:3', 'EngiNe srl', 'MA-S', 'EngiNe', NULL, '2023-05-09', 'Via Vittorio Veneto, 15 Viterbo Viterbo IT 01100 ', 'IEEE+Wireshark+Nmap', 'EngiNe srl', 'current', NULL, NULL),
   ('8C:1F:64:67:7', 'FREY S.J.', 'MA-S', 'FreySJ', NULL, '2023-05-09', 'Wo?odyjowskiego 38 Piaseczno  PL 05-502', 'IEEE+Wireshark+Nmap', 'FREY S.J.', 'current', NULL, NULL),
   ('8C:1F:64:79:F', 'Hiwin Mikrosystem Corp.', 'MA-S', 'HiwinMikrosy', NULL, '2023-05-06', 'NO 6 JINGKE CENTRAL RD  TAICHUNG CITY TAIWAN 40841 TAICHUNG  TW 40841', 'IEEE+Wireshark+Nmap', 'Hiwin Mikrosystem Corp.', 'current', NULL, NULL),
@@ -49730,7 +49817,10 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('70:B3:D5:CB:0', 'Ossiaco', 'MA-S', 'Ossiaco', 'Smart Home', '2019-08-21', '355 Peel St. Montreal Quebec CA H3C2G9', 'IEEE+Wireshark+Nmap', 'Ossiaco', 'current', NULL, NULL),
   ('70:B3:D5:51:9', 'MB connect line GmbH Fernwartungssysteme', 'MA-S', 'MBconnectlin', 'Industrial', '2019-08-23', 'Winnettener Straße 6 Dinkelsbuehl Bavaria DE 91550', 'IEEE+Wireshark+Nmap', 'MB connect line GmbH Fernwartungssysteme', 'current', NULL, NULL),
   ('70:B3:D5:DA:F', 'INNOVATIVE CONCEPTS AND DESIGN LLC', 'MA-S', 'InnovativeCo', 'Audio', '2019-08-28', '107 Trumbull Street, Bldg F8 Elizabeth NJ US 07206 ', 'IEEE+Wireshark+Nmap', 'INNOVATIVE CONCEPTS AND DESIGN LLC', 'current', NULL, NULL),
-  ('70:B3:D5:CF:7', 'GENTEC ELECTRO-OPTICS', 'MA-S', 'GentecElectr', 'Industrial', '2019-08-10', '445 ST-JEAN-BAPTISTE SUITE 160 Quebec Quebec CA G2E 5N7', 'IEEE+Wireshark+Nmap', 'GENTEC ELECTRO-OPTICS', 'current', NULL, NULL),
+  ('70:B3:D5:CF:7', 'GENTEC ELECTRO-OPTICS', 'MA-S', 'GentecElectr', 'Industrial', '2019-08-10', '445 ST-JEAN-BAPTISTE SUITE 160 Quebec Quebec CA G2E 5N7', 'IEEE+Wireshark+Nmap', 'GENTEC ELECTRO-OPTICS', 'current', NULL, NULL);
+
+-- Batch 100 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('70:B3:D5:56:8', 'Small Data Garden Oy', 'MA-S', 'SmallDataGar', 'Smart Home', '2019-08-03', 'Paloheimonkatu 2 Riihimäki  FI 11130', 'IEEE+Wireshark+Nmap', 'Small Data Garden Oy', 'current', NULL, NULL),
   ('70:B3:D5:4F:F', 'ShangHai Aigentoo Information Technology Co., Ltd', 'MA-S', 'AiGentooInfo', NULL, '2019-08-10', 'No.309 room 2445 14C?Tanggu Road?Hongkou District Shanghai  CN 200080', 'IEEE+Wireshark+Nmap', 'Shanghai AiGentoo Information Technology Co.,Ltd.', 'current', NULL, NULL),
   ('70:B3:D5:4B:F', 'Exsom Computers LLC', 'MA-S', 'ExsomCompute', NULL, '2019-07-26', 'Office 3206, The Citadel Tower, Business Bay Dubai Dubai AE 72891 ', 'IEEE+Wireshark+Nmap', 'Exsom Computers LLC', 'current', NULL, NULL),
@@ -49817,10 +49907,7 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('70:B3:D5:5E:C', 'Creative Electronics Ltd', 'MA-S', 'CreativeElec', NULL, '2018-11-08', 'Broomwood, South Park SEVENOAKS Kent GB TN131EL ', 'IEEE+Wireshark+Nmap', 'Creative Electronics Ltd', 'current', NULL, NULL),
   ('70:B3:D5:3D:D', 'Kniggendorf + Kögler Security GmbH', 'MA-S', 'KniggendorfK', NULL, '2018-11-09', 'Hamburger Straße 4 Laatzen  DE 30880', 'IEEE+Wireshark+Nmap', 'Kniggendorf + Kögler Security GmbH', 'current', NULL, NULL),
   ('70:B3:D5:59:0', '812th AITS', 'MA-S', '812thAITS', NULL, '2018-11-09', '300 E Yeagar Blvd Edwards AFB CA US 93524', 'IEEE+Wireshark+Nmap', '812th AITS', 'current', NULL, NULL),
-  ('70:B3:D5:91:C', 'Alere Technologies AS', 'MA-S', 'AlereTechnol', 'Medical', '2018-11-15', 'Kjelsaasveien 161 Oslo Oslo NO 0382', 'IEEE+Wireshark+Nmap', 'Alere Technologies AS', 'current', NULL, NULL);
-
--- Batch 100 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('70:B3:D5:91:C', 'Alere Technologies AS', 'MA-S', 'AlereTechnol', 'Medical', '2018-11-15', 'Kjelsaasveien 161 Oslo Oslo NO 0382', 'IEEE+Wireshark+Nmap', 'Alere Technologies AS', 'current', NULL, NULL),
   ('70:B3:D5:10:7', 'OOO Alyans', 'MA-S', 'OOOAlyans', NULL, '2018-11-14', '9 maya, 20 Krasnoyarsk Krasnoyarski Krai RU 660125 ', 'IEEE+Wireshark+Nmap', 'OOO "Alyans"', 'current', NULL, NULL),
   ('70:B3:D5:5A:7', 'ABB', 'MA-S', 'ABB', 'Industrial', '2018-11-13', 'Via Pisani 16 Milano MI IT 20124', 'IEEE+Wireshark+Nmap', 'ABB S.p.A.', 'current', NULL, NULL),
   ('70:B3:D5:1C:0', 'W. H. Leary Co., Inc.', 'MA-S', 'WHLeary', 'Industrial', '2018-11-02', '8440B West 183rd Pl Tinley Park IL US 60487', 'IEEE+Wireshark+Nmap', 'W. H. Leary Co., Inc.', 'current', NULL, NULL),
@@ -49995,7 +50082,7 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('70:B3:D5:34:E', 'Risk Expert sarl', 'MA-S', 'RiskExpert', NULL, '2017-05-14', '63, Rue de Hollerich Luxembourg  LU 1741 ', 'IEEE+Wireshark+Nmap', 'Risk Expert sarl', 'current', NULL, NULL),
   ('70:B3:D5:76:8', 'Kazan Networks Corporation', 'MA-S', 'KazanNetwork', NULL, '2017-05-14', '660 Auburn Folsom Rd, Suite 204 Auburn CA US 95722 ', 'IEEE+Wireshark+Nmap', 'Kazan Networks Corporation', 'current', NULL, NULL),
   ('70:B3:D5:5F:B', 'TELEPLATFORMS', 'MA-S', 'Teleplatform', NULL, '2017-05-14', 'Polbina st., 3/1 Moscow  RU 109388 ', 'IEEE+Wireshark+Nmap', 'TELEPLATFORMS', 'current', NULL, NULL),
-  ('70:B3:D5:18:E', 'NIPPON SEIKI CO., LTD.', 'MA-S', 'NipponSeiki', NULL, '2017-05-14', '2-8 Higashi-Takami 2-Chome NAGAOKA NIIGATA JP 940-0006', 'IEEE+Wireshark+Nmap', 'NIPPON SEIKI CO., LTD.', 'current', NULL, NULL),
+  ('70:B3:D5:18:E', 'NIPPON SEIKI CO.,LTD.', 'MA-S', 'NipponSeiki', NULL, '2017-05-14', '2-8 Higashi-Takami 2-Chome NAGAOKA NIIGATA JP 940-0006', 'IEEE+Wireshark+Nmap', 'NIPPON SEIKI CO., LTD.', 'current', NULL, NULL),
   ('70:B3:D5:5D:8', 'LYNX Technik AG', 'MA-S', 'LYNXTechnik', 'Audio', '2017-05-21', 'Brunnenweg 3 Weiterstadt Hessen DE 64331', 'IEEE+Wireshark+Nmap', 'LYNX Technik AG', 'current', NULL, NULL),
   ('70:B3:D5:6E:7', 'AML', 'MA-S', 'Aml', NULL, '2017-05-21', '2190 Regal Parkway Euless TX US 76040', 'IEEE+Wireshark+Nmap', 'AML', 'current', NULL, NULL),
   ('70:B3:D5:63:1', 'SENSO2ME', 'MA-S', 'Senso2Me', NULL, '2016-04-03', 'Zandhoef  16 KASTERLEE België BE 2460', 'IEEE+Wireshark+Nmap', 'SENSO2ME', 'current', NULL, NULL),
@@ -50233,7 +50320,10 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('70:B3:D5:FC:D', 'Engage Technologies', 'MA-S', 'EngageTechno', 'Printer', '2015-05-03', '7041 Boone Ave. N Brooklyn Park MN US 55428', 'IEEE+Wireshark+Nmap', 'Engage Technologies', 'current', NULL, NULL),
   ('70:B3:D5:70:3', 'StromIdee GmbH', 'MA-S', 'StromIdee', NULL, '2015-03-29', 'Walzmühlestrasse 51 Frauenfeld TG CH 8500', 'IEEE+Wireshark+Nmap', 'StromIdee GmbH', 'current', NULL, NULL),
   ('70:B3:D5:91:6', 'Techno Mathematical Co.,Ltd', 'MA-S', 'TechnoMathem', NULL, '2015-03-29', '7F, Gotanda NN Bldg., Shinagawa-ku Tokyo JP 141-0031 ', 'IEEE+Wireshark+Nmap', 'Techno Mathematical Co.,Ltd', 'current', NULL, NULL),
-  ('70:B3:D5:1A:0', 'UFATECH LTD', 'MA-S', 'Ufatech', NULL, '2015-04-19', 'Mendeleev st 134 UFA RB RU 450073', 'IEEE+Wireshark+Nmap', 'UFATECH LTD', 'current', NULL, NULL),
+  ('70:B3:D5:1A:0', 'UFATECH LTD', 'MA-S', 'Ufatech', NULL, '2015-04-19', 'Mendeleev st 134 UFA RB RU 450073', 'IEEE+Wireshark+Nmap', 'UFATECH LTD', 'current', NULL, NULL);
+
+-- Batch 101 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('70:B3:D5:73:0', 'Videogenix', 'MA-S', 'Videogenix', NULL, '2015-04-12', '1423 Beacon St Brookline MA US 02446', 'IEEE+Wireshark+Nmap', 'Videogenix', 'current', NULL, NULL),
   ('70:B3:D5:7A:8', 'dieEntwickler Elektronik GmbH', 'MA-S', 'dieEntwickle', NULL, '2015-04-12', 'Linzer Str. 4 Bad Zell Upper Austria AT 4283', 'IEEE+Wireshark+Nmap', 'dieEntwickler Elektronik GmbH', 'current', NULL, NULL),
   ('70:B3:D5:B3:5', 'Rexxam Co.,Ltd.', 'MA-S', 'Rexxam', 'Medical', '2015-03-15', 'Ikenouchi 958 Takamatsu-shi, Kounan-cho Kagawa-prefecture JP 761-1494 ', 'IEEE+Wireshark+Nmap', 'Rexxam Co.,Ltd.', 'current', NULL, NULL),
@@ -50320,10 +50410,7 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('70:B3:D5:75:5', 'LandmarkTech Systems Technology Co.,Ltd.', 'MA-S', 'LandmarkTech', NULL, '2014-05-11', 'Room221, Building #29, No.368 Zhangjiang Rd.,  Shanghai CN 201210 ', 'IEEE+Wireshark+Nmap', 'LandmarkTech Systems Technology Co.,Ltd.', 'current', NULL, NULL),
   ('70:B3:D5:BB:E', 'Sunrise Systems Electronics Co. Inc.', 'MA-S', 'SunriseElect', 'TV', '2014-04-27', '720 Washington street Pembroke MA US 02359', 'IEEE+Wireshark+Nmap', 'Sunrise Systems Electronics Co. Inc.', 'current', NULL, NULL),
   ('70:B3:D5:75:1', 'GNF', 'MA-S', 'Gnf', NULL, '2014-04-27', '10675 John Jay Hopkins Drive San Diego CA US 92121', 'IEEE+Wireshark+Nmap', 'GNF', 'current', NULL, NULL),
-  ('70:B3:D5:EF:3', 'octoScope', 'MA-S', 'octoScope', 'Industrial', '2014-04-27', '305 Foster Street Littleton Massachusetts US 01460', 'IEEE+Wireshark+Nmap', 'octoScope', 'current', NULL, NULL);
-
--- Batch 101 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('70:B3:D5:EF:3', 'octoScope', 'MA-S', 'octoScope', 'Industrial', '2014-04-27', '305 Foster Street Littleton Massachusetts US 01460', 'IEEE+Wireshark+Nmap', 'octoScope', 'current', NULL, NULL),
   ('70:B3:D5:C7:8', 'NETA Elektronik AS', 'MA-S', 'NETAElektron', NULL, '2014-03-30', 'Yukari Dudullu Organize Sanayi Bolgesi Istanbul - TR 34775', 'IEEE+Wireshark+Nmap', 'NETA Elektronik AS', 'current', NULL, NULL),
   ('70:B3:D5:BD:A', '5-D Systems, Inc.', 'MA-S', '5D', 'Automotive', '2014-04-20', '1 Chisholm Trail Round Rock TX US 78681', 'IEEE+Wireshark+Nmap', '5-D Systems, Inc.', 'current', NULL, NULL),
   ('70:B3:D5:B0:8', 'Secuinfo Co.Ltd', 'MA-S', 'Secuinfo', NULL, '2014-04-20', '1411, Kranz Techno, 5442-1 Seongnam-si Gyeonggi-do KR 462-729 ', 'IEEE+Wireshark+Nmap', 'Secuinfo Co. Ltd', 'current', NULL, NULL),
@@ -50736,7 +50823,10 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('8C:1F:64:3A:0', 'Faraday4T', 'MA-S', 'Faraday4T', NULL, '2026-08-24', '670, Daewangpangyo-ro Seongnam  KR 13494 ', 'IEEE+Wireshark', 'Faraday4T', 'current', NULL, NULL),
   ('8C:1F:64:45:2', 'Beijing Yong''an Xintong Technology Co.,LTD', 'MA-S', 'YonganXinton', NULL, '2026-08-23', 'Room 6009, Jihai Building, Inno Way (Zhongguancun Chuangye Dajie), Zhongguancun, Haidian District, Beijing, China Beijing  CN 100080 ', 'IEEE+Wireshark', 'Beijing Yong''an Xintong Technology Co.,LTD', 'current', NULL, NULL),
   ('8C:1F:64:EF:C', 'LonTen Technology（BeiJing）Co.,LTD.', 'MA-S', 'LonTenTechno', NULL, '2026-08-21', 'No. 211, 2nd Floor, Building 2, No. 10, Huiwan Road, Huirongguan Town, Changping District, Beijing Shenzhen  CN 102200 ', 'IEEE+Wireshark', 'LonTen Technology（BeiJing）Co.,LTD.', 'current', NULL, NULL),
-  ('8C:1F:64:05:E', 'Pramac GmbH', 'MA-S', 'Pramac', 'Industrial', '2026-08-21', 'Marktstr. 185 Pfullingen  DE 72793', 'IEEE+Wireshark', 'Pramac GmbH', 'current', NULL, NULL),
+  ('8C:1F:64:05:E', 'Pramac GmbH', 'MA-S', 'Pramac', 'Industrial', '2026-08-21', 'Marktstr. 185 Pfullingen  DE 72793', 'IEEE+Wireshark', 'Pramac GmbH', 'current', NULL, NULL);
+
+-- Batch 102 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('8C:1F:64:B7:8', 'Power Electronics Espana, S.L.', 'MA-S', 'PowerElectro', 'Smart Home', '2026-08-31', 'RONDA DEL CAMP DE AVIACIO, NO. 4 CARRASES INDUSTRIAL ESTATE LLÍRIA  Valencia ES 46160  ', 'IEEE+Wireshark', 'Power Electronics Espana, S.L.', 'current', NULL, NULL),
   ('8C:1F:64:9E:3', 'E-Globaledge Corporation', 'MA-S', 'EGlobaledge', NULL, '2026-09-09', '7F Nakameguro GT Tower, 2-1-1 Kamimeguro Meguroku, Tokyo  JP 1530051 ', 'IEEE+Wireshark', 'E-Globaledge Corporation', 'current', NULL, NULL),
   ('8C:1F:64:6F:A', 'IDNEO TECHNOLOGIES,S.A.U.', 'MA-S', 'IdneoTechnol', NULL, '2026-09-02', 'GRAN VÍA CARLOS III , 98 .PLANTA 5 Barcelona Barcelona ES 08028 ', 'IEEE+Wireshark', 'IDNEO TECHNOLOGIES,S.A.U.', 'current', NULL, NULL),
@@ -50768,11 +50858,15 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('8C:1F:64:EA:9', 'I.S.A. - Altanova group srl', 'MA-S', 'IAltanovagro', 'Industrial', '2026-12-04', 'via Freguglia 2 Milano MI IT 20122', 'IEEE+Wireshark', 'I.S.A. - Altanova group srl', 'current', NULL, NULL),
   ('8C:1F:64:D6:E', 'Mobile Technologies', 'MA-S', 'MobileTechno', NULL, '2026-12-05', '6850 NE Campus Way Hillsboro  US 97124', 'IEEE+Wireshark', 'Mobile Technologies Inc', 'current', NULL, NULL),
   ('8C:1F:64:39:C', 'Breas Medical AB', 'MA-S', 'BreasMedical', 'Medical', '2026-06-17', 'Företagsvägen 1 Mölnlycke  SE SE-435 33', 'IEEE+Wireshark', 'Breas Medical AB', 'current', NULL, 'HBTECH | Breas Medical AB'),
-  ('8C:1F:64:89:D', 'Suzhou Nihone Electronic Technology Co.,Ltd.', 'MA-S', NULL, NULL, '2026-12-14', 'No. 185 Xiaoxiang Road, Huqiu District, Suzhou City  Suzhou City  Jiangsu CN 215000 ', 'IEEE', 'Suzhou Nihone Electronic Technology Co.,Ltd.', 'current', NULL, NULL),
+  ('8C:1F:64:89:D', 'Suzhou Nihone Electronic Technology Co.,Ltd.', 'MA-S', 'SuzhouNihone', NULL, '2026-12-14', 'No. 185 Xiaoxiang Road, Huqiu District, Suzhou City  Suzhou City  Jiangsu CN 215000 ', 'IEEE+Wireshark', 'Suzhou Nihone Electronic Technology Co.,Ltd.', 'current', NULL, NULL),
   ('8C:1F:64:71:7', 'SpinDrive Oy', 'MA-S', 'SpinDrive', NULL, '2026-12-11', 'Laserkatu 6 Lappeenranta  FI 53850', 'IEEE+Wireshark', 'SpinDrive Oy', 'current', NULL, NULL),
-  ('8C:1F:64:00:4', 'TimeMachines Inc.', 'MA-S', NULL, NULL, '2026-12-19', '300 S 68th Street Place, Suite 100 Lincoln NE US 68510 ', 'IEEE', 'TimeMachines Inc.', 'current', NULL, NULL),
-  ('8C:1F:64:0F:C', 'Hyperion Hybrid Imaging Systems GmbH', 'MA-S', NULL, NULL, '2026-12-18', 'Forckenbeckstr. 66 Aachen  DE 52074', 'IEEE', 'Hyperion Hybrid Imaging Systems GmbH', 'current', NULL, NULL),
-  ('8C:1F:64:74:F', 'PCS Inc.', 'MA-S', NULL, NULL, '2026-12-20', '4974 Provident Drive Cincinnati OH US 45246', 'IEEE', 'PCS Inc.', 'current', NULL, NULL),
+  ('8C:1F:64:00:4', 'TimeMachines Inc.', 'MA-S', 'TimeMachines', NULL, '2026-12-19', '300 S 68th Street Place, Suite 100 Lincoln NE US 68510 ', 'IEEE+Wireshark', 'TimeMachines Inc.', 'current', NULL, NULL),
+  ('8C:1F:64:0F:C', 'Hyperion Hybrid Imaging Systems GmbH', 'MA-S', 'HyperionHybr', NULL, '2026-12-18', 'Forckenbeckstr. 66 Aachen  DE 52074', 'IEEE+Wireshark', 'Hyperion Hybrid Imaging Systems GmbH', 'current', NULL, NULL),
+  ('8C:1F:64:81:8', 'Carestream Dental LLC', 'MA-S', 'CarestreamDe', 'Medical', '2026-12-22', '3625 Cumberland Blvd. Ste. 700 Atlanta, GA 30339 Atlanta  US 30339 ', 'IEEE+Wireshark', 'Carestream Dental LLC', 'current', NULL, NULL),
+  ('8C:1F:64:74:F', 'PCS Inc.', 'MA-S', 'PCS', NULL, '2026-12-20', '4974 Provident Drive Cincinnati OH US 45246', 'IEEE+Wireshark', 'PCS Inc.', 'current', NULL, NULL),
+  ('8C:1F:64:D7:6', 'U -MEI-DAH INT''L ENTERPRISE CO.,LTD.', 'MA-S', NULL, NULL, '2026-12-31', '11F., No. 365, Fude 3rd Rd., Xizhi Dist., New Taipei City 221011 , Taiwan (R.O.C.) New Taipei City  TW 221011 ', 'IEEE', 'U -MEI-DAH INT''L ENTERPRISE CO.,LTD.', 'current', NULL, NULL),
+  ('8C:1F:64:90:A', 'NETRO NETWORKS PRIVATE LIMITED', 'MA-S', NULL, NULL, '2026-12-29', 'C 21, SECTOR 63 Gautambuddha Nagar Noida Uttar Pradesh IN 201301 ', 'IEEE', 'NETRO NETWORKS PRIVATE LIMITED', 'current', NULL, NULL),
+  ('8C:1F:64:E8:E', 'Way Sine LLC', 'MA-S', NULL, NULL, '2026-12-29', '98-025 Hekaha Street Unit 7 Aiea HI US 96701', 'IEEE', 'Way Sine LLC', 'current', NULL, NULL),
   ('8C:1F:64:E6:F', 'Vision Systems Safety Tech', 'MA-S', 'VisionSafety', NULL, '2023-07-13', '5 Chemin de Chiradie Brignais  FR 69530', 'IEEE+Wireshark+Nmap', 'Vision Systems Safety Tech', 'current', NULL, NULL),
   ('70:B3:D5:11:9', 'YPP Corporation', 'MA-S', 'YPP', NULL, '2015-08-30', '24 Geumchon-gu Seoul KR 153-802', 'IEEE+Wireshark+Nmap', 'YPP Corporation', 'current', NULL, 'Private | YPP Corporation'),
   ('70:B3:D5:15:9', 'RCH SPA', 'MA-S', 'Rch', 'IoT', '2019-11-09', 'Via Cendon 39 Silea  IT 31057', 'IEEE+Wireshark+Nmap', 'RCH SPA', 'current', NULL, 'RCH Vietnam Limited Liability Company | RCH SPA'),
@@ -50823,10 +50917,7 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('8C:1F:64:4D:9', 'SECURICO ELECTRONICS INDIA LTD', 'MA-S', 'SecuricoElec', NULL, '2023-03-04', 'Plot No.4, 14/3, Mathura Road Faridabad  Haryana IN 121003 ', 'IEEE+Wireshark+Nmap', 'SECURICO ELECTRONICS INDIA LTD', 'current', NULL, NULL),
   ('8C:1F:64:41:C', 'KSE GmbH', 'MA-S', 'KSE', NULL, '2023-02-22', 'Kaethe Paulus Strasse 6 Koesching  DE 85092', 'IEEE+Wireshark+Nmap', 'KSE GmbH', 'current', NULL, NULL),
   ('8C:1F:64:CB:5', 'Gamber Johnson-LLC', 'MA-S', 'GamberJohnso', NULL, '2023-02-11', '5001 Joerns Dr Stevens Point WI US 54481', 'IEEE+Wireshark+Nmap', 'Gamber-Johnson LLC', 'current', NULL, NULL),
-  ('8C:1F:64:A7:7', 'Rax-Tech International', 'MA-S', 'RaxTechInter', NULL, '2023-02-11', '5th floor, 5/391 Kaleeswari tower Tambaram-Velachery Main road, Medavakkam Chennai Tamil Nadu IN 600100 ', 'IEEE+Wireshark+Nmap', 'Rax-Tech International', 'current', NULL, NULL);
-
--- Batch 102 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('8C:1F:64:A7:7', 'Rax-Tech International', 'MA-S', 'RaxTechInter', NULL, '2023-02-11', '5th floor, 5/391 Kaleeswari tower Tambaram-Velachery Main road, Medavakkam Chennai Tamil Nadu IN 600100 ', 'IEEE+Wireshark+Nmap', 'Rax-Tech International', 'current', NULL, NULL),
   ('8C:1F:64:64:E', 'Nilfisk Food', 'MA-S', 'NilfiskFood', NULL, '2023-02-10', 'Blytækkervej 2 Aalborg  DK 9000', 'IEEE+Wireshark+Nmap', 'Nilfisk Food', 'current', NULL, NULL),
   ('8C:1F:64:E1:0', 'Scenario Automation', 'MA-S', 'ScenarioAuto', NULL, '2023-01-26', 'Rua Paulo Elias, 216 São Carlos São Paulo BR 13564400 ', 'IEEE+Wireshark+Nmap', 'Scenario Automation', 'current', NULL, NULL),
   ('8C:1F:64:88:E', 'CubeWorks, Inc.', 'MA-S', 'CubeWorks', 'IoT', '2023-01-22', '1600 Huron Parkway OFC 520-2364 Ann Arbor MI US 48109', 'IEEE+Wireshark+Nmap', 'CubeWorks, Inc.', 'current', NULL, NULL),
@@ -51235,7 +51326,10 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('70:B3:D5:B5:B', 'DynaMount LLC', 'MA-S', 'DynaMount', NULL, '2019-08-13', '16357 Whispering Oaks Dr Ramona CA US 92065', 'IEEE+Wireshark+Nmap', 'DynaMount LLC', 'current', NULL, NULL),
   ('70:B3:D5:AE:D', 'Cubitech', 'MA-S', 'Cubitech', NULL, '2019-08-10', '4-6 Kiprou str Tavros Athens GR 17778', 'IEEE+Wireshark+Nmap', 'Cubitech', 'current', NULL, NULL),
   ('70:B3:D5:EC:C', 'Digifocus Technology Inc.', 'MA-S', 'DigifocusTec', NULL, '2019-07-31', '6F, No.89, Xinhu 1st Rd., Neihu Dist. Taipei City  TW  11494 ', 'IEEE+Wireshark+Nmap', 'Digifocus Technology Inc.', 'current', NULL, NULL),
-  ('70:B3:D5:4F:7', 'Foxtel srl', 'MA-S', 'Foxtel', NULL, '2019-08-07', 'via della chimica 25 viterbo  IT 01100', 'IEEE+Wireshark+Nmap', 'Foxtel srl', 'current', NULL, NULL),
+  ('70:B3:D5:4F:7', 'Foxtel srl', 'MA-S', 'Foxtel', NULL, '2019-08-07', 'via della chimica 25 viterbo  IT 01100', 'IEEE+Wireshark+Nmap', 'Foxtel srl', 'current', NULL, NULL);
+
+-- Batch 103 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('70:B3:D5:0D:5', 'Kahler Automation', 'MA-S', 'KahlerAutoma', NULL, '2019-08-24', '808 Timberlake Rd Fairmont MN US 56031', 'IEEE+Wireshark+Nmap', 'Kahler Automation', 'current', NULL, NULL),
   ('70:B3:D5:9E:1', 'Bolide Technology Group, Inc.', 'MA-S', 'BolideTechno', NULL, '2019-07-26', '468 S. San Dimas Ave., San Dimas CA US 91773 ', 'IEEE+Wireshark+Nmap', 'Bolide Technology Group, Inc.', 'current', NULL, NULL),
   ('70:B3:D5:BF:8', 'RCH ITALIA SPA', 'MA-S', 'RchItalia', 'IoT', '2019-07-27', 'VIA CENDON 39 SILEA  TREVISO  IT 31057', 'IEEE+Wireshark+Nmap', 'RCH ITALIA SPA', 'current', NULL, NULL),
@@ -51326,10 +51420,7 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('70:B3:D5:B1:0', 'Zumbach Electronic AG', 'MA-S', 'ZumbachElect', 'Industrial', '2018-08-19', 'Hauptstrasse 93 Orpund Bern CH 2552', 'IEEE+Wireshark+Nmap', 'Zumbach Electronic AG', 'current', NULL, NULL),
   ('70:B3:D5:C4:C', 'VTC Digicom', 'MA-S', 'VTCDigicom', NULL, '2018-08-12', '23 Lac Trung Ha Noi Ha Noi VN 100000', 'IEEE+Wireshark+Nmap', 'VTC Digicom', 'current', NULL, NULL),
   ('70:B3:D5:BB:0', 'WICELL TECHNOLOGY', 'MA-S', 'WicellTechno', 'Access Point', '2018-08-12', '61 Dien Bien Phu Ho Chi Minh  VN 700000', 'IEEE+Wireshark+Nmap', 'WICELL TECHNOLOGY', 'current', NULL, NULL),
-  ('70:B3:D5:AE:6', 'Ya Batho Trading (Pty) Ltd', 'MA-S', 'YaBathoTradi', 'Access Point', '2018-07-22', '9 Estee Ackerman Street Jet Park Gauteng ZA 1462', 'IEEE+Wireshark+Nmap', 'Ya Batho Trading (Pty) Ltd', 'current', NULL, NULL);
-
--- Batch 103 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('70:B3:D5:AE:6', 'Ya Batho Trading (Pty) Ltd', 'MA-S', 'YaBathoTradi', 'Access Point', '2018-07-22', '9 Estee Ackerman Street Jet Park Gauteng ZA 1462', 'IEEE+Wireshark+Nmap', 'Ya Batho Trading (Pty) Ltd', 'current', NULL, NULL),
   ('70:B3:D5:8D:A', 'MicroElectronics System Co.Ltd', 'MA-S', 'MicroElectro', 'TV', '2018-07-22', '29 uchihata-cho Nishinokyo Nakagyoku Kyoto City Kyoto-fu JP 604-8411', 'IEEE+Wireshark+Nmap', 'MicroElectronics System Co.Ltd', 'current', NULL, NULL),
   ('70:B3:D5:15:B', 'Armstrong International, Inc.', 'MA-S', 'ArmstrongInt', 'Industrial', '2018-08-05', '816 Maple Street Three Rivers MI US 49093', 'IEEE+Wireshark+Nmap', 'Armstrong International, Inc.', 'current', NULL, NULL),
   ('70:B3:D5:B6:6', 'Silent Gliss International Ltd', 'MA-S', 'SilentGlissI', 'Smart Home', '2018-07-29', 'Worbstrasse 210 Guemligen  CH 3073', 'IEEE+Wireshark+Nmap', 'Silent Gliss International Ltd', 'current', NULL, NULL),
@@ -51738,7 +51829,10 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('70:B3:D5:0D:F', 'B.E.A. sa', 'MA-S', 'BEA', 'Smart Home', '2015-02-22', 'Allée des Noisetiers 5 Angleur Liege BE 4031', 'IEEE+Wireshark+Nmap', 'B.E.A. sa', 'current', NULL, NULL),
   ('70:B3:D5:D9:C', 'Subinitial LLC', 'MA-S', 'Subinitial', 'Industrial', '2015-01-11', '10160 Three Oaks Way Santee CA US 92071', 'IEEE+Wireshark+Nmap', 'Subinitial LLC', 'current', NULL, NULL),
   ('70:B3:D5:82:3', 'SP Controls, Inc', 'MA-S', 'SPControls', NULL, '2015-01-11', '930 Linde Ave South San Francisco CA US 94080', 'IEEE+Wireshark+Nmap', 'SP Controls', 'current', NULL, NULL),
-  ('70:B3:D5:D0:A', 'Private (undisclosed IEEE registrant)', 'MA-S', 'Private', NULL, '2015-08-30', '', 'IEEE+Wireshark+Nmap', 'Private', 'current', NULL, NULL),
+  ('70:B3:D5:D0:A', 'Private (undisclosed IEEE registrant)', 'MA-S', 'Private', NULL, '2015-08-30', '', 'IEEE+Wireshark+Nmap', 'Private', 'current', NULL, NULL);
+
+-- Batch 104 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('70:B3:D5:14:6', '3City Electronics', 'MA-S', '3CityElectro', NULL, '2015-01-25', 'Jaskowa Dolina 9/5a Gdansk pomorskie PL 80-252', 'IEEE+Wireshark+Nmap', '3City Electronics', 'current', NULL, NULL),
   ('70:B3:D5:43:5', 'Wuhan Xingtuxinke ELectronic Co.,Ltd', 'MA-S', 'XingtuxinkeE', NULL, '2015-01-18', 'NO.C3-8F,Software Park,Optics Valley,East Lake Development Zone,Wuhan,Hubei,China Wuhan Hubei CN 430074 ', 'IEEE+Wireshark+Nmap', 'Wuhan Xingtuxinke ELectronic Co.,Ltd', 'current', NULL, NULL),
   ('70:B3:D5:C9:7', 'CSINFOTEL', 'MA-S', 'Csinfotel', NULL, '2014-12-28', '3F, daedeok-daero 566, Yuseong-gu, Daejeon Daejeon Republic of Korea KR 305-340 ', 'IEEE+Wireshark+Nmap', 'CSINFOTEL', 'current', NULL, NULL),
@@ -51829,10 +51923,7 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('00:1B:C5:0B:4', 'COBAN SRL', 'MA-S', 'Coban', NULL, '2013-09-01', 'VIA BERGAMO,1910 CARONNO PERTUSELLA VA IT 21042 ', 'IEEE+Wireshark+Nmap', 'COBAN SRL', 'current', NULL, NULL),
   ('00:1B:C5:0A:A', 'Senceive Ltd', 'MA-S', 'Senceive', 'IoT', '2013-07-14', 'Hurlingham Studios London  GB SW6 3PA', 'IEEE+Wireshark+Nmap', 'Senceive Ltd', 'current', NULL, NULL),
   ('00:1B:C5:0A:6', 'Balter Security GmbH', 'MA-S', 'BalterSecuri', 'Smart Home', '2013-06-23', 'In den Diken 33 Duesseldorf NRW DE 40472', 'IEEE+Wireshark+Nmap', 'Balter Security GmbH', 'current', NULL, NULL),
-  ('00:1B:C5:09:9', 'UAB Kitron', 'MA-S', 'UABKitron', NULL, '2013-04-07', 'Taikos 151 Kaunas Lithuania US LT-52119', 'IEEE+Wireshark+Nmap', 'UAB Kitron', 'current', NULL, NULL);
-
--- Batch 104 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('00:1B:C5:09:9', 'UAB Kitron', 'MA-S', 'UABKitron', NULL, '2013-04-07', 'Taikos 151 Kaunas Lithuania US LT-52119', 'IEEE+Wireshark+Nmap', 'UAB Kitron', 'current', NULL, NULL),
   ('00:1B:C5:09:4', 'reelyActive', 'MA-S', 'reelyActive', 'IoT', '2013-03-31', '501-1015 rue William Montreal Quebec CA H3C 1P4', 'IEEE+Wireshark+Nmap', 'reelyActive', 'current', NULL, NULL),
   ('00:1B:C5:08:E', 'TrendPoint Systems', 'MA-S', 'TrendPoint', NULL, '2013-03-31', '1595 E. 6th Street Corona CA US 92879', 'IEEE+Wireshark+Nmap', 'TrendPoint Systems', 'current', NULL, NULL),
   ('00:1B:C5:07:F', 'Hitechlab Inc', 'MA-S', 'Hitechlab', NULL, '2013-03-31', 'Hotarugaike-Nishimachi 2-14-14 Toyonaka Osaka JP 560-0036', 'IEEE+Wireshark+Nmap', 'Hitechlab Inc', 'current', NULL, NULL),
@@ -52241,7 +52332,10 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('8C:1F:64:A3:D', 'GPHY inc.', 'MA-S', 'GPHY', NULL, '2026-11-05', '2327 boul Versant-Nord suite 290 Québec Québec CA G1N4C2', 'IEEE+Wireshark', 'GPHY inc.', 'current', NULL, NULL),
   ('8C:1F:64:C1:A', 'ViewSonic Corp.', 'MA-S', 'ViewSonic', 'TV', '2023-10-20', '10 Point Drive Brea LA CA US 92821', 'IEEE+Wireshark+Nmap', 'ViewSonic Corp', 'current', NULL, NULL),
   ('8C:1F:64:08:8', 'JTL Systems Ltd.', 'MA-S', 'JTL', NULL, '2026-11-07', '41 Kingfisher Court Newbury Berks GB RG14 5SJ', 'IEEE+Wireshark', 'JTL Systems Ltd.', 'current', NULL, NULL),
-  ('8C:1F:64:4C:6', 'Shengli Technologies', 'MA-S', 'ShengliTechn', NULL, '2026-11-11', '3766 Nanhuan Road, Binjiang Hangzhou  CN 310051 ', 'IEEE+Wireshark', 'Shengli Technologies', 'current', NULL, NULL),
+  ('8C:1F:64:4C:6', 'Shengli Technologies', 'MA-S', 'ShengliTechn', NULL, '2026-11-11', '3766 Nanhuan Road, Binjiang Hangzhou  CN 310051 ', 'IEEE+Wireshark', 'Shengli Technologies', 'current', NULL, NULL);
+
+-- Batch 105 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('8C:1F:64:DB:C', 'QHR Mothership LLC', 'MA-S', 'QHRMothershi', NULL, '2026-11-14', '1001 S Main St Kalispell  US 59901', 'IEEE+Wireshark', 'QHR Mothership LLC', 'current', NULL, NULL),
   ('8C:1F:64:B4:B', 'Elsist Srl', 'MA-S', 'Elsist', NULL, '2026-11-13', 'Via G. Brodolini, 15 Casale Monf.to Alessandria IT 15033 ', 'IEEE+Wireshark', 'Elsist Srl', 'current', NULL, NULL),
   ('8C:1F:64:93:C', 'Konzept Informationssysteme GmbH', 'MA-S', 'KonzeptInfor', NULL, '2026-11-12', 'Am Weiher 13 Meersburg  DE 88709', 'IEEE+Wireshark', 'Konzept Informationssysteme GmbH', 'current', NULL, NULL),
@@ -52255,13 +52349,16 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('8C:1F:64:63:2', 'Di-Nikko Engineering Co., Ltd.', 'MA-S', 'DiNikkoEngin', 'Smart Home', '2026-12-10', '697-1, Nemuro Nikko Tochigi JP 3212342 ', 'IEEE+Wireshark', 'Di-Nikko Engineering Co., Ltd.', 'current', NULL, NULL),
   ('8C:1F:64:E8:4', 'HEMONA ELECTROACOUSTICS PRIVATE LIMITED', 'MA-S', 'HemonaElectr', NULL, '2026-12-10', 'PLOT NO 4R S NO 561 P1 TALGAJARDA MAHUVA Gujarat IN 364290', 'IEEE+Wireshark', 'HEMONA ELECTROACOUSTICS PRIVATE LIMITED', 'current', NULL, NULL),
   ('8C:1F:64:EF:7', 'Jonas services, s.r.o.', 'MA-S', 'Jonasservice', NULL, '2026-12-10', 'Bořivojova 878/35 Praha 3  CZ 13000', 'IEEE+Wireshark', 'Jonas services, s.r.o.', 'current', NULL, NULL),
-  ('8C:1F:64:3E:F', 'Quick Algorithm Analytics S.r.l.', 'MA-S', NULL, NULL, '2026-12-14', 'Via Arcivescovo Calabiana 6 Milano Milano IT 20139', 'IEEE', 'Quick Algorithm Analytics S.r.l.', 'current', NULL, NULL),
+  ('8C:1F:64:3E:F', 'Quick Algorithm Analytics S.r.l.', 'MA-S', 'QuickAlgorit', NULL, '2026-12-14', 'Via Arcivescovo Calabiana 6 Milano Milano IT 20139', 'IEEE+Wireshark', 'Quick Algorithm Analytics S.r.l.', 'current', NULL, NULL),
   ('8C:1F:64:52:F', 'CONTROL SYSTEMS Srl', 'MA-S', 'CONTROL', NULL, '2026-12-12', 'Via del Brolo, 14 Cremona CR IT 26100 ', 'IEEE+Wireshark', 'CONTROL SYSTEMS Srl', 'current', NULL, NULL),
-  ('8C:1F:64:F8:5', 'Nexwave Networks OU', 'MA-S', NULL, NULL, '2026-12-18', 'Päevalille tn 6-15, Haabersti linnaosa Tallinn Harju maakond EE 13517 ', 'IEEE', 'Nexwave Networks OU', 'current', NULL, NULL),
-  ('8C:1F:64:BE:C', 'Brandeis Technologies s.r.o', 'MA-S', NULL, NULL, '2026-12-18', 'Vyletni 2307 Brandys nad Labem  CZ 25001', 'IEEE', 'Brandeis Technologies s.r.o', 'current', NULL, NULL),
-  ('8C:1F:64:E4:4', 'BEC TECHNOLOGIES INC.TAIWAN BRANCH', 'MA-S', NULL, NULL, '2026-12-19', '8F-1, No.192, Sec.2, Zhongxing Rd., Xindian Dist. New Taipei City  TW 231 ', 'IEEE', 'BEC TECHNOLOGIES INC.TAIWAN BRANCH', 'current', NULL, NULL),
-  ('8C:1F:64:93:D', 'Visioncore', 'MA-S', NULL, NULL, '2026-12-18', '3, Innovalley-ro, Dong-gu Daegu  KR 41059 ', 'IEEE', 'Visioncore', 'current', NULL, NULL),
-  ('8C:1F:64:AF:2', 'hiSky SCS Ltd', 'MA-S', NULL, 'Modem', '2026-12-21', 'Haamal 24 Rosh Ha''ayin  IL 4809270', 'IEEE', 'hiSky SCS Ltd', 'current', NULL, NULL),
+  ('8C:1F:64:F8:5', 'Nexwave Networks OU', 'MA-S', 'NexwaveNetwo', NULL, '2026-12-18', 'Päevalille tn 6-15, Haabersti linnaosa Tallinn Harju maakond EE 13517 ', 'IEEE+Wireshark', 'Nexwave Networks OU', 'current', NULL, NULL),
+  ('8C:1F:64:BE:C', 'Brandeis Technologies s.r.o', 'MA-S', 'BrandeisTech', NULL, '2026-12-18', 'Vyletni 2307 Brandys nad Labem  CZ 25001', 'IEEE+Wireshark', 'Brandeis Technologies s.r.o', 'current', NULL, NULL),
+  ('8C:1F:64:E4:4', 'BEC TECHNOLOGIES INC.TAIWAN BRANCH', 'MA-S', 'BecTechnolog', NULL, '2026-12-19', '8F-1, No.192, Sec.2, Zhongxing Rd., Xindian Dist. New Taipei City  TW 231 ', 'IEEE+Wireshark', 'BEC TECHNOLOGIES INC.TAIWAN BRANCH', 'current', NULL, NULL),
+  ('8C:1F:64:93:D', 'Visioncore', 'MA-S', 'Visioncore', NULL, '2026-12-18', '3, Innovalley-ro, Dong-gu Daegu  KR 41059 ', 'IEEE+Wireshark', 'Visioncore', 'current', NULL, NULL),
+  ('8C:1F:64:A1:8', 'Sunrich Technology, Ltd', 'MA-S', 'SunrichTechn', NULL, '2026-12-23', '11F., No. 48, Sec. 2, Shuangshi Rd., Banqiao Dist.,  New Taipei City   TW 220 ', 'IEEE+Wireshark', 'SUNRICH TECHNOLOGY LIMITED', 'current', NULL, NULL),
+  ('8C:1F:64:E6:A', 'Boutronic', 'MA-S', 'Boutronic', 'Industrial', '2026-12-23', 'Edisonstraat 24 ''s-Gravenzande Nederland NL 2691GT', 'IEEE+Wireshark', 'Boutronic', 'current', NULL, NULL),
+  ('8C:1F:64:AF:2', 'hiSky SCS Ltd', 'MA-S', 'hiSkySCS', 'Modem', '2026-12-21', 'Haamal 24 Rosh Ha''ayin  IL 4809270', 'IEEE+Wireshark', 'hiSky SCS Ltd', 'current', NULL, NULL),
+  ('8C:1F:64:00:B', 'Optaric Inc', 'MA-S', 'Optaric', NULL, '2026-12-24', '2404 E Mill Plain Blvd., Suite A Vancouver WA US 98661 ', 'IEEE+Wireshark', 'Optaric Inc', 'current', NULL, NULL),
   ('8C:1F:64:82:B', 'Flow Power', 'MA-S', 'FlowPower', NULL, '2023-07-14', 'Suite 2, Level 3, 18 - 20 York St Sydney  AU 2000 ', 'IEEE+Wireshark+Nmap', 'Flow Power', 'current', NULL, NULL),
   ('8C:1F:64:5A:7', 'RCH SPA', 'MA-S', 'Rch', 'IoT', '2023-07-06', 'Via Cendon 39 Silea  IT 31057', 'IEEE+Wireshark+Nmap', 'RCH SPA', 'current', NULL, NULL),
   ('8C:1F:64:04:9', 'NUANCES ORG', 'MA-S', 'NuancesOrg', NULL, '2023-07-08', '92 AVENUE DE WAGRAM PARIS  FR 75017', 'IEEE+Wireshark+Nmap', 'NUANCES ORG', 'current', NULL, NULL),
@@ -52332,10 +52429,7 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('8C:1F:64:55:0', 'ard sa', 'MA-S', 'ard', NULL, '2022-12-16', 'Micropolis Bat Clematis Gap France FR 05000', 'IEEE+Wireshark+Nmap', 'ard sa', 'current', NULL, NULL),
   ('8C:1F:64:FD:7', 'Beijing Yahong Century Technology Co., Ltd', 'MA-S', 'YahongCentur', NULL, '2022-12-16', 'Floor 3, Building 2, Yard 3, Gaolizhang Road, Haidian District Beijing Beijing CN 100095 ', 'IEEE+Wireshark+Nmap', 'Beijing Yahong Century Technology Co., Ltd', 'current', NULL, NULL),
   ('8C:1F:64:04:6', 'American Fullway Corp.', 'MA-S', 'AmericanFull', NULL, '2022-12-16', '468 South San Dimas Ave San Dimas CA US 91773', 'IEEE+Wireshark+Nmap', 'American Fullway Corp.', 'current', NULL, NULL),
-  ('70:B3:D5:0C:4', 'TIAMA', 'MA-S', 'Tiama', 'Industrial', '2016-04-24', '215 Chemin du Grand Revoyet Saint-Genis Laval Auvergne Rhone Alpes FR 69230', 'IEEE+Wireshark+Nmap', 'TIAMA', 'current', NULL, NULL);
-
--- Batch 105 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('70:B3:D5:0C:4', 'TIAMA', 'MA-S', 'Tiama', 'Industrial', '2016-04-24', '215 Chemin du Grand Revoyet Saint-Genis Laval Auvergne Rhone Alpes FR 69230', 'IEEE+Wireshark+Nmap', 'TIAMA', 'current', NULL, NULL),
   ('70:B3:D5:C4:A', 'TIAMA', 'MA-S', 'Tiama', 'Industrial', '2018-06-24', '215 Chemin du Grand Revoyet Saint-Genis Laval Auvergne Rhone Alpes FR 69230', 'IEEE+Wireshark+Nmap', 'TIAMA', 'current', NULL, NULL),
   ('70:B3:D5:C7:5', 'Planet Innovation Products Inc.', 'MA-S', 'PlanetInnova', NULL, '2020-05-01', '80 Technology Dr. Irvine CA US 92618', 'IEEE+Wireshark+Nmap', 'Planet Innovation Products Inc.', 'current', NULL, 'BIT Group USA, Inc. | PLANET INNOVATION (PI) | Planet Innovation Products Inc.'),
   ('8C:1F:64:24:C', 'Shenzhen Link-All Technolgy Co., Ltd', 'MA-S', 'LinkAllTechn', NULL, '2022-12-01', 'Floor 5th, Block 9th, Sunny Industrial Zone, Xili Town, Shenzhen, China Shenzhen Guangdong CN 518108 ', 'IEEE+Wireshark+Nmap', 'Shenzhen Link-All Technolgy Co., Ltd', 'current', NULL, NULL),
@@ -52741,7 +52835,10 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('70:B3:D5:C7:6', 'ELA INNOVATION', 'MA-S', 'ElaInnovatio', 'IoT', '2019-07-11', '297 RUE MAURICE BEJART MONTPELLIER  FR 34080', 'IEEE+Wireshark+Nmap', 'ELA INNOVATION', 'current', NULL, NULL),
   ('70:B3:D5:10:1', 'Adolf Nissen Elektrobau GmbH + Co. KG', 'MA-S', 'AdolfNissenE', 'Industrial', '2019-06-27', 'Friedrichstädter Chaussee 4 Tönning  DE 25832', 'IEEE+Wireshark+Nmap', 'Adolf Nissen Elektrobau GmbH + Co. KG', 'current', NULL, NULL),
   ('70:B3:D5:6B:C', 'EA Elektroautomatik GmbH & Co. KG', 'MA-S', 'EAElektroaut', 'Industrial', '2019-06-27', 'Helmholtzstraße 31-33 Viersen NRW DE 41747', 'IEEE+Wireshark+Nmap', 'EA Elektroautomatik GmbH & Co. KG', 'current', NULL, NULL),
-  ('70:B3:D5:D3:9', 'ASHIDA Electronics Pvt. Ltd', 'MA-S', 'ASHIDAElectr', NULL, '2019-06-11', 'ASHIDA House Plot No A308 Road No. 21 Wagle Ind. Estate Thane Maharashtra IN 400604', 'IEEE+Wireshark+Nmap', 'ASHIDA Electronics Pvt. Ltd', 'current', NULL, NULL),
+  ('70:B3:D5:D3:9', 'ASHIDA Electronics Pvt. Ltd', 'MA-S', 'ASHIDAElectr', NULL, '2019-06-11', 'ASHIDA House Plot No A308 Road No. 21 Wagle Ind. Estate Thane Maharashtra IN 400604', 'IEEE+Wireshark+Nmap', 'ASHIDA Electronics Pvt. Ltd', 'current', NULL, NULL);
+
+-- Batch 106 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('70:B3:D5:F0:A', 'Neuronal Innovation Control S.L.', 'MA-S', 'NeuronalInno', NULL, '2019-06-11', 'Anade Real 11 Oleiros A Coruna ES 15179', 'IEEE+Wireshark+Nmap', 'Neuronal Innovation Control S.L.', 'current', NULL, 'Neuyronal Innovation Control S.L. | Neuronal Innovation Control S.L.'),
   ('70:B3:D5:21:9', 'D-E-K GmbH & Co.KG', 'MA-S', 'DEK', NULL, '2019-06-26', 'Südfeld 9 Ascheberg / Herbern  DE 58387', 'IEEE+Wireshark+Nmap', 'D-E-K GmbH & Co.KG', 'current', NULL, NULL),
   ('70:B3:D5:B4:F', 'AvMap srlu', 'MA-S', 'AvMapsrlu', 'Automotive', '2019-06-20', 'Viale Zaccagna 6 Carrara  IT 54033', 'IEEE+Wireshark+Nmap', 'AvMap srlu', 'current', NULL, NULL),
@@ -52835,10 +52932,7 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('70:B3:D5:44:B', 'Open System Solutions Limited', 'MA-S', 'OpenSystemSo', NULL, '2014-08-03', 'Saltmakers House Southampton Hampshire GB SO31 4NB', 'IEEE+Wireshark+Nmap', 'Open System Solutions Limited', 'current', NULL, NULL),
   ('70:B3:D5:56:C', 'Telensa Ltd', 'MA-S', 'Telensa', 'Industrial', '2018-09-23', 'Iconix 3, London Road Pampisford Cambridgeshire GB CB22 3EG ', 'IEEE+Wireshark+Nmap', 'Telensa Ltd', 'current', NULL, NULL),
   ('70:B3:D5:51:2', 'Techno Broad,Inc', 'MA-S', 'TechnoBroad', NULL, '2018-09-23', '2-12-12, shin-chiba,chuo-ku, chiba chiba JP 2600031 ', 'IEEE+Wireshark+Nmap', 'Techno Broad,Inc', 'current', NULL, NULL),
-  ('70:B3:D5:4E:E', 'NOA Co., Ltd.', 'MA-S', 'NOA', NULL, '2018-09-30', '#201, 96, Seokho-ro, Sangrok-gu Ansan-si Gyeonggi-do KR 15579 ', 'IEEE+Wireshark+Nmap', 'NOA Co., Ltd.', 'current', NULL, NULL);
-
--- Batch 106 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('70:B3:D5:4E:E', 'NOA Co., Ltd.', 'MA-S', 'NOA', NULL, '2018-09-30', '#201, 96, Seokho-ro, Sangrok-gu Ansan-si Gyeonggi-do KR 15579 ', 'IEEE+Wireshark+Nmap', 'NOA Co., Ltd.', 'current', NULL, NULL),
   ('70:B3:D5:00:3', 'ANYROAM', 'MA-S', 'Anyroam', NULL, '2018-09-23', '2450 E.J. Chapman DR Knoxville TN US 37996', 'IEEE+Wireshark+Nmap', 'ANYROAM', 'current', NULL, NULL),
   ('70:B3:D5:01:3', 'Sportsbeams Lighting, Inc.', 'MA-S', 'SportsbeamsL', NULL, '2018-09-30', '1260 Pine Forest Cir Round Rock TX US 78665', 'IEEE+Wireshark+Nmap', 'Sportsbeams Lighting, Inc.', 'current', NULL, NULL),
   ('70:B3:D5:2F:F', 'Sunstone Engineering', 'MA-S', 'SunstoneEngi', 'Industrial', '2018-09-07', '1693 American Way Suite 5 Payson UT US 84651', 'IEEE+Wireshark+Nmap', 'Sunstone Engineering', 'current', NULL, NULL),
@@ -53244,7 +53338,10 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('70:B3:D5:6E:D', 'Wiingtech International Co. LTD.', 'MA-S', 'WiingtechInt', NULL, '2014-11-23', '2F., No. 51, LN. 174, Chungshiao Rd. New Taipei City Taiwan TW 220 ', 'IEEE+Wireshark+Nmap', 'Wiingtech International Co. LTD.', 'current', NULL, NULL),
   ('70:B3:D5:20:E', 'Amrehn & Partner EDV-Service GmbH', 'MA-S', 'AmrehnPartne', NULL, '2014-11-16', 'Friedrich-König-Straße 11 Waldbüttelbrunn Bayern DE 97297', 'IEEE+Wireshark+Nmap', 'Amrehn & Partner EDV-Service GmbH', 'current', NULL, NULL),
   ('70:B3:D5:79:E', 'CW2. Gmbh & Co. KG', 'MA-S', 'CW2', NULL, '2014-11-16', 'Tübinger Straße 43 Stuttgart Baden-Württemberg DE 70178', 'IEEE+Wireshark+Nmap', 'CW2. Gmbh & Co. KG', 'current', NULL, NULL),
-  ('70:B3:D5:34:1', 'Vtron Pty Ltd', 'MA-S', 'Vtron', 'IoT', '2014-11-16', 'Unit 2, 62 Township Drive West West Burleigh Queensland AU 4219 ', 'IEEE+Wireshark+Nmap', 'Vtron Pty Ltd', 'current', NULL, NULL),
+  ('70:B3:D5:34:1', 'Vtron Pty Ltd', 'MA-S', 'Vtron', 'IoT', '2014-11-16', 'Unit 2, 62 Township Drive West West Burleigh Queensland AU 4219 ', 'IEEE+Wireshark+Nmap', 'Vtron Pty Ltd', 'current', NULL, NULL);
+
+-- Batch 107 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('70:B3:D5:F5:A', 'HAMEG GmbH', 'MA-S', 'HAMEG', 'Industrial', '2014-11-16', 'Industriestr. 6 Mainhausen Hessen DE 63533', 'IEEE+Wireshark+Nmap', 'HAMEG GmbH', 'current', NULL, NULL),
   ('70:B3:D5:79:9', 'Vitec System Engineering Inc.', 'MA-S', 'VitecSystemE', 'Smart Home', '2014-11-16', '1-2-5 Shinagawa-ku Tokyo JP 140-0002', 'IEEE+Wireshark+Nmap', 'Vitec System Engineering Inc.', 'current', NULL, NULL),
   ('70:B3:D5:91:7', 'KSJ Co.Ltd', 'MA-S', 'KSJ', NULL, '2014-11-02', 'Address 4F Kurosu Bldg. Nakano-ku Tokyo JP 1640012', 'IEEE+Wireshark+Nmap', 'KSJ Co.Ltd', 'current', NULL, NULL),
@@ -53338,10 +53435,7 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('00:1B:C5:07:B', 'QCORE Medical', 'MA-S', 'QCOREMedical', 'Medical', '2013-03-31', '14 Hamefalsim St Petach Tikva Israel IL 49130', 'IEEE+Wireshark+Nmap', 'QCORE Medical', 'current', NULL, NULL),
   ('00:1B:C5:07:8', 'Donbass Soft Ltd and Co.KG', 'MA-S', 'DonbassSofta', NULL, '2013-03-31', 'Im Gewerbepark C25 Regensburg Bavaria DE 93059', 'IEEE+Wireshark+Nmap', 'Donbass Soft Ltd and Co.KG', 'current', NULL, NULL),
   ('00:1B:C5:07:6', 'PLAiR Media, Inc', 'MA-S', 'PLAiRMedia', NULL, '2013-03-31', '2901 Tasman Dr. Santa Clara California US 95054', 'IEEE+Wireshark+Nmap', 'PLAiR Media, Inc', 'current', NULL, NULL),
-  ('00:1B:C5:06:A', 'IST GmbH', 'MA-S', 'IST', NULL, '2013-03-31', 'Peter-Henlein-Str. 11 Guenzburg  DE 86312', 'IEEE+Wireshark+Nmap', 'IST GmbH', 'current', NULL, NULL);
-
--- Batch 107 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('00:1B:C5:06:A', 'IST GmbH', 'MA-S', 'IST', NULL, '2013-03-31', 'Peter-Henlein-Str. 11 Guenzburg  DE 86312', 'IEEE+Wireshark+Nmap', 'IST GmbH', 'current', NULL, NULL),
   ('00:1B:C5:06:6', 'Manufacturas y transformados AB', 'MA-S', 'Manufacturas', NULL, '2013-03-31', 'Sant Antoni de Baix 110-112 Igualada Barcelona ES 08700', 'IEEE+Wireshark+Nmap', 'Manufacturas y transformados AB', 'current', NULL, NULL),
   ('00:1B:C5:05:9', 'INPIXAL', 'MA-S', 'Inpixal', NULL, '2013-03-31', '80 Avenue des Buttes de Coesmes RENNES BRETAGNE FR 35700', 'IEEE+Wireshark+Nmap', 'INPIXAL', 'current', NULL, NULL),
   ('00:1B:C5:05:0', 'TeliSwitch Solutions', 'MA-S', 'TeliSwitchSo', 'Switch', '2013-03-31', '7 Hatochna st. Kfar Saba  IL 44641', 'IEEE+Wireshark+Nmap', 'TeliSwitch Solutions', 'current', NULL, NULL),
@@ -53741,8 +53835,17 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('8C:1F:64:20:0', 'Power Electronics Espana, S.L.', 'MA-S', 'PowerElectro', 'Smart Home', '2026-12-08', 'RONDA DEL CAMP DE AVIACIO, NO. 4 CARRASES INDUSTRIAL ESTATE LLÍRIA  Valencia ES 46160  ', 'IEEE+Wireshark', 'Power Electronics Espana, S.L.', 'current', NULL, NULL),
   ('8C:1F:64:C3:C', 'MB connect line GmbH', 'MA-S', 'MBconnectlin', 'Industrial', '2026-12-11', 'Winnettener Strasse 6 Dinkelsbuehl Bavaria DE 91550', 'IEEE+Wireshark', 'MB connect line GmbH', 'current', NULL, NULL),
   ('8C:1F:64:33:9', 'European Engineering & Consultancy Ltd', 'MA-S', 'EuropeanEngi', 'Smart Home', '2026-12-10', 'European Engineering & Consultancy Limited 1 Princess Court Horace Road Kingston upon Thames Surrey GB KT1 2SL', 'IEEE+Wireshark', 'European Engineering & Consultancy Ltd', 'current', NULL, NULL),
-  ('8C:1F:64:5A:5', 'Condor Elektronik Scharco GmbH', 'MA-S', 'CondorElektr', NULL, '2026-12-12', 'Tilsiter Str. 8 Wuppertal  DE 42277', 'IEEE+Wireshark', 'Condor Elektronik Scharco GmbH', 'current', NULL, NULL),
-  ('8C:1F:64:F0:7', 'Shenzhen Invincible Four Season Technology Co., Ltd', 'MA-S', NULL, NULL, '2026-12-19', 'F4, Building D, Qingchuangcheng, Pinkexiaozhen, Zhangkeng community, Minzhi Town, Longhua District Shenzhen Guangdong CN 518000 ', 'IEEE', 'Shenzhen Invincible Four Season Technology Co., Ltd', 'current', NULL, NULL),
+  ('8C:1F:64:F0:7', 'Shenzhen Invincible Four Season Technology Co., Ltd', 'MA-S', 'InvincibleFo', NULL, '2026-12-19', 'F4, Building D, Qingchuangcheng, Pinkexiaozhen, Zhangkeng community, Minzhi Town, Longhua District Shenzhen Guangdong CN 518000 ', 'IEEE+Wireshark', 'Shenzhen Invincible Four Season Technology Co., Ltd', 'current', NULL, NULL),
+  ('8C:1F:64:D4:3', 'SecuEdge network technology private limited', 'MA-S', 'SecuEdgenetw', NULL, '2026-12-22', '902, The light House, Vatika India Next, Sector 82A Gurugram Haryana IN 122004 ', 'IEEE+Wireshark', 'SecuEdge network technology private limited', 'current', NULL, NULL),
+  ('8C:1F:64:22:F', 'Beijing Boolean Intelligence Technology Co., Ltd', 'MA-S', 'BooleanIntel', NULL, '2026-12-22', 'Room 1610, Tower D, Tianjie Building, No. 9 Guanghua Road, Chaoyang District Beijing  CN 100020 ', 'IEEE+Wireshark', 'Beijing Boolean Intelligence Technology Co., Ltd', 'current', NULL, NULL),
+  ('8C:1F:64:15:F', 'COBB Tuning Products, LLC', 'MA-S', 'COBBTuningPr', NULL, '2026-12-24', '2311 W Rundberg Ln. Suite 500 Austin TX US 78758', 'IEEE+Wireshark', 'COBB Tuning Products, LLC', 'current', NULL, NULL),
+  ('8C:1F:64:00:F', 'Trust Marketing', 'MA-S', 'TrustMarketi', NULL, '2026-12-22', '38,College Road Chennai Tamilnadu IN 600006 ', 'IEEE+Wireshark', 'Trust Marketing', 'current', NULL, NULL),
+  ('8C:1F:64:5A:5', 'Scharco Elektronik GmbH', 'MA-S', 'ScharcoElekt', NULL, '2026-12-12', 'Tilsiter Str. 8 Wuppertal  DE 42277', 'IEEE+Wireshark', 'Scharco Elektronik GmbH', 'current', NULL, 'Condor Elektronik Scharco GmbH | Scharco Elektronik GmbH'),
+  ('8C:1F:64:46:C', 'Motsumi IOT', 'MA-S', 'MotsumiIOT', NULL, '2026-12-25', '18A Eland Street Koedoespoort Pretoria Gauteng ZA 0186', 'IEEE+Wireshark', 'Motsumi IOT', 'current', NULL, NULL);
+
+-- Batch 108 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('8C:1F:64:F3:E', 'PALIT MICROSYSTEMS LTD. TAIWAN BRANCH(BELIZE)', 'MA-S', NULL, NULL, '2027-01-01', '21F., No.88, Sec. 2, Zhongxiao E. Rd Taipei  TW 100 ', 'IEEE', 'PALIT MICROSYSTEMS LTD. TAIWAN BRANCH(BELIZE)', 'current', NULL, NULL),
   ('8C:1F:64:D6:3', 'Mobileye', 'MA-S', 'Mobileye', NULL, '2023-07-20', '13 Hartom st. Jerusalem  IL 91450', 'IEEE+Wireshark+Nmap', 'Mobileye', 'current', NULL, NULL),
   ('8C:1F:64:3C:8', 'BTG Instruments AB', 'MA-S', 'BTGInstrumen', NULL, '2023-07-06', 'Industrigatan 1-3 Saffle Varmland SE 66132', 'IEEE+Wireshark+Nmap', 'BTG Instruments AB', 'current', NULL, NULL),
   ('70:B3:D5:90:E', 'Maytronics Ltd.', 'MA-S', 'Maytronics', 'Smart Home', '2018-01-14', 'Kibbutz Yizrael Kibbutz Yizrael  IL 1935000', 'IEEE+Wireshark+Nmap', 'Maytronics Ltd.', 'current', NULL, 'Private | Maytronics Ltd.'),
@@ -53841,10 +53944,7 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('8C:1F:64:1C:0', 'INVENTIA Sp. z o.o.', 'MA-S', 'INVENTIASp', NULL, '2022-08-24', 'Poleczki 23 Warszawa Mazowieckie PL 02-822', 'IEEE+Wireshark+Nmap', 'INVENTIA Sp. z o.o.', 'current', NULL, NULL),
   ('8C:1F:64:5E:A', 'BTG Instruments AB', 'MA-S', 'BTGInstrumen', NULL, '2022-08-24', 'Industrigatan 1-3 Saffle Varmland SE 66132', 'IEEE+Wireshark+Nmap', 'BTG Instruments AB', 'current', NULL, NULL),
   ('8C:1F:64:A0:0', 'BITECHNIK GmbH', 'MA-S', 'BITECHNIK', NULL, '2022-08-24', 'Dresdner Str. 49/5/Top 2 Vienna  AT 1200', 'IEEE+Wireshark+Nmap', 'BITECHNIK GmbH', 'current', NULL, NULL),
-  ('8C:1F:64:51:8', 'Wagner Group GmbH', 'MA-S', 'WagnerGroup', NULL, '2022-09-02', 'Schleswigstrasse 1-5 Langenhagen  DE 30853', 'IEEE+Wireshark+Nmap', 'Wagner Group GmbH', 'current', NULL, NULL);
-
--- Batch 108 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('8C:1F:64:51:8', 'Wagner Group GmbH', 'MA-S', 'WagnerGroup', NULL, '2022-09-02', 'Schleswigstrasse 1-5 Langenhagen  DE 30853', 'IEEE+Wireshark+Nmap', 'Wagner Group GmbH', 'current', NULL, NULL),
   ('8C:1F:64:70:0', 'QUANTAFLOW', 'MA-S', 'Quantaflow', 'Server', '2022-09-02', 'AVENUE DU CANADA HONFLEUR  FR 14600', 'IEEE+Wireshark+Nmap', 'QUANTAFLOW', 'current', NULL, NULL),
   ('8C:1F:64:58:E', 'Novanta IMS', 'MA-S', 'NovantaIMS', 'Industrial', '2022-09-08', '370 North Main St Marlborough  CT US 06447', 'IEEE+Wireshark+Nmap', 'Novanta IMS', 'current', NULL, NULL),
   ('8C:1F:64:44:F', 'RealD, Inc.', 'MA-S', 'RealD', NULL, '2022-08-16', '9777 Wilshire Boulevard, Ste 430  Beverly Hills CA US 90212 ', 'IEEE+Wireshark+Nmap', 'RealD, Inc.', 'current', NULL, NULL),
@@ -54244,7 +54344,10 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('70:B3:D5:FD:4', 'GETRALINE', 'MA-S', 'Getraline', NULL, '2018-12-13', '15 RUE D''ANGIVILLER VERSAILLES  FR 78000', 'IEEE+Wireshark+Nmap', 'GETRALINE', 'current', NULL, NULL),
   ('70:B3:D5:19:9', 'Smart Controls LLC', 'MA-S', 'SmartControl', NULL, '2018-12-12', '10000 St. Clair Ave. Fairview Heights IL US 62208', 'IEEE+Wireshark+Nmap', 'Smart Controls LLC', 'current', NULL, NULL),
   ('70:B3:D5:6A:2', 'Root Automation', 'MA-S', 'RootAutomati', NULL, '2018-11-27', '112 4 H Way Yreka CA US 96097', 'IEEE+Wireshark+Nmap', 'Root Automation', 'current', NULL, NULL),
-  ('70:B3:D5:E6:A', 'MAC Solutions (UK) Ltd', 'MA-S', 'MACSolutions', NULL, '2018-11-22', 'Units 6 & 7, Kingfisher Business Park, Arthur Street Redditch Worcestershire GB B98 8LG ', 'IEEE+Wireshark+Nmap', 'MAC Solutions (UK) Ltd', 'current', NULL, NULL),
+  ('70:B3:D5:E6:A', 'MAC Solutions (UK) Ltd', 'MA-S', 'MACSolutions', NULL, '2018-11-22', 'Units 6 & 7, Kingfisher Business Park, Arthur Street Redditch Worcestershire GB B98 8LG ', 'IEEE+Wireshark+Nmap', 'MAC Solutions (UK) Ltd', 'current', NULL, NULL);
+
+-- Batch 109 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('70:B3:D5:4A:C', 'Microsoft', 'MA-S', 'MicrosoftRes', 'Laptop', '2018-11-22', '1 Microsoft Way Redmond WA US 98052', 'IEEE+Wireshark+Nmap', 'Microsoft Research', 'current', NULL, NULL),
   ('70:B3:D5:E1:F', 'THETA432', 'MA-S', 'Theta432', NULL, '2018-11-27', '1730 E Holly Ave suite 805 El Segundo CA US 90245', 'IEEE+Wireshark+Nmap', 'THETA432', 'current', NULL, NULL),
   ('70:B3:D5:1F:1', 'DIEHL Connectivity Solutions', 'MA-S', 'DIEHLConnect', NULL, '2018-11-27', 'Stephanstraße 49 Nürnberg Bayern DE 90478', 'IEEE+Wireshark+Nmap', 'DIEHL Connectivity Solutions', 'current', NULL, NULL),
@@ -54344,10 +54447,7 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('70:B3:D5:54:B', 'Brakels IT', 'MA-S', 'BrakelsIT', NULL, '2018-01-14', 'Veldboersweg 10a Langeveen Overijssel NL 7679TL', 'IEEE+Wireshark+Nmap', 'Brakels IT', 'current', NULL, NULL),
   ('70:B3:D5:14:4', 'GS Elektromedizinsiche Geräte G. Stemple GmbH', 'MA-S', 'GSElektromed', 'Medical', '2017-10-29', 'Hauswiesenstr. 26 Kaufering Bayern DE 86916', 'IEEE+Wireshark+Nmap', 'GS Elektromedizinsiche Geräte G. Stemple GmbH', 'current', NULL, NULL),
   ('70:B3:D5:24:E', 'CHENGDU COVE TECHNOLOGY CO.,LTD', 'MA-S', 'CoveTechnolo', NULL, '2017-12-31', '6-419, Hi-tech Incubation Park, No.1480 Tianfu Ave Chengdu Sichuan CN 610000 ', 'IEEE+Wireshark+Nmap', 'Chengdu Cove Technology CO.,LTD', 'current', NULL, NULL),
-  ('70:B3:D5:7D:0', 'Cubitech', 'MA-S', 'Cubitech', NULL, '2017-12-24', '4-6 Kiprou str Tavros Athens GR 17778', 'IEEE+Wireshark+Nmap', 'Cubitech', 'current', NULL, NULL);
-
--- Batch 109 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('70:B3:D5:7D:0', 'Cubitech', 'MA-S', 'Cubitech', NULL, '2017-12-24', '4-6 Kiprou str Tavros Athens GR 17778', 'IEEE+Wireshark+Nmap', 'Cubitech', 'current', NULL, NULL),
   ('70:B3:D5:8E:3', 'DORLET SAU', 'MA-S', 'DorletSau', 'Smart Home', '2017-12-24', 'Albert Eistein 34 Alava SPAIN ES 01510', 'IEEE+Wireshark+Nmap', 'DORLET SAU', 'current', NULL, NULL),
   ('70:B3:D5:04:9', 'APP Engineering, Inc.', 'MA-S', 'APPEngineeri', 'Industrial', '2017-12-10', '5234 Elmwood Avenue Indianapolis IN US 46203', 'IEEE+Wireshark+Nmap', 'APP Engineering, Inc.', 'current', NULL, NULL),
   ('70:B3:D5:6D:8', 'Shanghai YuanAn Environmental Protection Technology Co.,Ltd', 'MA-S', 'YuanAnEnviro', NULL, '2017-12-10', 'Rm213/225,Oriental Pearl European City,No 285 East luochuan Road Shanghai Shanghai CN 200072 ', 'IEEE+Wireshark+Nmap', 'Shanghai YuanAn Environmental Protection Technology Co.,Ltd', 'current', NULL, NULL),
@@ -54747,7 +54847,10 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('70:B3:D5:01:6', 'Guardian Controls International Ltd', 'MA-S', 'GuardianCont', NULL, '2014-04-13', ' The Dairy, Spring Bank Farm Arclid Cheshire GB CW11 2UD ', 'IEEE+Wireshark+Nmap', 'Guardian Controls International Ltd', 'current', NULL, NULL),
   ('70:B3:D5:E2:6', 'FEITIAN CO.,LTD.', 'MA-S', 'Feitian', NULL, '2014-05-04', '7-F,7-15-17 Roppongi MINATOKU TOKYO JP 106-0032 ', 'IEEE+Wireshark+Nmap', 'FEITIAN CO.,LTD.', 'current', NULL, NULL),
   ('70:B3:D5:E9:9', 'Advitronics telecom bv', 'MA-S', 'Advitronicst', NULL, '2014-05-04', 'Garnizoenstraat 1 Velp (nb) Noord brabant NL 5363 VX', 'IEEE+Wireshark+Nmap', 'Advitronics telecom bv', 'current', NULL, NULL),
-  ('70:B3:D5:36:2', 'Asiga Pty Ltd', 'MA-S', 'Asiga', 'Printer', '2014-05-04', '2/36 Albert Street St Peters NSW AU 2044', 'IEEE+Wireshark+Nmap', 'Asiga', 'current', NULL, NULL),
+  ('70:B3:D5:36:2', 'Asiga Pty Ltd', 'MA-S', 'Asiga', 'Printer', '2014-05-04', '2/36 Albert Street St Peters NSW AU 2044', 'IEEE+Wireshark+Nmap', 'Asiga', 'current', NULL, NULL);
+
+-- Batch 110 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('70:B3:D5:FC:5', 'Eltwin A/S', 'MA-S', 'Eltwin', NULL, '2014-04-20', 'Torsoevej 1b Risskov Aarhus DK 8240', 'IEEE+Wireshark+Nmap', 'Eltwin A/S', 'current', NULL, NULL),
   ('70:B3:D5:45:E', 'eSOL Co., Ltd', 'MA-S', 'eSOL', NULL, '2014-04-27', '8-1-31  saitama JP 336-0026', 'IEEE+Wireshark+Nmap', 'eSOL Co.,Ltd.', 'current', NULL, NULL),
   ('70:B3:D5:DC:5', 'Excel Medical Electronics LLC', 'MA-S', 'ExcelMedical', 'Medical', '2014-04-20', '801 Maplewood Dr. Jupiter Florida US 33458', 'IEEE+Wireshark+Nmap', 'Excel Medical Electronics LLC', 'current', NULL, NULL),
@@ -54847,10 +54950,7 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('8C:1F:64:C9:B', 'J.M. Voith SE & Co. KG', 'MA-S', 'JMVoithSE', 'Industrial', '2023-10-26', 'St. Poeltener Str. 43 Heidenheim  DE 89522', 'IEEE+Wireshark+Nmap', 'J.M. Voith SE & Co. KG', 'current', NULL, NULL),
   ('8C:1F:64:C1:B', 'hiSky SCS Ltd', 'MA-S', 'hiSkySCS', 'Modem', '2023-11-08', 'Haamal 24 Rosh Ha''ayin  IL 4809270', 'IEEE+Wireshark+Nmap', 'hiSky SCS Ltd', 'current', NULL, NULL),
   ('8C:1F:64:38:8', 'MB connect line GmbH Fernwartungssysteme', 'MA-S', 'MBconnectlin', 'Industrial', '2023-11-10', 'Winnettener Straße 6 Dinkelsbuehl Bavaria DE 91550', 'IEEE+Wireshark+Nmap', 'MB connect line GmbH Fernwartungssysteme', 'current', NULL, NULL),
-  ('8C:1F:64:CB:9', 'iC-Haus GmbH', 'MA-S', 'iCHaus', NULL, '2023-11-09', 'Am Kuemmerling 18 Bodenheim Rhineland-Palatinate DE 55294', 'IEEE+Wireshark+Nmap', 'iC-Haus GmbH', 'current', NULL, NULL);
-
--- Batch 110 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('8C:1F:64:CB:9', 'iC-Haus GmbH', 'MA-S', 'iCHaus', NULL, '2023-11-09', 'Am Kuemmerling 18 Bodenheim Rhineland-Palatinate DE 55294', 'IEEE+Wireshark+Nmap', 'iC-Haus GmbH', 'current', NULL, NULL),
   ('8C:1F:64:5E:6', 'ODYSSEE-SYSTEMES', 'MA-S', 'OdysseeSyste', NULL, '2023-11-11', '840 ROUTE DE LA ROQUETTE MOUANS-SARTOUX  FR 06370', 'IEEE+Wireshark+Nmap', 'ODYSSEE-SYSTEMES', 'current', NULL, NULL),
   ('8C:1F:64:67:3', 'MEDIASCOPE Inc.', 'MA-S', 'MEDIASCOPE', NULL, '2023-11-10', '514, 11-41, Simin-daero 327beon-gil, Dongan-gu Anyang-si Gyeonggi-do KR 14055 ', 'IEEE+Wireshark+Nmap', 'MEDIASCOPE Inc.', 'current', NULL, NULL),
   ('8C:1F:64:5D:1', 'TWIN DEVELOPMENT', 'MA-S', 'TwinDevelopm', NULL, '2023-11-10', 'FAUBOURG DE BRUXELLES 320 GOSSSELIES  BE 6041', 'IEEE+Wireshark+Nmap', 'TWIN DEVELOPMENT', 'current', NULL, NULL),
@@ -55210,10 +55310,11 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('8C:1F:64:73:0', 'LLC Trikom', 'MA-S', 'LLCTrikom', NULL, '2026-12-08', 'Lenina Perm  RU 614068', 'IEEE+Wireshark', 'LLC Trikom', 'current', NULL, NULL),
   ('8C:1F:64:EE:4', 'Siemens Industry Software Inc.', 'MA-S', 'SiemensIndus', NULL, '2026-12-10', '46897 Bayside Parkway Fremont CA US 94538', 'IEEE+Wireshark', 'Siemens Industry Software Inc.', 'current', NULL, NULL),
   ('70:B3:D5:3F:E', 'Siemens Industry Software Inc.', 'MA-S', 'SiemensIndus', NULL, '2017-04-30', '46897 Bayside Parkway Fremont CA US 94538', 'IEEE+Wireshark+Nmap', 'Siemens Industry Software Inc.', 'current', NULL, 'Mentor Graphics | Siemens Industry Software Inc.'),
-  ('8C:1F:64:5F:3', 'OPGAL Systems Ltd.', 'MA-S', NULL, NULL, '2026-12-14', 'HAROTEM 22 Bar Lev Industrial Park, Misgav Israel IL 2015600 ', 'IEEE', 'OPGAL Systems Ltd.', 'current', NULL, NULL),
-  ('8C:1F:64:86:D', 'Potter Electric Signal Co. LLC', 'MA-S', NULL, 'Smart Home', '2026-12-15', '5757 Phantom Drive Hazelwood MO US 63042', 'IEEE', 'Potter Electric Signal Company', 'current', NULL, NULL),
-  ('8C:1F:64:4D:E', 'Modulair design BV', 'MA-S', NULL, NULL, '2026-12-18', 'Kleine Tocht 32 Zaandam  NL 1507CA', 'IEEE', 'Modulair design BV', 'current', NULL, NULL),
-  ('8C:1F:64:C4:B', 'JEAN LUTZ SA', 'MA-S', NULL, NULL, '2026-12-19', '2 rue du Forbeth Jurançon Aquitaine - FR FR 64110', 'IEEE', 'JEAN LUTZ SA', 'current', NULL, NULL),
+  ('8C:1F:64:5F:3', 'OPGAL Systems Ltd.', 'MA-S', 'OPGAL', NULL, '2026-12-14', 'HAROTEM 22 Bar Lev Industrial Park, Misgav Israel IL 2015600 ', 'IEEE+Wireshark', 'OPGAL Systems Ltd.', 'current', NULL, NULL),
+  ('8C:1F:64:86:D', 'Potter Electric Signal Co. LLC', 'MA-S', 'PotterElectr', 'Smart Home', '2026-12-15', '5757 Phantom Drive Hazelwood MO US 63042', 'IEEE+Wireshark', 'Potter Electric Signal Company', 'current', NULL, NULL),
+  ('8C:1F:64:4D:E', 'Modulair design BV', 'MA-S', 'Modulairdesi', NULL, '2026-12-18', 'Kleine Tocht 32 Zaandam  NL 1507CA', 'IEEE+Wireshark', 'Modulair design BV', 'current', NULL, NULL),
+  ('8C:1F:64:C4:B', 'JEAN LUTZ SA', 'MA-S', 'JeanLutz', NULL, '2026-12-19', '2 rue du Forbeth Jurançon Aquitaine - FR FR 64110', 'IEEE+Wireshark', 'JEAN LUTZ SA', 'current', NULL, NULL),
+  ('8C:1F:64:B6:6', 'ElexonTech LLC', 'MA-S', NULL, NULL, '2026-12-29', '8605 SANTA MONICA BLVD # 751338  WEST HOLLYWOOD CA US 90069-4109', 'IEEE', 'ElexonTech LLC', 'current', NULL, NULL),
   ('40:D8:55:0D:7', 'Avant Technologies', 'IAB', 'AvantTechnol', NULL, '2013-04-15', 'Road 156 Caguas West Ind. Park Caguas  PR 00726', 'IEEE+Wireshark', 'Avant Technologies', 'current', NULL, NULL),
   ('00:50:C2:F7:1', 'RF Code', 'IAB', 'RFCode', 'IoT', '2012-04-15', '9229 Waterford Centre Blvd #500 Austin TX US 78758', 'IEEE+Wireshark', 'RF Code', 'current', NULL, 'RF Code, Inc | RF Code'),
   ('00:50:C2:9C:C', 'Hirotech inc.', 'IAB', 'Hirotech', NULL, '2008-11-09', 'Shinyokohama I.O Bldg. #602, 1-3-10, Shinyokohama, Kohoku-ku Yokohama City Kanagawa JP 222-0033 ', 'IEEE+Wireshark', 'Hirotech inc.', 'current', NULL, 'Hirotech, Inc | Hirotech inc.'),
@@ -55249,7 +55350,10 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('40:D8:55:0F:4', 'MB connect line GmbH Fernwartungssysteme', 'IAB', 'MBconnectlin', 'Industrial', '2013-05-20', 'Winnettener Straße 5 Dinkelsbühl Bavaria DE 91550', 'IEEE+Wireshark', 'MB connect line GmbH Fernwartungssysteme', 'current', NULL, NULL),
   ('00:50:C2:B2:5', 'Triax A/S', 'IAB', 'Triax', NULL, '2009-08-30', 'Bjornkaervej 3 Hornsyld Denmark DK 8783', 'IEEE+Wireshark', 'Triax A/S', 'current', NULL, NULL),
   ('00:50:C2:CD:3', 'Covidence A/S', 'IAB', 'Covidence', NULL, '2010-07-25', 'Strandvejen 2A Roende  DK 8410', 'IEEE+Wireshark', 'Covidence A/S', 'current', NULL, NULL),
-  ('00:50:C2:8F:4', 'Critical Link LLC', 'IAB', 'CriticalLink', NULL, '2008-07-30', '6712 Brooklawn Parkway Syracuse NY US 13211', 'IEEE+Wireshark', 'Critical Link LLC', 'current', NULL, NULL),
+  ('00:50:C2:8F:4', 'Critical Link LLC', 'IAB', 'CriticalLink', NULL, '2008-07-30', '6712 Brooklawn Parkway Syracuse NY US 13211', 'IEEE+Wireshark', 'Critical Link LLC', 'current', NULL, NULL);
+
+-- Batch 111 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('00:50:C2:E6:7', 'Critical Link LLC', 'IAB', 'CriticalLink', NULL, '2011-08-07', '251 Salina Meadows Pkwy Syracuse  US 13212', 'IEEE+Wireshark', 'Critical Link LLC', 'current', NULL, NULL),
   ('00:50:C2:38:4', 'Wireless Reading Systems Holding ASA', 'IAB', 'WirelessRead', NULL, '2008-07-30', 'Skredderveien 9 Moss Østfold NO 1537', 'IEEE+Wireshark', 'Wireless Reading Systems Holding ASA', 'current', NULL, NULL),
   ('00:50:C2:AE:3', 'PSD', 'IAB', 'Psd', NULL, '2009-06-21', 'Boerkensleen 31 Roosendaal  NL 4705 RL', 'IEEE+Wireshark', 'PSD', 'current', NULL, NULL),
@@ -55350,10 +55454,7 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('40:D8:55:11:A', 'Sicon srl', 'IAB', 'Sicon', NULL, '2013-06-16', 'Via Sila 1/3 Isola Vicentina Vicenza IT 36033', 'IEEE+Wireshark', 'Sicon srl', 'current', NULL, NULL),
   ('40:D8:55:11:7', 'RCS Energy Management Ltd', 'IAB', 'RCSEnergyMan', NULL, '2013-06-16', 'RMS House Newbury Berkshire GB RG14 5PX', 'IEEE+Wireshark', 'RCS Energy Management Limited', 'current', NULL, NULL),
   ('40:D8:55:12:0', 'ObjectFab GmbH', 'IAB', 'ObjectFab', NULL, '2013-06-23', 'Pohlandstrasse 19 Dresden  DE D-01309', 'IEEE+Wireshark', 'ObjectFab GmbH', 'current', NULL, NULL),
-  ('40:D8:55:0F:D', 'MONOGRAM technologies ltd', 'IAB', 'MONOGRAMtech', NULL, '2013-05-20', 'Ilkovicova 6276 Bratislava  SK 84216', 'IEEE+Wireshark', 'MONOGRAM technologies ltd', 'current', NULL, NULL);
-
--- Batch 111 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('40:D8:55:0F:D', 'MONOGRAM technologies ltd', 'IAB', 'MONOGRAMtech', NULL, '2013-05-20', 'Ilkovicova 6276 Bratislava  SK 84216', 'IEEE+Wireshark', 'MONOGRAM technologies ltd', 'current', NULL, NULL),
   ('40:D8:55:10:7', 'Smith Meter, Inc.', 'IAB', 'SmithMeter', NULL, '2013-06-02', '1602 Wagner Ave Erie PA US 16514', 'IEEE+Wireshark', 'Smith Meter, Inc', 'current', NULL, NULL),
   ('40:D8:55:0E:8', 'HEITEC AG', 'IAB', 'Heitec', NULL, '2013-05-20', 'Dr.-Otto-Leich-Str. 16 Eckental Bavaria DE 90542', 'IEEE+Wireshark', 'HEITEC AG', 'current', NULL, NULL),
   ('40:D8:55:0E:A', 'A-Z-E', 'IAB', 'AZE', NULL, '2013-05-20', 'Brendelweg 98 Delmenhorst Niedersachsen DE 27755', 'IEEE+Wireshark', 'A-Z-E', 'current', NULL, NULL),
@@ -55752,7 +55853,10 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('00:50:C2:81:A', 'InfoGLOBAL', 'IAB', 'InfoGLOBAL', NULL, '2008-07-30', 'Manuel Pombo Angulo, 20 Madrid  ES 28050 ', 'IEEE+Wireshark', 'InfoGLOBAL', 'current', NULL, NULL),
   ('00:50:C2:82:6', 'HEWI Heinrich Wilke GmbH', 'IAB', 'HEWIHeinrich', NULL, '2008-07-30', 'Prof.-Bier-Str. 1-5 Bad Arolsen Hessen DE 34454', 'IEEE+Wireshark', 'HEWI Heinrich Wilke GmbH', 'current', NULL, NULL),
   ('00:50:C2:80:3', 'dB Broadcast Limited', 'IAB', 'dBBroadcast', 'Audio', '2008-07-30', 'Kestrel House Witchford Cambridgeshire GB CB6 2HY', 'IEEE+Wireshark', 'dB Broadcast Limited', 'current', NULL, NULL),
-  ('00:50:C2:81:3', 'Intelleflex Corporation', 'IAB', 'Intelleflex', 'IoT', '2008-07-30', '2465 Augustine Dr Santa Clara CA US 95054', 'IEEE+Wireshark', 'Intelleflex Corporation', 'current', NULL, NULL),
+  ('00:50:C2:81:3', 'Intelleflex Corporation', 'IAB', 'Intelleflex', 'IoT', '2008-07-30', '2465 Augustine Dr Santa Clara CA US 95054', 'IEEE+Wireshark', 'Intelleflex Corporation', 'current', NULL, NULL);
+
+-- Batch 112 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('00:50:C2:80:D', 'Acube Systems s.r.l.', 'IAB', 'Acube', NULL, '2008-07-30', 'via Tabacco, 58 Bassano del Grappa Vicenza IT 36061 ', 'IEEE+Wireshark', 'Acube Systems s.r.l.', 'current', NULL, NULL),
   ('00:50:C2:7E:2', 'DIGITROL LTD', 'IAB', 'Digitrol', NULL, '2008-07-30', 'CORONET WAY SWANSEA WALES GB SA6 8RH', 'IEEE+Wireshark', 'DIGITROL LTD', 'current', NULL, NULL),
   ('00:50:C2:7E:4', 'Meta Vision Systems Ltd.', 'IAB', 'MetaVision', 'Camera', '2008-07-30', 'Oakfield House Eynsham Oxfordshire GB OX29 4TH', 'IEEE+Wireshark', 'Meta Vision Systems Ltd.', 'current', NULL, NULL),
@@ -55853,10 +55957,7 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('00:50:C2:58:F', 'XoIP Systems Pty Ltd', 'IAB', 'XoIP', NULL, '2008-07-30', 'Unit 17, 538 Gardeners Rd Alexandria NSW AU 2015 ', 'IEEE+Wireshark', 'XoIP Systems Pty Ltd', 'current', NULL, NULL),
   ('00:50:C2:5A:A', 'Transenna AB', 'IAB', 'Transenna', NULL, '2008-07-30', 'Roslinvagen 48 Bromma Stockholm SE SE-16851', 'IEEE+Wireshark', 'Transenna AB', 'current', NULL, NULL),
   ('00:50:C2:59:A', 'MultiTrode Pty Ltd', 'IAB', 'MultiTrode', 'Industrial', '2008-07-30', '18 Brandl Street Brisbane QLD AU 4113', 'IEEE+Wireshark', 'MultiTrode Pty Ltd', 'current', NULL, NULL),
-  ('00:50:C2:59:F', 'ads-tec GmbH', 'IAB', 'adstec', 'Smart Home', '2008-07-30', 'Raiffeisenstraße 14 Leinfelden-Echterdingen Baden-Württemberg US 70771', 'IEEE+Wireshark', 'ads-tec GmbH', 'current', NULL, NULL);
-
--- Batch 112 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('00:50:C2:59:F', 'ads-tec GmbH', 'IAB', 'adstec', 'Smart Home', '2008-07-30', 'Raiffeisenstraße 14 Leinfelden-Echterdingen Baden-Württemberg US 70771', 'IEEE+Wireshark', 'ads-tec GmbH', 'current', NULL, NULL),
   ('00:50:C2:57:F', 'Orderite, Inc.', 'IAB', 'Orderite', NULL, '2008-07-30', 'P. O. Box 48004 Athens GA US 30604', 'IEEE+Wireshark', 'Orderite, Inc.', 'current', NULL, NULL),
   ('00:50:C2:57:E', 'Digital Way', 'IAB', 'DigitalWay', NULL, '2008-07-30', '1 Chemin des CHAUX Saint-Etienne Loire FR 42000', 'IEEE+Wireshark', 'Digital Way', 'current', NULL, NULL),
   ('00:50:C2:57:5', 'SOLYSTIC', 'IAB', 'Solystic', NULL, '2008-07-30', '14 Avenue de Raspail GENTILLY Cedex Val de Marne FR 94257', 'IEEE+Wireshark', 'SOLYSTIC', 'current', NULL, NULL),
@@ -56255,7 +56356,10 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('40:D8:55:17:3', 'Contec Steuerungstechnik & Automation GmbH', 'IAB', 'ContecSteuer', NULL, '2013-09-22', 'Wildbichler Straße 2E Ebbs  US 6341', 'IEEE+Wireshark', 'Contec Steuerungstechnik & Automation GmbH', 'current', NULL, NULL),
   ('40:D8:55:17:7', 'TRI Engineering co.,ltd.', 'IAB', 'TRIEngineeri', 'Smart Home', '2013-09-22', '23-30 Goban-cho Ageo Saitama JP 362-0024', 'IEEE+Wireshark', 'TRI Engineering co.,ltd.', 'current', NULL, NULL),
   ('40:D8:55:15:3', 'BlinkPipe Ltd', 'IAB', 'BlinkPipe', 'Camera', '2013-08-11', 'Wellington House Cambridge Cambs GB CB11BH', 'IEEE+Wireshark', 'BlinkPipe Ltd', 'current', NULL, NULL),
-  ('40:D8:55:14:C', 'PLT', 'IAB', 'Plt', NULL, '2013-08-04', 'Partiyniy pereulok d.1 build. 58  Moscow RU 115093', 'IEEE+Wireshark', 'PLT', 'current', NULL, NULL),
+  ('40:D8:55:14:C', 'PLT', 'IAB', 'Plt', NULL, '2013-08-04', 'Partiyniy pereulok d.1 build. 58  Moscow RU 115093', 'IEEE+Wireshark', 'PLT', 'current', NULL, NULL);
+
+-- Batch 113 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('40:D8:55:16:7', 'Assembly Contracts Limited', 'IAB', 'AssemblyCont', NULL, '2013-09-01', 'Ledson Road Manchester Lancashire GB M23 9GP', 'IEEE+Wireshark', 'Assembly Contracts Ltd', 'current', NULL, NULL),
   ('40:D8:55:16:9', 'Photop Koncent', 'IAB', 'PhotopKoncen', NULL, '2013-09-01', '5 Houyu Rd.,P.O.Box 206 fuzhou fujian CN 350001 ', 'IEEE+Wireshark', 'Photop Koncent', 'current', NULL, NULL),
   ('40:D8:55:16:4', 'NFT Automatisierungssysteme GmbH', 'IAB', 'NFTAutomatis', NULL, '2013-08-25', 'Ignatz-Wiemeler-Str. 16 Ibbenbueren NRW DE 49477', 'IEEE+Wireshark', 'NFT Automatisierungssysteme GmbH', 'current', NULL, NULL),
@@ -56356,10 +56460,7 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('00:50:C2:ED:2', 'Klangspektrum GmbH', 'IAB', 'Klangspektru', NULL, '2011-11-06', 'Postweg 14 Erwitte NRW DE 59597', 'IEEE+Wireshark', 'Klangspektrum GmbH', 'current', NULL, NULL),
   ('00:50:C2:ED:C', 'EyeLock LLC', 'IAB', 'Eyelock', 'Smart Home', '2011-11-20', '355 Lexington Ave New York New York US 10017', 'IEEE+Wireshark', 'Eyelock Corporation', 'current', NULL, NULL),
   ('00:50:C2:EC:1', 'Ant Group Co., Ltd.', 'IAB', 'ANTGroup', NULL, '2011-10-16', 'Via Giroli 76 Gavardo (BS) IT 25085', 'IEEE+Wireshark', 'ANT Group s.r.l', 'current', NULL, NULL),
-  ('00:50:C2:EC:0', 'UgMO Technologies', 'IAB', 'UgMOTechnolo', 'Smart Home', '2011-10-16', '840 First Avenue King of Prussia PA US 19406', 'IEEE+Wireshark', 'UgMO Technologies', 'current', NULL, NULL);
-
--- Batch 113 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('00:50:C2:EC:0', 'UgMO Technologies', 'IAB', 'UgMOTechnolo', 'Smart Home', '2011-10-16', '840 First Avenue King of Prussia PA US 19406', 'IEEE+Wireshark', 'UgMO Technologies', 'current', NULL, NULL),
   ('00:50:C2:ED:7', 'FBT Elettronica spa', 'IAB', 'FBTElettroni', 'Audio', '2011-11-13', 'Via P. Soprani 1 Recanati Macerata IT 62019', 'IEEE+Wireshark', 'FBT Elettronica spa', 'current', NULL, NULL),
   ('00:50:C2:EC:9', 'Amsterdam Scientific Instruments BV', 'IAB', 'AmsterdamSci', 'Industrial', '2011-10-23', 'Science Park 105 Amsterdam  NL 1098XG', 'IEEE+Wireshark', 'Amsterdam Scientific Instruments BV', 'current', NULL, NULL),
   ('00:50:C2:EB:0', 'Pulse Communication Systems Pvt. Ltd.', 'IAB', 'PulseCommuni', NULL, '2011-10-09', 'F-90/22  New Delhi Delhi IN 110020', 'IEEE+Wireshark', 'Pulse Communication Systems Pvt. Ltd.', 'current', NULL, NULL),
@@ -56758,7 +56859,10 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('00:50:C2:56:7', 'Tess GmbH', 'IAB', 'Tess', NULL, '2008-07-30', 'Schumanstraße 33d Würselen NRW DE 52146', 'IEEE+Wireshark', 'Tess GmbH', 'current', NULL, NULL),
   ('00:50:C2:54:E', 'Convergent Design', 'IAB', 'ConvergentDe', NULL, '2008-07-30', '4465 Northpark Dr. Suite 400 Colorado Springs Colorado US 80907', 'IEEE+Wireshark', 'Convergent Design', 'current', NULL, NULL),
   ('00:50:C2:54:3', 'DIGI SESN AG', 'IAB', 'DigiSesn', 'Industrial', '2008-07-30', 'Freiburgstr. 65 Murten FR CH 3280', 'IEEE+Wireshark', 'DIGI SESN AG', 'current', NULL, NULL),
-  ('00:50:C2:55:6', 'Freiburger BlickZentrum', 'IAB', 'FreiburgerBl', NULL, '2008-07-30', 'Hans-Sachs-Gasse 6 79098 Freiburg DE', 'IEEE+Wireshark', 'Freiburger BlickZentrum', 'current', NULL, NULL),
+  ('00:50:C2:55:6', 'Freiburger BlickZentrum', 'IAB', 'FreiburgerBl', NULL, '2008-07-30', 'Hans-Sachs-Gasse 6 79098 Freiburg DE', 'IEEE+Wireshark', 'Freiburger BlickZentrum', 'current', NULL, NULL);
+
+-- Batch 114 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('00:50:C2:55:5', 'Control Alternative Solutions, Inc.', 'IAB', 'ControlAlter', NULL, '2008-07-30', '1001 Barton Creek Drive Dripping Springs Texas US 78620', 'IEEE+Wireshark', 'Control Alternative Solutions, Inc.', 'current', NULL, NULL),
   ('00:50:C2:55:E', 'HANZAS ELEKTRONIKA, SIA', 'IAB', 'HanzasElektr', NULL, '2008-07-30', 'Akmenu iela 72 OGRE  LV LV5001', 'IEEE+Wireshark', 'HANZAS ELEKTRONIKA, SIA', 'current', NULL, NULL),
   ('00:50:C2:51:9', 'DBMCORP, Inc.', 'IAB', 'DBMCORP', NULL, '2008-07-30', '32A Spruce Street Oakland New Jersey US 07436', 'IEEE+Wireshark', 'DBMCORP, Inc.', 'current', NULL, NULL),
@@ -56859,10 +56963,7 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('00:50:C2:2F:E', 'Saab AB', 'IAB', 'Saab', NULL, '2008-07-30', 'Nobymalmsvägen Linköping Östergötland SE 581 82', 'IEEE+Wireshark', 'Saab AB', 'current', NULL, NULL),
   ('00:50:C2:31:E', 'C3-ilex, LLC', 'IAB', 'C3ilex', NULL, '2008-07-30', '47009 Benicia St. Fremont California US 94538', 'IEEE+Wireshark', 'C3-ilex, LLC', 'current', NULL, NULL),
   ('00:50:C2:31:7', 'Cosine Systems, Inc.', 'IAB', 'Cosine', NULL, '2008-07-30', '736 West Algonquin Road Arlington Heights IL US 60005', 'IEEE+Wireshark', 'Cosine Systems, Inc.', 'current', NULL, NULL),
-  ('00:50:C2:2E:B', 'Lingg & Janke OHG', 'IAB', 'LinggJankeOH', 'Smart Home', '2008-07-30', 'Zeppelinstr. 30 Radolfzell BW DE 78315', 'IEEE+Wireshark', 'Lingg & Janke OHG', 'current', NULL, NULL);
-
--- Batch 114 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('00:50:C2:2E:B', 'Lingg & Janke OHG', 'IAB', 'LinggJankeOH', 'Smart Home', '2008-07-30', 'Zeppelinstr. 30 Radolfzell BW DE 78315', 'IEEE+Wireshark', 'Lingg & Janke OHG', 'current', NULL, NULL),
   ('00:50:C2:2E:6', 'Dalsa Inc.', 'IAB', 'Dalsa', 'Camera', '2008-07-30', '605 McMurray Rd. Waterloo Ontario US N2V 2E9', 'IEEE+Wireshark', 'DALSA', 'current', NULL, NULL),
   ('00:50:C2:2E:7', 'SafeView, Inc.', 'IAB', 'SafeView', 'Camera', '2008-07-30', '469 El Camino Real Santa Clara CA US 95050', 'IEEE+Wireshark', 'SafeView, Inc.', 'current', NULL, NULL),
   ('00:50:C2:2E:3', 'MG Industrieelektronik GmbH', 'IAB', 'MGIndustriee', NULL, '2008-07-30', 'Nobelstraße 7 Ettlingen  DE 76275', 'IEEE+Wireshark', 'MG Industrieelektronik GmbH', 'current', NULL, NULL),
@@ -57261,7 +57362,10 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('00:50:C2:E1:1', 'RadioMobile Inc', 'IAB', 'RadioMobile', 'Computer', '2011-05-01', '8801 Kenamar Drive San Diego CA US 92121', 'IEEE+Wireshark', 'RadioMobile Inc', 'current', NULL, NULL),
   ('00:50:C2:E1:2', 'Kago Electronics BV', 'IAB', 'KagoElectron', NULL, '2011-05-01', 'Molenlei 2-A Akersloot Noord Holland NL 1921 CZ', 'IEEE+Wireshark', 'Kago Electronics BV', 'current', NULL, NULL),
   ('00:50:C2:E0:C', 'YOUHO ELECTRIC IND.,LTD.', 'IAB', 'YouhoElectri', NULL, '2011-05-01', '800-8,DEOKDO-RI,GWANGJEOK-MYEON, YANGJOO-SI GYEONGGI-DO KR 482-843 ', 'IEEE+Wireshark', 'YOUHO ELECTRIC IND.,LTD.', 'current', NULL, NULL),
-  ('00:50:C2:E0:8', 'KST technology', 'IAB', 'KSTTechnolog', NULL, '2011-04-24', 'KST B/D 164-1,Bangi-dong,Songpa-gu, Seoul  KR 138-050 ', 'IEEE+Wireshark', 'KST Technology', 'current', NULL, NULL),
+  ('00:50:C2:E0:8', 'KST technology', 'IAB', 'KSTTechnolog', NULL, '2011-04-24', 'KST B/D 164-1,Bangi-dong,Songpa-gu, Seoul  KR 138-050 ', 'IEEE+Wireshark', 'KST Technology', 'current', NULL, NULL);
+
+-- Batch 115 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('00:50:C2:DF:F', 'TANTAL ELECTRONICA, SL', 'IAB', 'TantalElectr', NULL, '2011-04-17', 'Major, 306 SALT GIRONA ES 17190 ', 'IEEE+Wireshark', 'TANTAL ELECTRONICA, SL', 'current', NULL, NULL),
   ('00:50:C2:DF:3', 'INSEVIS GmbH', 'IAB', 'INSEVIS', NULL, '2011-04-03', 'Am Weichselgarten 7 Erlangen  DE D-91058', 'IEEE+Wireshark', 'INSEVIS GmbH', 'current', NULL, NULL),
   ('00:50:C2:DF:7', 'Combilent', 'IAB', 'Combilent', NULL, '2011-04-03', 'Gydevang 21D Alleroed  DK 3450', 'IEEE+Wireshark', 'Combilent', 'current', NULL, NULL),
@@ -57362,10 +57466,7 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('00:50:C2:C0:6', 'ANALOG WAY', 'IAB', 'AnalogWay', 'Audio', '2010-02-07', '2 rue Georges Besse Antony  FR 92160', 'IEEE+Wireshark', 'ANALOG WAY', 'current', NULL, NULL),
   ('00:50:C2:C2:7', 'Qtechnology A/S', 'IAB', 'Qtechnology', NULL, '2010-03-07', 'Valby Langgade 142, 1. Valby DK DK 2500 ', 'IEEE+Wireshark', 'Qtechnology A/S', 'current', NULL, NULL),
   ('00:50:C2:BF:8', 'Crtiical Link', 'IAB', 'CrtiicalLink', 'IoT', '2010-01-31', '6712 Brooklawn Parkway Syracuse NY US 13211', 'IEEE+Wireshark', 'Crtiical Link', 'current', NULL, NULL),
-  ('00:50:C2:BF:3', 'Wanco Inc', 'IAB', 'Wanco', NULL, '2010-01-31', '5870 Tennyson St. Arvada CO US 80003', 'IEEE+Wireshark', 'Wanco Inc.', 'current', NULL, NULL);
-
--- Batch 115 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('00:50:C2:BF:3', 'Wanco Inc', 'IAB', 'Wanco', NULL, '2010-01-31', '5870 Tennyson St. Arvada CO US 80003', 'IEEE+Wireshark', 'Wanco Inc.', 'current', NULL, NULL),
   ('00:50:C2:BD:B', 'GasTOPS Ltd.', 'IAB', 'GasTOPS', 'IoT', '2010-01-10', '1011 Polytek Street Ottawa Ontario CA K1J9J3', 'IEEE+Wireshark', 'GasTOPS Ltd.', 'current', NULL, NULL),
   ('00:50:C2:BC:7', 'PTS GmbH', 'IAB', 'PTS', NULL, '2009-12-27', 'Gottfried-Schenker-Str. 2 Lichtenau Saxony DE 09244', 'IEEE+Wireshark', 'PTS GmbH', 'current', NULL, NULL),
   ('00:50:C2:BE:3', 'Jiskoot Ltd', 'IAB', 'Jiskoot', 'Industrial', '2010-01-17', '85 Goods Station Road Tunbridge Wells Kent GB TN1 2DJ', 'IEEE+Wireshark', 'Jiskoot Ltd', 'current', NULL, NULL),
@@ -57764,7 +57865,10 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('00:50:C2:3C:9', 'Dilax Intelcom AG', 'IAB', 'DilaxIntelco', 'Automotive', '2008-07-30', 'Fidlerstr. 2 Ermatingen Thurgau CH 8272', 'IEEE+Wireshark', 'Dilax Intelcom AG', 'current', NULL, NULL),
   ('00:50:C2:3B:3', 'Media Lab., Inc.', 'IAB', 'MediaLab', NULL, '2008-07-30', '3-6-7 Sotokanda Chiyoda-ku Tokyo  JP 101-0021', 'IEEE+Wireshark', 'Media Lab., Inc.', 'current', NULL, NULL),
   ('00:50:C2:3D:3', 'American LED-gible Inc.', 'IAB', 'AmericanLEDg', 'TV', '2008-07-30', '1776 Lone Eagle St. Columbus Ohio US 43228', 'IEEE+Wireshark', 'American LED-gible Inc.', 'current', NULL, NULL),
-  ('00:50:C2:3D:0', 'Micro-Robotics Limited', 'IAB', 'MicroRobotic', 'Industrial', '2008-07-30', '135 Ditton Walk CAMBRIDGE Cambs. GB CB5 8QB', 'IEEE+Wireshark', 'Micro-Robotics Limited', 'current', NULL, NULL),
+  ('00:50:C2:3D:0', 'Micro-Robotics Limited', 'IAB', 'MicroRobotic', 'Industrial', '2008-07-30', '135 Ditton Walk CAMBRIDGE Cambs. GB CB5 8QB', 'IEEE+Wireshark', 'Micro-Robotics Limited', 'current', NULL, NULL);
+
+-- Batch 116 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('00:50:C2:3C:3', '4g Technologies, L.P.', 'IAB', '4gTechnologi', NULL, '2008-07-30', '1900 Industrial Blvd. Colleyville TX US 76034', 'IEEE+Wireshark', '4g Technologies, L.P.', 'current', NULL, NULL),
   ('00:50:C2:3C:6', 'Net Optics', 'IAB', 'NetOptics', 'Router', '2008-07-30', '5303 Betsy Ross Drive Santa Clara California US 95054', 'IEEE+Wireshark', 'Net Optics', 'current', NULL, NULL),
   ('00:50:C2:3B:9', 'Gilbarco Autotank AB', 'IAB', 'GilbarcoAuto', 'IoT', '2008-07-30', 'P.O. Box 11059 BROMMA  SE SE-16111', 'IEEE+Wireshark', 'Gilbarco Autotank AB', 'current', NULL, NULL),
@@ -57865,10 +57969,7 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('00:50:C2:1A:7', 'Alpha Beta Technologies, Inc.', 'IAB', 'AlphaBetaTec', NULL, '2008-07-30', '3112 12th Ave. S.W. Huntsville AL US 35805', 'IEEE+Wireshark', 'Alpha Beta Technologies, Inc.', 'current', NULL, NULL),
   ('00:50:C2:1A:A', 'BitBox Ltd', 'IAB', 'BitBox', NULL, '2008-07-30', 'Whitney Road Basingstoke Hampshire GB RG24 8NS', 'IEEE+Wireshark', 'BitBox Ltd', 'current', NULL, NULL),
   ('00:50:C2:1B:9', 'EmCom Technology Inc.', 'IAB', 'EmComTechnol', 'Storage', '2008-07-30', '7F, 219, Sec. 3, Nanking E. Rd., Taipei  TW 104 ', 'IEEE+Wireshark', 'EmCom Technology Inc.', 'current', NULL, NULL),
-  ('00:50:C2:1B:7', 'MosChip USA', 'IAB', 'MosChipUSA', NULL, '2008-07-30', '3335 Kifer Rd Santa Clara CA US 95051', 'IEEE+Wireshark', 'MosChip USA', 'current', NULL, NULL);
-
--- Batch 116 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('00:50:C2:1B:7', 'MosChip USA', 'IAB', 'MosChipUSA', NULL, '2008-07-30', '3335 Kifer Rd Santa Clara CA US 95051', 'IEEE+Wireshark', 'MosChip USA', 'current', NULL, NULL),
   ('00:50:C2:1B:B', 'Email Metering', 'IAB', 'EmailMeterin', 'Smart Home', '2008-07-30', 'Joynton Avenue Zetland New South Wales AU 2017', 'IEEE+Wireshark', 'Email Metering', 'current', NULL, NULL),
   ('00:50:C2:1A:D', 'Remia s.r.o.', 'IAB', 'Remiasro', NULL, '2008-07-30', 'Letna 42 Kosice KE SK 04001', 'IEEE+Wireshark', 'Remia s.r.o.', 'current', NULL, NULL),
   ('00:50:C2:1A:5', 'NORCO', 'IAB', 'Norco', 'Computer', '2008-07-30', '5# QUNYINGKEJIYUAN BEIJIN  CN 100084', 'IEEE+Wireshark', 'NORCO', 'current', NULL, NULL),
@@ -58267,7 +58368,10 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('00:50:C2:C8:B', 'OCAS AS', 'IAB', 'OcasAs', NULL, '2010-05-09', 'Brobekkvn 80A Oslo  NO 0582', 'IEEE+Wireshark', 'OCAS AS', 'current', NULL, NULL),
   ('00:50:C2:C8:C', 'Lanmark Controls Inc.', 'IAB', 'LanmarkContr', NULL, '2010-05-09', '125 Nagog Park Acton MA US 01720', 'IEEE+Wireshark', 'Lanmark Controls Inc.', 'current', NULL, NULL),
   ('00:50:C2:C9:A', 'PACOMP Sp. z o.o.', 'IAB', 'PACOMPSp', NULL, '2010-05-23', 'Pulawska 34 Piaseczno mazowieckie PL 05-500', 'IEEE+Wireshark', 'PACOMP Sp. z o.o.', 'current', NULL, NULL),
-  ('00:50:C2:C9:5', 'IPSES S.r.l.', 'IAB', 'IPSES', NULL, '2010-05-16', 'Via Trieste, 48 Cesate Milano IT 20020 ', 'IEEE+Wireshark', 'IPSES S.r.l.', 'current', NULL, NULL),
+  ('00:50:C2:C9:5', 'IPSES S.r.l.', 'IAB', 'IPSES', NULL, '2010-05-16', 'Via Trieste, 48 Cesate Milano IT 20020 ', 'IEEE+Wireshark', 'IPSES S.r.l.', 'current', NULL, NULL);
+
+-- Batch 117 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('00:50:C2:C5:1', 'Inforce Computing Inc.', 'IAB', 'InForceCompu', 'IoT', '2010-03-28', '48860 Milmont Drive, Suite 101C Fremont CA US 94538 ', 'IEEE+Wireshark', 'InForce Computing, Inc.', 'current', NULL, NULL),
   ('00:50:C2:C4:C', 'Lancier Monitoring GmbH', 'IAB', 'LancierMonit', 'Industrial', '2010-03-28', 'Gustav-Stresemann-Weg 11 Muenster NRW DE 48155', 'IEEE+Wireshark', 'Lancier Monitoring GmbH', 'current', NULL, NULL),
   ('00:50:C2:C4:A', 'Herrick Technology Laboratories, Inc. [HTL]', 'IAB', 'HerrickTechn', NULL, '2010-03-28', '670 North Commercial Street Manchester New Hampshire US 03101', 'IEEE+Wireshark', 'Herrick Technology Laboratories, Inc.', 'current', NULL, NULL),
@@ -58368,10 +58472,7 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('00:50:C2:A2:B', 'APRILIA RACING S.R.L.', 'IAB', 'ApriliaRacin', 'Automotive', '2009-01-18', 'VIA MARCONI, 9 NOALE VENEZIA IT 30033 ', 'IEEE+Wireshark', 'APRILIA RACING S.R.L.', 'current', NULL, NULL),
   ('00:50:C2:A1:2', 'HCE Engineering S.r.l.', 'IAB', 'HCEEngineeri', 'Smart Home', '2008-12-21', 'Via Lamarmora 2L Livorno LI IT 57122', 'IEEE+Wireshark', 'HCE Engineering S.r.l.', 'current', NULL, NULL),
   ('00:50:C2:A1:0', 'Essential Design & Integration P/L', 'IAB', 'EssentialDes', NULL, '2008-12-21', 'PO Box 3110 Narellan DC NSW AU 2567', 'IEEE+Wireshark', 'Essential Design & Integration P/L', 'current', NULL, NULL),
-  ('00:50:C2:A0:7', 'Dynon Instruments', 'IAB', 'DynonInstrum', 'Automotive', '2008-12-14', '19825 141st PL NE Woodinville WA US 98072', 'IEEE+Wireshark', 'Dynon Instruments', 'current', NULL, NULL);
-
--- Batch 117 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('00:50:C2:A0:7', 'Dynon Instruments', 'IAB', 'DynonInstrum', 'Automotive', '2008-12-14', '19825 141st PL NE Woodinville WA US 98072', 'IEEE+Wireshark', 'Dynon Instruments', 'current', NULL, NULL),
   ('00:50:C2:A1:C', 'Microtechnica', 'IAB', 'Microtechnic', NULL, '2009-01-04', '1-3-10-501 Tamagawa Setagayaku Tokyo JP 1580094', 'IEEE+Wireshark', 'Microtechnica', 'current', NULL, NULL),
   ('00:50:C2:A1:B', 'RealTime Systems Ltd', 'IAB', 'Realtime', NULL, '2009-01-04', 'A-49, Okhla Industrial Area New Delhi  IN 110020 ', 'IEEE+Wireshark', 'Realtime Systems Ltd.', 'current', NULL, NULL),
   ('00:50:C2:A1:8', 'Eoslink', 'IAB', 'Eoslink', NULL, '2008-12-28', '#602, 900-1 Anyang-City Kyonggi-Do KR 431-060 ', 'IEEE+Wireshark', 'Eoslink', 'current', NULL, NULL),
@@ -58770,7 +58871,10 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('00:50:C2:14:F', 'Telephonics Corp.', 'IAB', 'Telephonics', NULL, '2008-07-30', '815 Broad Hollow Road Farmingdale NY US 11735', 'IEEE+Wireshark', 'Telephonics Corp.', 'current', NULL, NULL),
   ('00:50:C2:15:E', 'Celite Systems, Inc.', 'IAB', 'Celite', NULL, '2008-07-30', '7600B Capital of Texas Hwy. N. Austin TX US 78731', 'IEEE+Wireshark', 'Celite Systems, Inc.', 'current', NULL, NULL),
   ('00:50:C2:14:B', 'HECUBA Elektronik', 'IAB', 'HECUBAElektr', NULL, '2008-07-30', 'Kranichweg 14 St. Marien  AT A-4502', 'IEEE+Wireshark', 'HECUBA Elektronik', 'current', NULL, NULL),
-  ('00:50:C2:14:A', 'DYCEC, S.A.', 'IAB', 'Dycec', NULL, '2008-07-30', 'Torres Quevedo, 1-P.T.M. Tres Cantos Madrid ES 28760 ', 'IEEE+Wireshark', 'DYCEC, S.A.', 'current', NULL, NULL),
+  ('00:50:C2:14:A', 'DYCEC, S.A.', 'IAB', 'Dycec', NULL, '2008-07-30', 'Torres Quevedo, 1-P.T.M. Tres Cantos Madrid ES 28760 ', 'IEEE+Wireshark', 'DYCEC, S.A.', 'current', NULL, NULL);
+
+-- Batch 118 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('00:50:C2:14:0', 'ITS, Inc.', 'IAB', 'ITS', NULL, '2008-07-30', '3109 Poplarwood Ct. Raleigh NC US 27604', 'IEEE+Wireshark', 'ITS, Inc.', 'current', NULL, NULL),
   ('00:50:C2:12:E', 'RUNCOM', 'IAB', 'Runcom', NULL, '2008-07-30', '2 Hachoma St. 75655 Rishon Lezion  IL', 'IEEE+Wireshark', 'RUNCOM', 'current', NULL, NULL),
   ('00:50:C2:12:9', 'TTPCom Ltd.', 'IAB', 'TTPCom', NULL, '2008-07-30', 'Melbourn Science Park Royston, Herts SG8 6EE  GB  ', 'IEEE+Wireshark', 'TTPCom Ltd.', 'current', NULL, NULL),
@@ -58871,10 +58975,7 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('00:50:C2:39:B', 'YUYAMA MFG Co.,Ltd', 'IAB', 'YUYAMAMFG', 'Medical', '2008-07-30', '3-3-1 TOYONAKASHI OSAKA JP 561-0841', 'IEEE+Wireshark', 'YUYAMA MFG Co.,Ltd', 'current', NULL, NULL),
   ('00:50:C2:3C:B', 'Analytica GmbH', 'IAB', 'Analytica', NULL, '2008-07-30', 'Vorholzstraße 36 Karlsruhe Baden-Württemberg DE 76137', 'IEEE+Wireshark', 'Analytica GmbH', 'current', NULL, NULL),
   ('00:50:C2:FF:1', 'DiTEST Fahrzeugdiagnose GmbH', 'IAB', 'DiTESTFahrze', NULL, '2012-09-02', 'ALTE POSTSTRASSE 152 GRAZ STEIERMARK AT 8020', 'IEEE+Wireshark', 'DiTEST Fahrzeugdiagnose GmbH', 'current', NULL, NULL),
-  ('40:D8:55:02:0', 'ENTEC Electric & Electronic Co., LTD.', 'IAB', 'ENTECElectri', NULL, '2012-10-14', '225-38 Choirubaekro, Bongdam-eup Hwaseong-city Gyeonggi-do US 445-894 ', 'IEEE+Wireshark', 'ENTEC Electric & Electronic CO., LTD.', 'current', NULL, NULL);
-
--- Batch 118 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('40:D8:55:02:0', 'ENTEC Electric & Electronic Co., LTD.', 'IAB', 'ENTECElectri', NULL, '2012-10-14', '225-38 Choirubaekro, Bongdam-eup Hwaseong-city Gyeonggi-do US 445-894 ', 'IEEE+Wireshark', 'ENTEC Electric & Electronic CO., LTD.', 'current', NULL, NULL),
   ('00:50:C2:E3:D', 'Baudisch Electronic GmbH', 'IAB', 'BaudischElec', 'Automotive', '2011-08-07', 'Im Gewerbegebiet 7-9 Wäschenbeuren Baden-Württemberg DE 73116', 'IEEE+Wireshark', 'Baudisch Electronic GmbH', 'current', NULL, NULL),
   ('00:50:C2:BD:1', 'Ariem Technologies Pvt Ltd', 'IAB', 'AriemTechnol', NULL, '2010-01-03', '201/202, Trump Towers Bangalore Karnataka IN 560025 ', 'IEEE+Wireshark', 'Ariem Technologies Pvt Ltd', 'current', NULL, NULL),
   ('00:50:C2:44:F', 'kippdata GmbH', 'IAB', 'kippdata', NULL, '2008-07-30', 'Bornheimer Str. 33a Bonn NRW DE D-53111', 'IEEE+Wireshark', 'kippdata GmbH', 'current', NULL, NULL),
@@ -59245,7 +59346,6 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('00:50:C2:BA:3', 'DSP DESIGN', 'IAB', 'DspDesign', NULL, '2009-11-29', 'TAPTON PARK INNOVATION CENTRE CHESTERFIELD DERBYSHIRE GB S41 0TZ', 'IEEE+Wireshark', 'DSP DESIGN LTD', 'current', NULL, NULL),
   ('00:50:C2:B7:9', 'MITSUYA LABORATORIES INC.', 'IAB', 'MitsuyaLabor', NULL, '2009-11-01', '6-31-18 KAWASAKI-CITY KANAGAWA JP 215-0021', 'IEEE+Wireshark', 'MITSUYA LABORATORIES INC.', 'current', NULL, NULL),
   ('00:50:C2:B8:2', 'TANABIKI Inc.', 'IAB', 'TANABIKI', NULL, '2009-11-08', '1-4-6-305 Kunitachi Tokyo JP 1860002', 'IEEE+Wireshark', 'TANABIKI Inc.', 'current', NULL, NULL),
-  ('00:50:C2:B8:3', 'Advanced Storage Concepts, Inc.', 'IAB', 'AdvancedStor', NULL, '2009-11-08', '2200 Market Street Galveston TX US 77550', 'IEEE+Wireshark', 'Advanced Storage Concepts, Inc.', 'current', NULL, NULL),
   ('00:50:C2:B9:5', 'Rx Monitoring Services', 'IAB', 'RxMonitoring', 'Smart Home', '2009-11-15', '22A Eastman Ave Bedford NH US 03110', 'IEEE+Wireshark', 'Rx Monitoring Services', 'current', NULL, NULL),
   ('00:50:C2:B9:3', 'EMC PARTNER AG', 'IAB', 'EmcPartner', 'Industrial', '2009-11-15', 'Baselstrasse 160 Laufen Baselland CH 4242', 'IEEE+Wireshark', 'EMC PARTNER AG', 'current', NULL, NULL),
   ('00:50:C2:B8:B', 'FBB', 'IAB', 'Fbb', NULL, '2009-11-15', 'Hei en Boeicopseweg 118 Hei en Boeicop  NL 4126RL', 'IEEE+Wireshark', 'FBB', 'current', NULL, NULL),
@@ -59274,7 +59374,10 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('00:50:C2:B2:9', 'Integra LifeSciences (Ireland) Ltd', 'IAB', 'IntegraLifeS', 'Medical', '2009-08-30', 'Sragh Industrial Estate Tullamore Co Offaly IE IRELAND', 'IEEE+Wireshark', 'Integra LifeSciences (Ireland) Ltd', 'current', NULL, NULL),
   ('00:50:C2:B1:1', 'EXEL s.r.l', 'IAB', 'EXEL', NULL, '2009-08-16', 'Via di Corticella 201 Bologna  IT 40128', 'IEEE+Wireshark', 'EXEL s.r.l', 'current', NULL, NULL),
   ('00:50:C2:B2:D', 'Datasat Digital Entertainment', 'IAB', 'DatasatDigit', 'Audio', '2009-09-06', '9361 Topanga Cyn. Place Chatsworth California US 91311', 'IEEE+Wireshark', 'Datasat Digital Entertainment', 'current', NULL, NULL),
-  ('00:50:C2:B0:3', 'Spider Tecnologia Ind. e Com Ltda', 'IAB', 'SpiderTecnol', NULL, '2009-07-26', 'Rua Alencar Araripe, 1440 São Paulo  BR 04253-000 ', 'IEEE+Wireshark', 'Spider Tecnologia Ind. e Com. Ltda.', 'current', NULL, NULL),
+  ('00:50:C2:B0:3', 'Spider Tecnologia Ind. e Com Ltda', 'IAB', 'SpiderTecnol', NULL, '2009-07-26', 'Rua Alencar Araripe, 1440 São Paulo  BR 04253-000 ', 'IEEE+Wireshark', 'Spider Tecnologia Ind. e Com. Ltda.', 'current', NULL, NULL);
+
+-- Batch 119 (500 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('00:50:C2:B0:1', 'HSR Harald L. Reuter', 'IAB', 'HSRHaraldLRe', NULL, '2009-07-19', 'Entwicklung - Reparatur - Fertigung Bielefeld NRW DE 33607', 'IEEE+Wireshark', 'HSR Harald L. Reuter', 'current', NULL, NULL),
   ('00:50:C2:AF:7', 'Midwest Microwave Solutions Inc.', 'IAB', 'MidwestMicro', 'IoT', '2009-07-12', '2000 Progress Drive Hiawatha IA US 52233', 'IEEE+Wireshark', 'Midwest Microwave Solutions Inc.', 'current', NULL, NULL),
   ('00:50:C2:AF:6', 'Energid', 'IAB', 'Energid', NULL, '2009-07-12', 'One Mifflin Place Cambridge MA US 02138', 'IEEE+Wireshark', 'Energid', 'current', NULL, NULL),
@@ -59374,10 +59477,7 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('00:50:C2:8D:F', 'Dipl.-Ing. W. Nophut GmbH', 'IAB', 'DiplIngWNoph', NULL, '2008-07-30', 'Steigerwaldstrasse 11 Viereth/Trunstadt Bayern DE 96191', 'IEEE+Wireshark', 'Dipl.-Ing. W. Nophut GmbH', 'current', NULL, NULL),
   ('00:50:C2:8A:3', 'RTW GmbH & Co.KG', 'IAB', 'RTW', NULL, '2008-07-30', 'Elbeallee 19 Köln NRW DE 50765', 'IEEE+Wireshark', 'RTW GmbH & Co.KG', 'current', NULL, NULL),
   ('00:50:C2:8B:E', 'The Pennsylvania State University', 'IAB', 'Pennsylvania', NULL, '2008-07-30', '0165 ARL Building State College PA US 16804-0030', 'IEEE+Wireshark', 'The Pennsylvania State University', 'current', NULL, NULL),
-  ('00:50:C2:8B:A', 'Fr. Sauter AG', 'IAB', 'FrSauter', 'Industrial', '2008-07-30', 'Im Surinam 55 Basel BS CH CH 4016', 'IEEE+Wireshark', 'Fr. Sauter AG', 'current', NULL, NULL);
-
--- Batch 119 (500 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('00:50:C2:8B:A', 'Fr. Sauter AG', 'IAB', 'FrSauter', 'Industrial', '2008-07-30', 'Im Surinam 55 Basel BS CH CH 4016', 'IEEE+Wireshark', 'Fr. Sauter AG', 'current', NULL, NULL),
   ('00:50:C2:8A:4', 'BALOGH T.A.G Corporation', 'IAB', 'BALOGHTAG', 'IoT', '2008-07-30', '7699 Kensington Court Brighton Michigan US 48116-8561', 'IEEE+Wireshark', 'BALOGH T.A.G Corporation', 'current', NULL, NULL),
   ('00:50:C2:8A:5', 'Mocon, Inc.', 'IAB', 'Mocon', 'Industrial', '2008-07-30', '7500 Boone Avenue North Minneapolis MN US 55428', 'IEEE+Wireshark', 'Mocon, Inc.', 'current', NULL, NULL),
   ('00:50:C2:89:9', 'Inico Technologies Ltd.', 'IAB', 'InicoTechnol', 'Industrial', '2008-07-30', '#119 - 3553 31st Street NW Calgary Alberta CA T2L 2K7', 'IEEE+Wireshark', 'Inico Technologies Ltd.', 'current', NULL, NULL),
@@ -59777,7 +59877,10 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('00:50:C2:0A:1', 'Visable Genetics, Inc.', 'IAB', 'VisableGenet', 'Industrial', '2008-07-30', '291/295 Evans Ave. Etobicoke Ontario CA M8Z 1K2', 'IEEE+Wireshark', 'Visable Genetics, Inc.', 'current', NULL, NULL),
   ('00:50:C2:09:B', 'Seffle Instrument AB', 'IAB', 'SeffleInstru', NULL, '2008-07-30', 'PO Box 25 661 21 Saffle  SE', 'IEEE+Wireshark', 'Seffle Instrument AB', 'current', NULL, NULL),
   ('00:50:C2:08:7', 'Monitor Business Machines Ltd.', 'IAB', 'MonitorBusin', NULL, '2008-07-30', 'PO Box 108042 Auckland  NZ', 'IEEE+Wireshark', 'Monitor Business Machines Ltd.', 'current', NULL, NULL),
-  ('00:50:C2:08:E', 'BSQUARE', 'IAB', 'Bsquare', NULL, '2008-07-30', '1136 W. Evelyn Ave. Sunnyvale CA US 94086', 'IEEE+Wireshark', 'BSQUARE', 'current', NULL, NULL),
+  ('00:50:C2:08:E', 'BSQUARE', 'IAB', 'Bsquare', NULL, '2008-07-30', '1136 W. Evelyn Ave. Sunnyvale CA US 94086', 'IEEE+Wireshark', 'BSQUARE', 'current', NULL, NULL);
+
+-- Batch 120 (372 entries)
+INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
   ('00:50:C2:09:3', 'KOREALINK', 'IAB', 'Korealink', NULL, '2008-07-30', '10F CCMM Bldg. 12 Yoido-dong Seoul 150-010  KR', 'IEEE+Wireshark', 'KOREALINK', 'current', NULL, NULL),
   ('00:50:C2:08:D', 'KYLINK Communications Corp.', 'IAB', 'KylinkCommun', NULL, '2008-07-30', 'No. 31, Tzyh Chyang St. Taipei  TW  ', 'IEEE+Wireshark', 'Kylink Communications Corp.', 'current', NULL, NULL),
   ('00:50:C2:08:C', 'IP Unity', 'IAB', 'IPUnity', NULL, '2008-07-30', '1575 McCandless Dr. Milpitas CA US 95035', 'IEEE+Wireshark', 'IP Unity', 'current', NULL, NULL),
@@ -59816,6 +59919,7 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('00:50:C2:D1:1', 'Aplex Technology Inc.', 'IAB', 'AplexTechnol', 'Media Player', '2010-09-12', '15F-1, No.186, Jian Yi Road  Zhonghe District New Taipei City 235 TW  - ', 'IEEE+Wireshark', 'Aplex Technology Inc.', 'current', NULL, NULL),
   ('40:D8:55:1D:C', 'Aplex Technology Inc.', 'IAB', 'AplexTechnol', 'Media Player', '2013-12-22', '15F-1, No.186, Jian Yi Road  Zhonghe District New Taipei City 235 TW  - ', 'IEEE+Wireshark', 'Aplex Technology Inc.', 'current', NULL, NULL),
   ('00:50:C2:72:3', 'Power Electronics Espana, S.L.', 'IAB', 'PowerElectro', 'Smart Home', '2008-07-30', 'RONDA DEL CAMP DE AVIACIO, NO. 4 CARRASES INDUSTRIAL ESTATE LLÍRIA  Valencia ES 46160  ', 'IEEE+Wireshark', 'Power Electronics Espana, S.L.', 'current', NULL, NULL),
+  ('00:50:C2:B8:3', 'Advanced Storage Concepts, Inc.', 'IAB', 'AdvancedStor', NULL, '2009-11-08', '1001 Marine Drive Galveston TX US 77550', 'IEEE+Wireshark', 'Advanced Storage Concepts, Inc.', 'current', NULL, NULL),
   ('EA:27:01', 'ACCE Technology Corp.', 'CID', 'ACCETechnolo', NULL, '2023-07-11', '6F.-2, No. 38, Beida Rd., Hsinchu City  TW 300024 ', 'IEEE+Wireshark', 'ACCE Technology Corp.', 'current', NULL, NULL),
   ('4A:68:8D', 'Shenzhen TCL New Technology Co., Ltd', 'CID', 'TCLNewTechno', 'TV', '2023-01-12', 'B area,10 Floor, TCL Multimedia Building, TCL International E city, #1001 Zhongshan Park Road, Nanshan District Shenzhen Guangdong CN 518052 ', 'IEEE+Wireshark', 'Shenzhen TCL New Technology Co., Ltd', 'current', NULL, NULL),
   ('3A:0E:75', 'KEVCOM LLC', 'CID', 'Kevcom', NULL, '2022-11-10', '12 Lark Street Greenwich NY US 12834', 'IEEE+Wireshark', 'KEVCOM LLC', 'current', NULL, NULL),
@@ -59877,10 +59981,7 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('1A:BB:FB', 'UHD Alliance', 'CID', 'UHDAlliance', NULL, '2019-10-16', '3855 SW 153rd Drive Beaverton OR US 97003', 'IEEE+Wireshark', 'UHD Alliance', 'current', NULL, NULL),
   ('EA:11:5D', 'AUTOVISION TECHNOLOGY INC.', 'CID', 'AutovisionTe', 'Camera', '2019-09-27', 'NO. 2-3, INDUSTRY EAST ROAD 2, SCIENCE PARK, HSINCHU  TW 30075 ', 'IEEE+Wireshark', 'AUTOVISION TECHNOLOGY INC.', 'current', NULL, NULL),
   ('FA:D9:88', 'Momentum Data Systems', 'CID', 'MomentumData', NULL, '2019-09-13', '5432 Bolsa Ave Unit B Huntington Beach CA US 92649', 'IEEE+Wireshark', 'Momentum Data Systems', 'current', NULL, NULL),
-  ('BA:4D:EA', 'Environexus', 'CID', 'Environexus', NULL, '2019-06-18', '50 Ricketts Road Mount Waverley VIC AU 3149', 'IEEE+Wireshark', 'Environexus', 'current', NULL, NULL);
-
--- Batch 120 (269 entries)
-INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, device_type, registered_date, address, sources, registrant_raw, status, deregistered_date, registrant_history) VALUES
+  ('BA:4D:EA', 'Environexus', 'CID', 'Environexus', NULL, '2019-06-18', '50 Ricketts Road Mount Waverley VIC AU 3149', 'IEEE+Wireshark', 'Environexus', 'current', NULL, NULL),
   ('EA:B8:9B', 'Thread Group, Inc.', 'CID', 'ThreadGroup', NULL, '2019-04-19', '2400 Camino Ramon, Ste 375 San Ramon CA US 94583 ', 'IEEE+Wireshark', 'Thread Group, Inc.', 'current', NULL, NULL),
   ('7A:84:F0', 'McDowell Signal Processing, LLC (dba McDSP)', 'CID', 'McDowellSign', 'Audio', '2019-02-22', '2083 Old Middlefield Way #204 Mountain View CA US 94043', 'IEEE+Wireshark', 'McDowell Signal Processing, LLC (dba McDSP)', 'current', NULL, NULL),
   ('BA:F2:1C', 'ISO/TC22/SC31', 'CID', 'IsoTc22Sc31', NULL, '2018-12-19', 'Behrenstr. 35 Berlin Berlin DE 10117', 'IEEE+Wireshark', 'ISO/TC22/SC31', 'current', NULL, NULL),
@@ -59917,7 +60018,7 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('3A:A3:F8', 'IEEE 802.1 Working Group', 'CID', 'IEEE8021Work', NULL, '2017-05-28', ' IEEE 802.1 Chair, c/o RAC Administrator, IEEE Piscataway NJ US 08554 ', 'IEEE+Wireshark', 'IEEE 802.1 Working Group', 'current', NULL, 'IEEE 802.1 Working Group | IEEE 802.1 Chair | IEEE 802.1 Working Group'),
   ('8A:4C:F8', 'Unseen Reality Inc.', 'CID', 'UnseenRealit', 'Wearable', '2026-10-28', '340 East Middlefield Road Mountain View CA US 94043', 'IEEE+Wireshark', 'Unseen Reality Inc.', 'current', NULL, NULL),
   ('EA:2A:DB', 'University of Stuttgart', 'CID', 'UniversitySt', NULL, '2019-11-27', 'ISW - Institute for Control Engineering of Machine Tools and Manufacturing Units Seidenstr. 36  Stuttgart DE 70174', 'IEEE+Wireshark', 'University of Stuttgart', 'current', NULL, 'Labs Network Industrie 4. 0 e.V. | University of Stuttgart'),
-  ('CA:DB:11', 'bluedotlink', 'CID', NULL, NULL, '2026-12-16', '261, Techno 2-ro, Youseong-gu, Daejeon, Korea Daejeon Youseong-gu KR 344026 ', 'IEEE', 'bluedotlink', 'current', NULL, NULL),
+  ('CA:DB:11', 'bluedotlink', 'CID', 'bluedotlink', NULL, '2026-12-16', '261, Techno 2-ro, Youseong-gu, Daejeon, Korea Daejeon Youseong-gu KR 344026 ', 'IEEE+Wireshark', 'bluedotlink', 'current', NULL, NULL),
   ('8A:85:2E', 'Kampr Systems', 'CID', 'Kampr', NULL, '2023-07-14', '2047 Kings Lane San Mateo CA US 94402', 'IEEE+Wireshark', 'Kampr Systems', 'current', NULL, NULL),
   ('FA:00:E7', 'Quantum Machines', 'CID', 'QuantumMachi', 'Industrial', '2023-06-20', 'Hamasger 35 Tel Aviv  IL 6721407', 'IEEE+Wireshark', 'Quantum Machines ltd', 'current', NULL, NULL),
   ('6A:71:E6', 'FuelCloud', 'CID', 'FuelCloud', 'Industrial', '2023-05-06', '124 SW Dennis Ave. Hillsboro OR US 97123', 'IEEE+Wireshark', 'FuelCloud', 'current', NULL, NULL),
@@ -59964,6 +60065,8 @@ INSERT OR IGNORE INTO oui_registry (oui, manufacturer, registry, short_name, dev
   ('6A:61:EE', 'Nanjing Etlchips Microelectronics Technology Co., LTD', 'CID', 'NanjingEtlch', NULL, '2026-08-04', '18th Floor, Block E1, Science & Technology Innovation Headquarters Building, No.320 Pubin Road, Jiangpu Subdistrict, Pukou District, Nanjing, Jiangsu Province, P.R.China Nan Jing  CN 211800 ', 'IEEE+Wireshark', 'Nanjing Etlchips Microelectronics Technology Co., LTD', 'current', NULL, NULL),
   ('7A:8F:27', 'Mirai Speaker Inc.', 'CID', 'MiraiSpeaker', NULL, '2026-11-19', '2-22-1, Higashi-nihonbashi Chuo-ku Tokyo JP 103-0004 ', 'IEEE+Wireshark', 'Mirai Speaker Inc.', 'current', NULL, NULL),
   ('4A:52:66', 'LAST LOCK INC.', 'CID', 'LastLock', NULL, '2026-11-19', '25 West Main St STE 500 Madison WI US 53703', 'IEEE+Wireshark', 'Last Lock Inc', 'current', NULL, NULL),
+  ('EA:2D:31', 'TripArts Music', 'CID', NULL, NULL, '2026-12-30', '402 Wizard Bldg., 1-4-3 Sengencho Nishi-ku, Yokohama Kanagawa JP 220-0072 ', 'IEEE', 'TripArts Music', 'current', NULL, NULL),
+  ('8A:DC:7A', 'NIPPON SEIKI CO.,LTD.', 'CID', 'NipponSeiki', NULL, '2026-12-25', '2-2-34 Higashi-Zaoh Nagaoka-shi, Niigata JP 9400029 ', 'IEEE+Wireshark', 'NIPPON SEIKI CO.,LTD.', 'current', NULL, NULL),
   ('DA:C4:51', 'Takaratomy', 'CID', 'Takaratomy', NULL, '2022-08-27', '7-9-10 Tateishi Katsushika-ku Tokyo JP 124-8511', 'IEEE+Wireshark', 'Takaratomy', 'current', NULL, NULL),
   ('BA:C8:C4', 'Transponder & Reader Engineered Systems, Inc', 'CID', 'TransponderR', 'IoT', '2022-07-15', '9651 Chalma Avenue  Baton Rouge LA US 70814', 'IEEE+Wireshark', 'Transponder & Reader Engineered Systems, Inc', 'current', NULL, NULL),
   ('CA:7D:DD', 'EmOne (Thailand) Co.,Ltd.', 'CID', 'EmOne', NULL, '2022-06-16', '39/1 Soi.Sangkhom Songkhro 12 Lat Phrao Bangkok TH 10230', 'IEEE+Wireshark', 'EmOne (Thailand) Co.,Ltd.', 'current', NULL, NULL),
